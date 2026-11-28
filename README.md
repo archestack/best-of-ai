@@ -78,7 +78,7 @@
 | Instead of | Try these open-source picks |
 |---|---|
 | ChatGPT | [nativemindextension](reviews/assistants.md#nativemindextension) ✋ · [screenpipe](reviews/desktop-apps.md#screenpipe) · [cherry-studio](reviews/desktop-apps.md#cherry-studio) |
-| Manus | [openmausbot](reviews/desktop-apps.md#openmausbot) ✋ · [open-generative-ai](reviews/image-video.md#open-generative-ai) ✋ · [agenticseek](reviews/assistants.md#agenticseek) ✋ |
+| Manus | [openmausbot](reviews/desktop-apps.md#openmausbot) ✋ · [agenticseek](reviews/assistants.md#agenticseek) ✋ · [openhuman](reviews/assistants.md#openhuman) |
 | Perplexity | [Morphic](reviews/rag-knowledge.md#morphic) · [GPT Researcher](reviews/rag-knowledge.md#gpt-researcher) · [Local Deep Research](reviews/rag-knowledge.md#local-deep-research) |
 | LM Studio | [llama.cpp](reviews/model-serving.md#llama-cpp) · [screenpipe](reviews/desktop-apps.md#screenpipe) · [cherry-studio](reviews/desktop-apps.md#cherry-studio) |
 | Glean | [Open Notebook](reviews/rag-knowledge.md#open-notebook) · [LightRAG](reviews/rag-knowledge.md#lightrag) · [MaxKB](reviews/rag-knowledge.md#maxkb) |
