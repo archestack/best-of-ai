@@ -795,7 +795,7 @@ Memobase is a FastAPI server backed by Postgres and Redis that builds a structur
 <sub>no GPU · Needs PostgreSQL, Redis, LLM API, Embedding API · Models: OpenAI-compatible APIs, Ollama · port 8019 · [Repo](https://github.com/memodb-io/memobase) · [▶️ Demo ↗](https://app.memobase.io/playground) · [📖 Docs ↗](https://docs.memobase.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/memobase/)</sub>
 
 <a name="a-mem"></a>
-### #&#8288;45 [a-mem](https://github.com/agiresearch/a-mem) <sub>score [3](../README.md#-how-we-rank "Score 3/100. Adoption: niche (7) · Freshness: quiet (5) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Dec 2025</sub>
+### #&#8288;45 [a-mem](https://github.com/agiresearch/a-mem) <sub>score [4](../README.md#-how-we-rank "Score 4/100. Adoption: niche (7) · Freshness: quiet (5) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Dec 2025</sub>
 
 **Python memory library that links and evolves LLM agent notes.**
 

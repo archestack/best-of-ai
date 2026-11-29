@@ -1135,7 +1135,7 @@ SeaGOAT runs a local server that indexes a git repository into ChromaDB using it
 <sub>no GPU · Needs Python 3.11-3.14, ripgrep, bat (optional), Ollama (optional, for --generative) · Models: ChromaDB default embedding model, Ollama (deepseek-r1:8b default), OpenAI (gpt-4o-mini default), MiniMax (MiniMax-M2.5 default) · port 31134 · [Repo](https://github.com/kantord/seagoat) · [📖 Docs ↗](https://kantord.github.io/SeaGOAT/latest/configuration/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/seagoat/)</sub>
 
 <a name="graphrag-sdk"></a>
-### #&#8288;64 [graphrag-sdk](https://github.com/falkordb/graphrag-sdk) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: niche (3) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;64 [graphrag-sdk](https://github.com/falkordb/graphrag-sdk) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: niche (4) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · Apache-2.0 · Nov 2026</sub>
 
 **Python SDK for building FalkorDB knowledge graphs and answering questions with citations.**
 

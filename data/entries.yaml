@@ -30432,7 +30432,7 @@ entries:
     score: 79
   - id: agentops
     repo: agentops-ai/agentops
-    name: agentops
+    name: agentops-ai/agentops
     status: listed
     tagline: Tracing, session replay and LLM cost tracking for AI agents
     summary: AgentOps is a Python SDK plus a dashboard and API backend that records agent runs as spans, with session replay, execution graphs and per-provider LLM spend. Decorators (@session, @agent, @operation, @task, @workflow) and integrations for OpenAI Agents SDK, CrewAI, AG2, LangChain, Anthropic, Mistral, Cohere and LiteLLM feed the traces. The app is MIT-licensed and can be self-hosted using app/README.md.
@@ -46865,7 +46865,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 56
+    score: 57
   - id: client
     repo: openai-php/client
     name: client
@@ -47390,7 +47390,7 @@ entries:
       has_compose: true
       is_template: false
       language: TypeScript
-    score: 51
+    score: 52
   - id: latentmas
     repo: gen-verse/latentmas
     name: latentmas
@@ -51030,7 +51030,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 70
+    score: 71
   - id: mujoco-menagerie
     repo: google-deepmind/mujoco_menagerie
     name: mujoco_menagerie
@@ -60952,7 +60952,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 80
+    score: 81
   - id: neuraloperator
     repo: neuraloperator/neuraloperator
     name: neuraloperator
@@ -76537,7 +76537,7 @@ entries:
     score: 40
   - id: eli5
     repo: teamhg-memex/eli5
-    name: eli5
+    name: teamhg-memex/eli5
     status: listed
     tagline: Python library for explaining scikit-learn, XGBoost and other ML classifier predictions
     summary: ELI5 is a Python package that inspects machine learning classifiers and regressors and explains their weights and predictions. It supports scikit-learn, Keras (Grad-CAM), XGBoost, LightGBM, CatBoost, lightning and sklearn-crfsuite, and adds LIME-based TextExplainer and permutation importance for black-box models. Output can be text, HTML, a pandas DataFrame or JSON.
@@ -97997,7 +97997,7 @@ entries:
       has_compose: true
       is_template: false
       language: Java
-    score: 58
+    score: 59
   - id: luciddreamer
     repo: luciddreamer-cvlab/luciddreamer
     name: luciddreamer
@@ -106283,7 +106283,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 66
+    score: 67
   - id: pentestcode
     repo: s0ld13rr/pentestcode
     name: pentestcode
@@ -107228,7 +107228,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 53
+    score: 54
   - id: autocve
     repo: larlarua/autocve
     name: autocve
@@ -107404,7 +107404,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 3
+    score: 4
   - id: calamari
     repo: calamari-ocr/calamari
     name: calamari
@@ -109652,7 +109652,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 33
+    score: 34
   - id: techspar
     repo: annasusu/techspar
     name: techspar
@@ -111069,7 +111069,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 8
+    score: 9
   - id: glm-tts
     repo: zai-org/glm-tts
     name: glm-tts
@@ -114839,6 +114839,50 @@ entries:
       is_template: false
       language: TypeScript
     score: 62
+  - id: sourceweft
+    repo: sourceweft/sourceweft
+    name: sourceweft
+    status: listed
+    tagline: Self-hosted AI workspace with sub-agents, cited knowledge sources and MCP tools
+    summary: SourceWeft is a ChatGPT/NotebookLM-style workstation with a web app and macOS, Windows and Linux desktop clients. Agents and sub-agents use skills, MCP servers, web search and an optional sandbox, and answer from ingested sources with citations. The release bundle runs the web app, API, background jobs, database and file storage, with shared workspaces and roles for teams.
+    categories:
+      - chat-ui
+      - rag-knowledge
+    strengths:
+      - Ingests PDFs, web pages, YouTube, Notion, Google Drive, GitHub, Jira and Slack, with citations
+      - Sub-agents, custom skills and MCP servers extend what agents can do
+      - Web app plus desktop installers for macOS (Apple Silicon), Windows x64 and Linux x64
+      - Team workspaces with roles and access controls; bring your own provider API keys
+    weaknesses:
+      - Sandboxed execution needs a separately configured runtime and approval
+      - Billing UI sits in an enterprise/ directory under a separate license
+      - Chat and indexing do not work until a model provider or API key is configured
+      - Desktop builds listed only for Apple Silicon macOS and x64 Windows and Linux
+    specs:
+      ram_min_gb: null
+      gpu: unknown
+      external_deps:
+        - Docker
+        - Model provider or API key
+      model_support:
+        - BYOK via supported model providers
+      web_port: 3000
+    links:
+      demo: null
+      website: null
+      docs: null
+    audience: Individuals and teams self-hosting an AI workspace for research work
+    confidence: 0.7
+    facts:
+      stars: 626
+      license: NOASSERTION
+      last_commit: 2026-11-29
+      last_release: 2026-11-26
+      has_docker: true
+      has_compose: false
+      is_template: false
+      language: TypeScript
+    score: 47
   - id: openclaw
     repo: openclaw/openclaw
     name: OpenClaw
@@ -115980,7 +116024,7 @@ entries:
       has_compose: true
       is_template: false
       language: TypeScript
-    score: 47
+    score: 48
   - id: chatgpt-ui
     repo: wongsaang/chatgpt-ui
     name: ChatGPT UI
@@ -119936,7 +119980,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 75
+    score: 76
   - id: speaches
     repo: speaches-ai/speaches
     name: Speaches
