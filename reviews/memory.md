@@ -202,7 +202,7 @@ A Claude Code plugin and set of 15 Agent Skills that ingest sources from an inbo
 <sub>no GPU · Needs Claude Code, Python 3.11+, Obsidian (optional, for visual side), Bash · Models: Claude (via Claude Code), Codex, OpenCode, Gemini, ZCode · [Repo](https://github.com/agricidaniel/claude-obsidian) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/claude-obsidian/)</sub>
 
 <a name="openviking"></a>
-### #&#8288;12 [OpenViking](https://github.com/volcengine/openviking) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: widely used (94) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 43k · AGPL-3.0 · Nov 2026</sub>
+### #&#8288;12 [OpenViking](https://github.com/volcengine/openviking) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: widely used (94) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 43k · AGPL-3.0 · Nov 2026</sub>
 
 **Context database that stores agent knowledge, memory and skills as a browsable filesystem.**
 
@@ -686,26 +686,8 @@ LangMem is a Python library that lets agents store, search and consolidate long-
 
 <sub>no GPU · Needs LangGraph, LLM provider API key (e.g. Anthropic), Embedding model (e.g. OpenAI text-embedding-3-small), Postgres (optional, for persistent store) · Models: Anthropic, OpenAI · [Repo](https://github.com/langchain-ai/langmem) · [📖 Docs ↗](https://langchain-ai.github.io/langmem/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/langmem/)</sub>
 
-<a name="simplemem"></a>
-### #&#8288;39 [simplemem](https://github.com/aiming-lab/simplemem) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: known (46) · Freshness: active (89) · Maintenance: weak (8) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · MIT · Jul 2026</sub>
-
-**Long-term memory for LLM agents, with text and multimodal backends.**
-
-SimpleMem is a Python package that compresses dialogue into atomic, timestamped memory units and retrieves them by inferred query intent. One `simplemem` import routes to a text backend or an Omni backend (image, audio, video; FAISS plus BM25), and an EvolveMem step tunes retrieval settings on a dev set. It can run as an MCP server, either cloud-hosted or self-hosted via Docker Compose with a web UI on port 8000.
-
-- **+** Auto-routes between text and multimodal backends from the first method called
-- **+** Works with MCP clients such as Claude Desktop, Cursor, LM Studio and Cherry Studio
-- **+** Offline retrieval-config tuning against your own dev questions via simplemem.optimize
-- **+** Self-hostable with docker compose; data persists in ./data (LanceDB)
-- **−** Needs an OpenAI-compatible API key for memory construction and retrieval
-- **−** Cloud MCP endpoint is the default path; self-hosting needs JWT and encryption keys
-- **−** Full multimodal use requires the Python API; MCP covers text memory only
-- **−** Benchmark gains (LoCoMo F1, 30x token cut) are self-reported from the authors' papers
-
-<sub>Docker + Compose · Needs OpenAI-compatible LLM API, LanceDB, FAISS, Docker (optional) · Models: OpenAI, Qwen, Azure OpenAI, Ollama, Requesty · port 8000 · [Repo](https://github.com/aiming-lab/simplemem) · [▶️ Demo ↗](https://aiming-lab.github.io/SimpleMem-Page) · [📖 Docs ↗](https://github.com/aiming-lab/SimpleMem/blob/main/MCP/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/simplemem/)</sub>
-
 <a name="lightmem"></a>
-### #&#8288;40 [lightmem](https://github.com/zjunlp/lightmem) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: patchy (31) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Nov 2026</sub>
+### #&#8288;39 [lightmem](https://github.com/zjunlp/lightmem) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Nov 2026</sub>
 
 **Python long-term memory library for LLM agents, with compression and offline updates.**
 
@@ -721,6 +703,24 @@ LightMem is a Python library that stores, retrieves and updates long-term memory
 - **−** Multimodal memory and KV-cache precomputation are still on the todo list
 
 <sub>GPU optional · Needs Qdrant, FAISS, BM25, LLMLingua-2 model, all-MiniLM-L6-v2 embedding model · Models: OpenAI, DeepSeek, Ollama, vLLM, Transformers · port 8000 · [Repo](https://github.com/zjunlp/lightmem) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/lightmem/)</sub>
+
+<a name="simplemem"></a>
+### #&#8288;40 [simplemem](https://github.com/aiming-lab/simplemem) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: known (46) · Freshness: active (89) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · MIT · Jul 2026</sub>
+
+**Long-term memory for LLM agents, with text and multimodal backends.**
+
+SimpleMem is a Python package that compresses dialogue into atomic, timestamped memory units and retrieves them by inferred query intent. One `simplemem` import routes to a text backend or an Omni backend (image, audio, video; FAISS plus BM25), and an EvolveMem step tunes retrieval settings on a dev set. It can run as an MCP server, either cloud-hosted or self-hosted via Docker Compose with a web UI on port 8000.
+
+- **+** Auto-routes between text and multimodal backends from the first method called
+- **+** Works with MCP clients such as Claude Desktop, Cursor, LM Studio and Cherry Studio
+- **+** Offline retrieval-config tuning against your own dev questions via simplemem.optimize
+- **+** Self-hostable with docker compose; data persists in ./data (LanceDB)
+- **−** Needs an OpenAI-compatible API key for memory construction and retrieval
+- **−** Cloud MCP endpoint is the default path; self-hosting needs JWT and encryption keys
+- **−** Full multimodal use requires the Python API; MCP covers text memory only
+- **−** Benchmark gains (LoCoMo F1, 30x token cut) are self-reported from the authors' papers
+
+<sub>Docker + Compose · Needs OpenAI-compatible LLM API, LanceDB, FAISS, Docker (optional) · Models: OpenAI, Qwen, Azure OpenAI, Ollama, Requesty · port 8000 · [Repo](https://github.com/aiming-lab/simplemem) · [▶️ Demo ↗](https://aiming-lab.github.io/SimpleMem-Page) · [📖 Docs ↗](https://github.com/aiming-lab/SimpleMem/blob/main/MCP/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/simplemem/)</sub>
 
 <a name="mindmemos"></a>
 ### #&#8288;41 [mindmemos](https://github.com/mindscale-noah/mindmemos) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: niche (2) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 938 · no license · Nov 2026</sub>
@@ -795,7 +795,7 @@ Memobase is a FastAPI server backed by Postgres and Redis that builds a structur
 <sub>no GPU · Needs PostgreSQL, Redis, LLM API, Embedding API · Models: OpenAI-compatible APIs, Ollama · port 8019 · [Repo](https://github.com/memodb-io/memobase) · [▶️ Demo ↗](https://app.memobase.io/playground) · [📖 Docs ↗](https://docs.memobase.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/memobase/)</sub>
 
 <a name="a-mem"></a>
-### #&#8288;45 [a-mem](https://github.com/agiresearch/a-mem) <sub>score [4](../README.md#-how-we-rank "Score 4/100. Adoption: niche (7) · Freshness: quiet (5) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Dec 2025</sub>
+### #&#8288;45 [a-mem](https://github.com/agiresearch/a-mem) <sub>score [3](../README.md#-how-we-rank "Score 3/100. Adoption: niche (7) · Freshness: quiet (5) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Dec 2025</sub>
 
 **Python memory library that links and evolves LLM agent notes.**
 
