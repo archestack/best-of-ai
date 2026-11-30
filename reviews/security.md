@@ -5,7 +5,7 @@ AI agents and tools for penetration testing, red-teaming and finding vulnerabili
 <sub>🌐 Also on the web: [Security on archestack.com](https://archestack.com/best-of-ai/security/), each project on its own page.</sub>
 
 <a name="shannon"></a>
-### 🥇 [keygraphhq/shannon](https://github.com/keygraphhq/shannon) <sub>score [93](../README.md#-how-we-rank "Score 93/100. Adoption: widely used (97) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 52k · AGPL-3.0 · Nov 2026</sub>
+### 🥇 [keygraphhq/shannon](https://github.com/keygraphhq/shannon) <sub>score [93](../README.md#-how-we-rank "Score 93/100. Adoption: widely used (97) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 53k · AGPL-3.0 · Nov 2026</sub>
 
 **Autonomous pentester that exploits web apps and APIs using source analysis.**
 
@@ -22,26 +22,8 @@ Shannon reads a target app's source, builds a queue of candidate attack paths, t
 
 <sub>no GPU · Docker + Compose · Needs Docker, Node.js 22+, LLM provider credentials · Models: Anthropic, OpenAI, xAI, AWS Bedrock, Ollama · [Repo](https://github.com/keygraphhq/shannon) · [📖 Docs ↗](https://github.com/KeygraphHQ/shannon-action) · [🌐 Site ↗](https://keygraph.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/shannon/)</sub>
 
-<a name="ai-infra-guard"></a>
-### 🥈 [ai-infra-guard](https://github.com/tencent/ai-infra-guard) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.8k · Apache-2.0 · Nov 2026</sub>
-
-**Red-teaming platform for AI infra CVEs, MCP servers, agent skills and jailbreaks.**
-
-A.I.G (AI-Infra-Guard) from Tencent Zhuque Lab is a web platform that fingerprints running AI services such as Ollama, vLLM, ComfyUI and n8n against 2000+ CVE rules. It also scans MCP servers and agent skills from source or URL, runs jailbreak evaluations against a target LLM API, and includes a model and API relay checker. Standalone CLIs exist for skill, MCP and agent scanning.
-
-- **+** Fingerprints 100+ AI components (Ollama, vLLM, ComfyUI, n8n, Triton) against 2000+ CVE rules
-- **+** Covers infra CVEs, MCP and skill scanning, and jailbreak evaluation in one web UI
-- **+** Separate CLIs such as pip-installable aig-skill-scan fit into CI/CD pipelines
-- **+** Rules are YAML files under data/, so contributing fingerprints is straightforward
-- **−** No authentication; README says not to deploy on public networks
-- **−** Skill scanning needs an external LLM API key
-- **−** Online Pro version with extra features requires an invitation code
-- **−** API checker from source needs a Python venv and a Go build
-
-<sub>RAM ≥ 4 GB · no GPU · Docker + Compose · Needs Docker 20.10+, LLM API key for skill, MCP and jailbreak scans · Models: OpenAI-compatible LLM APIs (base URL + key) · port 8088 · [Repo](https://github.com/tencent/ai-infra-guard) · [📖 Docs ↗](https://tencent.github.io/AI-Infra-Guard/) · [🌐 Site ↗](https://aigsec.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ai-infra-guard/)</sub>
-
 <a name="decepticon"></a>
-### 🥉 [decepticon](https://github.com/bittersecurity/decepticon) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.0k · Apache-2.0 · Nov 2026</sub>
+### 🥈 [decepticon](https://github.com/bittersecurity/decepticon) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.0k · Apache-2.0 · Nov 2026</sub>
 
 **Autonomous red-team agents that run multi-stage attack chains from an approved plan.**
 
@@ -57,6 +39,24 @@ Decepticon is a red-team system with 16 specialist agents covering recon, exploi
 - **−** Hosted app and commercial demo are promoted; the gap to the open-source CLI is unclear
 
 <sub>no GPU · Docker + Compose · Needs Docker, Docker Compose v2, LiteLLM, PostgreSQL, Neo4j, LangGraph · Models: Anthropic, OpenAI, Google Gemini, MiniMax, DeepSeek · [Repo](https://github.com/bittersecurity/decepticon) · [▶️ Demo ↗](https://app.decepticon.red) · [📖 Docs ↗](https://docs.decepticon.red) · [🌐 Site ↗](https://decepticon.red) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/decepticon/)</sub>
+
+<a name="ai-infra-guard"></a>
+### 🥉 [ai-infra-guard](https://github.com/tencent/ai-infra-guard) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.8k · Apache-2.0 · Nov 2026</sub>
+
+**Red-teaming platform for AI infra CVEs, MCP servers, agent skills and jailbreaks.**
+
+A.I.G (AI-Infra-Guard) from Tencent Zhuque Lab is a web platform that fingerprints running AI services such as Ollama, vLLM, ComfyUI and n8n against 2000+ CVE rules. It also scans MCP servers and agent skills from source or URL, runs jailbreak evaluations against a target LLM API, and includes a model and API relay checker. Standalone CLIs exist for skill, MCP and agent scanning.
+
+- **+** Fingerprints 100+ AI components (Ollama, vLLM, ComfyUI, n8n, Triton) against 2000+ CVE rules
+- **+** Covers infra CVEs, MCP and skill scanning, and jailbreak evaluation in one web UI
+- **+** Separate CLIs such as pip-installable aig-skill-scan fit into CI/CD pipelines
+- **+** Rules are YAML files under data/, so contributing fingerprints is straightforward
+- **−** No authentication; README says not to deploy on public networks
+- **−** Skill scanning needs an external LLM API key
+- **−** Online Pro version with extra features requires an invitation code
+- **−** API checker from source needs a Python venv and a Go build
+
+<sub>RAM ≥ 4 GB · no GPU · Docker + Compose · Needs Docker 20.10+, LLM API key for skill, MCP and jailbreak scans · Models: OpenAI-compatible LLM APIs (base URL + key) · port 8088 · [Repo](https://github.com/tencent/ai-infra-guard) · [📖 Docs ↗](https://tencent.github.io/AI-Infra-Guard/) · [🌐 Site ↗](https://aigsec.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ai-infra-guard/)</sub>
 
 <a name="ifixai"></a>
 ### #&#8288;4 [ifixai](https://github.com/ifixai-ai/ifixai) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 48k · Apache-2.0 · Nov 2026</sub>
@@ -77,7 +77,7 @@ iFixAi runs an agent against a simulated version of your business, sends it requ
 <sub>no GPU · Needs Python 3.10+, LLM judge API key (OpenAI, Anthropic, Gemini, Azure, Bedrock, OpenRouter) · Models: OpenAI-compatible agent endpoints, OpenAI, Anthropic, Gemini, Azure · [Repo](https://github.com/ifixai-ai/ifixai) · [📖 Docs ↗](https://github.com/ifixai-ai/iFixAi/tree/main/docs) · [🌐 Site ↗](https://www.ifixai.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ifixai/)</sub>
 
 <a name="aisoc"></a>
-### #&#8288;5 [aisoc](https://github.com/beenuar/aisoc) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.6k · AGPL-3.0 · Nov 2026</sub>
+### #&#8288;5 [aisoc](https://github.com/beenuar/aisoc) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (80) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.6k · AGPL-3.0 · Nov 2026</sub>
 
 **Self-hosted SOC that detects threats and investigates alerts with auditable AI agents.**
 
@@ -94,8 +94,26 @@ AiSOC ingests security telemetry through 91 connectors and four cloud collectors
 
 <sub>RAM ≥ 8 GB · GPU optional · Compose · Needs Docker Compose v2, Kafka, Postgres, Redis, Qdrant, Ollama, ClickHouse (full), Neo4j (full), OpenSearch (full) · Models: Ollama llama3.2:3b-instruct-q4_K_M (bundled), Local OpenAI-compatible endpoints, Custom providers via console · [Repo](https://github.com/beenuar/aisoc) · [📖 Docs ↗](https://beenuar.github.io/AiSOC/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/aisoc/)</sub>
 
+<a name="artex"></a>
+### #&#8288;6 [baarai/artex](https://github.com/baarai/artex) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (92) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 27k · AGPL-3.0 · Nov 2026</sub>
+
+**Self-hosted multi-agent pentest platform that ties findings to captured HTTP traffic.**
+
+ARTEX is a Go service with an embedded Next.js UI. An LLM planner splits a goal into intents, and workers run real tools such as Kali and Bash. Results go into a shared asset graph and a per-task exploration graph. A recording MITM proxy and a browser extension capture traffic, so findings carry the request and response that prove them. Approval gates, scope rules, token and turn budgets and a noise governor limit autonomy.
+
+- **+** Findings bind to captured request/response and verbatim quotes, with a retester agent
+- **+** Approval gates with argv-prefix rules, scope gate, token/turn budgets, noise profiles
+- **+** Anthropic, OpenAI-compatible and keyless Ollama profiles, with failover and rotation
+- **+** Single Go binary with embedded UI; PostgreSQL is the only external dependency
+- **−** AGPL-3.0 license restricts use inside closed network services
+- **−** Docker Desktop on Windows/macOS needs an extra overlay or the container crash-loops
+- **−** Prebuilt GHCR image not published as of v0.7.0; install builds from source
+- **−** Optional shared browser exposes a per-run CDP token to same-UID agent processes
+
+<sub>no GPU · Docker + Compose · Needs PostgreSQL, LLM API key or Ollama, Docker buildx (checkout build) · Models: Anthropic, OpenAI, OpenAI-compatible, Ollama · port 8787 · [Repo](https://github.com/baarai/artex) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/artex/)</sub>
+
 <a name="strix"></a>
-### #&#8288;6 [Strix](https://github.com/usestrix/strix) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 78k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;7 [Strix](https://github.com/usestrix/strix) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 78k · Apache-2.0 · Nov 2026</sub>
 
 **Autonomous multi-agent pentesting CLI that validates vulnerabilities with working PoCs.**
 
@@ -113,7 +131,7 @@ Strix runs LLM-driven pentest agents against a local codebase, repository URL, l
 <sub>no GPU · Docker · Needs Docker, LLM API key or local LLM endpoint, Caido, Nuclei, Playwright · Models: OpenAI, Anthropic, Google Vertex AI, AWS Bedrock, Azure · [Repo](https://github.com/usestrix/strix) · [📖 Docs ↗](https://docs.strix.ai) · [🌐 Site ↗](https://strix.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/strix/)</sub>
 
 <a name="bla"></a>
-### #&#8288;7 [bla](https://github.com/qybaihe/bla) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.3k · MIT · Nov 2026</sub>
+### #&#8288;8 [bla](https://github.com/qybaihe/bla) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.3k · MIT · Nov 2026</sub>
 
 **Hardens release artifacts against AI reverse-engineering agents.**
 
@@ -131,7 +149,7 @@ BLA (npm package bla-agents) is a TypeScript CLI and MCP server that rewrites re
 <sub>no GPU · Needs Node.js ^22.23.4 or >=24, Wabt (optional, red-team suite), tshark (optional, red-team suite) · Models: Safetensors, GGUF · [Repo](https://github.com/qybaihe/bla) · [📖 Docs ↗](https://bla.tools/guides/) · [🌐 Site ↗](https://bla.tools/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/bla/)</sub>
 
 <a name="failproofai"></a>
-### #&#8288;8 [failproofai](https://github.com/failproofai/failproofai) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · custom license · Nov 2026</sub>
+### #&#8288;9 [failproofai](https://github.com/failproofai/failproofai) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · custom license · Nov 2026</sub>
 
 **Policy enforcement and run tracing for coding agent CLIs and gateways.**
 
@@ -149,7 +167,7 @@ Failproof AI installs hooks into 12 agent harnesses (Claude Code, Codex, Copilot
 <sub>no GPU · Docker · Needs Node.js (npm) · port 8020 · [Repo](https://github.com/failproofai/failproofai) · [📖 Docs ↗](https://docs.befailproof.ai/) · [🌐 Site ↗](https://befailproof.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/failproofai/)</sub>
 
 <a name="nvidia-nemo-guardrails"></a>
-### #&#8288;9 [nvidia-nemo/guardrails](https://github.com/nvidia-nemo/guardrails) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.6k · custom license · Nov 2026</sub>
+### #&#8288;10 [nvidia-nemo/guardrails](https://github.com/nvidia-nemo/guardrails) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.6k · custom license · Nov 2026</sub>
 
 **Programmable input, output and dialog guardrails for LLM applications.**
 
@@ -167,7 +185,7 @@ Python library that sits between application code and the LLM and applies input,
 <sub>Docker · Needs Python 3.10-3.13, LLM provider such as OpenAI or NIM · Models: OpenAI GPT-3.5/GPT-4, LLaMa-2, Falcon, Vicuna, Mosaic · [Repo](https://github.com/nvidia-nemo/guardrails) · [📖 Docs ↗](https://docs.nvidia.com/nemo/guardrails) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/nvidia-nemo-guardrails/)</sub>
 
 <a name="redamon"></a>
-### #&#8288;10 [redamon](https://github.com/samugit83/redamon) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · MIT · Nov 2026</sub>
+### #&#8288;11 [redamon](https://github.com/samugit83/redamon) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · MIT · Nov 2026</sub>
 
 **Self-hosted AI pentest agent with Neo4j attack-surface graph and auto-fix PRs.**
 
@@ -183,24 +201,6 @@ RedAmon runs a parallel recon pipeline, stores the attack surface in a Neo4j gra
 - **−** Autonomous exploitation tooling carries legal risk if pointed at targets you lack permission to test
 
 <sub>RAM ≥ 7 GB · no GPU · Compose · Needs Docker Engine 28+, Docker Compose v2, Neo4j, PostgreSQL, Kali sandbox, Metasploit, OpenVAS (optional) · Models: OpenAI, Anthropic, OpenRouter, AWS Bedrock, OpenAI-compatible (Ollama, vLLM, Groq) · port 3000 · [Repo](https://github.com/samugit83/redamon) · [📖 Docs ↗](https://github.com/samugit83/redamon/wiki) · [🌐 Site ↗](https://www.redamon.org/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/redamon/)</sub>
-
-<a name="artex"></a>
-### #&#8288;11 [baarai/artex](https://github.com/baarai/artex) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (92) · Freshness: active (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 26k · AGPL-3.0 · Nov 2026</sub>
-
-**Self-hosted multi-agent pentest platform that ties findings to captured HTTP traffic.**
-
-ARTEX is a Go service with an embedded Next.js UI. An LLM planner splits a goal into intents, and workers run real tools such as Kali and Bash. Results go into a shared asset graph and a per-task exploration graph. A recording MITM proxy and a browser extension capture traffic, so findings carry the request and response that prove them. Approval gates, scope rules, token and turn budgets and a noise governor limit autonomy.
-
-- **+** Findings bind to captured request/response and verbatim quotes, with a retester agent
-- **+** Approval gates with argv-prefix rules, scope gate, token/turn budgets, noise profiles
-- **+** Anthropic, OpenAI-compatible and keyless Ollama profiles, with failover and rotation
-- **+** Single Go binary with embedded UI; PostgreSQL is the only external dependency
-- **−** AGPL-3.0 license restricts use inside closed network services
-- **−** Docker Desktop on Windows/macOS needs an extra overlay or the container crash-loops
-- **−** Prebuilt GHCR image not published as of v0.7.0; install builds from source
-- **−** Optional shared browser exposes a per-run CDP token to same-UID agent processes
-
-<sub>no GPU · Docker + Compose · Needs PostgreSQL, LLM API key or Ollama, Docker buildx (checkout build) · Models: Anthropic, OpenAI, OpenAI-compatible, Ollama · port 8787 · [Repo](https://github.com/baarai/artex) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/artex/)</sub>
 
 <a name="pentagi"></a>
 ### #&#8288;12 [pentagi](https://github.com/vxcontrol/pentagi) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: fair (60) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 35k · MIT · Oct 2026</sub>
@@ -346,26 +346,8 @@ VulnClaw is a Python CLI and agent that takes a target and a plain-language goal
 
 <sub>no GPU · Docker + Compose · Needs Python 3.10+, LLM API key or Ollama, Node.js 18+ (Web UI build, npx MCP servers), nmap (optional), Burp Suite Professional (optional), Chrome (optional) · Models: OpenAI, Anthropic, MiniMax, DeepSeek, Zhipu · port 7788 · [Repo](https://github.com/netw0rknoob/vulnclaw) · [🌐 Site ↗](https://unclecheng-li.github.io/vulnclaw.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/vulnclaw/)</sub>
 
-<a name="agentic-bug-hunter"></a>
-### #&#8288;20 [agentic-bug-hunter](https://github.com/awarexone/agentic-bug-hunter) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: fair (53) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.1k · MIT · Nov 2026</sub>
-
-**Bug bounty CLI that runs recon, hunting, validation and report writing with LLMs.**
-
-Python CLI (`bughunter`) and Claude Code plugin that drives a bug bounty workflow: recon with external tools, LLM-guided testing for web and smart contract bug classes, a 7-Question validation gate, and report drafts for HackerOne, Bugcrowd, Intigriti and Immunefi. It works with Ollama, Groq, DeepSeek, Claude, OpenAI, OpenRouter, LiteLLM and others, and keeps hunt memory across sessions. An MCP server is also included.
-
-- **+** Supports Ollama for fully local runs, plus about ten cloud providers and gateways
-- **+** Covers recon, hunt, validate and report in one CLI, also as Claude Code slash commands
-- **+** Persistent hunt memory with resume via /pickup and a 10 MB rotated JSONL cap
-- **+** Ships an MCP server where active tools require scope and explicit approval
-- **−** Full recon needs subfinder, httpx, nuclei, katana, ffuf and nmap installed separately
-- **−** No Docker or compose setup; installs via pip, uv or install.sh
-- **−** Output quality depends on the chosen model; local setup suggests a ~9 GB qwen2.5:14b
-- **−** README gives payout ranges and logos but no benchmarks of real findings
-
-<sub>GPU optional · Needs subfinder, httpx, nuclei, katana, ffuf, nmap, Ollama or a cloud LLM API key · Models: Ollama, Groq, DeepSeek, Claude API, OpenAI · [Repo](https://github.com/awarexone/agentic-bug-hunter) · [📖 Docs ↗](https://github.com/awarexone/Agentic-Bug-Hunter/blob/main/docs/mcp.md) · [🌐 Site ↗](https://www.awarexone.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agentic-bug-hunter/)</sub>
-
 <a name="dsh-infinite-gen-5"></a>
-### #&#8288;21 [dsh-infinite-gen-5](https://github.com/minglink/dsh-infinite-gen-5) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: fair (68) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.8k · custom license · Nov 2026</sub>
+### #&#8288;20 [dsh-infinite-gen-5](https://github.com/minglink/dsh-infinite-gen-5) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: fair (68) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.9k · custom license · Nov 2026</sub>
 
 **Reverse-engineering plugin for DeepSeek Harness using Ghidra, x64dbg and Unicorn.**
 
@@ -381,6 +363,24 @@ IG5 is a plugin for DeepSeek Harness (DSH) that exposes 43 reverse-engineering t
 - **−** README is heavy on self-promotion; star and fork counts there differ from detected 2,745
 
 <sub>Needs DeepSeek Harness (@deepseek-ai/dsh >=0.2.0-rc.1 <0.3.0-0), Ghidra, x64dbg, Unicorn, PowerShell · [Repo](https://github.com/minglink/dsh-infinite-gen-5) · [📖 Docs ↗](https://github.com/Minglink/dsh-infinite-gen-5/blob/master/docs/CAPABILITIES.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/dsh-infinite-gen-5/)</sub>
+
+<a name="agentic-bug-hunter"></a>
+### #&#8288;21 [agentic-bug-hunter](https://github.com/awarexone/agentic-bug-hunter) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: fair (52) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.1k · MIT · Nov 2026</sub>
+
+**Bug bounty CLI that runs recon, hunting, validation and report writing with LLMs.**
+
+Python CLI (`bughunter`) and Claude Code plugin that drives a bug bounty workflow: recon with external tools, LLM-guided testing for web and smart contract bug classes, a 7-Question validation gate, and report drafts for HackerOne, Bugcrowd, Intigriti and Immunefi. It works with Ollama, Groq, DeepSeek, Claude, OpenAI, OpenRouter, LiteLLM and others, and keeps hunt memory across sessions. An MCP server is also included.
+
+- **+** Supports Ollama for fully local runs, plus about ten cloud providers and gateways
+- **+** Covers recon, hunt, validate and report in one CLI, also as Claude Code slash commands
+- **+** Persistent hunt memory with resume via /pickup and a 10 MB rotated JSONL cap
+- **+** Ships an MCP server where active tools require scope and explicit approval
+- **−** Full recon needs subfinder, httpx, nuclei, katana, ffuf and nmap installed separately
+- **−** No Docker or compose setup; installs via pip, uv or install.sh
+- **−** Output quality depends on the chosen model; local setup suggests a ~9 GB qwen2.5:14b
+- **−** README gives payout ranges and logos but no benchmarks of real findings
+
+<sub>GPU optional · Needs subfinder, httpx, nuclei, katana, ffuf, nmap, Ollama or a cloud LLM API key · Models: Ollama, Groq, DeepSeek, Claude API, OpenAI · [Repo](https://github.com/awarexone/agentic-bug-hunter) · [📖 Docs ↗](https://github.com/awarexone/Agentic-Bug-Hunter/blob/main/docs/mcp.md) · [🌐 Site ↗](https://www.awarexone.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agentic-bug-hunter/)</sub>
 
 <a name="raptor"></a>
 ### #&#8288;22 [raptor](https://github.com/gadievron/raptor) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.1k · custom license · Nov 2026</sub>
@@ -436,8 +436,44 @@ Pentest Swarm AI is a Go CLI that runs many LLM agents against a target. They co
 
 <sub>GPU optional · Docker + Compose · Needs Docker (for bundled labs), Postgres with pgvector (blackboard), LLM provider or Ollama/LM Studio · Models: Claude, OpenAI-compatible, Together AI, Gemini, Ollama · port 7777 · [Repo](https://github.com/armur-ai/pentest-swarm-ai) · [📖 Docs ↗](https://armur-ai.github.io/Pentest-Swarm-AI/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pentest-swarm-ai/)</sub>
 
+<a name="ruoji6-artex"></a>
+### #&#8288;25 [ruoji6/artex](https://github.com/ruoji6/artex) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (48) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · AGPL-3.0 · Nov 2026</sub>
+
+**AI agents that run autonomous penetration tests, with a web dashboard.**
+
+ARTEX is a Go backend with an embedded Next.js UI that runs LLM-driven agents to explore targets, record traffic and report vulnerabilities. Tasks, assets and findings are stored in PostgreSQL, assets can be imported from ScopeSentry, and an optional MCP server lets external agents create and control tasks. It uses Anthropic or OpenAI models, with human-in-the-loop chat and approval of intercepted actions.
+
+- **+** Ships as an embedded single Go binary, an amd64/arm64 Docker image, or a compose stack
+- **+** Approval and intercept flow, plus per-command memory and timeout limits for agent tools
+- **+** Built-in MCP server with scoped tokens, IP allowlist, task quotas and audit log
+- **+** In-UI updates check SHA256SUMS and roll back after 3 failed starts; backup and restore included
+- **−** Requires PostgreSQL and an LLM API key; local-model setup is not described
+- **−** README and UI are Chinese-first, which may slow non-Chinese readers
+- **−** Launches real security tests against targets, so scope rules need careful setup
+- **−** AGPL-3.0 license limits closed-source use of modified network services
+
+<sub>no GPU · Docker + Compose · Needs PostgreSQL, Docker (optional), ScopeSentry (optional) · Models: Anthropic, OpenAI · port 8787 · [Repo](https://github.com/ruoji6/artex) · [▶️ Demo ↗](https://artex-demo-ruoji6.vercel.app/) · [🌐 Site ↗](https://www.chainreactors.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ruoji6-artex/)</sub>
+
+<a name="pentestcode"></a>
+### #&#8288;26 [pentestcode](https://github.com/s0ld13rr/pentestcode) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Nov 2026</sub>
+
+**Terminal pentesting agent with parallel subagents and shared engagement state.**
+
+PentestCode is a hard fork of OpenCode rebuilt for offensive security. A lead agent dispatches specialist subagents (recon, scanner, exploiter, identity, post-exploit and others) that run tools such as nmap and NetExec, then record results in a persistent engagement state of hosts, vulns, credentials and attack paths. It works with 20+ LLM providers through ai-sdk and ships as a single binary for Linux and macOS.
+
+- **+** Parser tools (nmap, nuclei, NetExec, BloodHound, sqlmap) feed one state that persists across sessions
+- **+** 13 agents with separate prompts and permissions; lead dispatches specialists in parallel
+- **+** Auto, free and guided modes, plus pause-on-finding control and scope_check
+- **+** Single self-contained binary; works with Anthropic, OpenAI, Ollama and other providers
+- **−** Marked beta by the author; rough edges expected
+- **−** Free mode bypasses scope checks
+- **−** Linux and macOS only; no Windows build listed
+- **−** Relies on pentest tools like nmap being installed; none are listed as bundled
+
+<sub>no GPU · Needs LLM provider API or Ollama, nmap and other pentest tools · Models: Anthropic, OpenAI, Google, Azure, AWS Bedrock · [Repo](https://github.com/s0ld13rr/pentestcode) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pentestcode/)</sub>
+
 <a name="seep-reverse-lab"></a>
-### #&#8288;25 [seep-reverse-lab](https://github.com/angusdevgo/seep-reverse-lab) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (43) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · GPL-3.0 · Nov 2026</sub>
+### #&#8288;27 [seep-reverse-lab](https://github.com/angusdevgo/seep-reverse-lab) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (43) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · GPL-3.0 · Nov 2026</sub>
 
 **Agent-driven reverse engineering workbench with 38 MCP tools.**
 
@@ -455,7 +491,7 @@ Wraps Radare2, JADX, Apktool, Frida and a custom Windows PE engine behind 38 MCP
 <sub>no GPU · Needs Radare2, JADX, Apktool, Frida, IDA Pro (optional) · [Repo](https://github.com/angusdevgo/seep-reverse-lab) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/seep-reverse-lab/)</sub>
 
 <a name="neurosploit"></a>
-### #&#8288;26 [neurosploit](https://github.com/joasasantos/neurosploit) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (30) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Nov 2026</sub>
+### #&#8288;28 [neurosploit](https://github.com/joasasantos/neurosploit) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (30) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Nov 2026</sub>
 
 **Autonomous pentest harness in Rust that validates findings across models.**
 
@@ -473,7 +509,7 @@ NeuroSploit is a Rust CLI that runs a pentest end to end: recon, selection from 
 <sub>no GPU · Compose · Needs Rust toolchain (source build), Node.js/npm (web console), Neo4j (optional), nmap, nuclei, ffuf and other pentest tools, Typst (PDF export) · Models: anthropic, openai, gemini, azure, xai · port 3000 · [Repo](https://github.com/joasasantos/neurosploit) · [📖 Docs ↗](https://neurosploitai.github.io/docs.html) · [🌐 Site ↗](https://neurosploitai.github.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/neurosploit/)</sub>
 
 <a name="hol-guard"></a>
-### #&#8288;27 [hol-guard](https://github.com/hashgraph-online/hol-guard) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;29 [hol-guard](https://github.com/hashgraph-online/hol-guard) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · Apache-2.0 · Nov 2026</sub>
 
 **Local policy layer that reviews AI agent shell, file, package and MCP actions.**
 
@@ -491,7 +527,7 @@ HOL Guard hooks into coding agents such as Codex, Claude Code, Cursor and Gemini
 <sub>no GPU · Docker · Needs Python 3.10+, pipx · [Repo](https://github.com/hashgraph-online/hol-guard) · [📖 Docs ↗](https://github.com/hashgraph-online/hol-guard/blob/main/docs/guard/get-started.md) · [🌐 Site ↗](https://hol.org/guard/activate) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/hol-guard/)</sub>
 
 <a name="xalgorix"></a>
-### #&#8288;28 [xalgorix](https://github.com/xalgorix/xalgorix) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (28) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;30 [xalgorix](https://github.com/xalgorix/xalgorix) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (28) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · Apache-2.0 · Nov 2026</sub>
 
 **Autonomous AI pentest agent that re-exploits each finding before reporting it.**
 
@@ -508,8 +544,26 @@ Xalgorix is a Go and TypeScript agent that runs a 22-phase penetration testing m
 
 <sub>GPU optional · Docker + Compose · Needs LLM provider API key or Ollama, Interactsh server (public default), Docker (optional) · Models: OpenAI, Anthropic, DeepSeek, Gemini, Groq · port 9137 · [Repo](https://github.com/xalgorix/xalgorix) · [📖 Docs ↗](https://docs.xalgorix.com/) · [🌐 Site ↗](https://www.xalgorix.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/xalgorix/)</sub>
 
+<a name="pipelock"></a>
+### #&#8288;31 [pipelock](https://github.com/pipelab-org/pipelock) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (4) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · Apache-2.0 · Nov 2026</sub>
+
+**Egress firewall that scans AI agent traffic and signs receipts of its decisions.**
+
+Pipelock is a Go proxy that sits between AI agents and the network, inspecting HTTP, WebSocket, MCP and A2A traffic for secret exfiltration, prompt injection, SSRF and tool poisoning. It runs in strict, balanced or audit mode and writes signed action receipts that can be verified offline with a public key. Core is Apache-2.0; the fleet dashboard and some features are in a separate ELv2 enterprise edition.
+
+- **+** Signed action receipts verifiable offline via `pipelock verify-receipt`, no account or server
+- **+** Scans HTTP, WebSocket, MCP and A2A traffic in one tool
+- **+** Single Go binary; prebuilt releases with SLSA provenance and SBOMs
+- **+** Public agent-egress-bench corpus and live playground to check detections
+- **−** Content scanning of HTTPS CONNECT needs TLS interception; passthrough only checks hostnames
+- **−** Tools that ignore proxy settings need sandbox or host containment
+- **−** Operator dashboard, RBAC and fleet views require a paid license (ELv2)
+- **−** Balanced mode can miss formatless, encoded or split data
+
+<sub>no GPU · Docker · Needs Go 1.26+ (source builds) · [Repo](https://github.com/pipelab-org/pipelock) · [▶️ Demo ↗](https://pipelab.org/playground/) · [🌐 Site ↗](https://pipelab.org/pipelock/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pipelock/)</sub>
+
 <a name="pentest-ai"></a>
-### #&#8288;29 [pentest-ai](https://github.com/0xsteph/pentest-ai) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: known (36) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Nov 2026</sub>
+### #&#8288;32 [pentest-ai](https://github.com/0xsteph/pentest-ai) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: known (36) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Nov 2026</sub>
 
 **AI-driven pentest and bug-bounty tool that verifies findings with exploit oracles.**
 
@@ -527,7 +581,7 @@ Pentest-AI connects an AI client or local model to a web-application pentest wor
 <sub>GPU optional · Docker + Compose · Needs Python 3.10-3.14, pipx, MCP-capable AI client or Ollama, optional scanner binaries · Models: Claude Code, Codex, Ollama (tool-calling models), cloud model providers · [Repo](https://github.com/0xsteph/pentest-ai) · [📖 Docs ↗](https://github.com/0xSteph/pentest-ai/tree/main/docs) · [🌐 Site ↗](https://pentestai.xyz/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pentest-ai/)</sub>
 
 <a name="attackgen"></a>
-### #&#8288;30 [attackgen](https://github.com/mrwadams/attackgen) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · GPL-3.0 · Nov 2026</sub>
+### #&#8288;33 [attackgen](https://github.com/mrwadams/attackgen) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · GPL-3.0 · Nov 2026</sub>
 
 **Generates incident response tabletop scenarios from MITRE ATT&CK and ATLAS data.**
 
@@ -545,7 +599,7 @@ AttackGen is a Streamlit app that builds incident response exercise scenarios fr
 <sub>no GPU · Docker + Compose · Needs LLM provider API or OpenAI-compatible endpoint, LiteLLM, LangSmith (optional) · Models: OpenAI, Anthropic, Google, Mistral, Groq · [Repo](https://github.com/mrwadams/attackgen) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/attackgen/)</sub>
 
 <a name="scopeweaver"></a>
-### #&#8288;31 [scopeweaver](https://github.com/cskwork/scopeweaver) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · AGPL-3.0 · Nov 2026</sub>
+### #&#8288;34 [scopeweaver](https://github.com/cskwork/scopeweaver) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · AGPL-3.0 · Nov 2026</sub>
 
 **Multi-agent LLM penetration-testing system with Go backend and Next.js UI.**
 
@@ -563,7 +617,7 @@ ScopeWeaver runs LLM agents that explore targets, record assets and save confirm
 <sub>no GPU · Docker + Compose · Needs PostgreSQL, LLM provider (Anthropic, OpenAI, Ollama or other) · Models: Anthropic, OpenAI, GLM (Z.ai), Ollama (native), OpenCode SDK bridge · port 8787 · [Repo](https://github.com/cskwork/scopeweaver) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/scopeweaver/)</sub>
 
 <a name="agentic-security"></a>
-### #&#8288;32 [agentic_security](https://github.com/msoedov/agentic_security) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: known (39) · Freshness: active (100) · Maintenance: fair (64) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;35 [agentic_security](https://github.com/msoedov/agentic_security) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: known (38) · Freshness: active (100) · Maintenance: fair (64) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · Apache-2.0 · Nov 2026</sub>
 
 **Jailbreak and prompt-injection scanner for LLM apps, with a CI gate.**
 
@@ -580,26 +634,8 @@ Agentic Security sends jailbreak, prompt-injection, multimodal and fuzzed attack
 
 <sub>no GPU · Needs Python 3.15+, Hugging Face datasets · Models: Any HTTP endpoint, OpenAI, Claude, Gemini, Azure OpenAI · port 8718 · [Repo](https://github.com/msoedov/agentic_security) · [📖 Docs ↗](https://agentic-security.vercel.app) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agentic-security/)</sub>
 
-<a name="pentestcode"></a>
-### #&#8288;33 [pentestcode](https://github.com/s0ld13rr/pentestcode) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: fair (74) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Nov 2026</sub>
-
-**Terminal pentesting agent with parallel subagents and shared engagement state.**
-
-PentestCode is a hard fork of OpenCode rebuilt for offensive security. A lead agent dispatches specialist subagents (recon, scanner, exploiter, identity, post-exploit and others) that run tools such as nmap and NetExec, then record results in a persistent engagement state of hosts, vulns, credentials and attack paths. It works with 20+ LLM providers through ai-sdk and ships as a single binary for Linux and macOS.
-
-- **+** Parser tools (nmap, nuclei, NetExec, BloodHound, sqlmap) feed one state that persists across sessions
-- **+** 13 agents with separate prompts and permissions; lead dispatches specialists in parallel
-- **+** Auto, free and guided modes, plus pause-on-finding control and scope_check
-- **+** Single self-contained binary; works with Anthropic, OpenAI, Ollama and other providers
-- **−** Marked beta by the author; rough edges expected
-- **−** Free mode bypasses scope checks
-- **−** Linux and macOS only; no Windows build listed
-- **−** Relies on pentest tools like nmap being installed; none are listed as bundled
-
-<sub>no GPU · Needs LLM provider API or Ollama, nmap and other pentest tools · Models: Anthropic, OpenAI, Google, Azure, AWS Bedrock · [Repo](https://github.com/s0ld13rr/pentestcode) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pentestcode/)</sub>
-
 <a name="nebula"></a>
-### #&#8288;34 [berylliumsec/nebula](https://github.com/berylliumsec/nebula) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · BSD-2-Clause · Nov 2026</sub>
+### #&#8288;36 [berylliumsec/nebula](https://github.com/berylliumsec/nebula) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · BSD-2-Clause · Nov 2026</sub>
 
 **Pentest workbench with AI agents, Kali containers and an intercepting browser.**
 
@@ -617,7 +653,7 @@ Nebula groups a penetration-testing engagement into one Project: assets, Kali te
 <sub>GPU optional · Docker + Compose · Needs Docker or Podman, Kali container, OpenVPN (optional), Chromium via Playwright, OpenAI API key (optional, for Voice) · Models: Claude, OpenRouter, Ollama, vLLM, Codex harness · [Repo](https://github.com/berylliumsec/nebula) · [📖 Docs ↗](https://github.com/BerylliumSec/nebula/blob/main/docs/README.md) · [🌐 Site ↗](https://berylliumsec.github.io/nebula-apt/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/nebula/)</sub>
 
 <a name="cybermes"></a>
-### #&#8288;35 [cybermes](https://github.com/zyrexnn/cybermes) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (7) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;37 [cybermes](https://github.com/zyrexnn/cybermes) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (7) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · Apache-2.0 · Nov 2026</sub>
 
 **Bug bounty automation with a Go MCP server and 200+ security playbooks.**
 
@@ -634,7 +670,7 @@ Cybermes runs authorized recon and vulnerability research either as a standalone
 <sub>Docker + Compose · Needs Go 1.22+, Python 3.11+, subfinder, httpx, katana, ffuf, nuclei, sqlmap, Node.js (npx) for cybermes-mcp · [Repo](https://github.com/zyrexnn/cybermes) · [📖 Docs ↗](https://github.com/Zyrexnn/Cybermes/tree/main/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/cybermes/)</sub>
 
 <a name="open-kritt"></a>
-### #&#8288;36 [open-kritt](https://github.com/kritt-ai/open-kritt) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: known (44) · Freshness: active (100) · Maintenance: fair (58) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · AGPL-3.0 · Oct 2026</sub>
+### #&#8288;38 [open-kritt](https://github.com/kritt-ai/open-kritt) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: known (44) · Freshness: active (100) · Maintenance: fair (58) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · AGPL-3.0 · Oct 2026</sub>
 
 **Workflow builder that runs AI agents in parallel to find code vulnerabilities.**
 
@@ -652,7 +688,7 @@ open·kritt splits vulnerability research into small prompt steps, runs them acr
 <sub>no GPU · Compose · Needs Docker with Docker Compose, Node.js 20+, Git, Model provider login or API key, GitHub token (optional, private repos) · Models: Codex, Claude Code, Grok Build, OpenAI, Anthropic · port 5173 · [Repo](https://github.com/kritt-ai/open-kritt) · [📖 Docs ↗](https://docs.kritt.ai) · [🌐 Site ↗](https://kritt.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/open-kritt/)</sub>
 
 <a name="stride-gpt"></a>
-### #&#8288;37 [stride-gpt](https://github.com/mrwadams/stride-gpt) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Nov 2026</sub>
+### #&#8288;39 [stride-gpt](https://github.com/mrwadams/stride-gpt) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Nov 2026</sub>
 
 **STRIDE threat model and attack tree generator driven by LLMs.**
 
@@ -669,26 +705,8 @@ STRIDE GPT generates STRIDE threat models, attack trees, DREAD scores, mitigatio
 
 <sub>no GPU · Docker + Compose · Needs LLM provider API key or LM Studio server, LiteLLM, Streamlit · Models: OpenAI, Anthropic, Google Gemini, Mistral, Groq · [Repo](https://github.com/mrwadams/stride-gpt) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/stride-gpt/)</sub>
 
-<a name="ruoji6-artex"></a>
-### #&#8288;38 [ruoji6/artex](https://github.com/ruoji6/artex) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: known (48) · Freshness: active (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · AGPL-3.0 · Nov 2026</sub>
-
-**AI agents that run autonomous penetration tests, with a web dashboard.**
-
-ARTEX is a Go backend with an embedded Next.js UI that runs LLM-driven agents to explore targets, record traffic and report vulnerabilities. Tasks, assets and findings are stored in PostgreSQL, assets can be imported from ScopeSentry, and an optional MCP server lets external agents create and control tasks. It uses Anthropic or OpenAI models, with human-in-the-loop chat and approval of intercepted actions.
-
-- **+** Ships as an embedded single Go binary, an amd64/arm64 Docker image, or a compose stack
-- **+** Approval and intercept flow, plus per-command memory and timeout limits for agent tools
-- **+** Built-in MCP server with scoped tokens, IP allowlist, task quotas and audit log
-- **+** In-UI updates check SHA256SUMS and roll back after 3 failed starts; backup and restore included
-- **−** Requires PostgreSQL and an LLM API key; local-model setup is not described
-- **−** README and UI are Chinese-first, which may slow non-Chinese readers
-- **−** Launches real security tests against targets, so scope rules need careful setup
-- **−** AGPL-3.0 license limits closed-source use of modified network services
-
-<sub>no GPU · Docker + Compose · Needs PostgreSQL, Docker (optional), ScopeSentry (optional) · Models: Anthropic, OpenAI · port 8787 · [Repo](https://github.com/ruoji6/artex) · [▶️ Demo ↗](https://artex-demo-ruoji6.vercel.app/) · [🌐 Site ↗](https://www.chainreactors.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ruoji6-artex/)</sub>
-
 <a name="dark-moon"></a>
-### #&#8288;39 [dark-moon](https://github.com/ascit31/dark-moon) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · AGPL-3.0 · Nov 2026</sub>
+### #&#8288;40 [dark-moon](https://github.com/ascit31/dark-moon) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · AGPL-3.0 · Nov 2026</sub>
 
 **Autonomous AI pentesting agents that exploit and document findings on your infrastructure.**
 
@@ -706,7 +724,7 @@ DarkMoon is a CLI that takes a target, dispatches around 50 specialist agents ac
 <sub>GPU optional · Docker + Compose · Needs Docker, Docker Compose, LLM API key or local model · Models: Anthropic, OpenAI, OpenRouter, Azure OpenAI, Ollama · [Repo](https://github.com/ascit31/dark-moon) · [📖 Docs ↗](https://docs.dark-moon.org) · [🌐 Site ↗](https://dark-moon.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/dark-moon/)</sub>
 
 <a name="sapper-v2"></a>
-### #&#8288;40 [sapper-v2](https://github.com/n1neman/sapper-v2) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: known (47) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · MIT · Nov 2026</sub>
+### #&#8288;41 [sapper-v2](https://github.com/n1neman/sapper-v2) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: known (47) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · MIT · Nov 2026</sub>
 
 **Multi-agent harness for autonomous CTF-style penetration testing.**
 
@@ -724,7 +742,7 @@ sapper-v2 runs a commander agent that dispatches generals, soldiers and scouts a
 <sub>Docker · Needs tmux, Agent CLI such as Claude Code or Codex, Model gateway and API keys, Competition platform API (BENCHMARK_BASE_URL), Docker (optional, Kali image) · Models: GLM-5.3, DeepSeek V4.1 Flash, Claude Sonnet, any model via agent CLI · [Repo](https://github.com/n1neman/sapper-v2) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/sapper-v2/)</sub>
 
 <a name="adr"></a>
-### #&#8288;41 [adr](https://github.com/uber/adr) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: known (40) · Freshness: active (100) · Maintenance: fair (54) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · Apache-2.0 · Oct 2026</sub>
+### #&#8288;42 [adr](https://github.com/uber/adr) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: known (40) · Freshness: active (100) · Maintenance: fair (54) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · Apache-2.0 · Oct 2026</sub>
 
 **Discovery, telemetry and LLM-based threat detection for enterprise coding agents.**
 
@@ -742,7 +760,7 @@ ADR is Uber's security system for AI agents. The repo includes an endpoint inven
 <sub>no GPU · Needs uv, Anthropic API, OpenAI API · Models: Anthropic, OpenAI, LlamaFirewall · [Repo](https://github.com/uber/adr) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/adr/)</sub>
 
 <a name="clawsec"></a>
-### #&#8288;42 [clawsec](https://github.com/prompt-security/clawsec) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (11) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · AGPL-3.0 · Nov 2026</sub>
+### #&#8288;43 [clawsec](https://github.com/prompt-security/clawsec) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (11) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · AGPL-3.0 · Nov 2026</sub>
 
 **Security skills and signed advisory feed for OpenClaw-family agent runtimes.**
 
@@ -760,7 +778,7 @@ ClawSec is a set of security skills for agent runtimes (OpenClaw, NanoClaw, Herm
 <sub>no GPU · Needs Node.js, npx skills, OpenClaw, NanoClaw, Hermes or Picoclaw · [Repo](https://github.com/prompt-security/clawsec) · [📖 Docs ↗](https://github.com/prompt-security/clawsec/blob/main/wiki/INDEX.md) · [🌐 Site ↗](https://clawsec.prompt.security) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/clawsec/)</sub>
 
 <a name="akto"></a>
-### #&#8288;43 [akto](https://github.com/akto-api-security/akto) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Nov 2026</sub>
+### #&#8288;44 [akto](https://github.com/akto-api-security/akto) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Nov 2026</sub>
 
 **Discovers, red-teams and guards AI agents, MCP servers and LLM apps.**
 
@@ -777,8 +795,26 @@ Akto is a security platform for AI agents with two products. Atlas inventories a
 
 <sub>Compose · Needs EDR/MDM or proxy (Atlas), Cloud environments (Argus) · Models: Ollama, vLLM, AWS Bedrock, Databricks · [Repo](https://github.com/akto-api-security/akto) · [📖 Docs ↗](https://ai-security-docs.akto.io) · [🌐 Site ↗](https://www.akto.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/akto/)</sub>
 
+<a name="secfoo"></a>
+### #&#8288;45 [secfoo](https://github.com/secfoo-com/secfoo) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Nov 2026</sub>
+
+**CLI that runs security reviews through your existing coding agent.**
+
+secfoo hands a structured security skill and a target repo to a coding agent already on PATH (Claude Code, Codex, Gemini CLI, Cursor and others) or to an OpenAI, Anthropic or Gemini API key. It covers SAST, SCA reachability, secret scanning, threat modeling and architecture review, and can pull Confluence, Jira or other docs in over MCP. Reports come out in a fixed shape, with SARIF 2.1.0 and JSONL export, a local dashboard via `secfoo serve`, and CI gates.
+
+- **+** Works with an agent CLI you already have, or an OpenAI/Anthropic/Gemini API key
+- **+** Exports findings as SARIF 2.1.0 and JSONL; GitHub Action with --fail-on and --max-cost
+- **+** Feeds Confluence, Jira, SharePoint and local PDFs to the review through MCP servers
+- **+** Nine built-in skills; custom skills are Markdown files; targets include GitHub, GitLab, Bitbucket
+- **−** Findings come from an LLM, not a rule engine, so results can vary between runs
+- **−** Each run costs API or agent usage; the sample NodeGoat run cost $2.34 for SAST
+- **−** Antigravity cannot use MCP servers; Gemini CLI, Cursor and Codex need `secfoo mcp sync` first
+- **−** Org portal sync and curated vulnerability patterns are hosted services outside this repo
+
+<sub>no GPU · Docker · Needs Coding agent CLI or OpenAI/Anthropic/Gemini API key, Python 3.10+ (or npm package, or Docker image), Optional MCP servers (Atlassian, SharePoint, Notion) · Models: Claude Code, Codex, Gemini CLI, Copilot, Cursor · [Repo](https://github.com/secfoo-com/secfoo) · [📖 Docs ↗](https://secfoo.com/docs/index.html#install) · [🌐 Site ↗](https://secfoo.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/secfoo/)</sub>
+
 <a name="reconmap"></a>
-### #&#8288;44 [reconmap](https://github.com/reconmap/reconmap) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (2) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · MIT · Nov 2026</sub>
+### #&#8288;46 [reconmap](https://github.com/reconmap/reconmap) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (2) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · MIT · Nov 2026</sub>
 
 **AI-assisted pentest scanning, triage and reporting across many engagements.**
 
@@ -796,7 +832,7 @@ Reconmap takes a target (URL, domain, IP or repo), has an LLM pick and order too
 <sub>GPU optional · Compose · Needs PostgreSQL, Redis, Keycloak, Docker Compose · Models: Ollama, Azure OpenAI, OpenRouter, OpenAI-compatible endpoints · port 5500 · [Repo](https://github.com/reconmap/reconmap) · [▶️ Demo ↗](https://reconmap.com/overview/live-demo/) · [📖 Docs ↗](https://reconmap.com) · [🌐 Site ↗](https://reconmap.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/reconmap/)</sub>
 
 <a name="pentestagent"></a>
-### #&#8288;45 [pentestagent](https://github.com/gh05tcrew/pentestagent) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: weak (25) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.4k · MIT · Nov 2026</sub>
+### #&#8288;47 [pentestagent](https://github.com/gh05tcrew/pentestagent) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: weak (25) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.4k · MIT · Nov 2026</sub>
 
 **Terminal pentesting agent with crew mode and MCP client and server.**
 
@@ -814,7 +850,7 @@ PentestAgent is a Python TUI that drives an LLM through terminal, browser, notes
 <sub>no GPU · Docker + Compose · Needs Python 3.10+, LLM API key (OpenAI, Anthropic or other LiteLLM provider), Playwright Chromium, Docker (optional), Tavily API key (optional, web_search) · Models: OpenAI, Anthropic, LiteLLM-supported providers, OpenAI-compatible endpoints · port 8080 · [Repo](https://github.com/gh05tcrew/pentestagent) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pentestagent/)</sub>
 
 <a name="pentestgpt"></a>
-### #&#8288;46 [pentestgpt](https://github.com/greydgl/pentestgpt) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: widely used (89) · Freshness: recent (74) · Maintenance: weak (7) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · MIT · Jul 2026</sub>
+### #&#8288;48 [pentestgpt](https://github.com/greydgl/pentestgpt) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: widely used (89) · Freshness: recent (74) · Maintenance: weak (7) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · MIT · Jul 2026</sub>
 
 **Autonomous pentest agent that drives Claude Code or Codex against a target.**
 
@@ -832,7 +868,7 @@ PentestGPT runs a staged pipeline against a target IP or URL, using Claude Code 
 <sub>no GPU · Docker + Compose · Needs Python 3.12+, uv, Claude Code CLI, Codex CLI, Langfuse (telemetry, can be disabled) · Models: Claude, OpenAI, Google Gemini, DeepSeek, xAI Grok · [Repo](https://github.com/greydgl/pentestgpt) · [🌐 Site ↗](https://pentestgpt.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pentestgpt/)</sub>
 
 <a name="purplellama"></a>
-### #&#8288;47 [purplellama](https://github.com/meta-llama/purplellama) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: weak (23) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.5k · custom license · Nov 2026</sub>
+### #&#8288;49 [purplellama](https://github.com/meta-llama/purplellama) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: weak (23) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.5k · custom license · Nov 2026</sub>
 
 **Meta's safety classifiers and cybersecurity benchmarks for LLM inputs, outputs and code.**
 
@@ -850,7 +886,7 @@ Purple Llama is an umbrella repo from Meta with input/output safeguards and secu
 <sub>Models: Llama Guard 3-8B, Llama Guard 3-1B, Llama Guard 3-11B-vision, Llama Guard 2, Llama Guard · [Repo](https://github.com/meta-llama/purplellama) · [📖 Docs ↗](https://github.com/meta-llama/llama-recipes) · [🌐 Site ↗](https://ai.meta.com/llama/purple-llama) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/purplellama/)</sub>
 
 <a name="hexstrike-ai"></a>
-### #&#8288;48 [hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: widely used (87) · Freshness: active (89) · Maintenance: weak (4) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · MIT · Aug 2026</sub>
+### #&#8288;50 [hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: widely used (87) · Freshness: active (89) · Maintenance: weak (4) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · MIT · Aug 2026</sub>
 
 **MCP server that lets AI clients drive 150+ pentesting tools.**
 
@@ -868,7 +904,7 @@ HexStrike AI runs a Python Flask-style server (hexstrike_server.py, default port
 <sub>GPU optional · Needs Python 3.8+, nmap, nuclei, sqlmap and other security tools, Chrome/Chromium with chromedriver, MCP-compatible client · Models: Claude, GPT, Copilot, any MCP-compatible client · port 8888 · [Repo](https://github.com/0x4m4/hexstrike-ai) · [🌐 Site ↗](https://overthetop.ae/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/hexstrike-ai/)</sub>
 
 <a name="adversarial-robustness-toolbox"></a>
-### #&#8288;49 [adversarial-robustness-toolbox](https://github.com/trusted-ai/adversarial-robustness-toolbox) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: popular (71) · Freshness: recent (72) · Maintenance: patchy (38) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.3k · MIT · Nov 2026</sub>
+### #&#8288;51 [adversarial-robustness-toolbox](https://github.com/trusted-ai/adversarial-robustness-toolbox) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: popular (71) · Freshness: recent (72) · Maintenance: patchy (38) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.3k · MIT · Nov 2026</sub>
 
 **Python library for attacking and defending ML models against adversarial threats.**
 
@@ -886,7 +922,7 @@ ART is a Python library for evaluating and hardening machine learning models aga
 <sub>GPU optional · Docker · Models: TensorFlow, Keras, PyTorch, scikit-learn, XGBoost · [Repo](https://github.com/trusted-ai/adversarial-robustness-toolbox) · [📖 Docs ↗](https://adversarial-robustness-toolbox.readthedocs.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/adversarial-robustness-toolbox/)</sub>
 
 <a name="modeltrace"></a>
-### #&#8288;50 [modeltrace](https://github.com/xqy2006/modeltrace) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: known (41) · Freshness: active (100) · Maintenance: patchy (39) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · MIT · Nov 2026</sub>
+### #&#8288;52 [modeltrace](https://github.com/xqy2006/modeltrace) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: known (41) · Freshness: active (100) · Maintenance: patchy (39) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · MIT · Nov 2026</sub>
 
 **Identifies which GPT or Claude model sits behind an API by output fingerprint.**
 
@@ -903,26 +939,8 @@ ModelTrace sends three long-integer generation challenges to a model and extract
 
 <sub>no GPU · Needs Python, OpenAI-compatible or Anthropic Messages API for the model under test · Models: gpt-5.4, gpt-5.5, gpt-6 series, gpt-6.1 series, gpt-6.2 series · port 7860 · [Repo](https://github.com/xqy2006/modeltrace) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/modeltrace/)</sub>
 
-<a name="pipelock"></a>
-### #&#8288;51 [pipelock](https://github.com/pipelab-org/pipelock) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: niche (3) · Freshness: active (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · Apache-2.0 · Nov 2026</sub>
-
-**Egress firewall that scans AI agent traffic and signs receipts of its decisions.**
-
-Pipelock is a Go proxy that sits between AI agents and the network, inspecting HTTP, WebSocket, MCP and A2A traffic for secret exfiltration, prompt injection, SSRF and tool poisoning. It runs in strict, balanced or audit mode and writes signed action receipts that can be verified offline with a public key. Core is Apache-2.0; the fleet dashboard and some features are in a separate ELv2 enterprise edition.
-
-- **+** Signed action receipts verifiable offline via `pipelock verify-receipt`, no account or server
-- **+** Scans HTTP, WebSocket, MCP and A2A traffic in one tool
-- **+** Single Go binary; prebuilt releases with SLSA provenance and SBOMs
-- **+** Public agent-egress-bench corpus and live playground to check detections
-- **−** Content scanning of HTTPS CONNECT needs TLS interception; passthrough only checks hostnames
-- **−** Tools that ignore proxy settings need sandbox or host containment
-- **−** Operator dashboard, RBAC and fleet views require a paid license (ELv2)
-- **−** Balanced mode can miss formatless, encoded or split data
-
-<sub>no GPU · Docker · Needs Go 1.26+ (source builds) · [Repo](https://github.com/pipelab-org/pipelock) · [▶️ Demo ↗](https://pipelab.org/playground/) · [🌐 Site ↗](https://pipelab.org/pipelock/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pipelock/)</sub>
-
 <a name="cairn"></a>
-### #&#8288;52 [cairn](https://github.com/oritera/cairn) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: popular (70) · Freshness: active (98) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.2k · AGPL-3.0 · Sep 2026</sub>
+### #&#8288;53 [cairn](https://github.com/oritera/cairn) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: popular (70) · Freshness: active (98) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.3k · AGPL-3.0 · Sep 2026</sub>
 
 **Blackboard-based multi-agent engine for AI penetration testing and CTF solving.**
 
@@ -940,7 +958,7 @@ Cairn searches for a path from an origin to a goal by having agent workers read 
 <sub>no GPU · Docker + Compose · Needs Docker (not needed in local mode), Python >= 3.12, uv, Claude Code, Codex or Pi CLI/LLM endpoints · Models: Claude Code, Codex, Pi · port 8000 · [Repo](https://github.com/oritera/cairn) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/cairn/)</sub>
 
 <a name="deepteam"></a>
-### #&#8288;53 [deepteam](https://github.com/confident-ai/deepteam) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: popular (51) · Freshness: active (83) · Maintenance: patchy (37) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;54 [deepteam](https://github.com/confident-ai/deepteam) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: popular (51) · Freshness: active (83) · Maintenance: patchy (37) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · Apache-2.0 · Nov 2026</sub>
 
 **Red teaming framework that attacks LLM apps and scores vulnerabilities.**
 
@@ -958,7 +976,7 @@ DeepTeam generates adversarial prompts (jailbreaks, prompt injection, multi-turn
 <sub>no GPU · Needs DeepEval, OpenAI API key or other DeepEval-supported LLM · Models: OpenAI, custom models via DeepEval · [Repo](https://github.com/confident-ai/deepteam) · [🌐 Site ↗](https://www.trydeepteam.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deepteam/)</sub>
 
 <a name="aibeat"></a>
-### #&#8288;54 [aibeat](https://github.com/tophant-ai/aibeat) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 1.4k · no license · Oct 2026</sub>
+### #&#8288;55 [aibeat](https://github.com/tophant-ai/aibeat) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 1.4k · no license · Oct 2026</sub>
 
 **Security evaluation of LLMs, RAG apps and agents, with trace evidence.**
 
@@ -976,7 +994,7 @@ AI Beat ships two Go command-line tools. PromptBeat generates adversarial cases,
 <sub>no GPU · Needs Node.js 22.22.2 (PromptBeat), promptfoo 0.121.9 (PromptBeat), LLM provider API for attacker and judge models · Models: OpenAI-compatible endpoints, HTTP agent targets, Codex, Claude Code, OpenCode · [Repo](https://github.com/tophant-ai/aibeat) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/aibeat/)</sub>
 
 <a name="pwnagotchi"></a>
-### #&#8288;55 [pwnagotchi](https://github.com/evilsocket/pwnagotchi) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: widely used (81) · Freshness: recent (67) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.3k · custom license · Aug 2026</sub>
+### #&#8288;56 [pwnagotchi](https://github.com/evilsocket/pwnagotchi) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: widely used (81) · Freshness: recent (67) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.3k · custom license · Aug 2026</sub>
 
 **WiFi handshake-capturing agent that tunes its attacks with reinforcement learning.**
 
@@ -994,7 +1012,7 @@ Pwnagotchi runs an A2C reinforcement-learning agent (LSTM policy with MLP featur
 <sub>Needs bettercap, hashcat · Models: A2C (stable-baselines, MlpLstmPolicy) · [Repo](https://github.com/evilsocket/pwnagotchi) · [📖 Docs ↗](https://www.pwnagotchi.ai) · [🌐 Site ↗](https://pwnagotchi.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pwnagotchi/)</sub>
 
 <a name="textattack"></a>
-### #&#8288;56 [textattack](https://github.com/qdata/textattack) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: popular (55) · Freshness: active (96) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · MIT · Aug 2026</sub>
+### #&#8288;57 [textattack](https://github.com/qdata/textattack) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: popular (55) · Freshness: active (96) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · MIT · Aug 2026</sub>
 
 **Python framework for adversarial attacks, augmentation and training of NLP models.**
 
@@ -1012,7 +1030,7 @@ TextAttack is a Python library and `textattack` CLI that runs published adversar
 <sub>GPU optional · Needs Python 3.6+, pip · Models: BERT, DistilBERT, LSTM, T5, Keras models · [Repo](https://github.com/qdata/textattack) · [📖 Docs ↗](https://textattack.readthedocs.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/textattack/)</sub>
 
 <a name="pentest-ai-agents"></a>
-### #&#8288;57 [pentest-ai-agents](https://github.com/0xsteph/pentest-ai-agents) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: known (45) · Freshness: active (96) · Maintenance: weak (22) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · MIT · Aug 2026</sub>
+### #&#8288;58 [pentest-ai-agents](https://github.com/0xsteph/pentest-ai-agents) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: known (45) · Freshness: active (96) · Maintenance: weak (22) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · MIT · Aug 2026</sub>
 
 **Claude Code subagents for pentesting, from recon to reporting.**
 
@@ -1030,7 +1048,7 @@ A set of Claude Code subagent definition files, each covering one pentest area s
 <sub>no GPU · Docker · Needs Claude Code, nmap, nuclei, sqlmap and other CLI pentest tools (optional, via install.sh --tools), SQLite · Models: Claude · [Repo](https://github.com/0xsteph/pentest-ai-agents) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pentest-ai-agents/)</sub>
 
 <a name="numbat"></a>
-### #&#8288;58 [numbat](https://github.com/perplexityai/numbat) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · Apache-2.0 · Oct 2026</sub>
+### #&#8288;59 [numbat](https://github.com/perplexityai/numbat) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · Apache-2.0 · Oct 2026</sub>
 
 **Endpoint monitor that detects and optionally blocks risky AI coding agent actions.**
 
@@ -1048,7 +1066,7 @@ numbat watches desktop, CLI, IDE and gateway AI agents through local hooks, plug
 <sub>no GPU · Needs Go 1.26.10+ (only for go install or building from source) · [Repo](https://github.com/perplexityai/numbat) · [📖 Docs ↗](https://github.com/perplexityai/numbat/blob/main/docs/cli.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/numbat/)</sub>
 
 <a name="hackingbuddygpt"></a>
-### #&#8288;59 [hackingbuddygpt](https://github.com/ipa-lab/hackingbuddygpt) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: patchy (36) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Oct 2026</sub>
+### #&#8288;60 [hackingbuddygpt](https://github.com/ipa-lab/hackingbuddygpt) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: patchy (36) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Oct 2026</sub>
 
 **Python framework for building LLM pentesting agents with SSH and shell targets.**
 
@@ -1066,7 +1084,7 @@ hackingBuddyGPT is a Python framework for writing LLM-driven security-testing ag
 <sub>no GPU · Docker · Needs Python 3.13+, uv, litellm, tmux (local shell mode), Ollama or LLM API key · Models: OpenAI, OpenRouter, Anthropic, Azure, Ollama · [Repo](https://github.com/ipa-lab/hackingbuddygpt) · [📖 Docs ↗](https://docs.hackingbuddy.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/hackingbuddygpt/)</sub>
 
 <a name="agentic-soc-platform"></a>
-### #&#8288;60 [agentic-soc-platform](https://github.com/funnywolf/agentic-soc-platform) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: minimal (30) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 1.2k · no license · Sep 2026</sub>
+### #&#8288;61 [agentic-soc-platform](https://github.com/funnywolf/agentic-soc-platform) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: minimal (30) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 1.2k · no license · Sep 2026</sub>
 
 **AI-assisted SOC platform that turns SIEM alerts into investigated cases.**
 
@@ -1081,24 +1099,6 @@ Agentic SOC Platform ingests alerts from Splunk, ELK and webhooks, extracts IOCs
 - **−** SIEM support named is limited to Splunk and ELK
 
 <sub>Compose · Needs Splunk, ELK · [Repo](https://github.com/funnywolf/agentic-soc-platform) · [📖 Docs ↗](https://asp.viperrtp.com/asp/quick-start/deployment/) · [🌐 Site ↗](https://asp.viperrtp.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agentic-soc-platform/)</sub>
-
-<a name="secfoo"></a>
-### #&#8288;61 [secfoo](https://github.com/secfoo-com/secfoo) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: niche (7) · Freshness: active (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Nov 2026</sub>
-
-**CLI that runs security reviews through your existing coding agent.**
-
-secfoo hands a structured security skill and a target repo to a coding agent already on PATH (Claude Code, Codex, Gemini CLI, Cursor and others) or to an OpenAI, Anthropic or Gemini API key. It covers SAST, SCA reachability, secret scanning, threat modeling and architecture review, and can pull Confluence, Jira or other docs in over MCP. Reports come out in a fixed shape, with SARIF 2.1.0 and JSONL export, a local dashboard via `secfoo serve`, and CI gates.
-
-- **+** Works with an agent CLI you already have, or an OpenAI/Anthropic/Gemini API key
-- **+** Exports findings as SARIF 2.1.0 and JSONL; GitHub Action with --fail-on and --max-cost
-- **+** Feeds Confluence, Jira, SharePoint and local PDFs to the review through MCP servers
-- **+** Nine built-in skills; custom skills are Markdown files; targets include GitHub, GitLab, Bitbucket
-- **−** Findings come from an LLM, not a rule engine, so results can vary between runs
-- **−** Each run costs API or agent usage; the sample NodeGoat run cost $2.34 for SAST
-- **−** Antigravity cannot use MCP servers; Gemini CLI, Cursor and Codex need `secfoo mcp sync` first
-- **−** Org portal sync and curated vulnerability patterns are hosted services outside this repo
-
-<sub>no GPU · Docker · Needs Coding agent CLI or OpenAI/Anthropic/Gemini API key, Python 3.10+ (or npm package, or Docker image), Optional MCP servers (Atlassian, SharePoint, Notion) · Models: Claude Code, Codex, Gemini CLI, Copilot, Cursor · [Repo](https://github.com/secfoo-com/secfoo) · [📖 Docs ↗](https://secfoo.com/docs/index.html#install) · [🌐 Site ↗](https://secfoo.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/secfoo/)</sub>
 
 <a name="superagent"></a>
 ### #&#8288;62 [superagent](https://github.com/superagent-ai/superagent) <sub>score [45](../README.md#-how-we-rank "Score 45/100. Adoption: popular (72) · Freshness: recent (76) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.9k · MIT · Aug 2026</sub>
@@ -1191,7 +1191,7 @@ Agentic Radar is a Python CLI that statically scans agent code (LangGraph, CrewA
 <sub>no GPU · Needs Python, pip, OPENAI_API_KEY or AZURE_OPENAI_API_KEY (test, prompt hardening), crewai-tools (optional, Python >=3.10 and <3.13) · Models: OpenAI, Azure OpenAI · [Repo](https://github.com/splx-ai/agentic-radar) · [▶️ Demo ↗](https://agentic-radar.neocities.org/) · [📖 Docs ↗](https://github.com/splx-ai/agentic-radar) · [🌐 Site ↗](https://splx.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agentic-radar/)</sub>
 
 <a name="adrian"></a>
-### #&#8288;67 [adrian](https://github.com/secureagentics/adrian) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: patchy (30) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 602 · Apache-2.0 · Oct 2026</sub>
+### #&#8288;67 [adrian](https://github.com/secureagentics/adrian) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: patchy (32) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 602 · Apache-2.0 · Nov 2026</sub>
 
 **Runtime monitor that judges AI agent actions and reasoning, and can block them.**
 
@@ -1262,7 +1262,7 @@ AutoCVE imports a repository and runs an Orchestrator that coordinates Recon, Sc
 <sub>Docker + Compose · Needs Docker Compose, PostgreSQL, LLM API · port 3000 · [Repo](https://github.com/larlarua/autocve) · [📖 Docs ↗](https://github.com/larlarua/AutoCVE/blob/main/docs/USER_GUIDE.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/autocve/)</sub>
 
 <a name="pentest-copilot"></a>
-### #&#8288;71 [pentest-copilot](https://github.com/bugbasesecurity/pentest-copilot) <sub>score [37](../README.md#-how-we-rank "Score 37/100. Adoption: niche (30) · Freshness: active (93) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Aug 2026</sub>
+### #&#8288;71 [pentest-copilot](https://github.com/bugbasesecurity/pentest-copilot) <sub>score [37](../README.md#-how-we-rank "Score 37/100. Adoption: niche (29) · Freshness: active (93) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Aug 2026</sub>
 
 **Autonomous pentest agent that drives a Kali box and Burp Suite.**
 
@@ -1280,7 +1280,7 @@ Pentest Copilot is a TypeScript web app where an LLM agent runs commands on a Ka
 <sub>RAM ≥ 8 GB · no GPU · Compose · Needs Docker Compose, MongoDB, Redis, Kali Linux box (built-in container or SSH), Burp Suite (optional) · Models: OpenAI, Anthropic, Google, Mistral, OpenAI-compatible endpoints · port 3000 · [Repo](https://github.com/bugbasesecurity/pentest-copilot) · [▶️ Demo ↗](https://www.youtube.com/watch?v=L0bjYzuICWo) · [📖 Docs ↗](https://github.com/bugbasesecurity/pentest-copilot/wiki/Home) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pentest-copilot/)</sub>
 
 <a name="cybergym"></a>
-### #&#8288;72 [cybergym](https://github.com/sunblaze-ucb/cybergym) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: niche (5) · Freshness: active (99) · Maintenance: weak (14) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · Apache-2.0 · Aug 2026</sub>
+### #&#8288;72 [cybergym](https://github.com/sunblaze-ucb/cybergym) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: niche (5) · Freshness: active (99) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · Apache-2.0 · Aug 2026</sub>
 
 **Benchmark for AI agents reproducing real vulnerabilities with PoC inputs.**
 
