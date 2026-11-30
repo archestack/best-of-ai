@@ -17025,7 +17025,7 @@ entries:
     audience: Researchers and creators animating portraits locally, ideally with an NVIDIA GPU
     confidence: 0.82
     facts:
-      stars: 19624
+      stars: 19627
       license: NOASSERTION
       last_commit: 2026-06-01
       last_release: null
@@ -17165,7 +17165,7 @@ entries:
     audience: Chinese-reading learners starting reinforcement learning
     confidence: 0.9
     facts:
-      stars: 14940
+      stars: 14941
       license: NOASSERTION
       last_commit: 2026-11-22
       last_release: 2023-07-25
@@ -22802,7 +22802,7 @@ entries:
     audience: People who want AI-drafted replies inside chat apps on phone or desktop
     confidence: 0.8
     facts:
-      stars: 8551
+      stars: 8552
       license: MIT
       last_commit: 2026-10-16
       last_release: 2026-10-05
@@ -33283,7 +33283,7 @@ entries:
     audience: Chinese readers learning deep learning theory alongside Lee's course
     confidence: 0.85
     facts:
-      stars: 16883
+      stars: 16884
       license: NOASSERTION
       last_commit: 2026-10-23
       last_release: 2025-06-13
@@ -63653,7 +63653,7 @@ entries:
     audience: Developers generating multi-speaker podcast audio, including Chinese dialects
     confidence: 0.85
     facts:
-      stars: 3851
+      stars: 3852
       license: Apache-2.0
       last_commit: 2025-12-11
       last_release: null
