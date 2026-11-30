@@ -48,11 +48,11 @@
 
 | Project | Stars this week | Rank |
 |---|--:|---|
+| [baarai/artex](reviews/security.md#artex) | +9,513 (+59%) | #&#8288;11 in Security |
 | [autoclip](reviews/image-video.md#autoclip) | +4,489 (+31%) | 🥈 in Image and video |
 | [minimind](reviews/training.md#minimind) | +4,263 (+6.2%) | #&#8288;40 in Training and fine-tuning |
 | [voicestudio](reviews/voice.md#voicestudio) | +3,940 (+3.4%) | 🥇 in Voice |
-| [freellmapi](reviews/gateways.md#freellmapi) | +3,562 (+6.3%) | #&#8288;8 in Gateways and observability |
-| [nightly-labs/openbot](reviews/desktop-apps.md#nightly-labs-openbot) | +2,476 (+24%) | #&#8288;15 in Desktop AI apps |
+| [llm.asm](reviews/model-serving.md#llm-asm) | +3,848 | #&#8288;86 in Model serving |
 
 ## ⚡ Pick by vibe
 
