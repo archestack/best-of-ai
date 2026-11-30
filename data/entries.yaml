@@ -3116,7 +3116,7 @@ entries:
       has_compose: false
       is_template: false
       language: Jupyter Notebook
-    score: 69
+    score: 68
   - id: meetily
     repo: zackriya-solutions/meetily
     name: meetily
@@ -11086,7 +11086,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 44
+    score: 45
   - id: toonflow-app
     repo: hbai-ltd/toonflow-app
     name: toonflow-app
@@ -11281,7 +11281,7 @@ entries:
       has_compose: true
       is_template: false
       language: TypeScript
-    score: 86
+    score: 87
   - id: gensim
     repo: piskvorky/gensim
     name: gensim
@@ -12146,7 +12146,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 51
+    score: 52
   - id: sherpa-onnx
     repo: k2-fsa/sherpa-onnx
     name: sherpa-onnx
@@ -12493,7 +12493,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 86
+    score: 87
   - id: rwkv-lm
     repo: blinkdl/rwkv-lm
     name: rwkv-lm
@@ -12682,7 +12682,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 86
+    score: 87
   - id: freetoken
     repo: flashml-org/freetoken
     name: freetoken
@@ -16164,7 +16164,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 92
+    score: 93
   - id: ekko-studio
     repo: ekkolearnai/ekko-studio
     name: ekko-studio
@@ -16777,7 +16777,7 @@ entries:
       has_compose: true
       is_template: false
       language: TypeScript
-    score: 81
+    score: 82
   - id: whisperlivekit
     repo: quentinfuxa/whisperlivekit
     name: whisperlivekit
@@ -19761,7 +19761,7 @@ entries:
       has_compose: false
       is_template: false
       language: Go
-    score: 78
+    score: 79
   - id: paddleseg
     repo: paddlepaddle/paddleseg
     name: paddleseg
@@ -22066,7 +22066,7 @@ entries:
       has_compose: true
       is_template: false
       language: Go
-    score: 74
+    score: 75
   - id: finrobot
     repo: ai4finance-foundation/finrobot
     name: finrobot
@@ -22115,7 +22115,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 60
+    score: 61
   - id: yao
     repo: yaoapp/yao
     name: yao
@@ -22766,7 +22766,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 57
+    score: 58
   - id: jev-chat-jarvis
     repo: jev-chat/jev-chat-jarvis
     name: jev-chat-jarvis
@@ -23040,7 +23040,7 @@ entries:
       has_compose: true
       is_template: false
       language: TypeScript
-    score: 83
+    score: 84
   - id: ods
     repo: osmantic/ods
     name: ods
@@ -23395,7 +23395,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 74
+    score: 75
   - id: openllmetry
     repo: traceloop/openllmetry
     name: openllmetry
@@ -23691,7 +23691,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 36
+    score: 35
   - id: mergekit
     repo: arcee-ai/mergekit
     name: mergekit
@@ -24821,7 +24821,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 55
+    score: 56
   - id: operit
     repo: aaswordman/operit
     name: operit
@@ -25552,7 +25552,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 45
+    score: 46
   - id: tensortrade
     repo: tensortrade-org/tensortrade
     name: tensortrade
@@ -25945,7 +25945,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 87
+    score: 88
   - id: vllm-omni
     repo: vllm-project/vllm-omni
     name: vllm-omni
@@ -26541,7 +26541,7 @@ entries:
       has_compose: false
       is_template: false
       language: Dart
-    score: 25
+    score: 26
   - id: llm-scraper
     repo: mishushakov/llm-scraper
     name: llm-scraper
@@ -26592,7 +26592,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 40
+    score: 41
   - id: turbo-fieldfare
     repo: drumih/turbo-fieldfare
     name: turbo-fieldfare
@@ -26638,7 +26638,7 @@ entries:
       has_compose: false
       is_template: false
       language: Swift
-    score: 77
+    score: 78
   - id: sensenova-u1
     repo: opensensenova/sensenova-u1
     name: sensenova-u1
@@ -26737,7 +26737,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 45
+    score: 46
   - id: practical-rl
     repo: yandexdataschool/practical_rl
     name: practical_rl
@@ -27240,7 +27240,7 @@ entries:
       has_compose: false
       is_template: false
       language: C++
-    score: 82
+    score: 83
   - id: litert-lm
     repo: google-ai-edge/litert-lm
     name: litert-lm
@@ -27966,7 +27966,7 @@ entries:
       has_compose: false
       is_template: false
       language: C++
-    score: 75
+    score: 76
   - id: mission-control
     repo: builderz-labs/mission-control
     name: mission-control
@@ -28544,7 +28544,7 @@ entries:
       has_compose: true
       is_template: false
       language: TypeScript
-    score: 80
+    score: 81
   - id: tesseract-js
     repo: naptha/tesseract.js
     name: tesseract.js
@@ -28743,7 +28743,7 @@ entries:
       has_compose: true
       is_template: false
       language: C
-    score: 40
+    score: 41
   - id: babeldoc
     repo: funstory-ai/babeldoc
     name: babeldoc
@@ -29070,7 +29070,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 23
+    score: 24
   - id: glm-ocr
     repo: zai-org/glm-ocr
     name: glm-ocr
@@ -29347,7 +29347,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 71
+    score: 72
   - id: bagel
     repo: bytedance-seed/bagel
     name: bagel
@@ -29836,7 +29836,7 @@ entries:
       has_compose: false
       is_template: false
       language: Go
-    score: 80
+    score: 81
   - id: semantic-router
     repo: vllm-project/semantic-router
     name: vllm-project/semantic-router
@@ -30209,7 +30209,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 75
+    score: 76
   - id: agentscope-java
     repo: agentscope-ai/agentscope-java
     name: agentscope-java
@@ -32004,7 +32004,7 @@ entries:
       has_compose: false
       is_template: false
       language: Go
-    score: 58
+    score: 59
   - id: ultrarag
     repo: openbmb/ultrarag
     name: ultrarag
@@ -33394,7 +33394,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 91
+    score: 92
   - id: video-subtitle-extractor
     repo: yaofanguk/video-subtitle-extractor
     name: video-subtitle-extractor
@@ -33676,7 +33676,7 @@ entries:
       has_compose: true
       is_template: false
       language: Jupyter Notebook
-    score: 47
+    score: 48
   - id: vlm-r1
     repo: om-ai-lab/vlm-r1
     name: vlm-r1
@@ -34296,7 +34296,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 87
+    score: 88
   - id: openmuse
     repo: copilotkit/openmuse
     name: openmuse
@@ -35416,7 +35416,7 @@ entries:
       has_compose: true
       is_template: false
       language: Rust
-    score: 87
+    score: 88
   - id: chatdev
     repo: openbmb/chatdev
     name: chatdev
@@ -36017,7 +36017,7 @@ entries:
       has_compose: false
       is_template: false
       language: Rust
-    score: 75
+    score: 76
   - id: opendeepwiki
     repo: aidotnet/opendeepwiki
     name: opendeepwiki
@@ -36545,7 +36545,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 74
+    score: 75
   - id: eve
     repo: vercel/eve
     name: vercel/eve
@@ -36974,7 +36974,7 @@ entries:
       has_compose: false
       is_template: false
       language: C++
-    score: 67
+    score: 68
   - id: opennews-mcp
     repo: 6551team/opennews-mcp
     name: opennews-mcp
@@ -37060,7 +37060,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 62
+    score: 63
   - id: tuyaopen
     repo: tuya/tuyaopen
     name: tuyaopen
@@ -37432,7 +37432,7 @@ entries:
       has_compose: false
       is_template: false
       language: JavaScript
-    score: 54
+    score: 55
   - id: openai-python
     repo: openai/openai-python
     name: openai-python
@@ -38853,7 +38853,7 @@ entries:
       has_compose: false
       is_template: false
       language: C++
-    score: 65
+    score: 66
   - id: captum
     repo: meta-pytorch/captum
     name: captum
@@ -39248,7 +39248,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 55
+    score: 56
   - id: pomerado
     repo: pomerado/pomerado
     name: pomerado
@@ -39347,7 +39347,7 @@ entries:
       has_compose: false
       is_template: false
       language: C++
-    score: 60
+    score: 61
   - id: hyper-alpha-arena
     repo: hammergpt/hyper-alpha-arena
     name: hyper-alpha-arena
@@ -40217,7 +40217,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 85
+    score: 86
   - id: kocoro-lab-shannon
     repo: kocoro-lab/shannon
     name: kocoro-lab/shannon
@@ -40554,7 +40554,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 37
+    score: 38
   - id: agentero
     repo: poco-ai/agentero
     name: agentero
@@ -40652,7 +40652,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 55
+    score: 54
   - id: deimv2
     repo: intellindust-ai-lab/deimv2
     name: deimv2
@@ -41241,7 +41241,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 73
+    score: 74
   - id: mmf
     repo: facebookresearch/mmf
     name: mmf
@@ -41534,7 +41534,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 87
+    score: 88
   - id: shell-gpt
     repo: ther1d/shell_gpt
     name: shell_gpt
@@ -42098,7 +42098,7 @@ entries:
       has_compose: false
       is_template: false
       language: Jupyter Notebook
-    score: 70
+    score: 71
   - id: baml
     repo: boundaryml/baml
     name: baml
@@ -44165,7 +44165,7 @@ entries:
       has_compose: false
       is_template: false
       language: Rust
-    score: 86
+    score: 87
   - id: firecrawl-mcp-server
     repo: firecrawl/firecrawl-mcp-server
     name: firecrawl-mcp-server
@@ -45065,7 +45065,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 69
+    score: 68
   - id: omdet
     repo: om-ai-lab/omdet
     name: omdet
@@ -46647,7 +46647,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 85
+    score: 86
   - id: substrate
     repo: agent-substrate/substrate
     name: substrate
@@ -49721,7 +49721,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 55
+    score: 56
   - id: grobid
     repo: grobidorg/grobid
     name: grobid
@@ -49866,7 +49866,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 82
+    score: 83
   - id: sketch-code
     repo: ashnkumar/sketch-code
     name: sketch-code
@@ -50052,7 +50052,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 21
+    score: 22
   - id: synonyms
     repo: chatopera/synonyms
     name: synonyms
@@ -50304,7 +50304,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 76
+    score: 77
   - id: sptag
     repo: microsoft/sptag
     name: sptag
@@ -50754,7 +50754,7 @@ entries:
       has_compose: true
       is_template: false
       language: JavaScript
-    score: 77
+    score: 76
   - id: semif-openjev
     repo: theoleecj/semif-openjev
     name: semif-openjev
@@ -52506,7 +52506,7 @@ entries:
       has_compose: false
       is_template: false
       language: Rust
-    score: 77
+    score: 78
   - id: ctranslate2
     repo: opennmt/ctranslate2
     name: ctranslate2
@@ -52667,7 +52667,7 @@ entries:
       has_compose: false
       is_template: false
       language: C#
-    score: 65
+    score: 66
   - id: geekai
     repo: yangjian102621/geekai
     name: geekai
@@ -52763,7 +52763,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 23
+    score: 24
   - id: simple-evals
     repo: openai/simple-evals
     name: simple-evals
@@ -53771,7 +53771,7 @@ entries:
       has_compose: false
       is_template: false
       language: JavaScript
-    score: 49
+    score: 50
   - id: llm-wiki-agent
     repo: samuraigpt/llm-wiki-agent
     name: llm-wiki-agent
@@ -53818,7 +53818,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 60
+    score: 61
   - id: surf
     repo: deta/surf
     name: surf
@@ -54033,7 +54033,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 69
+    score: 70
   - id: moss-tts-nano
     repo: openmoss/moss-tts-nano
     name: moss-tts-nano
@@ -54132,7 +54132,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 76
+    score: 77
   - id: pinto-model-zoo
     repo: pinto0309/pinto_model_zoo
     name: pinto_model_zoo
@@ -54478,7 +54478,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 31
+    score: 32
   - id: lingbot-world
     repo: robbyant/lingbot-world
     name: lingbot-world
@@ -55077,7 +55077,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 71
+    score: 72
   - id: vlmevalkit
     repo: open-compass/vlmevalkit
     name: vlmevalkit
@@ -55842,7 +55842,7 @@ entries:
       has_compose: false
       is_template: false
       language: JavaScript
-    score: 22
+    score: 23
   - id: dsha
     repo: dsh-app/dsha
     name: dsha
@@ -56305,7 +56305,7 @@ entries:
       has_compose: false
       is_template: false
       language: Jupyter Notebook
-    score: 47
+    score: 48
   - id: archestra
     repo: archestra-ai/archestra
     name: archestra
@@ -56686,7 +56686,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 58
+    score: 59
   - id: openscience
     repo: synthetic-sciences/openscience
     name: openscience
@@ -56736,7 +56736,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 82
+    score: 83
   - id: omnigen
     repo: vectorspacelab/omnigen
     name: omnigen
@@ -56881,7 +56881,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 30
+    score: 31
   - id: moss-tts
     repo: openmoss/moss-tts
     name: moss-tts
@@ -57898,7 +57898,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 72
+    score: 73
   - id: korean-law-mcp
     repo: chrisryugj/korean-law-mcp
     name: korean-law-mcp
@@ -58593,7 +58593,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 59
+    score: 60
   - id: zml
     repo: zml/zml
     name: zml
@@ -58979,7 +58979,7 @@ entries:
       has_compose: false
       is_template: false
       language: Scala
-    score: 71
+    score: 72
   - id: llama3-chinese-chat
     repo: crazyboym/llama3-chinese-chat
     name: llama3-chinese-chat
@@ -59329,7 +59329,7 @@ entries:
       has_compose: false
       is_template: false
       language: Swift
-    score: 82
+    score: 83
   - id: onednn
     repo: uxlfoundation/onednn
     name: onednn
@@ -60825,7 +60825,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 60
+    score: 61
   - id: sageattention
     repo: thu-ml/sageattention
     name: sageattention
@@ -61073,7 +61073,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 49
+    score: 50
   - id: llm-compressor
     repo: vllm-project/llm-compressor
     name: llm-compressor
@@ -61572,7 +61572,7 @@ entries:
       has_compose: false
       is_template: false
       language: Kotlin
-    score: 67
+    score: 68
   - id: turbodiffusion
     repo: thu-ml/turbodiffusion
     name: turbodiffusion
@@ -61623,7 +61623,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 48
+    score: 49
   - id: scenic
     repo: google-research/scenic
     name: scenic
@@ -62656,7 +62656,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 39
+    score: 40
   - id: cultivation-world-simulator
     repo: 4thfever/cultivation-world-simulator
     name: cultivation-world-simulator
@@ -63661,7 +63661,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 26
+    score: 27
   - id: trulens
     repo: truera/trulens
     name: trulens
@@ -64166,7 +64166,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 75
+    score: 76
   - id: hummingbird
     repo: microsoft/hummingbird
     name: hummingbird
@@ -64937,7 +64937,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 38
+    score: 39
   - id: anthropic-sdk-python
     repo: anthropics/anthropic-sdk-python
     name: anthropic-sdk-python
@@ -66494,7 +66494,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 57
+    score: 58
   - id: local-llm
     repo: jamesob/local-llm
     name: local-llm
@@ -66593,7 +66593,7 @@ entries:
       has_compose: false
       is_template: false
       language: Go
-    score: 68
+    score: 69
   - id: agent
     repo: stakpak/agent
     name: stakpak/agent
@@ -66734,7 +66734,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 71
+    score: 72
   - id: textattack
     repo: qdata/textattack
     name: textattack
@@ -66878,7 +66878,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 74
+    score: 75
   - id: metaclaw
     repo: aiming-lab/metaclaw
     name: metaclaw
@@ -67268,7 +67268,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 48
+    score: 49
   - id: roll
     repo: alibaba/roll
     name: roll
@@ -68487,7 +68487,7 @@ entries:
       has_compose: false
       is_template: false
       language: C++
-    score: 56
+    score: 55
   - id: pyldavis
     repo: bmabey/pyldavis
     name: pyldavis
@@ -68698,7 +68698,7 @@ entries:
       has_compose: false
       is_template: false
       language: Jupyter Notebook
-    score: 51
+    score: 50
   - id: meigen-ai-design-mcp
     repo: jau123/meigen-ai-design-mcp
     name: meigen-ai-design-mcp
@@ -68873,7 +68873,7 @@ entries:
       has_compose: false
       is_template: false
       language: Zig
-    score: 52
+    score: 51
   - id: buttercup
     repo: trailofbits/buttercup
     name: buttercup
@@ -70010,7 +70010,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 67
+    score: 66
   - id: fluidaudio
     repo: fluidinference/fluidaudio
     name: fluidaudio
@@ -70606,7 +70606,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 65
+    score: 66
   - id: habitat-lab
     repo: facebookresearch/habitat-lab
     name: habitat-lab
@@ -71891,7 +71891,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 71
+    score: 72
   - id: second-brain-ai-assistant-course
     repo: decodingai-magazine/second-brain-ai-assistant-course
     name: second-brain-ai-assistant-course
@@ -72131,7 +72131,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 43
+    score: 44
   - id: quant-mind
     repo: llmquant/quant-mind
     name: quant-mind
@@ -72365,7 +72365,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 73
+    score: 74
   - id: memmachine
     repo: memmachine/memmachine
     name: memmachine
@@ -72706,7 +72706,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 38
+    score: 39
   - id: chainforge
     repo: ianarawjo/chainforge
     name: chainforge
@@ -73000,7 +73000,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 60
+    score: 61
   - id: pycm
     repo: sepandhaghighi/pycm
     name: pycm
@@ -73806,7 +73806,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 56
+    score: 55
   - id: ao
     repo: pytorch/ao
     name: ao
@@ -74850,7 +74850,7 @@ entries:
       has_compose: true
       is_template: false
       language: JavaScript
-    score: 65
+    score: 66
   - id: comfyui-nunchaku
     repo: nunchux-ai/comfyui-nunchaku
     name: comfyui-nunchaku
@@ -76403,7 +76403,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 26
+    score: 27
   - id: lingvo
     repo: tensorflow/lingvo
     name: lingvo
@@ -76978,7 +76978,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 31
+    score: 32
   - id: meta-ax
     repo: meta/ax
     name: meta/ax
@@ -77355,7 +77355,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 63
+    score: 64
   - id: maid
     repo: mobile-artificial-intelligence/maid
     name: maid
@@ -78152,7 +78152,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 64
+    score: 65
   - id: audino
     repo: midas-research/audino
     name: audino
@@ -78943,7 +78943,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 33
+    score: 34
   - id: browserkitten
     repo: player-yn/browserkitten
     name: browserkitten
@@ -78988,7 +78988,7 @@ entries:
       has_compose: false
       is_template: false
       language: JavaScript
-    score: 63
+    score: 64
   - id: agentfield
     repo: agent-field/agentfield
     name: agentfield
@@ -79369,7 +79369,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 44
+    score: 45
   - id: asl-ml-immersion
     repo: googlecloudplatform/asl-ml-immersion
     name: asl-ml-immersion
@@ -79801,7 +79801,7 @@ entries:
     score: 57
   - id: coral
     repo: human-agent-society/coral
-    name: coral
+    name: human-agent-society/coral
     status: listed
     tagline: Runs parallel coding agents in git worktrees to optimize code against a grader
     summary: CORAL takes a codebase and a grader and runs several coding agents (Claude Code, Codex, Cursor Agent, Kiro, OpenCode and others) on it in parallel. Each agent works in its own git worktree, shares attempts, notes and skills through a common `.coral/public/` directory, and a grader daemon scores every commit. A manager sends heartbeat prompts such as reflect, consolidate and pivot. It also ships a Claude Code and Codex plugin for authoring tasks.
@@ -82863,7 +82863,7 @@ entries:
       has_compose: true
       is_template: false
       language: TypeScript
-    score: 33
+    score: 34
   - id: code2video
     repo: showlab/code2video
     name: code2video
@@ -83470,7 +83470,7 @@ entries:
       has_compose: true
       is_template: false
       language: JavaScript
-    score: 63
+    score: 64
   - id: open-ai
     repo: orhanerday/open-ai
     name: open-ai
@@ -84210,7 +84210,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 65
+    score: 66
   - id: localminidrama
     repo: xuanyustudio/localminidrama
     name: localminidrama
@@ -85930,7 +85930,7 @@ entries:
       has_compose: false
       is_template: false
       language: Cuda
-    score: 71
+    score: 72
   - id: unreal-agent
     repo: unreallabsai/unreal-agent
     name: unreal-agent
@@ -86619,7 +86619,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 33
+    score: 34
   - id: qwen-image-layered
     repo: qwenlm/qwen-image-layered
     name: qwen-image-layered
@@ -89456,7 +89456,7 @@ entries:
       has_compose: false
       is_template: false
       language: C++
-    score: 68
+    score: 69
   - id: gpflow
     repo: gpflow/gpflow
     name: gpflow
@@ -90576,7 +90576,7 @@ entries:
       has_compose: false
       is_template: false
       language: Go
-    score: 64
+    score: 65
   - id: responsible-ai-toolbox
     repo: microsoft/responsible-ai-toolbox
     name: responsible-ai-toolbox
@@ -92901,7 +92901,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 75
+    score: 74
   - id: openclaw-termux
     repo: mithun50/openclaw-termux
     name: openclaw-termux
@@ -93003,7 +93003,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 16
+    score: 15
   - id: auto-synced-translated-dubs
     repo: thiojoe/auto-synced-translated-dubs
     name: auto-synced-translated-dubs
@@ -94179,7 +94179,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 69
+    score: 70
   - id: subsai
     repo: absadiki/subsai
     name: subsai
@@ -94533,7 +94533,7 @@ entries:
       has_compose: true
       is_template: false
       language: Java
-    score: 66
+    score: 65
   - id: monkeyocrv2
     repo: yuliang-liu/monkeyocrv2
     name: monkeyocrv2
@@ -94679,7 +94679,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 51
+    score: 50
   - id: mlcommons-inference
     repo: mlcommons/inference
     name: mlcommons/inference
@@ -94863,7 +94863,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 36
+    score: 37
   - id: compressai
     repo: interdigitalinc/compressai
     name: compressai
@@ -96081,7 +96081,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 55
+    score: 54
   - id: viewcrafter
     repo: drexubery/viewcrafter
     name: viewcrafter
@@ -97196,7 +97196,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 16
+    score: 15
   - id: jeff
     repo: firelex/jeff
     name: jeff
@@ -97918,7 +97918,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 67
+    score: 68
   - id: akto
     repo: akto-api-security/akto
     name: akto
@@ -97965,7 +97965,7 @@ entries:
       has_compose: true
       is_template: false
       language: Java
-    score: 58
+    score: 59
   - id: luciddreamer
     repo: luciddreamer-cvlab/luciddreamer
     name: luciddreamer
@@ -98406,7 +98406,7 @@ entries:
       has_compose: false
       is_template: false
       language: Swift
-    score: 19
+    score: 20
   - id: newelle
     repo: qwersyk/newelle
     name: newelle
@@ -98455,7 +98455,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 62
+    score: 63
   - id: ptero
     repo: ptero-ai/ptero
     name: ptero
@@ -99041,7 +99041,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 60
+    score: 59
   - id: logics-parsing
     repo: alibaba/logics-parsing
     name: logics-parsing
@@ -99133,7 +99133,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 60
+    score: 61
   - id: aeon
     repo: aeon-toolkit/aeon
     name: aeon-toolkit/aeon
@@ -99280,7 +99280,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 37
+    score: 38
   - id: internagent
     repo: internscience/internagent
     name: internagent
@@ -100327,7 +100327,7 @@ entries:
       has_compose: false
       is_template: false
       language: Dart
-    score: 27
+    score: 28
   - id: vellum-assistant
     repo: vellum-ai/vellum-assistant
     name: vellum-assistant
@@ -102375,7 +102375,7 @@ entries:
       has_compose: false
       is_template: false
       language: Rust
-    score: 62
+    score: 63
   - id: hidream-o1-image
     repo: hidream-ai/hidream-o1-image
     name: hidream-o1-image
@@ -103471,7 +103471,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 55
+    score: 56
   - id: voiceprintrecognition-pytorch
     repo: yeyupiaoling/voiceprintrecognition-pytorch
     name: voiceprintrecognition-pytorch
@@ -106147,7 +106147,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 50
+    score: 49
   - id: tora
     repo: alibaba/tora
     name: tora
@@ -106197,7 +106197,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 29
+    score: 28
   - id: hyprwhspr
     repo: goodroot/hyprwhspr
     name: hyprwhspr
@@ -108264,7 +108264,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 75
+    score: 74
   - id: tuui
     repo: ai-ql/tuui
     name: tuui
@@ -109284,7 +109284,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 39
+    score: 40
   - id: hol-guard
     repo: hashgraph-online/hol-guard
     name: hol-guard
@@ -109327,7 +109327,7 @@ entries:
       has_compose: false
       is_template: false
       language: Rust
-    score: 68
+    score: 69
   - id: paddlehelix
     repo: paddlepaddle/paddlehelix
     name: paddlehelix
@@ -109620,7 +109620,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 34
+    score: 33
   - id: techspar
     repo: annasusu/techspar
     name: techspar
@@ -109766,7 +109766,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 3
+    score: 2
   - id: kraken
     repo: mittagessen/kraken
     name: kraken
@@ -110017,7 +110017,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 23
+    score: 24
   - id: tel-agent
     repo: dpro-at/tel-agent
     name: tel-agent
@@ -111037,7 +111037,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 8
+    score: 9
   - id: glm-tts
     repo: zai-org/glm-tts
     name: glm-tts
@@ -114851,6 +114851,2017 @@ entries:
       is_template: false
       language: TypeScript
     score: 61
+  - id: bilibili-gpt-sovits
+    repo: bilibili/gpt-sovits
+    name: bilibili/gpt-sovits
+    status: listed
+    tagline: Few-shot voice cloning and text-to-speech WebUI with built-in dataset tools
+    summary: GPT-SoVITS clones a voice from a 5-second reference sample (zero-shot) or from about 1 minute of training data (few-shot fine-tuning), then synthesizes speech in Chinese, English, Japanese, Korean and Cantonese. The WebUI bundles UVR5 vocal separation, audio slicing, ASR and transcript labeling for building training sets. It runs on CUDA, ROCm, Apple silicon or CPU.
+    categories:
+      - voice
+    strengths:
+      - Zero-shot cloning from a 5-second sample; fine-tuning with about 1 minute of audio
+      - Integrated UVR5 separation, slicing, ASR and labeling for dataset prep
+      - Reported RTF of 0.028 on a 4060Ti and 0.526 on an M4 CPU (v2 ProPlus)
+      - Model versions v1 to v5 and v2Pro with upgrade steps; MIT license
+    weaknesses:
+      - "Only five languages: Chinese, English, Japanese, Korean, Cantonese"
+      - Docker images lag the codebase; README advises checking tags or building locally
+      - Models trained on Mac GPUs are lower quality, so macOS training uses CPU
+      - Several separate model downloads (G2PW, UVR5, ASR) needed if install script is skipped
+    specs:
+      ram_min_gb: null
+      gpu: optional
+      external_deps:
+        - Python 3.10-3.12
+        - PyTorch
+        - FFmpeg
+        - Conda
+      model_support:
+        - GPT-SoVITS v1
+        - GPT-SoVITS v2
+        - GPT-SoVITS v2Pro
+        - GPT-SoVITS v3
+        - GPT-SoVITS v4
+        - GPT-SoVITS v5
+        - UVR5
+        - Faster Whisper
+        - FunASR
+      web_port: null
+    links:
+      demo: https://lj1995-gpt-sovits-proplus.hf.space/
+      website: null
+      docs: https://rentry.co/GPT-SoVITS-guide#/
+    audience: Users cloning voices or training custom TTS models locally
+    confidence: 0.85
+    facts:
+      stars: 64318
+      license: MIT
+      last_commit: 2026-11-11
+      last_release: 2025-06-06
+      has_docker: true
+      has_compose: true
+      is_template: false
+      language: Python
+    score: 72
+  - id: aitoearn
+    repo: yikart/aitoearn
+    name: aitoearn
+    status: listed
+    tagline: AI agent that creates and publishes social media content across 14+ platforms
+    summary: AiToEarn is a TypeScript platform where an agent generates video and image-text posts, then schedules and publishes them to Douyin, Xiaohongshu, TikTok, YouTube, Instagram, X and others. It also includes a browser extension for automated likes and comment replies, and a marketplace for paid promotion tasks (CPS, CPE, CPM). It runs as a hosted service at aitoearn.cn and aitoearn.ai, via MCP, or self-hosted with docker compose on port 8080.
+    categories:
+      - automation
+      - agent-platforms
+    strengths:
+      - Publishes to 14+ platforms, domestic and overseas, from one calendar
+      - Exposes an MCP endpoint plus plugins for Claude Code, Codex and others
+      - Self-hosts with docker compose; no manual database install per README
+      - MIT license; hosted China and international versions available
+    weaknesses:
+      - Self-hosted OAuth for social platforms effectively needs the official Relay service
+      - Generation relies on external video and image model providers, not local models
+      - External pull requests are not accepted; changes are scheduled by the core team
+      - README is Chinese-first; China and international accounts do not share authorization
+    specs:
+      ram_min_gb: null
+      gpu: unknown
+      external_deps:
+        - Docker Compose
+        - Relay service for platform OAuth
+        - AI model provider APIs
+        - Node 20.18.x
+      model_support:
+        - Grok
+        - Veo
+        - Seedance 2.0
+        - HappyHorse 1.0
+        - Nano Banana
+      web_port: 8080
+    links:
+      demo: https://aitoearn.ai/
+      website: https://aitoearn.ai/
+      docs: https://docs.aitoearn.ai/zh/home
+    audience: Solo creators and small teams automating multi-platform social content
+    confidence: 0.7
+    facts:
+      stars: 28874
+      license: MIT
+      last_commit: 2026-11-27
+      last_release: 2026-06-24
+      has_docker: false
+      has_compose: true
+      is_template: false
+      language: TypeScript
+    score: 85
+  - id: artex
+    repo: baarai/artex
+    name: baarai/artex
+    status: listed
+    tagline: Self-hosted multi-agent pentest platform that ties findings to captured HTTP traffic
+    summary: ARTEX is a Go service with an embedded Next.js UI. An LLM planner splits a goal into intents, and workers run real tools such as Kali and Bash. Results go into a shared asset graph and a per-task exploration graph. A recording MITM proxy and a browser extension capture traffic, so findings carry the request and response that prove them. Approval gates, scope rules, token and turn budgets and a noise governor limit autonomy.
+    categories:
+      - security
+    strengths:
+      - Findings bind to captured request/response and verbatim quotes, with a retester agent
+      - Approval gates with argv-prefix rules, scope gate, token/turn budgets, noise profiles
+      - Anthropic, OpenAI-compatible and keyless Ollama profiles, with failover and rotation
+      - Single Go binary with embedded UI; PostgreSQL is the only external dependency
+    weaknesses:
+      - AGPL-3.0 license restricts use inside closed network services
+      - Docker Desktop on Windows/macOS needs an extra overlay or the container crash-loops
+      - Prebuilt GHCR image not published as of v0.7.0; install builds from source
+      - Optional shared browser exposes a per-run CDP token to same-UID agent processes
+    specs:
+      ram_min_gb: null
+      gpu: none
+      external_deps:
+        - PostgreSQL
+        - LLM API key or Ollama
+        - Docker buildx (checkout build)
+      model_support:
+        - Anthropic
+        - OpenAI
+        - OpenAI-compatible
+        - Ollama
+      web_port: 8787
+    links:
+      demo: null
+      website: null
+      docs: null
+    audience: Pentesters and red teams wanting self-hosted, auditable autonomous testing
+    confidence: 0.85
+    facts:
+      stars: 25514
+      license: AGPL-3.0
+      last_commit: 2026-11-28
+      last_release: 2026-11-21
+      has_docker: true
+      has_compose: true
+      is_template: false
+      language: Go
+    score: 82
+  - id: jellyfish
+    repo: forget-c/jellyfish
+    name: jellyfish
+    status: listed
+    tagline: Storyboard canvas for turning short-drama scripts into shots, frames and video
+    summary: Jellyfish is a web workspace for short-drama production. It splits a chapter into scenes, keeps a shared library of actors, locations, props and costumes, and lets you wire shot descriptions and reference images into image models on a storyboard canvas. It also has a canvas assistant, image-to-video chat and a Canvas MCP interface. The backend is FastAPI and the frontend is React with Vite.
+    categories:
+      - image-video
+    strengths:
+      - Script breakdown traces each scene back to its source passage in the chapter
+      - Shared asset library reuses actors, locations, props and costumes across projects
+      - Canvas can be read, edited and run from an external MCP client
+      - Compose files provided; UI available in Chinese and English
+    weaknesses:
+      - Generates nothing until an image or video model is configured separately
+      - Some docs, including the MCP connection guide, appear to be in Chinese
+      - Targets short-drama workflows only, not a general image generation UI
+    specs:
+      ram_min_gb: null
+      gpu: unknown
+      external_deps:
+        - Docker Compose
+        - image model
+        - video model
+      model_support: []
+      web_port: 7788
+    links:
+      demo: null
+      website: null
+      docs: null
+    audience: Short-drama creators and teams storyboarding with AI image and video models
+    confidence: 0.8
+    facts:
+      stars: 7456
+      license: Apache-2.0
+      last_commit: 2026-11-28
+      last_release: 2026-11-28
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Python
+    score: 77
+  - id: chat-demo
+    repo: deepseek-ai/chat-demo
+    name: chat-demo
+    status: listed
+    tagline: Static browser chat client for the DeepSeek API, no backend
+    summary: A TypeScript single-page chat app that calls the DeepSeek API directly from the browser, with no application backend. The API key and settings live in localStorage and conversations in IndexedDB. It supports branching conversations, streaming, search and link reading, attachments, voice input, and ZIP history import and export.
+    categories:
+      - chat-ui
+    strengths:
+      - Fully static build; can be opened from dist/index.html with no server
+      - Message branching, prompt editing and regeneration, with ZIP history import and export
+      - Markdown with syntax highlighting, KaTeX and Mermaid rendering
+      - Hosted online copy and prebuilt release archive for trying it without a build
+    weaknesses:
+      - Needs an API service that supports the DeepSeek-specific search, link reading and title extensions
+      - API key is kept in browser localStorage, with no server-side protection
+      - No user accounts; history is local to one browser profile and origin
+      - Opening via file:// needs an API that allows those cross-origin requests
+    specs:
+      ram_min_gb: null
+      gpu: none
+      external_deps:
+        - DeepSeek API or compatible service
+        - Node.js 22.12+ and pnpm (to build)
+      model_support:
+        - deepseek-flash (Anthropic-compatible Messages/Files API)
+      web_port: 8090
+    links:
+      demo: https://deepseek-ai.github.io/chat-demo/
+      website: null
+      docs: null
+    audience: Developers wanting a static front-end for the DeepSeek API
+    confidence: 0.85
+    facts:
+      stars: 5556
+      license: MIT
+      last_commit: 2026-11-24
+      last_release: 2026-11-24
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: TypeScript
+    score: 67
+  - id: linger
+    repo: simplexai-labs/linger
+    name: linger
+    status: listed
+    tagline: Personal agent with wiki memory that runs local MoE models on consumer GPUs
+    summary: Linger is a personal agent that reads your mail, calendar, Slack and meetings, files them nightly into a wiki, and messages you proactively when something needs attention. Models run locally through the PolyStrata MoE engine, which keeps hot experts on the GPU and the rest in RAM or on SSD. It ships as a desktop app (beta) for macOS, Windows and Linux, or as a Docker Compose server.
+    categories:
+      - assistants
+      - desktop-apps
+    strengths:
+      - Hardware-aware installer picks and verifies a local model that fits your GPU and RAM
+      - Nightly wiki memory shared across agents; README reports 95% on LoCoMo
+      - Proactive mode watches inbox, calendar and Slack, and learns notification rules from replies
+      - Can use Claude Code, Codex or Pi on local models or your existing subscription
+    weaknesses:
+      - Desktop app is beta; unsigned Windows installer triggers SmartScreen warnings
+      - No desktop package for Intel Macs; Docker Compose is the only route
+      - The 125B headline needs a 12 GB GPU plus 64 GB of RAM
+      - License is reported as NOASSERTION, so terms need checking before use
+    specs:
+      ram_min_gb: 64
+      gpu: optional
+      external_deps:
+        - Docker Compose (server option, 5 GiB VM memory)
+        - PolyStrata
+        - llama.cpp
+      model_support:
+        - GGUF
+        - Qwen3.8-Flash-Next
+        - Qwen3.6-35B-A3B
+        - Gemma 4 26B-A4B
+        - Claude Code
+        - Codex
+        - Pi
+      web_port: 3000
+    links:
+      demo: null
+      website: null
+      docs: https://docs.heylinger.com/
+    audience: Self-hosters wanting a local proactive agent with memory on a gaming PC or Mac
+    confidence: 0.7
+    facts:
+      stars: 5395
+      license: NOASSERTION
+      last_commit: 2026-11-29
+      last_release: 2026-11-28
+      has_docker: false
+      has_compose: true
+      is_template: false
+      language: TypeScript
+    score: 72
+  - id: tradingagents-astock
+    repo: simonlin1212/tradingagents-astock
+    name: tradingagents-astock
+    status: listed
+    tagline: Multi-agent LLM research pipeline for China A-shares, forked from TradingAgents
+    summary: Fork of TauricResearch/TradingAgents adapted to China A-shares. Seven analyst agents (market, social, news, fundamentals, policy, hot money, lockup) feed a bull/bear debate, a trader plan under T+1 and price-limit rules, and a three-way risk debate that ends in a rating. Market data comes from free endpoints (mootdx, Tencent, Eastmoney, Sina) with no data API keys. It runs from Python, a CLI or a Streamlit UI, and the README says it is for research and teaching only.
+    categories:
+      - agent-platforms
+    strengths:
+      - Seven analysts, including policy, hot-money and lockup roles specific to A-shares
+      - "Market data needs no API keys: mootdx, Tencent, Eastmoney, Sina and others"
+      - role_llms setting lets bull and bear debaters use different providers
+      - "`tradingagents performance` reports direction accuracy against CSI 300 alpha"
+    weaknesses:
+      - Each analysis takes 30-50 LLM calls, billed per token by default
+      - Gemini needs a manual install because of an httpx conflict with mootdx
+      - Eastmoney requests are throttled to about 1 per second, slowing batch runs
+      - Weak tool-calling models can leave some analyst reports empty
+    specs:
+      ram_min_gb: null
+      gpu: none
+      external_deps:
+        - LLM provider API key
+        - mootdx (TCP 7709)
+        - Eastmoney, Tencent, Sina, Tonghuashun HTTP endpoints
+      model_support:
+        - MiniMax
+        - DeepSeek
+        - Qwen
+        - GLM
+        - OpenAI
+        - Anthropic
+        - Google Gemini
+        - xAI
+        - OpenRouter
+        - Ollama
+        - OpenAI-compatible gateways
+      web_port: 8501
+    links:
+      demo: null
+      website: null
+      docs: null
+    audience: Researchers and students running LLM-based A-share analysis experiments
+    confidence: 0.85
+    facts:
+      stars: 4066
+      license: Apache-2.0
+      last_commit: 2026-10-30
+      last_release: 2026-10-30
+      has_docker: true
+      has_compose: true
+      is_template: false
+      language: Python
+    score: 70
+  - id: yogurt
+    repo: frigadehq/yogurt
+    name: yogurt
+    status: listed
+    tagline: Local meeting recorder that transcribes and summarizes on your own computer
+    summary: Yogurt is an Electron desktop app for Mac, Windows and Linux that records microphone and system audio, with no bot joining the call. It transcribes with Parakeet or Whisper through whisper.cpp, and writes summaries and cross-meeting answers with a local Gemma 4, gpt-oss or Qwen3 model via llama.cpp. Meeting data stays on the machine; it goes online only for model downloads and update checks.
+    categories:
+      - desktop-apps
+      - voice
+    strengths:
+      - Audio, transcripts and summaries stay local; no account or server receives them
+      - Transcribes 99 languages in multi-language mode, with Parakeet for 25 European languages
+      - Optional read-only local MCP server exposes notes and transcripts to other apps
+      - Names speakers from Zoom, Teams and Meet; Ask answers across meetings with sources
+    weaknesses:
+      - Needs at least 8 GB RAM; smaller Whisper models make more mistakes outside English
+      - MCP access has no per-app token; any app under your user account can read
+      - Windows and Linux calendar needs a private calendar link, unlike Mac's local calendars
+      - Audio is saved by default; recording consent is left to the user
+    specs:
+      ram_min_gb: 8
+      gpu: unknown
+      external_deps: []
+      model_support:
+        - Parakeet TDT 0.6B v3
+        - Whisper large-v3-turbo
+        - Apple SpeechAnalyzer
+        - Gemma 4
+        - gpt-oss
+        - Qwen3
+      web_port: null
+    links:
+      demo: null
+      website: https://yogurt.so
+      docs: null
+    audience: People who want private, local AI meeting notes without a bot on calls
+    confidence: 0.9
+    facts:
+      stars: 3876
+      license: MIT
+      last_commit: 2026-11-29
+      last_release: 2026-11-29
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: TypeScript
+    score: 64
+  - id: dojoagents
+    repo: alpha-dojo/dojoagents
+    name: dojoagents
+    status: listed
+    tagline: Agent loop and dashboard for portfolio analysis across US, HK and A-shares
+    summary: "DojoAgents is a Python agent framework for personal investing. An agent loop calls market, sector, equity and news tools, and a React dashboard served by FastAPI shows the results. It can diagnose a portfolio from an uploaded holdings screenshot. LLMs are set in the UI: presets for OpenAI, Anthropic, Gemini, Zhipu GLM and DeepSeek, plus custom base URLs for Ollama, llama.cpp or vLLM."
+    categories:
+      - agent-platforms
+    strengths:
+      - Covers US, HK and A-share data with portfolio, market, sector and equity views
+      - Installs from PyPI with uv; dashboard starts with one CLI command
+      - Works with hosted APIs or local endpoints (Ollama, llama.cpp, vLLM) via base URL override
+      - Session stores can be swapped for MySQL, PostgreSQL or object storage via adapter contract
+    weaknesses:
+      - Slack, Telegram and email notifications are listed as planned, not shipped
+      - No Docker or compose files; building from source needs Node 18+ and npm
+      - Built-in scenario is financial; other uses need a custom Harness factory or manifest
+      - No tagged release; README says outputs may be inaccurate and are not investment advice
+    specs:
+      ram_min_gb: null
+      gpu: none
+      external_deps:
+        - Python >= 3.11
+        - Node.js >= 18 and npm >= 9 (source builds only)
+        - LLM API key or local LLM endpoint
+      model_support:
+        - OpenAI
+        - Anthropic
+        - Google Gemini
+        - Zhipu GLM
+        - DeepSeek
+        - Ollama
+        - llama.cpp
+        - vLLM
+      web_port: 8765
+    links:
+      demo: https://alphadojo.ai/app/?utm_source=github&utm_medium=readme_top&utm_campaign=dojoagents
+      website: https://alphadojo.ai/?utm_source=github&utm_medium=readme_top_lp&utm_campaign=dojoagents
+      docs: null
+    audience: Individual investors self-hosting an LLM agent for multi-market analysis
+    confidence: 0.8
+    facts:
+      stars: 3864
+      license: Apache-2.0
+      last_commit: 2026-11-17
+      last_release: null
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Python
+    score: 68
+  - id: llm-asm
+    repo: alesha-pro/llm.asm
+    name: llm.asm
+    status: listed
+    tagline: Qwen3-0.6B inference, a trainer, and in-kernel ML written in x86-64 assembly
+    summary: "A set of five zero-libc projects: a 15.1 KB static ELF that runs Qwen3-0.6B Q8_0 on CPU, a 25.4 KB bootable bare-metal OS running the same engine, and a 33.9 KB mini-GPT trainer with a terminal UI. It also includes an SVM hypervisor that patches kernel crashes using MiniCPM5-2B, and an INT8 RNN eBPF LSM for Linux 6.12. Results are checked against PyTorch and llama.cpp."
+    categories:
+      - model-serving
+      - ml-frameworks
+    strengths:
+      - Qwen3-0.6B ELF is 15.1 KB; reported 18-36% faster than llama.cpp CPU decode
+      - "Numerical parity checks vs PyTorch: 64/64 greedy tokens, gradient cosine 1.0 in trainer"
+      - Bare-metal OS boots in 74-94 ms and runs on KVM and real Proxmox hardware
+      - Covers inference, training, hypervisor and eBPF with no runtime dependencies
+    weaknesses:
+      - Requires x86-64 CPU with AVX2, FMA and F16C; no ARM or GPU path
+      - Inference targets Qwen3-0.6B only; weights need a Python export step to .asmbin
+      - Phase 4 needs AMD SVM with NPT; Phase 5 needs Linux 6.12 with BPF LSM
+      - Research-style repo with no releases and no OpenAI-compatible API or server
+    specs:
+      ram_min_gb: null
+      gpu: none
+      external_deps:
+        - nasm
+        - GNU binutils
+        - Python numpy (weight export)
+        - QEMU/KVM (bare-metal OS)
+        - grub-mkrescue (ISO)
+      model_support:
+        - Qwen3-0.6B Q8_0 (.asmbin)
+        - MiniCPM5-2B (Phase 4)
+      web_port: null
+    links:
+      demo: null
+      website: null
+      docs: null
+    audience: Low-level engineers exploring minimal LLM inference and kernel-level ML
+    confidence: 0.72
+    facts:
+      stars: 3564
+      license: MIT
+      last_commit: 2026-11-29
+      last_release: null
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Assembly
+    score: 63
+  - id: anysub
+    repo: pluja/anysub
+    name: anysub
+    status: listed
+    tagline: Self-hosted subtitle maker with Whisper transcription and a timeline editor
+    summary: Anysub (formerly Whishper) transcribes uploaded audio and video with Whisper models from tiny to large-v3-turbo, then lets you correct text and timing in a waveform editor. It exports SRT, WebVTT, LRC, plain text or JSON, and can translate on your server or through a provider's chat model. It runs via Docker Compose with CPU, NVIDIA CUDA or external-provider workers.
+    categories:
+      - voice
+    strengths:
+      - Word-level timings and a waveform editor with undo and autosave
+      - Flags subtitles that are too fast, too long or overlapping
+      - Resumable uploads handle hours-long recordings
+      - Separate compose files for CPU, NVIDIA GPU, or a remote-provider-only worker
+    weaknesses:
+      - Linux x86-64 only; ARM images are not built yet
+      - No AMD or Intel GPU support yet
+      - Single account only; no speaker labels or workers on other machines
+      - Cannot read Whishper 3 data, so migration requires manual steps
+    specs:
+      ram_min_gb: null
+      gpu: optional
+      external_deps:
+        - Docker
+        - Docker Compose
+        - NVIDIA Container Toolkit (GPU only)
+      model_support:
+        - Whisper tiny to large-v3-turbo
+        - OpenAI and Groq external providers
+      web_port: 5173
+    links:
+      demo: null
+      website: null
+      docs: null
+    audience: Self-hosters who need to generate and edit subtitles from recordings
+    confidence: 0.85
+    facts:
+      stars: 3115
+      license: AGPL-3.0
+      last_commit: 2026-11-24
+      last_release: 2026-11-21
+      has_docker: false
+      has_compose: true
+      is_template: false
+      language: TypeScript
+    score: 62
+  - id: pinky
+    repo: diygod/pinky
+    name: pinky
+    status: listed
+    tagline: Desktop app that lets MCP agents operate Android and iPhone with approval gates
+    summary: Pinky is a native desktop app (macOS, Windows, Linux) that exposes a real Android or iOS phone to MCP-capable agents such as Claude Code, Codex and Cursor. It mirrors the screen and holds risky taps until the user approves them. It can also run tasks itself with a chosen model, including from its own app on the phone. The README labels it pre-alpha.
+    categories:
+      - agent-platforms
+      - sandboxes
+    strengths:
+      - Approvals run in Pinky's gateway, so an agent cannot approve its own actions
+      - Banking, wallet and password-manager apps are hidden from agents by default
+      - On Android 13+, agents work on a hidden second screen, leaving the phone usable
+      - Every run is logged with screenshots and a recording, exportable as HTML
+    weaknesses:
+      - Pre-alpha; the README says some features still await real-world testing
+      - iPhone setup needs Developer Mode and Apple's developer disk image, usually from Xcode
+      - Windows installer is unsigned and triggers SmartScreen warnings
+      - iOS 16 to 17.3 requires WebDriverAgent over USB with Xcode
+    specs:
+      ram_min_gb: null
+      gpu: none
+      external_deps:
+        - adb (bundled)
+        - Xcode or developer disk image (iPhone)
+        - USB cable
+        - MCP-capable agent
+      model_support:
+        - DeepSeek
+        - Qwen
+        - Kimi
+        - GLM
+        - Claude
+        - GPT
+        - Gemini
+        - Ollama
+        - LM Studio
+      web_port: null
+    links:
+      demo: null
+      website: null
+      docs: null
+    audience: Developers wiring coding or desktop agents to real phones with human oversight
+    confidence: 0.6
+    facts:
+      stars: 2887
+      license: Apache-2.0
+      last_commit: 2026-11-29
+      last_release: 2026-11-29
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Go
+    score: 70
+  - id: ruoji6-artex
+    repo: ruoji6/artex
+    name: ruoji6/artex
+    status: listed
+    tagline: AI agents that run autonomous penetration tests, with a web dashboard
+    summary: ARTEX is a Go backend with an embedded Next.js UI that runs LLM-driven agents to explore targets, record traffic and report vulnerabilities. Tasks, assets and findings are stored in PostgreSQL, assets can be imported from ScopeSentry, and an optional MCP server lets external agents create and control tasks. It uses Anthropic or OpenAI models, with human-in-the-loop chat and approval of intercepted actions.
+    categories:
+      - security
+    strengths:
+      - Ships as an embedded single Go binary, an amd64/arm64 Docker image, or a compose stack
+      - Approval and intercept flow, plus per-command memory and timeout limits for agent tools
+      - Built-in MCP server with scoped tokens, IP allowlist, task quotas and audit log
+      - In-UI updates check SHA256SUMS and roll back after 3 failed starts; backup and restore included
+    weaknesses:
+      - Requires PostgreSQL and an LLM API key; local-model setup is not described
+      - README and UI are Chinese-first, which may slow non-Chinese readers
+      - Launches real security tests against targets, so scope rules need careful setup
+      - AGPL-3.0 license limits closed-source use of modified network services
+    specs:
+      ram_min_gb: null
+      gpu: none
+      external_deps:
+        - PostgreSQL
+        - Docker (optional)
+        - ScopeSentry (optional)
+      model_support:
+        - Anthropic
+        - OpenAI
+      web_port: 8787
+    links:
+      demo: https://artex-demo-ruoji6.vercel.app/
+      website: https://www.chainreactors.ai
+      docs: null
+    audience: Pentesters and red teams running LLM agents for authorized security tests
+    confidence: 0.85
+    facts:
+      stars: 2761
+      license: AGPL-3.0
+      last_commit: 2026-11-27
+      last_release: 2026-11-27
+      has_docker: true
+      has_compose: true
+      is_template: false
+      language: Go
+    score: 63
+  - id: openset-llm
+    repo: opensetlabs/openset-llm
+    name: openset-llm
+    status: listed
+    tagline: CPU-only inference engine serving a ternary 27B model over an OpenAI API
+    summary: openset-llm is a set of new kernels and runtime patches on PrismML's llama.cpp fork. It runs Qwen3.8-27B as the 5.95 GB ternary Bonsai-2-27B GGUF on x86-64 CPUs in 8 GB of RAM, with speculative decoding and agent-loop prompt resume. The README reports 17–20 tok/s on an 8 vCPU Ice Lake VM, about 4.2× ik_llama.cpp on the same box. It serves /v1 and a chat page on port 8080.
+    categories:
+      - model-serving
+    strengths:
+      - Runs a 27B model in 8 GB RAM with no GPU, using a 5.95 GB file
+      - Paired per-prompt benchmarks with 95% CIs against ik_llama.cpp and PrismML's fork
+      - Agent-loop resume re-reads 19,101 prompt tokens instead of 96,386 over a recorded session
+      - One-line installer with prebuilt binary, plus container image and OpenAI-compatible API
+    weaknesses:
+      - "Supports one model only: PrismML's Ternary Bonsai-2-27B"
+      - Linux or WSL2 on x86-64 only; Apple Silicon unsupported, ARM64 untested
+      - Quoted speeds need AVX-512; AVX2-only CPUs measured at 6.1–7.7 tok/s on VMs
+      - Speculation is off below 12 GB RAM at 16k context; web chat page is experimental
+    specs:
+      ram_min_gb: 8
+      gpu: none
+      external_deps:
+        - Hugging Face model download (~7.3 GB)
+        - cmake and C++ compiler (source build only)
+      model_support:
+        - Ternary-Bonsai-2-27B GGUF (Qwen3.8-27B)
+      web_port: 8080
+    links:
+      demo: null
+      website: null
+      docs: null
+    audience: Self-hosters running a 27B LLM on CPU-only x86 Linux machines
+    confidence: 0.85
+    facts:
+      stars: 2508
+      license: MIT
+      last_commit: 2026-11-28
+      last_release: 2026-11-27
+      has_docker: true
+      has_compose: true
+      is_template: false
+      language: Python
+    score: 57
+  - id: basalt
+    repo: jesdga95/basalt
+    name: basalt
+    status: listed
+    tagline: Local LLM inference server for NVIDIA Blackwell GPUs with expert offload to RAM
+    summary: Basalt is a C++ inference engine that runs a fixed set of models (Qwen3.8, DeepSeek-V4.1-Flash, Gemma 4, Hy4-flash and others) on Blackwell GPUs, keeping mixture-of-experts weights that do not fit in VRAM in system RAM. It serves OpenAI and Anthropic-compatible APIs plus a web UI, with speculative drafting on by default and optional multi-GPU. Models must be in its own .basalt format, downloaded from Hugging Face packs.
+    categories:
+      - model-serving
+    strengths:
+      - Offloads MoE experts to system RAM, so models larger than VRAM can run
+      - Exposes both OpenAI and Anthropic APIs, with a built-in web UI
+      - Speculative drafting (MTP, DSpark, DFlash 2) enabled by default per model
+      - Context up to 1,048,576 tokens on several models; image, PDF and video input
+    weaknesses:
+      - Requires an NVIDIA Blackwell GPU (sm_120) or GB10 and CUDA 13; no other hardware
+      - Only supports eight listed model families, in its own .basalt format
+      - Building from source needs CMake 3.24+, GCC 13+ and Python 3.10+
+      - Video input needs FFmpeg and works on only two models
+    specs:
+      ram_min_gb: null
+      gpu: required
+      external_deps:
+        - CUDA 13
+        - CMake 3.24+
+        - GCC 13+
+        - Python 3.10+
+        - FFmpeg (video only)
+      model_support:
+        - Qwen3.8-Flash-Next
+        - DeepSeek-V4.1-Flash
+        - Qwen3.8-27B
+        - Qwen3.6-35B-A3B
+        - Hy4-flash
+        - Inkling 2 Mini
+        - ERNIE-5.5-Flash
+        - Gemma 4
+      web_port: 8080
+    links:
+      demo: null
+      website: https://basalt.jgulfo.com
+      docs: https://github.com/jesdga95/basalt/blob/main/docs/running.md
+    audience: Owners of Blackwell GPUs who want to self-host large MoE models locally
+    confidence: 0.85
+    facts:
+      stars: 2400
+      license: MIT
+      last_commit: 2026-11-29
+      last_release: 2026-11-28
+      has_docker: true
+      has_compose: false
+      is_template: false
+      language: C++
+    score: 60
+  - id: poki
+    repo: josssphzhou/poki
+    name: poki
+    status: listed
+    tagline: iPhone agent that taps, types and scrolls real apps with your own model account
+    summary: Poki is a Swift iOS app that reads the iPhone screen and operates other apps by tapping, typing and scrolling, driven by a model account you supply (ChatGPT Plus/Pro sign-in or an API key). It is installed once over USB from a Mac or Windows PC, then runs standalone on the phone. Payments, deletions and Wallet actions always pause for user confirmation.
+    categories:
+      - assistants
+    strengths:
+      - Runs standalone on the iPhone after a one-time USB install from Mac or Windows
+      - Supports Anthropic, OpenAI, Gemini, DeepSeek, OpenRouter, OpenCode Go and OpenAI-compatible servers
+      - Payments, deletions and Wallet actions always stop for user confirmation
+      - Triggers via chat, Action Button, Siri or saved skills, with Dynamic Island progress
+    weaknesses:
+      - Install needs a computer, USB cable, Developer Mode and Automation Mode enabled
+      - Needs an external connection routing 10.7.0.1 to the phone, such as LocalDevVPN
+      - Free Apple Account signatures last 7 days and need renewal
+      - Requires iOS 18 or later; no Android support
+    specs:
+      ram_min_gb: null
+      gpu: none
+      external_deps:
+        - iPhone with iOS 18+
+        - Mac (macOS 14+) or Windows x64 PC for install
+        - USB data cable
+        - Apple Account
+        - LocalDevVPN, Karing or Shadowrocket
+        - Model account or API key
+      model_support:
+        - ChatGPT Plus/Pro
+        - Anthropic
+        - OpenAI
+        - Gemini
+        - DeepSeek
+        - OpenRouter
+        - OpenCode Go
+        - OpenAI-compatible servers
+      web_port: null
+    links:
+      demo: null
+      website: https://poki.bot
+      docs: https://github.com/JosssphZhou/poki/blob/main/docs/iphone-guide.md
+    audience: iPhone users who want an agent to operate real apps on their phone
+    confidence: 0.8
+    facts:
+      stars: 2293
+      license: AGPL-3.0
+      last_commit: 2026-11-29
+      last_release: 2026-11-29
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Swift
+    score: 68
+  - id: supermimic
+    repo: hybridrobotics/supermimic
+    name: supermimic
+    status: listed
+    tagline: Trains humanoid whole-body motion trackers with a differentiable world model
+    summary: SuperMimic is a research codebase that trains a world model and a tracking policy for humanoid whole-body motion, built on mjlab. It provides two task IDs for the Unitree G1 robot, one using generalized coordinates and one using maximal coordinates. Training and playback run through Python scripts managed with uv, and playback loads runs by Weights & Biases path.
+    categories:
+      - training
+    strengths:
+      - Two state representations (generalized and maximal coordinates) selectable by task ID
+      - Plain uv-based train and play scripts built on mjlab
+      - Apache-2.0 licensed, with upstream code credited (ControlVAE, DreamerV3, robotic_world_model)
+    weaknesses:
+      - Only G1 humanoid tasks are listed; no other robots documented
+      - Requires cloning the separate mjlab_research repo as a sibling directory
+      - Playback is documented only via Weights & Biases run paths
+      - No releases and no pretrained models mentioned
+    specs:
+      ram_min_gb: null
+      gpu: required
+      external_deps:
+        - uv
+        - mjlab_research
+        - mjlab
+        - Weights & Biases
+      model_support:
+        - Unitree G1 humanoid
+      web_port: null
+    links:
+      demo: null
+      website: https://supermimic.github.io
+      docs: null
+    audience: Robotics researchers training humanoid motion-tracking policies in simulation
+    confidence: 0.6
+    facts:
+      stars: 2127
+      license: Apache-2.0
+      last_commit: 2026-11-21
+      last_release: null
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Python
+    score: 56
+  - id: agentes-chat
+    repo: agentes-chat/agentes-chat
+    name: agentes-chat
+    status: listed
+    tagline: Team chat workspace where AI agents are members alongside people
+    summary: Self-hosted Slack-style workspace with channels, threads and DMs in which AI agents are workspace members with a role, an owner and a monthly budget. Agents use Claude, OpenAI, Gemini, DeepSeek, Kimi and others or any OpenRouter model, call MCP tools, and run commands or a browser on a connected computer. Sensitive actions such as merges and deploys wait for approval in the chat. Runs on Bun, Hono and Postgres with pgvector.
+    categories:
+      - agent-platforms
+      - chat-ui
+    strengths:
+      - Per-agent monthly budgets and approval cards for merges, deploys and sensitive connector actions
+      - MCP connectors with per-agent scopes, plus skills, routines and memory
+      - Postgres is the only dependency; one-line install script and compose file
+      - Web, phone (Expo) and desktop (Tauri) clients; imports from Grok Bot, OpenClaw and others
+    weaknesses:
+      - AGPL-3.0 with attribution term; closed or rebranded use needs a commercial license
+      - Agent browser, phone app, desktop app and non-Docker mode are all beta
+      - Many connectors (Google Drive, Slack, HubSpot) require a Composio key
+      - Install script targets Linux and sets up Tailscale or Caddy by default
+    specs:
+      ram_min_gb: null
+      gpu: none
+      external_deps:
+        - PostgreSQL with pgvector
+        - Docker
+        - Tailscale or Caddy
+        - Composio (optional)
+        - S3-compatible storage (optional)
+      model_support:
+        - Claude
+        - OpenAI
+        - Gemini
+        - DeepSeek
+        - Kimi
+        - Z.ai
+        - MiniMax
+        - Command Code
+        - OpenRouter
+        - Claude Code
+        - Codex
+      web_port: null
+    links:
+      demo: null
+      website: https://agentes.chat
+      docs: https://github.com/agentes-chat/agentes-chat/blob/main/SELF_HOSTING.md
+    audience: Teams wanting a self-hosted shared chat where AI agents work alongside staff
+    confidence: 0.8
+    facts:
+      stars: 2113
+      license: AGPL-3.0
+      last_commit: 2026-11-29
+      last_release: 2026-11-29
+      has_docker: true
+      has_compose: true
+      is_template: false
+      language: TypeScript
+    score: 61
+  - id: luna-translator
+    repo: vuilabsai/luna-translator
+    name: luna-translator
+    status: listed
+    tagline: Real-time speech interpretation web and iOS app with live subtitles and translated audio
+    summary: Luna Translator is a self-hosted Web front-end, Go backend and iOS client that turns spoken Chinese or English into source subtitles, translated text and synthesized speech, with up to 3 target languages per session. Recognition and translation run through external APIs (Luna public API, optionally Alibaba Bailian ASR), so no local GPU is needed. Sessions are saved with audio for replay, download and revocable share links.
+    categories:
+      - voice
+    strengths:
+      - Two containers and one data volume; no external database needed
+      - Demo mode runs without API keys, and WAV input replays sessions at real-time speed
+      - Saves history and audio, with share links valid up to 30 days and revocable
+      - Web and iOS clients can connect to the same workspace
+    weaknesses:
+      - Real translation depends on external APIs (Luna key); no local models are shipped
+      - Single shared workspace password; separate users need separate deployments
+      - Input limited to Chinese and English; Android and macOS clients not yet released
+      - Live microphone, Safari/Edge, Windows and long-session testing not yet validated
+    specs:
+      ram_min_gb: null
+      gpu: none
+      external_deps:
+        - Docker Compose
+        - Luna public API key
+        - Alibaba Bailian API (optional ASR, embeddings)
+      model_support:
+        - Luna simultaneous interpretation API
+        - Bailian qwen3-asr-flash-realtime
+        - Bailian text-embedding-v4
+      web_port: 8088
+    links:
+      demo: https://simultrans.lunalabs.cn/
+      website: https://simultrans.lunalabs.cn/welcome/
+      docs: https://doc.vuilabs.cn/api-reference/realtime-interpretation/
+    audience: Self-hosters and developers needing live speech interpretation
+    confidence: 0.85
+    facts:
+      stars: 2074
+      license: Apache-2.0
+      last_commit: 2026-11-29
+      last_release: 2026-11-24
+      has_docker: false
+      has_compose: true
+      is_template: false
+      language: TypeScript
+    score: 57
+  - id: open-yoki
+    repo: jacke-pp/open-yoki
+    name: open-yoki
+    status: listed
+    tagline: Self-hosted AI livestreamer with cloned voice, live avatar and memory
+    summary: Node.js server that runs an AI streamer. Headless Chrome renders a 16:9 scene and ffmpeg pushes it over RTMP, alongside a web live room. It reads chat through an ingest HTTP API and replies in a cloned voice using a fast LLM (DeepSeek via OpenRouter by default). It can also post to Binance Square and X. An optional Markdown-folder "heart" agent keeps mood, diary and viewer notes. Docs are Chinese-first.
+    categories:
+      - assistants
+      - voice
+    strengths:
+      - Ingest API for comments and room events lets any script or bot feed the stream
+      - Optional Markdown-folder memory with diary, mood and per-viewer impressions
+      - Scheduled go-live and go-offline, plus autoposting to Binance Square and X
+      - Mock mode runs locally with Node 22 and ffmpeg to check config loads
+    weaknesses:
+      - "Depends on paid services: Vidu avatar, Volcengine RTC and voice, OpenRouter"
+      - Original streamer's face, voice, persona and assets are removed; you supply your own
+      - README is Chinese-first; the English readme is a separate file
+      - No Docker files; setup uses systemd and install scripts on Ubuntu
+    specs:
+      ram_min_gb: 8
+      gpu: none
+      external_deps:
+        - Node.js 22+
+        - ffmpeg
+        - headless Chrome
+        - OpenRouter or DeepSeek API
+        - Vidu realtime avatar
+        - Volcengine RTC
+        - Volcengine Doubao voice
+        - Anthropic API (optional)
+        - X API (optional)
+        - Caddy (optional)
+      model_support:
+        - DeepSeek via OpenRouter
+        - DeepSeek API
+        - Claude via Claude Code CLI (optional)
+      web_port: 4370
+    links:
+      demo: null
+      website: https://twinoasis.com
+      docs: null
+    audience: Self-hosters running AI livestream hosts, mainly on Binance Square or RTMP
+    confidence: 0.8
+    facts:
+      stars: 1840
+      license: MIT
+      last_commit: 2026-10-28
+      last_release: null
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: JavaScript
+    score: 54
+  - id: freefield
+    repo: neuregex/freefield
+    name: freefield
+    status: listed
+    tagline: Higgsfield-style image, video and audio studio built on ComfyUI workflows
+    summary: Freefield is a web studio that rebuilds Higgsfield's image, video, VFX and audio apps as ComfyUI workflows on open-weight models. Each app is a folder with an app.json manifest and an API-format workflow, and the UI, runner, model downloads and VRAM map are generated from those manifests. It runs on Modal, a rented RunPod or Vast.ai GPU, or a local NVIDIA card.
+    categories:
+      - image-video
+    strengths:
+      - "No per-app code: UI, runner, downloads and tests derive from each app's app.json"
+      - Every model is a downloadable open-weights file, with repo, size and license listed
+      - Examples come from real GPU lab runs, shown with time and peak VRAM
+      - One-line launchers for Windows and Linux, plus RunPod and Vast.ai templates
+    weaknesses:
+      - Needs an NVIDIA GPU with CUDA 13; 24 GB VRAM for most apps
+      - Several apps (cinema-video, h3-video, dub, reshoot) need Modal or a 48 GB card
+      - Default packs download 22.9 GB; first run is slow with Docker's disk on a hard disk
+      - Lab GPU runs were done on Modal (L40S, H100), not on consumer cards
+    specs:
+      ram_min_gb: null
+      gpu: required
+      external_deps:
+        - ComfyUI
+        - Docker
+        - NVIDIA Container Toolkit
+        - Modal, RunPod or Vast.ai (optional)
+        - Hugging Face token
+      model_support:
+        - FLUX 3 Image Klein
+        - LTX-2.5
+        - Wan 2.1/2.2
+        - Qwen Image Edit 2509
+        - Krea 2 Turbo
+        - Z-Image Turbo
+        - MiniMax H3
+        - SeedVR2
+      web_port: null
+    links:
+      demo: https://youtu.be/N7mv2v3Txeo
+      website: null
+      docs: null
+    audience: Self-hosters wanting open-weights image and video apps on ComfyUI
+    confidence: 0.8
+    facts:
+      stars: 1823
+      license: MIT
+      last_commit: 2026-11-28
+      last_release: 2026-11-03
+      has_docker: true
+      has_compose: false
+      is_template: false
+      language: Python
+    score: 53
+  - id: gufo
+    repo: gufo-org/gufo
+    name: gufo
+    status: listed
+    tagline: Inference engine for LLM, speech, image and video models on AMD Strix Halo
+    summary: "Gufo is a C++ inference engine tuned for one chip: the AMD Ryzen AI MAX+ 395 (Radeon 8060S, gfx1151) with up to 128 GiB unified memory. It serves text, embedding, speech, image and video models over OpenAI-compatible APIs from a single binary. It supports a curated model list with a quality report per model, and a cache aimed at coding agents that resend long conversations."
+    categories:
+      - model-serving
+    strengths:
+      - Covers text, embeddings, ASR, TTS, image and video behind OpenAI-compatible endpoints
+      - Each model is checked against an independent reference before optimization
+      - Cache built for long resent agent conversations; concurrency and cancellation are supported
+      - Extensions add models without changing the core, via a registry
+    weaknesses:
+      - Kernels target only Strix Halo gfx1151; other hardware is not the goal
+      - Small fixed model list; other models need an extension
+      - Some weights are non-commercial or custom-licensed (Qwen Research, MiniMax H3)
+      - Two-machine RDMA support is a community fork and not merged
+    specs:
+      ram_min_gb: null
+      gpu: required
+      external_deps:
+        - Podman (quickstart container)
+        - Hugging Face CLI (model download)
+      model_support:
+        - GGUF
+        - Qwen3.8
+        - DeepSeek V4 Flash
+        - Inkling 2 Mini
+        - EmbeddingGemma 2
+        - Qwen3-ASR
+        - Qwen3-TTS
+        - Qwen-Image-2.1
+        - MiniMax H3
+      web_port: 8080
+    links:
+      demo: null
+      website: https://gufo.blog
+      docs: https://gufo.blog/docs
+    audience: Owners of AMD Strix Halo machines who want a local OpenAI-compatible server
+    confidence: 0.85
+    facts:
+      stars: 1311
+      license: MIT
+      last_commit: 2026-11-29
+      last_release: 2026-11-25
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: C++
+    score: 57
+  - id: tensorflow-examples
+    repo: aymericdamien/tensorflow-examples
+    name: tensorflow-examples
+    status: listed
+    tagline: TensorFlow tutorial notebooks and scripts covering basic models to multi-GPU training
+    summary: A set of Jupyter notebooks and Python scripts that teach TensorFlow through small examples, mostly on MNIST. Default examples use TF2 (layers/model API plus low-level variants); a separate directory keeps the TF v1.15 versions with Eager and estimator APIs. Topics run from hello world and regression to CNNs, LSTMs, autoencoders, DCGAN, TFRecords, TensorBoard and multi-GPU training.
+    categories:
+      - learning
+      - ml-frameworks
+    strengths:
+      - Each topic has a notebook, with matching .py scripts in the v1 set
+      - Shows both high-level layers/model API and raw low-level implementations
+      - Covers data pipelines, TFRecords, TensorBoard and save/restore, not just models
+      - Datasets such as MNIST download automatically when examples run
+    weaknesses:
+      - Examples are small MNIST-scale models; no transformers or LLM topics are listed
+      - Large part of the repo is TF v1.15 code, which is legacy
+      - TF2 section lists only one hardware example (multi-GPU on CIFAR-10)
+      - Install instructions are bare pip commands with no pinned versions
+    specs:
+      ram_min_gb: null
+      gpu: optional
+      external_deps:
+        - tensorflow
+        - Jupyter
+      model_support: []
+      web_port: null
+    links:
+      demo: null
+      website: null
+      docs: null
+    audience: Beginners learning TensorFlow 2 (or v1) through runnable notebooks
+    confidence: 0.85
+    facts:
+      stars: 43729
+      license: NOASSERTION
+      last_commit: 2026-11-13
+      last_release: null
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Jupyter Notebook
+    score: 83
+  - id: hex
+    repo: anomalyco/hex
+    name: hex
+    status: listed
+    tagline: Local push-to-talk dictation app that pastes transcripts into any app
+    summary: Hex is a Rust desktop app for macOS, Windows and Linux. You hold a shortcut, speak, and the transcript is pasted at the cursor, transcribed on-device by a model downloaded on first run. It also ships a CLI (`hex transcribe`), a local API with a TypeScript SDK, and a stdio MCP server over locally recorded meetings.
+    categories:
+      - voice
+      - desktop-apps
+    strengths:
+      - Runs on macOS, Windows and Linux, with x64 and ARM64 builds
+      - "Many speech models: Parakeet, Whisper large-v3-turbo, Qwen3-ASR, plus your own GGUF"
+      - "Per-app output steps: replacements, custom scripts, optional OpenCode rewrite"
+      - Built-in read-only MCP server and CLI over local meeting transcripts
+    weaknesses:
+      - Does not accept pull requests; contributions go through issues only
+      - Meetings feature is macOS-only and labeled experimental
+      - macOS builds listed only for Apple silicon
+      - Vocabulary support varies by model; Parakeet needs a Labs option enabled
+    specs:
+      ram_min_gb: null
+      gpu: unknown
+      external_deps: []
+      model_support:
+        - Parakeet
+        - Whisper large-v3-turbo
+        - Qwen3-ASR
+        - Cohere Transcribe
+        - SenseVoice
+        - GGUF
+      web_port: null
+    links:
+      demo: null
+      website: https://anoma.ly/hex/mcp
+      docs: null
+    audience: Desktop users wanting offline dictation, and devs scripting transcription
+    confidence: 0.85
+    facts:
+      stars: 9113
+      license: MIT
+      last_commit: 2026-11-29
+      last_release: 2026-11-27
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Rust
+    score: 78
+  - id: lora-scripts
+    repo: akegarasu/lora-scripts
+    name: lora-scripts
+    status: listed
+    tagline: Local web UI for training LoRAs on Stable Diffusion-family models, with captioning
+    summary: SD-Trainer (lora-scripts) wraps kohya-ss/sd-scripts in a local web app for configuring and running LoRA training jobs. It covers SD, SDXL, SD3, FLUX.1, Chroma, Lumina, HunyuanImage 2.1, Anima and MOSS-Image, and adds dataset captioning, a tag editor, job logs with loss charts, and a built-in MCP server so agents can submit jobs.
+    categories:
+      - training
+      - image-video
+    strengths:
+      - "Covers many trainers: SD, SDXL, SD3, FLUX.1, Chroma, Lumina, HunyuanImage, Anima, MOSS-Image"
+      - Windows portable 7z bundles Python 3.11.9 and PyTorch; no separate CUDA install
+      - Captioning with WD/CL taggers and BLIP/GIT, plus tag editor with backup and rollback
+      - Built-in MCP server on port 28000 lets agents queue jobs and read logs
+    weaknesses:
+      - Requires an NVIDIA GPU, Turing or newer; Pascal and Volta are unsupported
+      - AGPL-3.0 license restricts closed-source network use
+      - Source checkout needs a manual frontend build with Node.js 22+
+      - No prebuilt Docker image or compose file; image must be built locally
+    specs:
+      ram_min_gb: null
+      gpu: required
+      external_deps:
+        - NVIDIA driver (R580+ for CUDA 13.0)
+        - PyTorch 2.6+
+        - Python 3.11
+        - Node.js 22+ (frontend build only)
+        - NVIDIA Container Toolkit (Docker)
+      model_support:
+        - SD
+        - SDXL
+        - SD3
+        - FLUX.1
+        - Chroma
+        - Lumina
+        - HunyuanImage 2.1
+        - Anima
+        - MOSS-Image
+      web_port: 28000
+    links:
+      demo: null
+      website: null
+      docs: https://github.com/Akegarasu/lora-scripts/blob/main/docs/human/README.md
+    audience: People fine-tuning image-model LoRAs on a local NVIDIA GPU
+    confidence: 0.86
+    facts:
+      stars: 6263
+      license: AGPL-3.0
+      last_commit: 2026-11-03
+      last_release: 2026-11-03
+      has_docker: true
+      has_compose: false
+      is_template: false
+      language: Python
+    score: 76
+  - id: nitrain
+    repo: nitrain/nitrain
+    name: nitrain
+    status: listed
+    tagline: Python library for loading, augmenting and training models on medical images
+    summary: Nitrain (formerly torchsample) is a Python library that reads medical imaging datasets such as NIfTI files, applies transforms and samplers, and trains models through a high-level Trainer. It works with torch, tensorflow and keras backends and uses ANTsPy for image I/O and visualization. Tutorials cover segmentation, classification and registration.
+    categories:
+      - ml-frameworks
+      - training
+    strengths:
+      - Dataset, Loader and Trainer abstractions cover medical image training in a few lines
+      - Supports torch, tensorflow and keras backends
+      - Built-in readers, slice sampling and intensity or resize transforms for 3D images
+      - Tutorials for segmentation, classification and registration in a separate repo
+    weaknesses:
+      - Last release is 2024-05-24, well behind recent commits
+      - Depends on ANTsPy for image handling
+      - AGPL-3.0 license restricts use in closed-source products
+      - Quickstart omits the tx import and has a missing comma, so it won't run as written
+    specs:
+      ram_min_gb: null
+      gpu: optional
+      external_deps:
+        - ANTsPy
+        - torch, tensorflow or keras
+      model_support:
+        - torch
+        - tensorflow
+        - keras
+      web_port: null
+    links:
+      demo: null
+      website: https://book.nitrain.dev
+      docs: https://github.com/nitrain/tutorials
+    audience: Researchers training deep learning models on medical imaging data in Python
+    confidence: 0.8
+    facts:
+      stars: 1881
+      license: AGPL-3.0
+      last_commit: 2026-11-06
+      last_release: 2024-05-24
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Python
+    score: 42
+  - id: synaplan
+    repo: metadist/synaplan
+    name: synaplan
+    status: listed
+    tagline: Team AI platform that answers on web, WhatsApp, email and Outlook from your files
+    summary: Synaplan is a Symfony and Vue application for chat over your own documents, with the same assistant reachable through a site widget, WhatsApp, email, Outlook, Nextcloud and ownCloud. It mixes local Ollama models with OpenAI, Anthropic, Google, Mistral or EU providers, shows model and price on each answer, and requires human approval before mail or tickets are sent. It also ships an MCP server and client and a plugin system.
+    categories:
+      - chat-ui
+      - agent-platforms
+    strengths:
+      - Per-answer model and cost shown in chat
+      - Same assistant on widget, WhatsApp, email, Outlook and Nextcloud
+      - Mixes Ollama with OpenAI, Anthropic, Google, Mistral and EU providers
+      - Apache-2.0 self-hosted edition, said to be the same software as the cloud
+    weaknesses:
+      - Multi-container stack needing 8 GB RAM; first start takes 5-15 minutes
+      - README says a plain chat window is faster with Open WebUI or LibreChat
+      - Desktop app has no installer yet; must be built from source
+      - Hosted version needs a paid plan or invitation code
+    specs:
+      ram_min_gb: 8
+      gpu: optional
+      external_deps:
+        - Docker Compose v2
+        - MariaDB VECTOR or Qdrant
+        - Redis
+        - Ollama (optional)
+      model_support:
+        - Ollama
+        - OpenAI
+        - Anthropic
+        - Google
+        - Mistral
+        - Groq
+      web_port: 5173
+    links:
+      demo: https://web.synaplan.com/
+      website: https://www.synaplan.com
+      docs: https://docs.synaplan.com/
+    audience: Teams self-hosting a document-aware assistant across web, WhatsApp and email
+    confidence: 0.8
+    facts:
+      stars: 1320
+      license: Apache-2.0
+      last_commit: 2026-11-29
+      last_release: 2026-11-27
+      has_docker: false
+      has_compose: true
+      is_template: false
+      language: PHP
+    score: 53
+  - id: pipelock
+    repo: pipelab-org/pipelock
+    name: pipelock
+    status: listed
+    tagline: Egress firewall that scans AI agent traffic and signs receipts of its decisions
+    summary: Pipelock is a Go proxy that sits between AI agents and the network, inspecting HTTP, WebSocket, MCP and A2A traffic for secret exfiltration, prompt injection, SSRF and tool poisoning. It runs in strict, balanced or audit mode and writes signed action receipts that can be verified offline with a public key. Core is Apache-2.0; the fleet dashboard and some features are in a separate ELv2 enterprise edition.
+    categories:
+      - security
+      - gateways
+    strengths:
+      - Signed action receipts verifiable offline via `pipelock verify-receipt`, no account or server
+      - Scans HTTP, WebSocket, MCP and A2A traffic in one tool
+      - Single Go binary; prebuilt releases with SLSA provenance and SBOMs
+      - Public agent-egress-bench corpus and live playground to check detections
+    weaknesses:
+      - Content scanning of HTTPS CONNECT needs TLS interception; passthrough only checks hostnames
+      - Tools that ignore proxy settings need sandbox or host containment
+      - Operator dashboard, RBAC and fleet views require a paid license (ELv2)
+      - Balanced mode can miss formatless, encoded or split data
+    specs:
+      ram_min_gb: null
+      gpu: none
+      external_deps:
+        - Go 1.26+ (source builds)
+      model_support: []
+      web_port: null
+    links:
+      demo: https://pipelab.org/playground/
+      website: https://pipelab.org/pipelock/
+      docs: null
+    audience: Teams running autonomous agents who need egress control and audit evidence
+    confidence: 0.85
+    facts:
+      stars: 1027
+      license: Apache-2.0
+      last_commit: 2026-11-29
+      last_release: 2026-11-10
+      has_docker: true
+      has_compose: false
+      is_template: false
+      language: Go
+    score: 54
+  - id: withcoral-coral
+    repo: withcoral/coral
+    name: withcoral/coral
+    status: listed
+    tagline: MCP gateway where agents write TypeScript against tools, with policy checks and approvals
+    summary: Coral is a self-hosted MCP gateway written in Rust. Agents call provider tools by sending short TypeScript programs, which run in a fresh V8 isolate with no network or credentials. Each call is checked against Allow/Ask/Block policy before Coral adds credentials and forwards it. Programs that work can be saved as private or shared custom tools.
+    categories:
+      - gateways
+      - agent-frameworks
+    strengths:
+      - Per-tool Allow, Ask or Block policy, including on saved custom tools; approvals show exact call arguments
+      - Each program runs in its own V8 isolate with no network access or credentials
+      - Providers from a catalog, any OpenAPI document or any MCP server
+      - Runs as a desktop app or a shared server; Apache-2.0 with no user limits
+    weaknesses:
+      - SAML SSO, SCIM, advanced RBAC and immutable audit log are in the unreleased Enterprise edition
+      - Shared server needs an OIDC identity provider, a TLS reverse proxy, and SQLite or Postgres
+      - v1 drops the SQL interface and does not migrate 0.x state
+      - Token and cost savings figures come from the project's own benchmarks
+    specs:
+      ram_min_gb: null
+      gpu: none
+      external_deps:
+        - OIDC identity provider (shared server)
+        - Reverse proxy for TLS (shared server)
+        - SQLite or Postgres (shared server)
+      model_support:
+        - Any MCP client (Claude Code, Codex, Cursor, VS Code, OpenCode)
+      web_port: null
+    links:
+      demo: https://www.youtube.com/watch?v=p0PKOlHLyVI
+      website: https://withcoral.com
+      docs: https://withcoral.com/docs
+    audience: Teams giving agents governed access to GitHub, Slack and internal APIs
+    confidence: 0.85
+    facts:
+      stars: 5030
+      license: Apache-2.0
+      last_commit: 2026-11-27
+      last_release: 2026-11-26
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Rust
+    score: 72
+  - id: cicada
+    repo: wquguru/cicada
+    name: cicada
+    status: listed
+    tagline: Live bilingual subtitles, meeting notes and voice interpreting from system audio
+    summary: Cicada captures system audio on Mac, Windows, Linux, Android and iPhone/iPad without sending a bot into the meeting. It produces bilingual subtitles, structured live notes and speaker-separated transcripts. Hold a talk key and it speaks your translated voice into the call through a virtual microphone. On Apple silicon Macs and iOS 26+, speech recognition runs on device; live notes and voice cloning need a Ling API key or another AI service.
+    categories:
+      - voice
+    strengths:
+      - On-device speech recognition on Apple silicon Macs and iOS 26+; subtitles work without a key
+      - Listens to system audio directly, so no bot joins the meeting
+      - Exports Markdown, Word and SRT; auto-saves Markdown to an Obsidian vault or folder
+      - Accepts OpenAI-compatible backends (Ollama, vLLM, Whisper) plus OpenRouter and ZenMux
+    weaknesses:
+      - Live notes need an API key; keyless notes are only on the roadmap
+      - Windows, Linux, Android and Intel Macs send audio to a cloud service
+      - One-step voice translation and voice cloning work only with Ling
+      - Mac interpreting requires installing the BlackHole 2ch driver with an admin password
+    specs:
+      ram_min_gb: null
+      gpu: none
+      external_deps:
+        - Ling API key (notes, voice cloning)
+        - BlackHole 2ch (macOS interpreting)
+        - VB-Cable (Windows interpreting)
+        - Google Translate
+      model_support:
+        - Apple SpeechAnalyzer
+        - Ling-3.1-flash
+        - Ming-3.0-audio-flash
+        - OpenRouter
+        - ZenMux
+        - OpenAI-compatible (Ollama, vLLM, SGLang, Whisper)
+      web_port: null
+    links:
+      demo: null
+      website: https://cicada.indaloop.app
+      docs: null
+    audience: People in multilingual meetings or livestreams needing subtitles and notes
+    confidence: 0.85
+    facts:
+      stars: 3812
+      license: Apache-2.0
+      last_commit: 2026-11-29
+      last_release: 2026-11-29
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Swift
+    score: 75
+  - id: anr
+    repo: apex-compute/anr
+    name: anr
+    status: listed
+    tagline: Neural frame generation for games on NVIDIA, AMD and Intel GPUs
+    summary: Apex Neural Rendering (ANR) is a frame generation mod for games, installed through OptiScaler on Windows, Linux and Steam Deck (Proton). The repository also holds nr-record, which losslessly records a game's frame generation inputs. You can replay a recording through ANR FG or DLSS-G and compare the results in a viewer. Upscaling and ray reconstruction are not yet in beta, and the ANR source is not published.
+    categories:
+      - image-video
+    strengths:
+      - Supports GeForce RTX 20-50 and GTX 16, Radeon RX 5000-9000, Steam Deck and Intel Arc
+      - Scripted installers and uninstallers for Windows (install.cmd) and Linux/Proton (install.sh)
+      - nr-record replays the same game inputs through ANR FG and DLSS-G for side-by-side comparison
+      - nr-record source is in the repo, with Bazel build commands
+    weaknesses:
+      - ANR FG source code is listed as coming soon; only binaries and nr-record are available
+      - No license is declared in the repository
+      - Frame generation is beta; super resolution and ray reconstruction are not yet released
+      - "Recordings are large: about 26 MB per frame at 3840x2160"
+    specs:
+      ram_min_gb: null
+      gpu: required
+      external_deps:
+        - OptiScaler
+        - ffmpeg
+        - ffprobe
+        - Bazel (to build)
+        - Proton (Linux)
+      model_support: []
+      web_port: null
+    links:
+      demo: null
+      website: https://apexcompute.com/neural-rendering
+      docs: null
+    audience: Gamers and graphics engineers testing frame generation against DLSS-G
+    confidence: 0.8
+    facts:
+      stars: 3199
+      license: null
+      last_commit: 2026-11-15
+      last_release: 2026-11-19
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: C++
+    score: 52
+  - id: neonclipping
+    repo: iamajmeena/neonclipping
+    name: neonclipping
+    status: listed
+    tagline: Local tool that cuts long videos and streams into captioned 9:16 clips
+    summary: NeonClipping takes YouTube, Twitch or Kick links (or local MP4s) and produces vertical 1080x1920 clips with burned-in captions, a title and a hook. It ranks moments by loudness jumps, raised voices, optical-flow motion and transcript content, with an optional local Ollama LLM for scoring. It also clips live streams from chat spikes, and serves a FastAPI web UI on port 8770.
+    categories:
+      - image-video
+    strengths:
+      - "Audio-first fast mode: README reports an 85-minute stream clipped in 97 s on an RTX 2060"
+      - Uses YouTube's own word-timed captions when present, so no speech model is needed
+      - 11 facecam/gameplay layouts and 5 caption styles; saved clips re-editable without re-downloading
+      - Live clipping from Twitch/YouTube chat spikes, with a PIN-protected phone remote
+    weaknesses:
+      - AGPL-3.0 license restricts use inside closed network services
+      - Mac/Linux installer not yet tested on a real Mac, per the README
+      - Videos without YouTube captions need local Whisper, with rougher captions
+      - Needs Python 3.10 to 3.13 and FFmpeg on PATH; no Docker image
+    specs:
+      ram_min_gb: null
+      gpu: optional
+      external_deps:
+        - Python 3.10-3.13
+        - FFmpeg
+        - Ollama (optional)
+        - yt-dlp
+        - Streamlink (live clipping)
+      model_support:
+        - Ollama LLMs (llama3.2:3b suggested, Gemma 4 preferred)
+        - faster-whisper (large-v3)
+        - YuNet face model
+      web_port: 8770
+    links:
+      demo: null
+      website: https://iamajmeena.github.io/neonclipping/
+      docs: null
+    audience: Streamers and editors who want local short-form clips without subscriptions
+    confidence: 0.85
+    facts:
+      stars: 3086
+      license: AGPL-3.0
+      last_commit: 2026-11-24
+      last_release: 2026-11-21
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Python
+    score: 62
+  - id: posewear
+    repo: atuizz/posewear
+    name: posewear
+    status: listed
+    tagline: Browser reference library and canvas for pose, outfit and AI image prompts
+    summary: "PoseWear is a static web app with 12 reference libraries (5,700+ entries: poses with line art and depth maps, portraits, clothing, scenes, lighting) and bilingual prompts. An infinite canvas combines references and notes into image-generation prompts. Generation goes to cloud APIs (OpenAI, Gemini, Seedream), local ComfyUI or stable-diffusion.cpp, or an included read-only stdio MCP server."
+    categories:
+      - image-video
+    strengths:
+      - Runs with npm ci and npm start on Node 22.12+, no database or bundler
+      - Keys, plans and canvas layout stay in browser storage, with no account
+      - Generates through cloud APIs or local ComfyUI and stable-diffusion.cpp, with workflow templates included
+      - Bundled MCP server lets agents search the libraries and build prompts with image links
+    weaknesses:
+      - Image licenses vary; some upstream galleries disallow commercial use or redistribution
+      - Many images are hot-linked from upstream sites, so the app depends on those hosts
+      - Primary README is Chinese; other languages are in separate files
+      - No bundled model; generation needs an API key or a separately set-up local engine
+    specs:
+      ram_min_gb: null
+      gpu: optional
+      external_deps:
+        - Node.js 22.12+
+        - ComfyUI (optional)
+        - stable-diffusion.cpp sd-server (optional)
+      model_support:
+        - OpenAI gpt-image
+        - Gemini image models
+        - Doubao Seedream
+        - xAI Grok
+        - FLUX.2
+        - Qwen-Image
+        - Qwen-Image-Edit via ComfyUI
+      web_port: 8787
+    links:
+      demo: https://posewear.pages.dev/
+      website: null
+      docs: null
+    audience: Illustrators and AI image users who need pose, outfit and scene references
+    confidence: 0.72
+    facts:
+      stars: 2376
+      license: MIT
+      last_commit: 2026-11-29
+      last_release: 2026-11-29
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: JavaScript
+    score: 62
+  - id: aisafetyhot
+    repo: wuyoscar/aisafetyhot
+    name: aisafetyhot
+    status: listed
+    tagline: AI safety news and paper tracker with a public read-only MCP endpoint
+    summary: "Content hub for the aisafetyhot.com site, which collects AI safety news, papers and incidents: jailbreaks, prompt injection, agent security, guardrails, alignment and policy. The repo holds daily 30-paper lists, digest archives and four agent skills. A public Streamable HTTP MCP endpoint at aisafetyhot.com/api/mcp serves hot topics, latest items and papers without an API key."
+    categories:
+      - mcp-servers
+      - learning
+    strengths:
+      - Free MCP endpoint, no API key, works with Claude Code, Codex and Cursor
+      - "Four skills: hot topics, daily brief, paper scouting, company watch"
+      - Daily papers exported as Markdown, JSON and BibTeX, browsable by topic
+      - RSS feed and email newsletter alongside the website
+    weaknesses:
+      - Hosted service; the repo holds content and skills, not the site's source
+      - Rate limit of 60 requests per minute and 300 per day per IP
+      - Anonymous access covers only the last 7 days; history needs read-only authorization
+      - Summaries are AI-assisted; README is mainly Chinese, with English and Japanese variants
+    specs:
+      ram_min_gb: null
+      gpu: none
+      external_deps:
+        - aisafetyhot.com hosted MCP endpoint
+      model_support: []
+      web_port: null
+    links:
+      demo: null
+      website: https://aisafetyhot.com/zh
+      docs: https://github.com/wuyoscar/AISafetyHot/blob/main/docs/agent.md
+    audience: Engineers following AI safety news who want it inside their agent
+    confidence: 0.7
+    facts:
+      stars: 2029
+      license: NOASSERTION
+      last_commit: 2026-11-29
+      last_release: null
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: TeX
+    score: 66
+  - id: stablegen
+    repo: sakalond/stablegen
+    name: stablegen
+    status: listed
+    tagline: Blender add-on that textures, generates and rigs 3D assets via ComfyUI
+    summary: StableGen is a Blender add-on that textures meshes and whole scenes by projecting diffusion-generated views from scene cameras. It sends the model work to a ComfyUI server, local or on the network, and can also generate meshes with TRELLIS.2, rig them with SkinTokens and estimate PBR maps with Marigold. Results can be baked and exported as glTF or FBX for game engines.
+    categories:
+      - image-video
+    strengths:
+      - "Covers the full path: mesh, texture, PBR maps, rig, retargeted animation, glTF/FBX export"
+      - Masked Edit regenerates only a painted region across every view that sees it
+      - ComfyUI can be installed by the add-on, reused, or run on another machine
+      - "Each step can be run manually: camera order, per-view prompts, blending, reprojection"
+    weaknesses:
+      - Blender 5.0 is not supported; only 4.2 to 4.5 and 5.1+
+      - Built-in ComfyUI install is tested on Windows only so far
+      - Needs 10 to over 50 GB of disk for models, plus about 5 GB for ComfyUI
+      - Qwen Image texturing needs 16 GB or more VRAM; NVIDIA GPU preferred
+    specs:
+      ram_min_gb: null
+      gpu: required
+      external_deps:
+        - Blender 4.2-4.5 or 5.1+
+        - ComfyUI
+      model_support:
+        - SDXL
+        - Qwen Image
+        - TRELLIS.2
+        - SkinTokens
+        - Marigold
+        - LATO.2
+        - MOSS-Image
+        - Bria FIBO 2.0
+      web_port: null
+    links:
+      demo: null
+      website: null
+      docs: https://github.com/sakalond/StableGen/wiki
+    audience: 3D artists and game developers working in Blender who want AI texturing
+    confidence: 0.85
+    facts:
+      stars: 1750
+      license: GPL-3.0
+      last_commit: 2026-11-04
+      last_release: 2026-11-04
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Python
+    score: 53
+  - id: explainroo
+    repo: vincentsch/explainroo
+    name: explainroo
+    status: listed
+    tagline: Explainer video renderer that coding agents drive with a script and JS scenes
+    summary: explainroo is a Node.js CLI that turns a script.md and a scenes.js file, written by a coding agent such as Claude Code or Codex, into an MP4. Narration uses Kokoro locally, word timing uses Whisper, frames are drawn in headless Chrome, and ffmpeg assembles the output with subtitles and a cover image. Paid services (ElevenLabs, Cartesia, OpenRouter, Blotato) are optional and use your own keys.
+    categories:
+      - image-video
+      - agent-frameworks
+    strengths:
+      - Voice, timing and rendering run locally with no account or API key
+      - Runs via npx; no GPU needed, Node 20.11+, ffmpeg and Chrome required
+      - Check commands (layout, speech, blank frames) let an agent verify video it cannot watch
+      - Outputs 16:9, 9:16, 4:5 and square, plus SRT/VTT, GIF and posting packages
+    weaknesses:
+      - First run downloads about 860 MB of voice and timing models
+      - Kokoro has no German voice; German needs a paid voice or own recording
+      - Recommended agent is Claude Code with Opus 5.5; Codex and Pi also listed
+      - Hosted share service and AI presenters are not available yet
+    specs:
+      ram_min_gb: null
+      gpu: none
+      external_deps:
+        - Node.js 20.11+
+        - ffmpeg
+        - Chrome or Chromium
+        - espeak-ng (Spanish, French, Italian, Portuguese, Hindi)
+        - Python with misaki (Japanese, Chinese)
+      model_support:
+        - Kokoro
+        - Whisper
+        - ElevenLabs
+        - Cartesia
+        - OpenRouter
+      web_port: null
+    links:
+      demo: https://www.explainroo.com/videos/
+      website: https://www.explainroo.com
+      docs: https://www.explainroo.com/docs/
+    audience: Developers using coding agents to produce explainer or product demo videos
+    confidence: 0.8
+    facts:
+      stars: 1520
+      license: MIT
+      last_commit: 2026-11-26
+      last_release: 2026-11-21
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: JavaScript
+    score: 60
+  - id: overlay-translator
+    repo: ciddwd/overlay-translator
+    name: overlay-translator
+    status: listed
+    tagline: Android app that OCRs on-screen text and overlays translations in a floating window
+    summary: 屏译 (Screen Translator) is a Kotlin/Jetpack Compose Android app that captures the screen via system capture, Shizuku, accessibility or Root, runs OCR, translates, and draws the result over the original text. It targets games, manga and visual novels, and also offers batch image translation, bilingual live subtitles from playing audio (Android 10+), and TTS readout. OCR, translation and TTS are chosen independently, locally or through cloud and self-hosted services.
+    categories:
+      - desktop-apps
+    strengths:
+      - OCR, translation, display and TTS are separate, mix-and-match stages
+      - "Fully offline path: ML Kit/PaddleOCR/manga-ocr plus local GGUF translators like Sakura"
+      - "Manga support: vertical text detection, bubble-aware overlay, per-app glossaries"
+      - Works without Root; Apache-2.0; settings export excludes API keys
+    weaknesses:
+      - Only arm64-v8a APKs are published; 32-bit ARM and x86 unsupported
+      - Video translation is an initial version; latency and accuracy vary by device and player
+      - Full dictionary cards require an LLM translator; DeepL/Baidu return translation only
+      - Offline Sakura and Hy-MT2 take roughly 5 to 70 seconds per screen in the README's measurements
+    specs:
+      ram_min_gb: null
+      gpu: none
+      external_deps:
+        - Android 8.0+ (API 26)
+        - Shizuku (optional)
+        - Umi-OCR or LunaTranslator (optional)
+        - LLM or MT API keys (optional)
+      model_support:
+        - GGUF
+        - Sakura
+        - Hy-MT2
+        - Qwen
+        - Gemma
+        - PaddleOCR PP-OCRv5/v6
+        - manga-ocr ONNX
+        - SenseVoice
+        - Whisper
+        - Zipformer
+        - OpenAI-compatible APIs
+        - Anthropic-compatible APIs
+      web_port: null
+    links:
+      demo: null
+      website: https://overlaytranslator.top/
+      docs: null
+    audience: Android users translating games, manga and visual novels on screen
+    confidence: 0.85
+    facts:
+      stars: 1442
+      license: Apache-2.0
+      last_commit: 2026-10-24
+      last_release: 2026-10-24
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Kotlin
+    score: 48
+  - id: secfoo
+    repo: secfoo-com/secfoo
+    name: secfoo
+    status: listed
+    tagline: CLI that runs security reviews through your existing coding agent
+    summary: secfoo hands a structured security skill and a target repo to a coding agent already on PATH (Claude Code, Codex, Gemini CLI, Cursor and others) or to an OpenAI, Anthropic or Gemini API key. It covers SAST, SCA reachability, secret scanning, threat modeling and architecture review, and can pull Confluence, Jira or other docs in over MCP. Reports come out in a fixed shape, with SARIF 2.1.0 and JSONL export, a local dashboard via `secfoo serve`, and CI gates.
+    categories:
+      - security
+    strengths:
+      - Works with an agent CLI you already have, or an OpenAI/Anthropic/Gemini API key
+      - Exports findings as SARIF 2.1.0 and JSONL; GitHub Action with --fail-on and --max-cost
+      - Feeds Confluence, Jira, SharePoint and local PDFs to the review through MCP servers
+      - Nine built-in skills; custom skills are Markdown files; targets include GitHub, GitLab, Bitbucket
+    weaknesses:
+      - Findings come from an LLM, not a rule engine, so results can vary between runs
+      - Each run costs API or agent usage; the sample NodeGoat run cost $2.34 for SAST
+      - Antigravity cannot use MCP servers; Gemini CLI, Cursor and Codex need `secfoo mcp sync` first
+      - Org portal sync and curated vulnerability patterns are hosted services outside this repo
+    specs:
+      ram_min_gb: null
+      gpu: none
+      external_deps:
+        - Coding agent CLI or OpenAI/Anthropic/Gemini API key
+        - Python 3.10+ (or npm package, or Docker image)
+        - Optional MCP servers (Atlassian, SharePoint, Notion)
+      model_support:
+        - Claude Code
+        - Codex
+        - Gemini CLI
+        - Copilot
+        - Cursor
+        - OpenCode
+        - OpenAI API
+        - Anthropic API
+        - Gemini API
+      web_port: null
+    links:
+      demo: null
+      website: https://secfoo.com
+      docs: https://secfoo.com/docs/index.html#install
+    audience: Security and AppSec engineers adding LLM-based reviews to repos and CI
+    confidence: 0.88
+    facts:
+      stars: 1079
+      license: MIT
+      last_commit: 2026-11-29
+      last_release: 2026-11-29
+      has_docker: true
+      has_compose: false
+      is_template: false
+      language: Python
+    score: 46
+  - id: open-intelligent-ui
+    repo: thesysdev/open-intelligent-ui
+    name: open-intelligent-ui
+    status: listed
+    tagline: Next.js demo that renders LLM-generated interactive UI from OpenUI Lang
+    summary: Open-source recreation of ChatGPT's Intelligent UI. The model streams OpenUI Lang 1.0, and the app renders it with a component library (layout, inputs, charts, MapLibre maps, SVG, sandboxed HTML) plus 59 @functions, so answers work as small tools. It runs on OpenUI Cloud, any OpenAI-compatible API, or a local Ollama model, and includes Clash Royale and chess coach demos.
+    categories:
+      - agent-frameworks
+      - chat-ui
+    strengths:
+      - Model output renders as stateful UI; inputs bind to $variables and recompute without another model call
+      - Works with OpenUI Cloud, any OpenAI-compatible endpoint, or local Ollama
+      - /gallery renders hand-written programs without an API key; includes a model benchmark script
+      - MIT license; component library extendable via library.extend
+    weaknesses:
+      - Default path needs an OpenUI Cloud key; local and direct APIs get no output correction
+      - Ollama needs a larger context window; default 4,096 silently truncates the ~8,000-token prompt
+      - Threads are kept only in browser localStorage; no server-side history or accounts
+      - Chat is light theme only; street routes use the public OSRM demo server
+    specs:
+      ram_min_gb: null
+      gpu: optional
+      external_deps:
+        - Node 24
+        - OpenUI Cloud (Gateway) API key, or an OpenAI-compatible API
+        - Ollama (optional)
+        - OSRM public demo server
+        - Wikipedia and Wikimedia Commons
+      model_support:
+        - OpenUI Cloud Gateway
+        - OpenAI-compatible Chat Completions
+        - OpenRouter
+        - Ollama
+        - LM Studio
+      web_port: 3000
+    links:
+      demo: https://www.openui.com/demo/intelligent-ui
+      website: https://openui.com
+      docs: null
+    audience: Developers exploring generative UI in chat apps
+    confidence: 0.7
+    facts:
+      stars: 1067
+      license: MIT
+      last_commit: 2026-11-26
+      last_release: null
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: TypeScript
+    score: 49
+  - id: risk-aware-trading-agents
+    repo: jackson-cmd/risk-aware-trading-agents
+    name: risk-aware-trading-agents
+    status: listed
+    tagline: Benchmark and paper-trading agents for US stocks, with news replayed by minute
+    summary: "Python package that benchmarks LLM trading agents (Llama, GPT, Claude, Gemini) on three frozen markets: the 2020 crash, the 2022 bear market and 2026. News is replayed at its publication minute and orders fill at the next open. It also includes rule-based US-stock agents with regime detection and a 30% cash floor, plus a dashboard, CLI and MCP server. The licensed headlines are not distributed, so replay needs your own news source."
+    categories:
+      - agent-frameworks
+      - mcp-servers
+    strengths:
+      - Backtests fill at next open with news replayed by minute, plus a look-ahead check on each run
+      - Public leaderboard of six models, blind and named modes, three seeds each
+      - Core commands need no account or API key; LLM review can use Claude, Codex or Gemini CLI plans
+      - Dashboard, CLI, Python API and MCP server; paper and live trading on 10 brokers
+    weaknesses:
+      - Licensed headlines behind the leaderboard are not distributed; replay needs 8-K filings, an API key or CSV
+      - Built-in agent earned less than SPY from 2018 to 2026 (10.4% vs 14.1% a year)
+      - Aimed at US stocks over days to weeks; no intraday trading
+      - Live trading is supported, so misconfiguration can lose real money
+    specs:
+      ram_min_gb: null
+      gpu: none
+      external_deps:
+        - Python 3.10+
+        - Tailscale (optional, phone access)
+        - Broker account (optional)
+      model_support:
+        - OpenAI GPT
+        - Claude
+        - Gemini
+        - Ollama local models
+        - OpenAI-compatible APIs (DeepSeek, Qwen)
+      web_port: 8501
+    links:
+      demo: null
+      website: https://jackson-cmd.github.io/risk-aware-trading-agents/
+      docs: null
+    audience: Researchers and retail traders testing LLM or rule-based US stock strategies
+    confidence: 0.7
+    facts:
+      stars: 503
+      license: MIT
+      last_commit: 2026-11-28
+      last_release: 2026-11-28
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Python
+    score: 43
+  - id: helix-foundry
+    repo: helixdb/helix-foundry
+    name: helix-foundry
+    status: listed
+    tagline: Knowledge graph builder that turns company data into a queryable ontology
+    summary: Helix Foundry connects databases, SaaS tools and documents, has an agent draft an ontology over them, and loads it into HelixDB as one graph. Each value links back to its source row or document quote, and an Analyst answers questions with cited sources and charts. Runs hosted on Helix Cloud or locally via Docker Compose, with a Go backend and Next.js site.
+    categories:
+      - rag-knowledge
+      - agent-platforms
+    strengths:
+      - Every loaded value traces back to a table row or document quote
+      - Connectors for PostgreSQL, MySQL, S3, Stripe, GitHub, Slack, Notion and more
+      - Incremental syncs, with change capture for PostgreSQL and MySQL where allowed
+      - Works with Claude, OpenAI, Bedrock, Ollama, LM Studio or any OpenAI-compatible server
+    weaknesses:
+      - Local install has no sign-in; single-user and must not be exposed
+      - Drafting, uploads and questions do nothing until an AI provider is configured
+      - Ontology agent drafts need manual review before a version is made current
+      - docker compose down -v deletes data and the key sealing stored credentials
+    specs:
+      ram_min_gb: null
+      gpu: optional
+      external_deps:
+        - Docker Compose v2
+        - HelixDB
+        - MySQL
+        - Ollama or LM Studio or a cloud LLM API key
+      model_support:
+        - Claude
+        - OpenAI
+        - Azure OpenAI
+        - Amazon Bedrock
+        - Cohere
+        - Ollama
+        - LM Studio
+        - OpenAI-compatible servers
+      web_port: 3000
+    links:
+      demo: https://foundry.helix-db.com/login?return_to=%2Fontology%2Fsample
+      website: https://foundry.helix-db.com
+      docs: https://docs.helix-db.com/foundry
+    audience: Teams building a cited, queryable graph over company data for people and agents
+    confidence: 0.7
+    facts:
+      stars: 2213
+      license: Apache-2.0
+      last_commit: 2026-11-29
+      last_release: null
+      has_docker: true
+      has_compose: true
+      is_template: false
+      language: Go
+    score: 66
   - id: openclaw
     repo: openclaw/openclaw
     name: OpenClaw
@@ -115370,7 +117381,7 @@ entries:
       has_compose: false
       is_template: false
       language: Rust
-    score: 52
+    score: 53
   - id: open-webui
     repo: open-webui/open-webui
     name: Open WebUI
@@ -115786,7 +117797,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 82
+    score: 83
   - id: huggingface-chat-ui
     repo: huggingface/chat-ui
     name: HuggingChat UI
@@ -115834,7 +117845,7 @@ entries:
       has_compose: true
       is_template: false
       language: TypeScript
-    score: 67
+    score: 68
   - id: big-agi
     repo: enricoros/big-agi
     name: big-AGI
@@ -115885,7 +117896,7 @@ entries:
       has_compose: true
       is_template: false
       language: TypeScript
-    score: 80
+    score: 81
   - id: lollms-webui
     repo: parisneo/lollms-webui
     name: LoLLMs WebUI
@@ -116033,7 +118044,7 @@ entries:
       has_compose: true
       is_template: false
       language: Vue
-    score: 29
+    score: 30
   - id: n8n
     repo: n8n-io/n8n
     name: n8n
@@ -116446,7 +118457,7 @@ entries:
       has_compose: true
       is_template: false
       language: TypeScript
-    score: 90
+    score: 88
   - id: skyvern
     repo: skyvern-ai/skyvern
     name: Skyvern
@@ -116868,7 +118879,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 91
+    score: 92
   - id: agentmemory
     repo: rohitg00/agentmemory
     name: agentmemory
@@ -118261,7 +120272,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 78
+    score: 79
   - id: xinference
     repo: xorbitsai/inference
     name: Xinference
@@ -118307,7 +120318,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 88
+    score: 89
   - id: lmdeploy
     repo: internlm/lmdeploy
     name: LMDeploy
@@ -118359,7 +120370,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 75
+    score: 76
   - id: mistral-rs
     repo: ericlbuehler/mistral.rs
     name: mistral.rs
@@ -118605,7 +120616,7 @@ entries:
       has_compose: false
       is_template: false
       language: Rust
-    score: 72
+    score: 73
   - id: tabbyapi
     repo: theroyallab/tabbyapi
     name: TabbyAPI
@@ -119521,7 +121532,7 @@ entries:
     score: 83
   - id: gpt-sovits
     repo: rvc-boss/gpt-sovits
-    name: GPT-SoVITS
+    name: rvc-boss/gpt-sovits
     status: listed
     tagline: Few-shot voice cloning and TTS with a training web UI
     summary: "Clones a voice from a 5-second sample (zero-shot) or fine-tunes GPT and SoVITS models on about one minute of audio, then synthesizes speech in Chinese, English, Japanese, Korean and Cantonese. The Gradio web UI bundles dataset tools: UVR5 vocal separation, slicing, ASR and label proofreading. Aimed at hobbyists and studios building custom voices locally."
@@ -120149,7 +122160,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 87
+    score: 88
   - id: pixelle-video
     repo: ath-maas/pixelle-video
     name: Pixelle-Video
@@ -120922,7 +122933,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 92
+    score: 93
   - id: promptfoo
     repo: promptfoo/promptfoo
     name: promptfoo
@@ -121059,7 +123070,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 86
+    score: 87
   - id: helicone
     repo: helicone/helicone
     name: Helicone
@@ -121742,7 +123753,7 @@ entries:
       has_compose: true
       is_template: false
       language: TypeScript
-    score: 69
+    score: 70
   - id: open-terminal
     repo: open-webui/open-terminal
     name: Open Terminal
