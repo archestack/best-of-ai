@@ -5,7 +5,7 @@ Speech-to-text, text-to-speech, voice agents and meeting tools that run locally.
 <sub>🌐 Also on the web: [Voice on archestack.com](https://archestack.com/best-of-ai/voice/), each project on its own page.</sub>
 
 <a name="voicestudio"></a>
-### 🥇 [voicestudio](https://github.com/debpalash/voicestudio) <sub>score [98](../README.md#-how-we-rank "Score 98/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 120k · AGPL-3.0 · Nov 2026</sub>
+### 🥇 [voicestudio](https://github.com/debpalash/voicestudio) <sub>score [98](../README.md#-how-we-rank "Score 98/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 121k · AGPL-3.0 · Nov 2026</sub>
 
 **Desktop app for voice cloning, dubbing, dictation and audiobooks.**
 
@@ -95,7 +95,7 @@ LiveKit Agents is a Python framework for building server-side agents that join L
 <sub>no GPU · Needs LiveKit server or LiveKit Cloud, STT/LLM/TTS provider API keys or LiveKit Inference · Models: OpenAI, Deepgram, Cartesia, Google Gemini, OpenAI Realtime API · [Repo](https://github.com/livekit/agents) · [▶️ Demo ↗](https://agents-playground.livekit.io/) · [📖 Docs ↗](https://docs.livekit.io/agents/) · [🌐 Site ↗](https://livekit.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agents/)</sub>
 
 <a name="voicebox"></a>
-### #&#8288;6 [Voicebox](https://github.com/jamiepine/voicebox) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 61k · MIT · Nov 2026</sub>
+### #&#8288;6 [Voicebox](https://github.com/jamiepine/voicebox) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 62k · MIT · Nov 2026</sub>
 
 **Local voice cloning, TTS and dictation studio with a built-in MCP server.**
 
@@ -130,26 +130,8 @@ ebook2audiobook converts epub, mobi, pdf, txt and other formats (with OCR for im
 
 <sub>RAM ≥ 2 GB · GPU optional · Docker + Compose · Needs Python, Docker (optional), Homebrew (macOS), scoop (Windows) · Models: XTTSv2, Bark, Fairseq, VITS, Tacotron2 · port 7860 · [Repo](https://github.com/drewthomasson/ebook2audiobook) · [▶️ Demo ↗](https://huggingface.co/spaces/drewThomasson/ebook2audiobook) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ebook2audiobook/)</sub>
 
-<a name="sherpa-onnx"></a>
-### #&#8288;8 [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · Apache-2.0 · Nov 2026</sub>
-
-**Local speech recognition, TTS, diarization and VAD runtime on ONNX.**
-
-sherpa-onnx runs speech-to-text (streaming and non-streaming), text-to-speech, speaker diarization and identification, VAD, keyword spotting, speech enhancement, source separation and forced alignment locally. It is written in C++ with bindings for C, Python, JavaScript, Java, C#, Kotlin, Swift, Go, Dart, Rust and Pascal. Targets include Android, iOS, HarmonyOS, WebAssembly, desktop OSes, embedded boards and several NPUs.
-
-- **+** Covers ASR, TTS, diarization, VAD, keyword spotting and enhancement in one runtime
-- **+** Bindings for 12 languages, including C, Python, Swift, Kotlin, Go and Rust
-- **+** Runs on x64, arm32/64 and riscv64, plus Rockchip, Qualcomm, Ascend, Axera and Intel NPUs
-- **+** Browser demos on Hugging Face Spaces, plus prebuilt Android APKs and Flutter apps
-- **−** Library and SDK, not a ready-to-use server or desktop app
-- **−** Models are downloaded separately; many pre-trained ASR and TTS models to choose from
-- **−** No Docker image or compose file detected
-- **−** Many platform and language combinations, so build steps vary by target
-
-<sub>GPU optional · Needs ONNX Runtime · Models: Zipformer, Paraformer, Whisper, SenseVoice, Moonshine · [Repo](https://github.com/k2-fsa/sherpa-onnx) · [▶️ Demo ↗](https://huggingface.co/spaces/k2-fsa/automatic-speech-recognition) · [📖 Docs ↗](https://k2-fsa.github.io/sherpa/onnx/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/sherpa-onnx/)</sub>
-
 <a name="xiaozhi-esp32"></a>
-### #&#8288;9 [xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: healthy (80) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 34k · MIT · Nov 2026</sub>
+### #&#8288;8 [xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: healthy (80) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 34k · MIT · Nov 2026</sub>
 
 **ESP32 firmware for a voice chatbot with MCP device and cloud tool control.**
 
@@ -167,7 +149,7 @@ C++ firmware that turns ESP32 boards into a voice chatbot. It does offline wake-
 <sub>no GPU · Docker · Needs ESP-IDF 6.0.1+, ESP32 board, xiaozhi.me or compatible server · Models: Qwen, DeepSeek, Realtime end-to-end voice models · [Repo](https://github.com/78/xiaozhi-esp32) · [📖 Docs ↗](https://github.com/78/xiaozhi-esp32/blob/main/docs/custom-board.md) · [🌐 Site ↗](https://xiaozhi.me) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/xiaozhi-esp32/)</sub>
 
 <a name="pyvideotrans"></a>
-### #&#8288;10 [pyvideotrans](https://github.com/jianchang512/pyvideotrans) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 20k · GPL-3.0 · Nov 2026</sub>
+### #&#8288;9 [pyvideotrans](https://github.com/jianchang512/pyvideotrans) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 20k · GPL-3.0 · Nov 2026</sub>
 
 **Video translation and AI dubbing pipeline with ASR, subtitle translation and TTS.**
 
@@ -183,6 +165,24 @@ pyVideoTrans translates videos between languages by chaining speech recognition,
 - **−** GPL-3.0 license; README lists no RAM or VRAM requirements
 
 <sub>GPU optional · Docker · Needs FFmpeg, Python 3.10, uv, CUDA 12.8 and cuDNN 9.11 (NVIDIA GPU only) · Models: Faster-Whisper, WhisperX, OpenAI Whisper, Ollama, DeepSeek · port 7860 · [Repo](https://github.com/jianchang512/pyvideotrans) · [📖 Docs ↗](https://pyvideotrans.com) · [🌐 Site ↗](https://pyvideotrans.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pyvideotrans/)</sub>
+
+<a name="sherpa-onnx"></a>
+### #&#8288;10 [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · Apache-2.0 · Nov 2026</sub>
+
+**Local speech recognition, TTS, diarization and VAD runtime on ONNX.**
+
+sherpa-onnx runs speech-to-text (streaming and non-streaming), text-to-speech, speaker diarization and identification, VAD, keyword spotting, speech enhancement, source separation and forced alignment locally. It is written in C++ with bindings for C, Python, JavaScript, Java, C#, Kotlin, Swift, Go, Dart, Rust and Pascal. Targets include Android, iOS, HarmonyOS, WebAssembly, desktop OSes, embedded boards and several NPUs.
+
+- **+** Covers ASR, TTS, diarization, VAD, keyword spotting and enhancement in one runtime
+- **+** Bindings for 12 languages, including C, Python, Swift, Kotlin, Go and Rust
+- **+** Runs on x64, arm32/64 and riscv64, plus Rockchip, Qualcomm, Ascend, Axera and Intel NPUs
+- **+** Browser demos on Hugging Face Spaces, plus prebuilt Android APKs and Flutter apps
+- **−** Library and SDK, not a ready-to-use server or desktop app
+- **−** Models are downloaded separately; many pre-trained ASR and TTS models to choose from
+- **−** No Docker image or compose file detected
+- **−** Many platform and language combinations, so build steps vary by target
+
+<sub>GPU optional · Needs ONNX Runtime · Models: Zipformer, Paraformer, Whisper, SenseVoice, Moonshine · [Repo](https://github.com/k2-fsa/sherpa-onnx) · [▶️ Demo ↗](https://huggingface.co/spaces/k2-fsa/automatic-speech-recognition) · [📖 Docs ↗](https://k2-fsa.github.io/sherpa/onnx/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/sherpa-onnx/)</sub>
 
 <a name="speech-to-speech"></a>
 ### #&#8288;11 [Speech-to-Speech](https://github.com/huggingface/speech-to-speech) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · Apache-2.0 · Nov 2026</sub>
@@ -239,40 +239,40 @@ edge-tts calls Microsoft Edge's online text-to-speech service from Python code o
 <sub>no GPU · Needs Microsoft Edge online TTS service, mpv (edge-playback, non-Windows) · Models: Microsoft Edge neural voices (hosted) · [Repo](https://github.com/rany2/edge-tts) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/edge-tts/)</sub>
 
 <a name="openwhispr"></a>
-### #&#8288;14 [openwhispr](https://github.com/openwhispr/openwhispr) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · MIT · Nov 2026</sub>
+### #&#8288;14 [openwhispr](https://github.com/openwhispr/openwhispr) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · MIT · Nov 2026</sub>
 
-**Cross-platform voice dictation and meeting transcription app with local or cloud models.**
+**Desktop dictation and meeting transcription app with local or cloud speech models.**
 
-OpenWhispr is an Electron desktop app for macOS, Windows and Linux. A global hotkey records speech and pastes the transcript at the cursor, using local models (Whisper via whisper.cpp, NVIDIA Parakeet via sherpa-onnx) or cloud providers. It also covers meeting transcription with speaker diarization, notes with semantic search, and a voice assistant that talks to GPT, Claude, Gemini or local models.
+Electron desktop app for macOS, Windows and Linux that pastes dictated text at the cursor via a global hotkey. It transcribes locally with Whisper (whisper.cpp), NVIDIA Parakeet, Cohere Transcribe and Orukeet, or through cloud providers. It also records and diarizes meetings, keeps searchable notes, and offers a voice assistant that can call cloud or local LLMs.
 
-- **+** Offline transcription with Whisper and Parakeet; audio stays on the device
+- **+** Offline transcription with Whisper, Parakeet, Cohere and Orukeet; audio stays on device
 - **+** GPU-accelerated local Whisper on Metal, CUDA and Vulkan
-- **+** Local speaker diarization and voice fingerprinting across meetings
-- **+** Public API and MCP server for notes and transcriptions
-- **−** Intel Macs lack live speaker identification and semantic notes search
-- **−** Cloud sync, sharing and team spaces depend on OpenWhispr Cloud
-- **−** Source setup requires Node.js 24+; no Docker or server deployment
-- **−** Enterprise SSO and SCIM controls are listed, with no edition details in the README
+- **+** Local speaker diarization with voice fingerprinting across meetings
+- **+** Exposes a public API and MCP server for notes and transcriptions
+- **−** Cloud sync, public note links, API/MCP access and SSO need a paid plan
+- **−** Free cloud tier capped at 2,000 words/week and 5 hours of meetings/month
+- **−** Intel Macs lack speaker identification and semantic notes search
+- **−** Building from source requires Node.js 24+; no Docker or server deployment
 
-<sub>GPU optional · Needs Node.js 24+ · Models: Whisper, NVIDIA Parakeet, Cohere Transcribe, llama.cpp local LLMs, OpenAI · README: alternative to Granola, Wispr Flow · [Repo](https://github.com/openwhispr/openwhispr) · [📖 Docs ↗](https://docs.openwhispr.com) · [🌐 Site ↗](https://openwhispr.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openwhispr/)</sub>
+<sub>GPU optional · Needs Node.js 24+ (build from source only) · Models: Whisper, NVIDIA Parakeet, Cohere Transcribe, Orukeet, llama.cpp local LLMs · README: alternative to Granola, Wispr Flow · [Repo](https://github.com/openwhispr/openwhispr) · [📖 Docs ↗](https://docs.openwhispr.com) · [🌐 Site ↗](https://openwhispr.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openwhispr/)</sub>
 
 <a name="buzz"></a>
 ### #&#8288;15 [chidiwilliams/buzz](https://github.com/chidiwilliams/buzz) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 23k · MIT · Nov 2026</sub>
 
-**Offline desktop app for transcribing and translating audio with Whisper.**
+**Desktop app for offline audio transcription and translation with Whisper.**
 
-Buzz is a desktop app that transcribes and translates audio and video files, YouTube links, or live microphone input with OpenAI's Whisper, on the local machine. It supports several Whisper backends (Whisper.cpp with Vulkan, CUDA, Apple Silicon, Hugging Face models) and exports to TXT, SRT and VTT. It also has a CLI, a watch folder and a plugin system.
+Buzz is a desktop app that transcribes and translates audio and video files, YouTube links, and live microphone input using OpenAI's Whisper, running on the local machine. It supports several Whisper backends (Whisper.cpp with Vulkan, CUDA, Apple Silicon, Hugging Face models), speaker identification, and export to TXT, SRT and VTT. It also has a CLI, a watch-folder mode and a plugin system.
 
-- **+** Runs offline; transcription and translation stay on the local machine
-- **+** Several Whisper backends: Whisper.cpp with Vulkan, CUDA, Apple Silicon, Hugging Face models
-- **+** Speaker identification and speech separation for noisy audio
-- **+** CLI and watch folder allow scripted or automatic transcription
-- **−** Current releases require Apple silicon; last Intel Mac version is 1.4.5
+- **+** Multiple Whisper backends: CUDA, Apple Silicon, and Vulkan via Whisper.cpp, including integrated GPUs
+- **+** Live microphone transcription plus file, video and YouTube link input
+- **+** Speaker identification and speech separation before transcription
+- **+** CLI and watch folder allow scripted, automatic transcription of new files
+- **−** macOS builds require Apple silicon; Intel Macs are stuck on version 1.4.5
 - **−** Windows installer is unsigned and triggers a security warning
-- **−** PyPI install needs ffmpeg, Python 3.12 and manual torch CUDA setup for GPU
-- **−** Export formats listed are only TXT, SRT and VTT
+- **−** PyPI install needs ffmpeg, Python 3.12 and manual CUDA torch setup for Nvidia GPUs
+- **−** Primary installers are hosted on SourceForge rather than GitHub releases
 
-<sub>GPU optional · Needs ffmpeg (PyPI install), Python 3.12 (PyPI install) · Models: Whisper, Whisper.cpp, Hugging Face Whisper-type models · [Repo](https://github.com/chidiwilliams/buzz) · [📖 Docs ↗](https://chidiwilliams.github.io/buzz/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/buzz/)</sub>
+<sub>GPU optional · Needs ffmpeg (PyPI install), Python 3.12 (PyPI install) · Models: Whisper, Whisper.cpp, Hugging Face Whisper-type transformer models · [Repo](https://github.com/chidiwilliams/buzz) · [📖 Docs ↗](https://chidiwilliams.github.io/buzz/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/buzz/)</sub>
 
 <a name="funasr"></a>
 ### #&#8288;16 [funasr](https://github.com/modelscope/funasr) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 21k · MIT · Nov 2026</sub>
@@ -310,23 +310,22 @@ Pocket TTS is a roughly 100M-parameter text-to-speech model from Kyutai that run
 
 <sub>GPU optional · Docker + Compose · Needs PyTorch 2.5+, Python 3.10-3.14, Hugging Face (model and voice downloads) · Models: Pocket TTS 100M, english_18m_2026-10, english_7m_2026-10, english_2m_2026-10, community models via --config · port 8000 · [Repo](https://github.com/kyutai-labs/pocket-tts) · [▶️ Demo ↗](https://kyutai.org/pocket-tts) · [📖 Docs ↗](https://kyutai-labs.github.io/pocket-tts/) · [🌐 Site ↗](https://kyutai.org/pocket-tts) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pocket-tts/)</sub>
 
-<a name="espnet"></a>
-### #&#8288;18 [espnet](https://github.com/espnet/espnet) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · Apache-2.0 · Nov 2026</sub>
+<a name="dograh"></a>
+### #&#8288;18 [dograh](https://github.com/dograh-hq/dograh) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.3k · BSD-2-Clause · Nov 2026</sub>
 
-**PyTorch toolkit for speech recognition, TTS and translation with reproducible recipes.**
+**Visual builder for voice agents with telephony, a Vapi and Retell alternative.**
 
-ESPnet is a PyTorch speech processing toolkit covering ASR, TTS, speech translation, enhancement, diarization, speaker and language ID, singing synthesis and speech language models. It ships Kaldi-style run.sh recipes for 200+ corpora and hundreds of pretrained models on Hugging Face. Pretrained models run through an `espnet` CLI, a Python API or an MCP server.
+Dograh is a self-hostable platform for building inbound and outbound voice agents in a visual workflow editor, with a browser Test Audio and Test Chat panel. It integrates telephony providers such as Twilio, Vonage, Telnyx, Plivo and Asterisk ARI, and accepts your own LLM, TTS and STT providers. It also ships an MCP server so coding agents can create and edit workflows.
 
-- **+** One run.sh recipe structure per corpus, from data prep to scoring, across 200+ corpora
-- **+** Hundreds of pretrained models on Hugging Face, including OWSM multilingual ASR and translation
-- **+** Training scales with DDP, multi-node, Slurm/MPI and DeepSpeed
-- **+** Inference via CLI, Python, MCP server, or CPU/GPU Docker images
-- **−** Full recipe setup needs Kaldi-style tooling and a longer install than plain pip
-- **−** Research-oriented; recipes and configs have a steep learning curve
-- **−** Training needs the separate espnet[train] extra; some tasks need their own extras
-- **−** VAD and speech LM CLI/MCP tools are still in review
+- **+** Built-in telephony: Twilio, Vonage, Telnyx, Plivo, Vobiz, Cloudonix, Asterisk ARI
+- **+** Bring your own LLM, TTS, STT, or use the bundled stack with no keys
+- **+** MCP server lets coding agents create and edit workflows
+- **+** Python and Node SDKs for agent creation and outbound calls
+- **−** Quickstart opens a public trycloudflare.com tunnel by default
+- **−** Anonymous telemetry is on by default; opt out via ENABLE_TELEMETRY=false
+- **−** Signup is enabled by default and must be closed through .env
 
-<sub>GPU optional · Docker · Needs PyTorch, Hugging Face Hub · Models: PyTorch, OWSM, Conformer, E-Branchformer, VITS · [Repo](https://github.com/espnet/espnet) · [▶️ Demo ↗](https://huggingface.co/spaces/espnet/owsm-ctc-v4) · [📖 Docs ↗](https://espnet.github.io/espnet/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/espnet/)</sub>
+<sub>Compose · Needs Docker Compose, MinIO or S3-compatible storage, Telephony provider (optional) · Models: Any LLM, TTS and STT provider, Bundled Dograh LLM/TTS/STT stack · port 3010 · [Repo](https://github.com/dograh-hq/dograh) · [▶️ Demo ↗](https://app.dograh.com) · [📖 Docs ↗](https://docs.dograh.com) · [🌐 Site ↗](https://www.dograh.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/dograh/)</sub>
 
 <a name="kokoro-fastapi"></a>
 ### #&#8288;19 [Kokoro-FastAPI](https://github.com/remsky/kokoro-fastapi) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (61) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.7k · Apache-2.0 · Nov 2026</sub>
@@ -364,22 +363,23 @@ Synthesizes speech from a reference clip and its transcript using the F5-TTS dif
 
 <sub>Docker · Needs ffmpeg · Models: F5-TTS v1 Base, E2 TTS, Vocos and BigVGAN vocoders · port 7860 · [Repo](https://github.com/swivid/f5-tts) · [▶️ Demo ↗](https://huggingface.co/spaces/mrfakename/E2-F5-TTS) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/f5-tts/)</sub>
 
-<a name="dograh"></a>
-### #&#8288;21 [dograh](https://github.com/dograh-hq/dograh) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.3k · BSD-2-Clause · Nov 2026</sub>
+<a name="espnet"></a>
+### #&#8288;21 [espnet](https://github.com/espnet/espnet) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · Apache-2.0 · Nov 2026</sub>
 
-**Visual builder for voice agents with telephony, a Vapi and Retell alternative.**
+**PyTorch toolkit for speech recognition, TTS and translation with reproducible recipes.**
 
-Dograh is a self-hostable platform for building inbound and outbound voice agents in a visual workflow editor, with a browser Test Audio and Test Chat panel. It integrates telephony providers such as Twilio, Vonage, Telnyx, Plivo and Asterisk ARI, and accepts your own LLM, TTS and STT providers. It also ships an MCP server so coding agents can create and edit workflows.
+ESPnet is a PyTorch speech processing toolkit covering ASR, TTS, speech translation, enhancement, diarization, speaker and language ID, singing synthesis and speech language models. It ships Kaldi-style run.sh recipes for 200+ corpora and hundreds of pretrained models on Hugging Face. Pretrained models run through an `espnet` CLI, a Python API or an MCP server.
 
-- **+** Built-in telephony: Twilio, Vonage, Telnyx, Plivo, Vobiz, Cloudonix, Asterisk ARI
-- **+** Bring your own LLM, TTS, STT, or use the bundled stack with no keys
-- **+** MCP server lets coding agents create and edit workflows
-- **+** Python and Node SDKs for agent creation and outbound calls
-- **−** Quickstart opens a public trycloudflare.com tunnel by default
-- **−** Anonymous telemetry is on by default; opt out via ENABLE_TELEMETRY=false
-- **−** Signup is enabled by default and must be closed through .env
+- **+** One run.sh recipe structure per corpus, from data prep to scoring, across 200+ corpora
+- **+** Hundreds of pretrained models on Hugging Face, including OWSM multilingual ASR and translation
+- **+** Training scales with DDP, multi-node, Slurm/MPI and DeepSpeed
+- **+** Inference via CLI, Python, MCP server, or CPU/GPU Docker images
+- **−** Full recipe setup needs Kaldi-style tooling and a longer install than plain pip
+- **−** Research-oriented; recipes and configs have a steep learning curve
+- **−** Training needs the separate espnet[train] extra; some tasks need their own extras
+- **−** VAD and speech LM CLI/MCP tools are still in review
 
-<sub>Compose · Needs Docker Compose, MinIO or S3-compatible storage, Telephony provider (optional) · Models: Any LLM, TTS and STT provider, Bundled Dograh LLM/TTS/STT stack · port 3010 · [Repo](https://github.com/dograh-hq/dograh) · [▶️ Demo ↗](https://app.dograh.com) · [📖 Docs ↗](https://docs.dograh.com) · [🌐 Site ↗](https://www.dograh.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/dograh/)</sub>
+<sub>GPU optional · Docker · Needs PyTorch, Hugging Face Hub · Models: PyTorch, OWSM, Conformer, E-Branchformer, VITS · [Repo](https://github.com/espnet/espnet) · [▶️ Demo ↗](https://huggingface.co/spaces/espnet/owsm-ctc-v4) · [📖 Docs ↗](https://espnet.github.io/espnet/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/espnet/)</sub>
 
 <a name="fluidaudio"></a>
 ### #&#8288;22 [fluidaudio](https://github.com/fluidinference/fluidaudio) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: known (47) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · Apache-2.0 · Nov 2026</sub>
@@ -400,7 +400,7 @@ FluidAudio is a Swift package that runs CoreML-converted audio models on the App
 <sub>no GPU · Needs Swift 6.0+, Apple Neural Engine, CoreML, Hugging Face model downloads · Models: Parakeet TDT v3, Parakeet EOU, SenseVoice, Paraformer, Nemotron 3.5 Transcribe Lite · [Repo](https://github.com/fluidinference/fluidaudio) · [📖 Docs ↗](https://docs.fluidinference.com/introduction) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/fluidaudio/)</sub>
 
 <a name="mlx-audio"></a>
-### #&#8288;23 [mlx-audio](https://github.com/blaizzy/mlx-audio) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.3k · MIT · Nov 2026</sub>
+### #&#8288;23 [mlx-audio](https://github.com/blaizzy/mlx-audio) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.4k · MIT · Nov 2026</sub>
 
 **Python library for TTS, STT and speech models on Apple Silicon via MLX.**
 
@@ -487,7 +487,7 @@ pyannote.audio is a PyTorch-based Python library that labels who speaks when in 
 <sub>GPU optional · Needs ffmpeg, PyTorch, torchcodec, Hugging Face access token, pyannoteAI API key (precision-2 only) · Models: pyannote/speaker-diarization-community-1, pyannote/speaker-diarization-3.1, pyannote/speaker-diarization-precision-2 (hosted) · [Repo](https://github.com/pyannote/pyannote-audio) · [📖 Docs ↗](https://docs.pyannote.ai) · [🌐 Site ↗](https://pyannote.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pyannote-audio/)</sub>
 
 <a name="speech-recognition"></a>
-### #&#8288;28 [speech_recognition](https://github.com/uberi/speech_recognition) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.0k · BSD-3-Clause · Nov 2026</sub>
+### #&#8288;28 [speech_recognition](https://github.com/uberi/speech_recognition) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.0k · BSD-3-Clause · Nov 2026</sub>
 
 **Python library wrapping many speech-to-text engines and APIs behind one interface.**
 
@@ -522,26 +522,8 @@ AutoSubs is a desktop app that transcribes audio or video to timestamped subtitl
 
 <sub>RAM ≥ 1 GB · Needs DaVinci Resolve (optional), Adobe Premiere Pro / After Effects (optional) · Models: Whisper (GGML), Moonshine, Parakeet, Canary, SenseVoice · [Repo](https://github.com/tmoroney/auto-subs) · [📖 Docs ↗](https://deepwiki.com/tmoroney/auto-subs) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/auto-subs/)</sub>
 
-<a name="speakr"></a>
-### #&#8288;30 [Speakr](https://github.com/murtaza-nasir/speakr) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.2k · AGPL-3.0 · Nov 2026</sub>
-
-**Self-hosted transcription with speaker labels, summaries and chat over recordings.**
-
-Speakr is a Flask and Vue web app that records or imports audio, transcribes it through a configurable ASR backend (WhisperX, OpenAI, Mistral Voxtral, AssemblyAI and others), and generates summaries, action items and events with an LLM. It adds per-recording chat, semantic search across the library, multi-user OIDC login, sharing, retention policies and a REST API with webhooks. Storage is SQLite by default or PostgreSQL.
-
-- **+** Many ASR connectors, auto-detected from config, including self-hosted WhisperX and VibeVoice
-- **+** Speaker diarization, plus cross-recording voice profiles with the WhisperX backend
-- **+** Multi-user with OIDC SSO, groups, sharing, per-user quotas and retention policies
-- **+** REST API with Swagger, signed webhooks, watched import folder and templated auto-export
-- **−** Voice profiles and top-quality diarization need a separate WhisperX container with a GPU
-- **−** Summaries and chat need an external LLM endpoint, cloud or local
-- **−** Lite image replaces Inquire semantic search with basic text search
-- **−** Versioned 0.10.x alpha; MOSI and other cloud connectors send audio to third parties
-
-<sub>GPU optional · Docker · Needs OpenAI-compatible LLM endpoint (OpenRouter, OpenAI or local), ASR backend (WhisperX service or cloud API), SQLite or PostgreSQL · Models: WhisperX, OpenAI Whisper and gpt-4o-transcribe-diarize, Mistral Voxtral, AssemblyAI, VibeVoice ASR · port 8899 · [Repo](https://github.com/murtaza-nasir/speakr) · [📖 Docs ↗](https://murtaza-nasir.github.io/speakr/getting-started) · [🌐 Site ↗](https://murtaza-nasir.github.io/speakr) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/speakr/)</sub>
-
 <a name="applio"></a>
-### #&#8288;31 [applio](https://github.com/iahispano/applio) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.1k · MIT · Nov 2026</sub>
+### #&#8288;30 [applio](https://github.com/iahispano/applio) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.1k · MIT · Nov 2026</sub>
 
 **Voice conversion tool with a Gradio UI, training and plugin support.**
 
@@ -559,7 +541,7 @@ Applio converts the voice in an audio clip to another voice and includes model t
 <sub>Docker + Compose · Needs Gradio, TensorBoard · [Repo](https://github.com/iahispano/applio) · [▶️ Demo ↗](https://applio.org/playground) · [📖 Docs ↗](https://docs.applio.org) · [🌐 Site ↗](https://applio.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/applio/)</sub>
 
 <a name="realtimestt"></a>
-### #&#8288;32 [realtimestt](https://github.com/koljab/realtimestt) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;31 [realtimestt](https://github.com/koljab/realtimestt) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · Apache-2.0 · Nov 2026</sub>
 
 **Python speech-to-text library with VAD, wake words and realtime transcription.**
 
@@ -575,6 +557,24 @@ RealtimeSTT is a Python library that listens to a microphone or fed PCM audio, d
 - **−** The nemotron-ort extra pins onnxruntime 1.23.2 and cannot share an environment with parakeet-onnx
 
 <sub>GPU optional · Docker + Compose · Needs PortAudio, faster-whisper, sherpa-onnx, FastAPI, Uvicorn · Models: faster-whisper, whisper.cpp, OpenAI Whisper, Moonshine, sherpa-onnx · port 8010 · [Repo](https://github.com/koljab/realtimestt) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/realtimestt/)</sub>
+
+<a name="speakr"></a>
+### #&#8288;32 [Speakr](https://github.com/murtaza-nasir/speakr) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.2k · AGPL-3.0 · Nov 2026</sub>
+
+**Self-hosted transcription with speaker labels, summaries and chat over recordings.**
+
+Speakr is a Flask and Vue web app that records or imports audio, transcribes it through a configurable ASR backend (WhisperX, OpenAI, Mistral Voxtral, AssemblyAI and others), and generates summaries, action items and events with an LLM. It adds per-recording chat, semantic search across the library, multi-user OIDC login, sharing, retention policies and a REST API with webhooks. Storage is SQLite by default or PostgreSQL.
+
+- **+** Many ASR connectors, auto-detected from config, including self-hosted WhisperX and VibeVoice
+- **+** Speaker diarization, plus cross-recording voice profiles with the WhisperX backend
+- **+** Multi-user with OIDC SSO, groups, sharing, per-user quotas and retention policies
+- **+** REST API with Swagger, signed webhooks, watched import folder and templated auto-export
+- **−** Voice profiles and top-quality diarization need a separate WhisperX container with a GPU
+- **−** Summaries and chat need an external LLM endpoint, cloud or local
+- **−** Lite image replaces Inquire semantic search with basic text search
+- **−** Versioned 0.10.x alpha; MOSI and other cloud connectors send audio to third parties
+
+<sub>GPU optional · Docker · Needs OpenAI-compatible LLM endpoint (OpenRouter, OpenAI or local), ASR backend (WhisperX service or cloud API), SQLite or PostgreSQL · Models: WhisperX, OpenAI Whisper and gpt-4o-transcribe-diarize, Mistral Voxtral, AssemblyAI, VibeVoice ASR · port 8899 · [Repo](https://github.com/murtaza-nasir/speakr) · [📖 Docs ↗](https://murtaza-nasir.github.io/speakr/getting-started) · [🌐 Site ↗](https://murtaza-nasir.github.io/speakr) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/speakr/)</sub>
 
 <a name="voiceink"></a>
 ### #&#8288;33 [voiceink](https://github.com/beingpax/voiceink) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.2k · custom license · Nov 2026</sub>
@@ -594,7 +594,7 @@ VoiceInk is a Swift macOS app that transcribes speech to text on-device using wh
 <sub>Needs macOS 15.0+ · Models: whisper.cpp (Whisper), Parakeet (FluidAudio), GGUF via transcribe.cpp, SenseVoice Small · [Repo](https://github.com/beingpax/voiceink) · [🌐 Site ↗](https://tryvoiceink.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/voiceink/)</sub>
 
 <a name="openless"></a>
-### #&#8288;34 [openless](https://github.com/open-less/openless) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.2k · AGPL-3.0 · Nov 2026</sub>
+### #&#8288;34 [openless](https://github.com/open-less/openless) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.2k · AGPL-3.0 · Nov 2026</sub>
 
 **Push-to-talk dictation that inserts AI-polished text at the cursor.**
 
@@ -666,7 +666,7 @@ yovoice is a desktop app for macOS, Windows and Linux that generates speech, clo
 <sub>GPU optional · Docker · Needs audio.cpp, WebView2 Runtime (Windows), WebKitGTK 4.1 (Linux) · Models: IndexTTS 2.0/2.5, Qwen3-TTS, VoxCPM2, Kokoro-82M, XTTS v2 · [Repo](https://github.com/leemysw/yovoice) · [📖 Docs ↗](https://github.com/leemysw/yovoice/blob/main/docs/cli.md) · [🌐 Site ↗](https://yovoice.leemysw.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/yovoice/)</sub>
 
 <a name="transcribe-cpp"></a>
-### #&#8288;38 [transcribe.cpp](https://github.com/handy-computer/transcribe.cpp) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (35) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · MIT · Nov 2026</sub>
+### #&#8288;38 [transcribe.cpp](https://github.com/handy-computer/transcribe.cpp) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (35) · Freshness: active (100) · Maintenance: healthy (80) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · MIT · Nov 2026</sub>
 
 **C++ speech-to-text library running many ASR models from GGUF files.**
 
@@ -719,26 +719,8 @@ Python client for the hosted ElevenLabs HTTP API, with sync and async clients. I
 
 <sub>no GPU · Needs ElevenLabs API key, ElevenLabs cloud API · Models: eleven_v4, eleven_v4_turbo, eleven_multilingual_v2, eleven_flash_v2_5, scribe_v2 · [Repo](https://github.com/elevenlabs/elevenlabs-python) · [📖 Docs ↗](https://elevenlabs.io/docs/api-reference) · [🌐 Site ↗](https://elevenlabs.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/elevenlabs-python/)</sub>
 
-<a name="voxtype"></a>
-### #&#8288;41 [voxtype](https://github.com/peteonrails/voxtype) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: niche (28) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Nov 2026</sub>
-
-**Push-to-talk voice dictation for Linux that types text at the cursor.**
-
-Voxtype is a Rust daemon for Linux that records while a hotkey is held, transcribes locally, and types the result at the cursor via wtype, dotool, ydotool or the clipboard. It supports nine engines (Whisper, Parakeet, Moonshine, SenseVoice, Paraformer, Dolphin, Omnilingual, Cohere Transcribe, OpenVINO Whisper) with optional Vulkan, CUDA, MIGraphX or Intel NPU acceleration. A meeting mode adds speaker attribution and export.
-
-- **+** Nine local engines switchable with one config line, loaded on demand to save memory
-- **+** Compositor keybindings for Hyprland, Sway, River, KDE and GNOME, with typing fallback chain
-- **+** Meeting mode exports Markdown, JSON, SRT or VTT; optional LLM post-processing via a pipe
-- **+** Packages for AUR, .deb and .rpm; separate CUDA 12, CUDA 13 and Vulkan binaries
-- **−** Linux-focused; requires glibc 2.38+ (Ubuntu 24.04+, Fedora 39+, Debian Trixie+)
-- **−** Built-in hotkey on X11 needs input group membership, which exposes all keystrokes
-- **−** KDE has no key-release events, so only toggle mode works there
-- **−** Whisper and ONNX engines ship as separate binaries; Metal and ROCm need source builds
-
-<sub>GPU optional · Docker + Compose · Needs PipeWire or PulseAudio, wtype, dotool or ydotool (fallback), Vulkan runtime (optional), OpenVINO GenAI SDK (optional), Ollama (optional, post-processing and summaries) · Models: Whisper (whisper.cpp), Parakeet, Moonshine, SenseVoice, Paraformer · [Repo](https://github.com/peteonrails/voxtype) · [🌐 Site ↗](https://voxtype.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/voxtype/)</sub>
-
 <a name="rtranslator"></a>
-### #&#8288;42 [rtranslator](https://github.com/niedev/rtranslator) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (76) · Freshness: active (92) · Maintenance: fair (69) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · Apache-2.0 · Oct 2026</sub>
+### #&#8288;41 [rtranslator](https://github.com/niedev/rtranslator) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (76) · Freshness: active (92) · Maintenance: fair (69) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · Apache-2.0 · Oct 2026</sub>
 
 **Offline speech and text translator app for Android.**
 
@@ -756,7 +738,7 @@ RTranslator is an Android app that translates speech and text on the phone, usin
 <sub>RAM ≥ 6 GB · no GPU · Needs Android system TTS (Google TTS recommended), ONNX Runtime, Bluetooth LE · Models: Whisper-Small-244M (ONNX int8), NLLB-Distilled-600M (ONNX int8), Mozilla Bergamot (3.0 beta), Madlad 400 3B (3.0 beta), HY-MT 1.5 1.8B (3.0 beta) · [Repo](https://github.com/niedev/rtranslator) · [📖 Docs ↗](https://github.com/niedev/RTranslator/blob/v2.00/Sideloading.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/rtranslator/)</sub>
 
 <a name="whisperlive"></a>
-### #&#8288;43 [WhisperLive](https://github.com/collabora/whisperlive) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · MIT · Nov 2026</sub>
+### #&#8288;42 [WhisperLive](https://github.com/collabora/whisperlive) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · MIT · Nov 2026</sub>
 
 **Near-real-time Whisper transcription server with WebSocket and REST clients.**
 
@@ -772,6 +754,24 @@ WhisperLive runs a WebSocket server that streams microphone, file, RTSP or HLS a
 - **−** Local microphone use requires PortAudio and Python 3.12
 
 <sub>GPU optional · Docker · Needs PortAudio, Python 3.12, faster-whisper, TensorRT-LLM (tensorrt backend), OpenVINO (openvino backend), pyannote.audio (optional, diarization) · Models: Whisper, faster-whisper (CTranslate2), TensorRT engines, OpenVINO Whisper models · port 9090 · [Repo](https://github.com/collabora/whisperlive) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/whisperlive/)</sub>
+
+<a name="voxtype"></a>
+### #&#8288;43 [voxtype](https://github.com/peteonrails/voxtype) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: niche (28) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Nov 2026</sub>
+
+**Push-to-talk voice dictation for Linux that types text at the cursor.**
+
+Voxtype is a Rust daemon for Linux that records while a hotkey is held, transcribes locally, and types the result at the cursor via wtype, dotool, ydotool or the clipboard. It supports nine engines (Whisper, Parakeet, Moonshine, SenseVoice, Paraformer, Dolphin, Omnilingual, Cohere Transcribe, OpenVINO Whisper) with optional Vulkan, CUDA, MIGraphX or Intel NPU acceleration. A meeting mode adds speaker attribution and export.
+
+- **+** Nine local engines switchable with one config line, loaded on demand to save memory
+- **+** Compositor keybindings for Hyprland, Sway, River, KDE and GNOME, with typing fallback chain
+- **+** Meeting mode exports Markdown, JSON, SRT or VTT; optional LLM post-processing via a pipe
+- **+** Packages for AUR, .deb and .rpm; separate CUDA 12, CUDA 13 and Vulkan binaries
+- **−** Linux-focused; requires glibc 2.38+ (Ubuntu 24.04+, Fedora 39+, Debian Trixie+)
+- **−** Built-in hotkey on X11 needs input group membership, which exposes all keystrokes
+- **−** KDE has no key-release events, so only toggle mode works there
+- **−** Whisper and ONNX engines ship as separate binaries; Metal and ROCm need source builds
+
+<sub>GPU optional · Docker + Compose · Needs PipeWire or PulseAudio, wtype, dotool or ydotool (fallback), Vulkan runtime (optional), OpenVINO GenAI SDK (optional), Ollama (optional, post-processing and summaries) · Models: Whisper (whisper.cpp), Parakeet, Moonshine, SenseVoice, Paraformer · [Repo](https://github.com/peteonrails/voxtype) · [🌐 Site ↗](https://voxtype.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/voxtype/)</sub>
 
 <a name="faster-whisper"></a>
 ### #&#8288;44 [faster-whisper](https://github.com/systran/faster-whisper) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: widely used (90) · Freshness: active (82) · Maintenance: fair (61) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 27k · MIT · Nov 2026</sub>
@@ -828,7 +828,7 @@ RealtimeTTS is a Python text-to-speech library that takes strings, generators or
 <sub>GPU optional · Docker · Needs PortAudio, mpv (some engines), NVIDIA driver (Qwen GPU mode) · Models: Qwen3-TTS, Inflect, Coqui XTTS, Kokoro, Piper · port 8080 · [Repo](https://github.com/koljab/realtimetts) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/realtimetts/)</sub>
 
 <a name="typewhisper-mac"></a>
-### #&#8288;47 [typewhisper-mac](https://github.com/typewhisper/typewhisper-mac) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (31) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · GPL-3.0 · Nov 2026</sub>
+### #&#8288;47 [typewhisper-mac](https://github.com/typewhisper/typewhisper-mac) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (31) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · GPL-3.0 · Nov 2026</sub>
 
 **macOS menu bar dictation with local or cloud speech-to-text and workflows.**
 
@@ -971,26 +971,8 @@ VoxCPM2 is a 2B-parameter text-to-speech model on a MiniCPM-4 backbone that gene
 
 <sub>GPU required · Docker + Compose · Needs PyTorch >= 2.5.0, CUDA >= 12.0, Python 3.10-3.12 · Models: VoxCPM2, VoxCPM1.5, VoxCPM-0.5B, GGUF (via llama.cpp-omni) · port 8808 · [Repo](https://github.com/openbmb/voxcpm) · [▶️ Demo ↗](https://huggingface.co/spaces/OpenBMB/VoxCPM-Demo) · [📖 Docs ↗](https://voxcpm.readthedocs.io/en/latest/) · [🌐 Site ↗](https://github.com/OpenBMB/VoxCPM/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/voxcpm/)</sub>
 
-<a name="tts-webui"></a>
-### #&#8288;55 [tts-webui](https://github.com/rsxdalv/tts-webui) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: known (47) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · MIT · Nov 2026</sub>
-
-**Web UI that runs many open text-to-speech and audio models.**
-
-TTS WebUI puts dozens of open speech and audio models (Bark, Tortoise, StyleTTS2, MusicGen, RVC, Whisper, Demucs and others) behind a Gradio UI on port 7770 and a React UI on port 3000. Models beyond the core set install as pip-based extensions. An OpenAI-compatible TTS extension serves /v1/audio/speech for clients such as Silly Tavern and OpenWebUI.
-
-- **+** Covers TTS, music generation, voice conversion and transcription models in one interface
-- **+** Extension system with in-app marketplace; most models install on demand
-- **+** OpenAI-compatible speech endpoint works with Silly Tavern and OpenWebUI
-- **+** Installer, Docker Compose and manual install paths are all documented
-- **−** Base install is about 10.7 GB, plus 2-8 GB per model
-- **−** Combined dependencies trigger pip conflict warnings; README calls them normal
-- **−** Python 3.12 not supported; manual install needs 3.10 or 3.11
-- **−** Extension updates are manual and need an app restart
-
-<sub>GPU optional · Docker + Compose · Needs Python 3.10/3.11, PyTorch, ffmpeg, NodeJS 22.9.0 (React UI), SQLite · Models: Bark, Tortoise, StyleTTS2, XTTSv2, F5-TTS · port 7770 · [Repo](https://github.com/rsxdalv/tts-webui) · [📖 Docs ↗](https://github.com/rsxdalv/tts-webui/blob/main/documentation/manual_installation.md) · [🌐 Site ↗](https://rsxdalv.github.io/tts-webui-extension-catalog/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/tts-webui/)</sub>
-
 <a name="fish-speech"></a>
-### #&#8288;56 [fish-speech](https://github.com/fishaudio/fish-speech) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: widely used (93) · Freshness: recent (70) · Maintenance: fair (62) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 34k · custom license · Oct 2026</sub>
+### #&#8288;55 [fish-speech](https://github.com/fishaudio/fish-speech) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: widely used (93) · Freshness: recent (70) · Maintenance: fair (62) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 34k · custom license · Oct 2026</sub>
 
 **Expressive multi-speaker text-to-speech models with voice cloning.**
 
@@ -1008,7 +990,7 @@ Fish Speech is the code and weights for Fish Audio's TTS models: Drama 3 (35B-A3
 <sub>Docker + Compose · Needs PyTorch, Hugging Face model weights · Models: Drama 3 (35B-A3B), S2-Pro (4B) · [Repo](https://github.com/fishaudio/fish-speech) · [▶️ Demo ↗](https://fish.audio/) · [📖 Docs ↗](https://speech.fish.audio/install/) · [🌐 Site ↗](https://fish.audio/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/fish-speech/)</sub>
 
 <a name="whisperx"></a>
-### #&#8288;57 [whisperx](https://github.com/m-bain/whisperx) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: widely used (90) · Freshness: active (99) · Maintenance: patchy (35) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 26k · BSD-2-Clause · Nov 2026</sub>
+### #&#8288;56 [whisperx](https://github.com/m-bain/whisperx) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: widely used (90) · Freshness: active (99) · Maintenance: patchy (35) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 26k · BSD-2-Clause · Nov 2026</sub>
 
 **Batched Whisper transcription with word timestamps and speaker diarization.**
 
@@ -1026,7 +1008,7 @@ WhisperX is a Python CLI and library that transcribes audio with Whisper through
 <sub>GPU optional · Needs CUDA toolkit 12.8 (GPU only), ffmpeg, Hugging Face token (diarization), pyannote-audio, faster-whisper · Models: Whisper (large-v2, large-v3, medium, small, base), wav2vec2 alignment models, pyannote speaker-diarization-community-1, silero-vad · [Repo](https://github.com/m-bain/whisperx) · [▶️ Demo ↗](https://replicate.com/victor-upmeet/whisperx) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/whisperx/)</sub>
 
 <a name="hyprwhspr"></a>
-### #&#8288;58 [hyprwhspr](https://github.com/goodroot/hyprwhspr) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Nov 2026</sub>
+### #&#8288;57 [hyprwhspr](https://github.com/goodroot/hyprwhspr) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Nov 2026</sub>
 
 **System-wide speech-to-text dictation for Linux with local or cloud backends.**
 
@@ -1044,7 +1026,7 @@ hyprwhspr is a Linux dictation tool that records on a hotkey (Super+Alt+D by def
 <sub>GPU optional · Needs systemd, Python 3.11-3.15, wl-clipboard, wtype, xdotool, gtk4 + PyCairo (optional), Waybar (optional) · Models: Parakeet, Whisper, Qwen3-ASR, Cohere Transcribe, ElevenLabs · [Repo](https://github.com/goodroot/hyprwhspr) · [📖 Docs ↗](https://hyprwhspr.com/docs/) · [🌐 Site ↗](https://hyprwhspr.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/hyprwhspr/)</sub>
 
 <a name="index-tts"></a>
-### #&#8288;59 [IndexTTS](https://github.com/index-tts/index-tts) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: weak (27) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 25k · custom license · Sep 2026</sub>
+### #&#8288;58 [IndexTTS](https://github.com/index-tts/index-tts) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: weak (27) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 25k · custom license · Sep 2026</sub>
 
 **Zero-shot TTS with emotion, speed and pronunciation control.**
 
@@ -1062,7 +1044,7 @@ Clones a voice from one reference clip and synthesizes speech in Chinese, Englis
 <sub>Needs uv · Models: IndexTTS-2.5, IndexTTS-2, IndexTTS-1.5 (legacy) · port 7860 · [Repo](https://github.com/index-tts/index-tts) · [▶️ Demo ↗](https://huggingface.co/spaces/IndexTeam/IndexTTS-2.5-Demo) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/index-tts/)</sub>
 
 <a name="argmax-oss-swift"></a>
-### #&#8288;60 [argmax-oss-swift](https://github.com/argmaxinc/argmax-oss-swift) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: fair (52) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.5k · MIT · Oct 2026</sub>
+### #&#8288;59 [argmax-oss-swift](https://github.com/argmaxinc/argmax-oss-swift) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: fair (52) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.5k · MIT · Oct 2026</sub>
 
 **Swift SDK for on-device speech-to-text, diarization and TTS on Apple devices.**
 
@@ -1080,7 +1062,7 @@ Swift package with three Core ML libraries: WhisperKit for Whisper transcription
 <sub>Needs Xcode 16+, macOS 14+, git-lfs (CLI model download) · Models: OpenAI Whisper (Core ML), Pyannote, Qwen3-TTS 0.6B and 1.7B · port 50060 · [Repo](https://github.com/argmaxinc/argmax-oss-swift) · [📖 Docs ↗](https://swiftpackageindex.com/argmaxinc/argmax-oss-swift) · [🌐 Site ↗](https://argmaxinc.com/blog) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/argmax-oss-swift/)</sub>
 
 <a name="amical"></a>
-### #&#8288;61 [amical](https://github.com/amicalhq/amical) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Nov 2026</sub>
+### #&#8288;60 [amical](https://github.com/amicalhq/amical) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Nov 2026</sub>
 
 **Push-to-talk dictation app for macOS and Windows with local Whisper and Parakeet.**
 
@@ -1098,7 +1080,7 @@ Amical is an Electron desktop app that transcribes speech and inserts the text a
 <sub>GPU optional · Needs Ollama (optional), LM Studio or OpenAI-compatible server (optional), OpenRouter (optional) · Models: Whisper (Tiny to Large v3 Turbo), Parakeet v3, Ollama, OpenAI-compatible APIs · [Repo](https://github.com/amicalhq/amical) · [📖 Docs ↗](https://amical.ai/docs) · [🌐 Site ↗](https://amical.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/amical/)</sub>
 
 <a name="abogen"></a>
-### #&#8288;62 [abogen](https://github.com/denizsafak/abogen) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: popular (63) · Freshness: active (90) · Maintenance: patchy (49) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.3k · MIT · Nov 2026</sub>
+### #&#8288;61 [abogen](https://github.com/denizsafak/abogen) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: popular (63) · Freshness: active (90) · Maintenance: patchy (49) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.3k · MIT · Nov 2026</sub>
 
 **Converts ePub, PDF and text files to audiobooks with subtitles using Kokoro-82M.**
 
@@ -1116,7 +1098,7 @@ Abogen turns ePub, PDF, text, markdown and subtitle files into speech with the K
 <sub>GPU optional · Compose · Needs espeak-ng, PyTorch · Models: Kokoro-82M, Supertonic TTS · port 8808 · [Repo](https://github.com/denizsafak/abogen) · [▶️ Demo ↗](https://github.com/user-attachments/assets/094ba3df-7d66-494a-bc31-0e4b41d0b865) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/abogen/)</sub>
 
 <a name="kittentts"></a>
-### #&#8288;63 [kittentts](https://github.com/kittenml/kittentts) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: widely used (84) · Freshness: active (92) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;62 [kittentts](https://github.com/kittenml/kittentts) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: widely used (84) · Freshness: active (92) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · Apache-2.0 · Nov 2026</sub>
 
 **Multilingual text-to-speech models from 4 MB to 1.7B parameters, with voice cloning.**
 
@@ -1133,26 +1115,8 @@ Kitten-TTS is a Python library and family of text-to-speech models loaded throug
 
 <sub>RAM ≥ 6 GB · GPU optional · Needs Python 3.10+, PyTorch, ONNX Runtime, Whisper (reference transcripts) · Models: ONNX int8/int4, PyTorch float32, GGUF (llama.cpp fork), MLX, vLLM · [Repo](https://github.com/kittenml/kittentts) · [▶️ Demo ↗](https://huggingface.co/spaces/KittenML/KittenTTS-Demo) · [📖 Docs ↗](https://github.com/KittenML/KittenTTS/blob/main/docs/api.md) · [🌐 Site ↗](https://kittenml.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/kittentts/)</sub>
 
-<a name="funclip"></a>
-### #&#8288;64 [funclip](https://github.com/modelscope/funclip) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: popular (66) · Freshness: active (100) · Maintenance: patchy (45) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.7k · MIT · Nov 2026</sub>
-
-**Clip videos by selecting text or speakers from an ASR transcript.**
-
-FunClip runs FunASR Paraformer speech recognition on a video, then lets you pick transcript segments or speaker IDs and cuts the matching clips, with SRT subtitles for the full video and the clip. It runs as a local Gradio app on port 7860, with a command-line mode and optional LLM-assisted segment selection. Backends include Paraformer, Fun-ASR-Nano, SenseVoice and a MOSS vLLM path.
-
-- **+** Paraformer gives token-level timestamps, so clips cut precisely on selected text
-- **+** CAM++ speaker recognition allows clipping all segments from one speaker
-- **+** Gradio UI plus a two-stage CLI (recognize, then clip) for scripting
-- **+** Optional LLM clipping via OpenAI-compatible gateways or TwelveLabs Pegasus video model
-- **−** Default models are tuned for Chinese; English uses a separate Paraformer model via -l en
-- **−** MOSS backend has only segment-level timestamps and needs a separate vLLM service
-- **−** No Docker setup in the repo; Python environment and PyTorch must be installed manually
-- **−** Reverse period selection and silence removal are still unchecked on the roadmap
-
-<sub>GPU optional · Needs Python 3.12, PyTorch and torchaudio, funasr>=1.4.9, Gradio 4, Pillow, vLLM (MOSS backend only) · Models: Paraformer-Large, SeACo-Paraformer, CAM++, Fun-ASR-Nano, SenseVoice · port 7860 · [Repo](https://github.com/modelscope/funclip) · [▶️ Demo ↗](https://huggingface.co/spaces/FunAudioLLM/FunClip) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/funclip/)</sub>
-
 <a name="porcupine"></a>
-### #&#8288;65 [porcupine](https://github.com/picovoice/porcupine) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: popular (58) · Freshness: active (86) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.0k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;63 [porcupine](https://github.com/picovoice/porcupine) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: popular (58) · Freshness: active (86) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.0k · Apache-2.0 · Nov 2026</sub>
 
 **On-device wake word detection engine with SDKs for many platforms.**
 
@@ -1169,8 +1133,26 @@ Porcupine is a wake word engine that runs a neural network on-device to detect o
 
 <sub>no GPU · Needs Picovoice AccessKey (Picovoice Console) · Models: Porcupine keyword files (.ppn), porcupine_params.pv model · [Repo](https://github.com/picovoice/porcupine) · [▶️ Demo ↗](https://picovoice.ai/demos/lamp/) · [🌐 Site ↗](https://picovoice.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/porcupine/)</sub>
 
+<a name="tts-webui"></a>
+### #&#8288;64 [tts-webui](https://github.com/rsxdalv/tts-webui) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: known (47) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · MIT · Nov 2026</sub>
+
+**Web UI that runs many open text-to-speech and audio models.**
+
+TTS WebUI puts dozens of open speech and audio models (Bark, Tortoise, StyleTTS2, MusicGen, RVC, Whisper, Demucs and others) behind a Gradio UI on port 7770 and a React UI on port 3000. Models beyond the core set install as pip-based extensions. An OpenAI-compatible TTS extension serves /v1/audio/speech for clients such as Silly Tavern and OpenWebUI.
+
+- **+** Covers TTS, music generation, voice conversion and transcription models in one interface
+- **+** Extension system with in-app marketplace; most models install on demand
+- **+** OpenAI-compatible speech endpoint works with Silly Tavern and OpenWebUI
+- **+** Installer, Docker Compose and manual install paths are all documented
+- **−** Base install is about 10.7 GB, plus 2-8 GB per model
+- **−** Combined dependencies trigger pip conflict warnings; README calls them normal
+- **−** Python 3.12 not supported; manual install needs 3.10 or 3.11
+- **−** Extension updates are manual and need an app restart
+
+<sub>GPU optional · Docker + Compose · Needs Python 3.10/3.11, PyTorch, ffmpeg, NodeJS 22.9.0 (React UI), SQLite · Models: Bark, Tortoise, StyleTTS2, XTTSv2, F5-TTS · port 7770 · [Repo](https://github.com/rsxdalv/tts-webui) · [📖 Docs ↗](https://github.com/rsxdalv/tts-webui/blob/main/documentation/manual_installation.md) · [🌐 Site ↗](https://rsxdalv.github.io/tts-webui-extension-catalog/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/tts-webui/)</sub>
+
 <a name="murmure"></a>
-### #&#8288;66 [murmure](https://github.com/kieirra/murmure) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · AGPL-3.0 · Nov 2026</sub>
+### #&#8288;65 [murmure](https://github.com/kieirra/murmure) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · AGPL-3.0 · Nov 2026</sub>
 
 **Offline speech-to-text dictation app using NVIDIA Parakeet TDT 0.6B v3.**
 
@@ -1187,26 +1169,25 @@ Murmure is a Tauri desktop app that transcribes speech locally with an int8 ONNX
 
 <sub>Needs Microsoft Visual C++ Redistributable (Windows) · Models: Parakeet TDT 0.6B v3 (int8 ONNX) · [Repo](https://github.com/kieirra/murmure) · [📖 Docs ↗](https://docs.murmure.app) · [🌐 Site ↗](https://murmure.al1x-ai.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/murmure/)</sub>
 
-<a name="sensevoice"></a>
-### #&#8288;67 [sensevoice](https://github.com/qwenaudio/sensevoice) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: weak (30) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.8k · MIT · Sep 2026</sub>
+<a name="openreader"></a>
+### #&#8288;66 [OpenReader](https://github.com/richardr1126/openreader) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 605 · MIT · Nov 2026</sub>
 
-**Multilingual speech recognition model with emotion and audio-event tags.**
+**Text-to-speech reader for EPUB, PDF, TXT, MD and DOCX with read-along highlighting.**
 
-SenseVoice is a speech model that does ASR, spoken language ID, speech emotion recognition and audio event detection in one non-autoregressive model. The released SenseVoiceSmall checkpoint covers Mandarin, Cantonese, English, Japanese and Korean. It runs through FunASR in Python, as ONNX or Libtorch exports, as a FastAPI service, or as a GGUF binary on CPU.
+OpenReader is a Next.js document reader that narrates EPUB, PDF, TXT, MD and DOCX files with synchronized read-along highlighting. It supports local Kokoro, self-hosted OpenAI-compatible TTS servers and cloud APIs, and exports audiobooks as M4B or MP3. It runs as a self-hosted web app or as a desktop app for macOS, Windows and Linux.
 
-- **+** One model outputs transcript, language ID, emotion tag and audio-event tag
-- **+** README reports over 5x faster than Whisper-Small in its benchmark setup
-- **+** Multiple runtimes: FunASR Python, ONNX, Libtorch, FastAPI, and a GGUF binary without Python
-- **+** Includes finetuning scripts and a bounded-memory long-audio script that needs no VAD
-- **−** Released checkpoint supports only 5 languages, not the 50+ cited for the research work
-- **−** Speaker diarization needs separate FSMN-VAD and CAM++ models; accuracy not validated
-- **−** Direct inference limited to 30 seconds; longer audio needs VAD or windowing
-- **−** Event detection is weaker than specialized AED models, per the README
+- **+** Word-by-word highlighting via ONNX Whisper alignment; layout-aware PDF parsing with PP-DocLayoutV3
+- **+** Many TTS backends: local Kokoro, Kokoro-FastAPI, Orpheus-FastAPI, OpenAI, Replicate, DeepInfra, ElevenLabs
+- **+** Audiobook export to M4B or MP3 from the cached playback audio
+- **+** Desktop installers need no server, Docker or account; self-host supports SQLite or Postgres
+- **−** Full self-host stack involves a compute worker on NATS JetStream and S3-compatible storage
+- **−** Available languages depend on the chosen TTS provider and voice
+- **−** Native iPhone, iPad and Mac app is a separate TestFlight build
 
-<sub>GPU optional · Docker + Compose · Needs funasr, ffmpeg, FSMN-VAD, CAM++ (diarization only) · Models: SenseVoiceSmall, ONNX, Libtorch, GGUF · port 50000 · [Repo](https://github.com/qwenaudio/sensevoice) · [▶️ Demo ↗](https://huggingface.co/spaces/FunAudioLLM/SenseVoice) · [📖 Docs ↗](https://github.com/modelscope/FunASR/blob/main/docs/tutorial/README.md) · [🌐 Site ↗](https://www.funasr.com/en/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/sensevoice/)</sub>
+<sub>GPU optional · Docker · Needs NATS JetStream, SeaweedFS or S3-compatible storage, SQLite or Postgres · Models: Kokoro, KittenTTS, Orpheus, Supertonic, OpenAI TTS · [Repo](https://github.com/richardr1126/openreader) · [📖 Docs ↗](https://docs.openreader.richardr.dev/) · [🌐 Site ↗](https://openreader.richardr.dev/download) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openreader/)</sub>
 
 <a name="tensorflowasr"></a>
-### #&#8288;68 [tensorflowasr](https://github.com/tensorspeech/tensorflowasr) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (2) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;67 [tensorflowasr](https://github.com/tensorspeech/tensorflowasr) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (2) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · Apache-2.0 · Nov 2026</sub>
 
 **Train and run speech recognition models in TensorFlow 2, with TFLite export.**
 
@@ -1223,25 +1204,8 @@ TensorFlowASR implements ASR architectures in TensorFlow 2: Conformer, ContextNe
 
 <sub>GPU optional · Docker + Compose · Needs TensorFlow, tensorflow-text, uv · Models: Conformer, Streaming Conformer, ContextNet, RNN Transducer, DeepSpeech2 · [Repo](https://github.com/tensorspeech/tensorflowasr) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/tensorflowasr/)</sub>
 
-<a name="openreader"></a>
-### #&#8288;69 [OpenReader](https://github.com/richardr1126/openreader) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 604 · MIT · Nov 2026</sub>
-
-**Text-to-speech reader for EPUB, PDF, TXT, MD and DOCX with read-along highlighting.**
-
-OpenReader is a Next.js document reader that narrates EPUB, PDF, TXT, MD and DOCX files with synchronized read-along highlighting. It supports local Kokoro, self-hosted OpenAI-compatible TTS servers and cloud APIs, and exports audiobooks as M4B or MP3. It runs as a self-hosted web app or as a desktop app for macOS, Windows and Linux.
-
-- **+** Word-by-word highlighting via ONNX Whisper alignment; layout-aware PDF parsing with PP-DocLayoutV3
-- **+** Many TTS backends: local Kokoro, Kokoro-FastAPI, Orpheus-FastAPI, OpenAI, Replicate, DeepInfra, ElevenLabs
-- **+** Audiobook export to M4B or MP3 from the cached playback audio
-- **+** Desktop installers need no server, Docker or account; self-host supports SQLite or Postgres
-- **−** Full self-host stack involves a compute worker on NATS JetStream and S3-compatible storage
-- **−** Available languages depend on the chosen TTS provider and voice
-- **−** Native iPhone, iPad and Mac app is a separate TestFlight build
-
-<sub>GPU optional · Docker · Needs NATS JetStream, SeaweedFS or S3-compatible storage, SQLite or Postgres · Models: Kokoro, KittenTTS, Orpheus, Supertonic, OpenAI TTS · [Repo](https://github.com/richardr1126/openreader) · [📖 Docs ↗](https://docs.openreader.richardr.dev/) · [🌐 Site ↗](https://openreader.richardr.dev/download) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openreader/)</sub>
-
 <a name="omnivoice"></a>
-### #&#8288;70 [omnivoice](https://github.com/k2-fsa/omnivoice) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;68 [omnivoice](https://github.com/k2-fsa/omnivoice) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · Apache-2.0 · Nov 2026</sub>
 
 **Multilingual zero-shot text-to-speech model with voice cloning and voice design.**
 
@@ -1258,8 +1222,26 @@ OmniVoice is a diffusion language model-style TTS model covering 600+ languages.
 
 <sub>GPU optional · Needs PyTorch, torchaudio, Whisper (auto-transcribes reference audio), FlashInfer (optional) · Models: k2-fsa/OmniVoice (Hugging Face) · port 8001 · [Repo](https://github.com/k2-fsa/omnivoice) · [▶️ Demo ↗](https://huggingface.co/spaces/k2-fsa/OmniVoice) · [🌐 Site ↗](https://zhu-han.github.io/omnivoice) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/omnivoice/)</sub>
 
+<a name="sensevoice"></a>
+### #&#8288;69 [sensevoice](https://github.com/qwenaudio/sensevoice) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: weak (27) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.8k · MIT · Sep 2026</sub>
+
+**Multilingual speech recognition model with emotion and audio-event tags.**
+
+SenseVoice is a speech model that does ASR, spoken language ID, speech emotion recognition and audio event detection in one non-autoregressive model. The released SenseVoiceSmall checkpoint covers Mandarin, Cantonese, English, Japanese and Korean. It runs through FunASR in Python, as ONNX or Libtorch exports, as a FastAPI service, or as a GGUF binary on CPU.
+
+- **+** One model outputs transcript, language ID, emotion tag and audio-event tag
+- **+** README reports over 5x faster than Whisper-Small in its benchmark setup
+- **+** Multiple runtimes: FunASR Python, ONNX, Libtorch, FastAPI, and a GGUF binary without Python
+- **+** Includes finetuning scripts and a bounded-memory long-audio script that needs no VAD
+- **−** Released checkpoint supports only 5 languages, not the 50+ cited for the research work
+- **−** Speaker diarization needs separate FSMN-VAD and CAM++ models; accuracy not validated
+- **−** Direct inference limited to 30 seconds; longer audio needs VAD or windowing
+- **−** Event detection is weaker than specialized AED models, per the README
+
+<sub>GPU optional · Docker + Compose · Needs funasr, ffmpeg, FSMN-VAD, CAM++ (diarization only) · Models: SenseVoiceSmall, ONNX, Libtorch, GGUF · port 50000 · [Repo](https://github.com/qwenaudio/sensevoice) · [▶️ Demo ↗](https://huggingface.co/spaces/FunAudioLLM/SenseVoice) · [📖 Docs ↗](https://github.com/modelscope/FunASR/blob/main/docs/tutorial/README.md) · [🌐 Site ↗](https://www.funasr.com/en/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/sensevoice/)</sub>
+
 <a name="montreal-forced-aligner"></a>
-### #&#8288;71 [montreal-forced-aligner](https://github.com/montrealcorpustools/montreal-forced-aligner) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: known (31) · Freshness: active (100) · Maintenance: fair (68) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Nov 2026</sub>
+### #&#8288;70 [montreal-forced-aligner](https://github.com/montrealcorpustools/montreal-forced-aligner) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: known (31) · Freshness: active (100) · Maintenance: fair (68) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Nov 2026</sub>
 
 **Command-line forced aligner that maps speech audio to word and phone timings.**
 
@@ -1276,7 +1258,7 @@ Montreal Forced Aligner is a Python command-line tool that aligns speech dataset
 <sub>Docker · Needs conda, Kaldi, Pynini, OpenFst · Models: Kaldi acoustic models, MFA pretrained models · [Repo](https://github.com/montrealcorpustools/montreal-forced-aligner) · [📖 Docs ↗](http://montreal-forced-aligner.readthedocs.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/montreal-forced-aligner/)</sub>
 
 <a name="crisperwhisper"></a>
-### #&#8288;72 [crisperwhisper](https://github.com/nyrahealth/crisperwhisper) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · custom license · Nov 2026</sub>
+### #&#8288;71 [crisperwhisper](https://github.com/nyrahealth/crisperwhisper) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · custom license · Nov 2026</sub>
 
 **Whisper-based speech recognition with verbatim or clean output and word-level timings.**
 
@@ -1294,7 +1276,7 @@ CrisperWhisper 2.0 is a Python package around fine-tuned Whisper models. It tran
 <sub>GPU optional · Needs CTranslate2, PyTorch, Transformers, Hugging Face model hub · Models: CrisperWhisper 2.0 large, CrisperWhisper 2.0 turbo, CrisperWhisper 2.0 medium, CrisperWhisper 2.0 small, Pro variants (commercial license) · [Repo](https://github.com/nyrahealth/crisperwhisper) · [▶️ Demo ↗](https://www.nyra-labs.com/crisperwhisper) · [📖 Docs ↗](https://github.com/nyrahealth/crisperwhisper/blob/main/DOCS.md) · [🌐 Site ↗](https://www.nyra-labs.com/crisperwhisper) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/crisperwhisper/)</sub>
 
 <a name="retrieval-based-voice-conversion-webui"></a>
-### #&#8288;73 [retrieval-based-voice-conversion-webui](https://github.com/rvc-project/retrieval-based-voice-conversion-webui) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: widely used (94) · Freshness: active (93) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 39k · MIT · Aug 2026</sub>
+### #&#8288;72 [retrieval-based-voice-conversion-webui](https://github.com/rvc-project/retrieval-based-voice-conversion-webui) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: widely used (94) · Freshness: active (93) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 39k · MIT · Aug 2026</sub>
 
 **Web UI for training and running retrieval-based voice conversion models.**
 
@@ -1310,6 +1292,24 @@ Gradio web UI for training RVC voice models and converting speech or singing to 
 - **−** Low latency depends on ASIO hardware drivers; RVCv3 base models are not released yet
 
 <sub>GPU optional · Needs Python 3.12, PyTorch, FFmpeg, Gradio, Hugging Face model weights (hubert_base, rmvpe, pretrained) · Models: RVC v1/v2 .pth, RMVPE, HuBERT/ContentVec, FAISS .index, pymss/MSST · port 7865 · [Repo](https://github.com/rvc-project/retrieval-based-voice-conversion-webui) · [▶️ Demo ↗](https://modelscope.cn/studios/FlowerCry/RVCv2demo) · [📖 Docs ↗](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/retrieval-based-voice-conversion-webui/)</sub>
+
+<a name="funclip"></a>
+### #&#8288;73 [funclip](https://github.com/modelscope/funclip) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (66) · Freshness: active (100) · Maintenance: weak (29) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.7k · MIT · Nov 2026</sub>
+
+**Clip videos by selecting text or speakers from an ASR transcript.**
+
+FunClip runs FunASR Paraformer speech recognition on a video, then lets you pick transcript segments or speaker IDs and cuts the matching clips, with SRT subtitles for the full video and the clip. It runs as a local Gradio app on port 7860, with a command-line mode and optional LLM-assisted segment selection. Backends include Paraformer, Fun-ASR-Nano, SenseVoice and a MOSS vLLM path.
+
+- **+** Paraformer gives token-level timestamps, so clips cut precisely on selected text
+- **+** CAM++ speaker recognition allows clipping all segments from one speaker
+- **+** Gradio UI plus a two-stage CLI (recognize, then clip) for scripting
+- **+** Optional LLM clipping via OpenAI-compatible gateways or TwelveLabs Pegasus video model
+- **−** Default models are tuned for Chinese; English uses a separate Paraformer model via -l en
+- **−** MOSS backend has only segment-level timestamps and needs a separate vLLM service
+- **−** No Docker setup in the repo; Python environment and PyTorch must be installed manually
+- **−** Reverse period selection and silence removal are still unchecked on the roadmap
+
+<sub>GPU optional · Needs Python 3.12, PyTorch and torchaudio, funasr>=1.4.9, Gradio 4, Pillow, vLLM (MOSS backend only) · Models: Paraformer-Large, SeACo-Paraformer, CAM++, Fun-ASR-Nano, SenseVoice · port 7860 · [Repo](https://github.com/modelscope/funclip) · [▶️ Demo ↗](https://huggingface.co/spaces/FunAudioLLM/FunClip) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/funclip/)</sub>
 
 <a name="voquill"></a>
 ### #&#8288;74 [voquill](https://github.com/voquill/voquill) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (4) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · custom license · Nov 2026</sub>
@@ -1347,7 +1347,7 @@ ChatTTS is a Python text-to-speech model trained for conversational speech in En
 <sub>GPU optional · Needs PyTorch, torchaudio, vLLM (optional, Linux only) · Models: ChatTTS 40k-hour base model (Hugging Face) · [Repo](https://github.com/2noise/chattts) · [▶️ Demo ↗](https://colab.research.google.com/github/2noise/ChatTTS/blob/main/examples/ipynb/colab.ipynb) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/chattts/)</sub>
 
 <a name="audio8-tts"></a>
-### #&#8288;76 [audio8_tts](https://github.com/edge0-ai/audio8_tts) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: known (41) · Freshness: active (100) · Maintenance: patchy (45) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;76 [audio8_tts](https://github.com/edge0-ai/audio8_tts) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: known (41) · Freshness: active (100) · Maintenance: patchy (45) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · Apache-2.0 · Nov 2026</sub>
 
 **Compact zero-shot voice-cloning text-to-speech models, 0.6B and 0.1B.**
 
@@ -1400,26 +1400,8 @@ ElatoAI connects an ESP32-S3 running Arduino/PlatformIO firmware to speech-to-sp
 
 <sub>no GPU · Needs Supabase, Deno Edge or Cloudflare Workers, Vercel, ESP32-S3, Voice provider API key · Models: OpenAI Realtime, Gemini Live, xAI Grok Voice Agent, ElevenLabs Conversational AI, Hume EVI-4 · [Repo](https://github.com/akdeb/elatoai) · [▶️ Demo ↗](https://www.youtube.com/watch?v=o1eIAwVll5I) · [📖 Docs ↗](https://www.elatoai.com/docs) · [🌐 Site ↗](https://elatoai.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/elatoai/)</sub>
 
-<a name="breeze-tts"></a>
-### #&#8288;79 [breeze-tts](https://github.com/breezeblue-ai/breeze-tts) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: fair (54) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · Apache-2.0 · Nov 2026</sub>
-
-**Open-weight English and Chinese TTS with voice cloning, design and streaming.**
-
-Breeze TTS 2 is a PyTorch text-to-speech model with inference code. It supports voice cloning from reference audio, voice design from a text description, and voice direction that steers a cloned voice. It ships a CLI and a single-concurrency HTTP API with streaming and batch endpoints that return 24 kHz PCM. Code is Apache-2.0, but model weights and self-hosted outputs are research and non-commercial only.
-
-- **+** Clone, instruction-based voice design and directed cloning, plus inline events like (laugh)
-- **+** Streaming API returns 24 kHz PCM; README reports under 40 ms time to first audio on H100
-- **+** Eager inference needs about 7.7 GiB GPU memory; optional --fast-all CUDA Graph path
-- **+** Batch endpoint accepts up to 128 texts per request
-- **−** Weights and self-hosted outputs are non-commercial only, despite Apache-2.0 code
-- **−** Requires Linux and an NVIDIA CUDA GPU; no CPU path documented
-- **−** Only English and Chinese are supported
-- **−** API serves one request at a time; a concurrent request returns 409
-
-<sub>GPU required · Docker · Needs Python 3.10+, PyTorch, CUDA-capable NVIDIA GPU, Breeze TTS 2 checkpoint (Hugging Face) · Models: Breeze TTS 2 (safetensors checkpoint) · port 7860 · [Repo](https://github.com/breezeblue-ai/breeze-tts) · [🌐 Site ↗](https://breezeblue.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/breeze-tts/)</sub>
-
 <a name="auk"></a>
-### #&#8288;80 [auk](https://github.com/tencent-hunyuan/auk) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: fair (60) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · custom license · Nov 2026</sub>
+### #&#8288;79 [auk](https://github.com/tencent-hunyuan/auk) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: fair (60) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · custom license · Nov 2026</sub>
 
 **1.5B speech model for TTS, speech editing, enhancement and separation.**
 
@@ -1436,26 +1418,8 @@ AuK is a 1.5B speech foundation model from Tencent Hunyuan that handles zero-sho
 
 <sub>GPU required · Needs PyTorch, Qwen2.5-Omni-3B, Gradio (optional), OpenAI-compatible LLM (Prompt Enhancer, optional), SenseVoiceSmall or Tencent Cloud ASR (optional) · Models: AuK, AuK-Flash, Qwen2.5-Omni-3B · port 7860 · [Repo](https://github.com/tencent-hunyuan/auk) · [▶️ Demo ↗](https://huggingface.co/spaces/tencent/AuK) · [🌐 Site ↗](https://auk-project.github.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/auk/)</sub>
 
-<a name="whisper"></a>
-### #&#8288;81 [whisper](https://github.com/openai/whisper) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: widely used (99) · Freshness: recent (72) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 114k · MIT · Aug 2026</sub>
-
-**Multilingual speech recognition and translation model with Python and CLI interfaces.**
-
-Whisper is a Transformer sequence-to-sequence model for speech recognition, speech-to-English translation, and language identification. It ships as a pip package with a `whisper` command and a Python API, in six sizes from tiny (39M parameters) to large (1550M), plus a turbo variant. Code and weights are MIT licensed.
-
-- **+** Six model sizes (39M to 1550M parameters) trade accuracy for speed and VRAM
-- **+** Handles transcription, translation to English and language identification in one model
-- **+** Simple `whisper audio.mp3 --model turbo` CLI and a short Python API
-- **+** Code and weights both under MIT license
-- **−** No built-in HTTP server or web UI; you wrap it yourself
-- **−** The turbo model is not trained for translation and returns the original language
-- **−** Requires ffmpeg, and possibly Rust for tiktoken if no prebuilt wheel exists
-- **−** Accuracy varies widely by language; large model needs about 10 GB VRAM
-
-<sub>GPU optional · Needs ffmpeg, PyTorch, tiktoken, Rust (if no prebuilt tiktoken wheel) · Models: tiny, base, small, medium, large · [Repo](https://github.com/openai/whisper) · [📖 Docs ↗](https://github.com/openai/whisper/blob/main/model-card.md) · [🌐 Site ↗](https://openai.com/blog/whisper) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/whisper/)</sub>
-
 <a name="cosyvoice"></a>
-### #&#8288;82 [cosyvoice](https://github.com/qwenaudio/cosyvoice) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: widely used (89) · Freshness: recent (64) · Maintenance: weak (27) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 25k · Apache-2.0 · May 2026</sub>
+### #&#8288;80 [cosyvoice](https://github.com/qwenaudio/cosyvoice) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: widely used (89) · Freshness: recent (64) · Maintenance: weak (27) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 25k · Apache-2.0 · May 2026</sub>
 
 **Zero-shot multilingual text-to-speech with voice cloning and streaming output.**
 
@@ -1473,7 +1437,7 @@ CosyVoice is an LLM-based text-to-speech system from the FunAudioLLM team. Fun-C
 <sub>Docker · Needs Python 3.10, conda, sox, vLLM (optional), TensorRT-LLM (optional), ttsfrd (optional) · Models: Fun-CosyVoice3-0.5B-2512, CosyVoice2-0.5B, CosyVoice-300M, CosyVoice-300M-SFT, CosyVoice-300M-Instruct · port 50000 · [Repo](https://github.com/qwenaudio/cosyvoice) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/cosyvoice/)</sub>
 
 <a name="vosk-api"></a>
-### #&#8288;83 [vosk-api](https://github.com/alphacep/vosk-api) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: widely used (83) · Freshness: recent (70) · Maintenance: weak (29) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · Apache-2.0 · Oct 2026</sub>
+### #&#8288;81 [vosk-api](https://github.com/alphacep/vosk-api) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: widely used (82) · Freshness: recent (70) · Maintenance: weak (29) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · Apache-2.0 · Oct 2026</sub>
 
 **Offline speech recognition toolkit with streaming API and many language bindings.**
 
@@ -1491,7 +1455,7 @@ Vosk is an offline speech recognition toolkit covering 20+ languages and dialect
 <sub>Models: Vosk offline speech recognition models (20+ languages) · [Repo](https://github.com/alphacep/vosk-api) · [📖 Docs ↗](https://alphacephei.com/vosk) · [🌐 Site ↗](https://alphacephei.com/vosk) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/vosk-api/)</sub>
 
 <a name="voice-pro"></a>
-### #&#8288;84 [voice-pro](https://github.com/abus-aikorea/voice-pro) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: widely used (81) · Freshness: active (88) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · GPL-3.0 · Jul 2026</sub>
+### #&#8288;82 [voice-pro](https://github.com/abus-aikorea/voice-pro) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: widely used (81) · Freshness: active (87) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · GPL-3.0 · Jul 2026</sub>
 
 **Gradio web app for transcribing, translating and dubbing video with voice cloning.**
 
@@ -1508,8 +1472,26 @@ Voice-Pro is a Windows-oriented Gradio web UI that downloads YouTube media with 
 
 <sub>GPU optional · Needs ffmpeg (auto-downloaded by start.bat), yt-dlp, uv, Azure TTS/Translator (optional) · Models: Whisper, Faster-Whisper, Whisper-Timestamped, F5-TTS, E2-TTS · README: alternative to ElevenLabs · [Repo](https://github.com/abus-aikorea/voice-pro) · [📖 Docs ↗](https://deepwiki.com/abus-aikorea/voice-pro) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/voice-pro/)</sub>
 
+<a name="breeze-tts"></a>
+### #&#8288;83 [breeze-tts](https://github.com/breezeblue-ai/breeze-tts) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: fair (51) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · Apache-2.0 · Nov 2026</sub>
+
+**Open-weight English and Chinese TTS with voice cloning, design and streaming.**
+
+Breeze TTS 2 is a PyTorch text-to-speech model with inference code. It supports voice cloning from reference audio, voice design from a text description, and voice direction that steers a cloned voice. It ships a CLI and a single-concurrency HTTP API with streaming and batch endpoints that return 24 kHz PCM. Code is Apache-2.0, but model weights and self-hosted outputs are research and non-commercial only.
+
+- **+** Clone, instruction-based voice design and directed cloning, plus inline events like (laugh)
+- **+** Streaming API returns 24 kHz PCM; README reports under 40 ms time to first audio on H100
+- **+** Eager inference needs about 7.7 GiB GPU memory; optional --fast-all CUDA Graph path
+- **+** Batch endpoint accepts up to 128 texts per request
+- **−** Weights and self-hosted outputs are non-commercial only, despite Apache-2.0 code
+- **−** Requires Linux and an NVIDIA CUDA GPU; no CPU path documented
+- **−** Only English and Chinese are supported
+- **−** API serves one request at a time; a concurrent request returns 409
+
+<sub>GPU required · Docker · Needs Python 3.10+, PyTorch, CUDA-capable NVIDIA GPU, Breeze TTS 2 checkpoint (Hugging Face) · Models: Breeze TTS 2 (safetensors checkpoint) · port 7860 · [Repo](https://github.com/breezeblue-ai/breeze-tts) · [🌐 Site ↗](https://breezeblue.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/breeze-tts/)</sub>
+
 <a name="dsnote"></a>
-### #&#8288;85 [dsnote](https://github.com/mkiol/dsnote) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: fair (54) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MPL-2.0 · Nov 2026</sub>
+### #&#8288;84 [dsnote](https://github.com/mkiol/dsnote) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: fair (54) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MPL-2.0 · Nov 2026</sub>
 
 **Offline speech-to-text, text-to-speech and translation notes app for Linux.**
 
@@ -1527,7 +1509,7 @@ Speech Note is a Linux and Sailfish OS desktop app for dictating, reading aloud 
 <sub>Needs Flatpak · Models: Whisper, Faster Whisper, Vosk, Coqui STT, april-asr · [Repo](https://github.com/mkiol/dsnote) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/dsnote/)</sub>
 
 <a name="xiaozhi-esp32-server-java"></a>
-### #&#8288;86 [xiaozhi-esp32-server-java](https://github.com/joey-zhou/xiaozhi-esp32-server-java) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: niche (18) · Freshness: active (96) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Nov 2026</sub>
+### #&#8288;85 [xiaozhi-esp32-server-java](https://github.com/joey-zhou/xiaozhi-esp32-server-java) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: niche (17) · Freshness: active (96) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Nov 2026</sub>
 
 **Java backend and admin console for Xiaozhi ESP32 voice devices.**
 
@@ -1545,7 +1527,7 @@ Java server for Xiaozhi ESP32 hardware, split into two Spring Boot processes: an
 <sub>Compose · Needs MySQL 8.0, Redis 7, Qdrant, JDK 21 (source build), Node 22 (source build) · Models: OpenAI, Zhipu AI, Xunfei Spark, Volcengine Ark, Ollama · port 8084 · [Repo](https://github.com/joey-zhou/xiaozhi-esp32-server-java) · [📖 Docs ↗](https://github.com/joey-zhou/xiaozhi-esp32-server-java/blob/main/docs/DOCKER.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/xiaozhi-esp32-server-java/)</sub>
 
 <a name="emotivoice"></a>
-### #&#8288;87 [emotivoice](https://github.com/netease-youdao/emotivoice) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.5k · Apache-2.0 · Sep 2026</sub>
+### #&#8288;86 [emotivoice](https://github.com/netease-youdao/emotivoice) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.5k · Apache-2.0 · Sep 2026</sub>
 
 **Text-to-speech engine with emotion and style prompts, English and Chinese.**
 
@@ -1563,7 +1545,7 @@ EmotiVoice synthesizes speech in English and Chinese from over 2000 voices, with
 <sub>GPU required · Docker · Needs Docker, NVIDIA container toolkit, PyTorch, Streamlit, FastAPI, Git LFS · Models: PromptTTS-based acoustic model with HiFi-GAN vocoder, SimBERT Chinese · port 8501 · [Repo](https://github.com/netease-youdao/emotivoice) · [▶️ Demo ↗](https://replicate.com/bramhooimeijer/emotivoice) · [📖 Docs ↗](https://github.com/netease-youdao/EmotiVoice/wiki) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/emotivoice/)</sub>
 
 <a name="silero-models"></a>
-### #&#8288;88 [silero-models](https://github.com/snakers4/silero-models) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: weak (13) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.2k · custom license · Oct 2026</sub>
+### #&#8288;87 [silero-models](https://github.com/snakers4/silero-models) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: weak (13) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.2k · custom license · Oct 2026</sub>
 
 **Pretrained PyTorch text-to-speech models for Russian, CIS and Indic languages.**
 
@@ -1581,7 +1563,7 @@ Silero Models provides pretrained TTS models loaded through torch.hub or the `si
 <sub>GPU optional · Needs PyTorch · Models: PyTorch TTS models, SSML · [Repo](https://github.com/snakers4/silero-models) · [📖 Docs ↗](https://github.com/snakers4/silero-models/wiki/SSML) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/silero-models/)</sub>
 
 <a name="opensuperwhisper"></a>
-### #&#8288;89 [opensuperwhisper](https://github.com/starmel/opensuperwhisper) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: known (45) · Freshness: active (92) · Maintenance: patchy (39) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · MIT · Sep 2026</sub>
+### #&#8288;88 [opensuperwhisper](https://github.com/starmel/opensuperwhisper) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: known (45) · Freshness: active (92) · Maintenance: patchy (39) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · MIT · Sep 2026</sub>
 
 **macOS dictation app that transcribes with Whisper or Parakeet models.**
 
@@ -1599,7 +1581,7 @@ OpenSuperWhisper is a Swift macOS app that records audio and transcribes it with
 <sub>Needs macOS on Apple Silicon (ARM64) · Models: Whisper (whisper.cpp .bin), Parakeet (FluidAudio) · [Repo](https://github.com/starmel/opensuperwhisper) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/opensuperwhisper/)</sub>
 
 <a name="epub-to-audiobook"></a>
-### #&#8288;90 [epub_to_audiobook](https://github.com/p0n1/epub_to_audiobook) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: known (33) · Freshness: active (100) · Maintenance: patchy (41) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · MIT · Oct 2026</sub>
+### #&#8288;89 [epub_to_audiobook](https://github.com/p0n1/epub_to_audiobook) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: known (33) · Freshness: active (100) · Maintenance: patchy (41) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · MIT · Oct 2026</sub>
 
 **Converts EPUB books to per-chapter MP3 audiobooks using cloud or local TTS.**
 
@@ -1617,7 +1599,7 @@ Command-line tool, with a Gradio web UI, that splits an EPUB into chapters and r
 <sub>no GPU · Docker + Compose · Needs Azure Speech key (Azure TTS), OpenAI API key (OpenAI TTS), Piper executable and voice models (Piper), Audiobookshelf (optional) · Models: Azure TTS, OpenAI TTS, Edge TTS, Piper, Kokoro (via OpenAI-compatible endpoint) · port 7860 · [Repo](https://github.com/p0n1/epub_to_audiobook) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/epub-to-audiobook/)</sub>
 
 <a name="whisper-ctranslate2"></a>
-### #&#8288;91 [whisper-ctranslate2](https://github.com/softcatala/whisper-ctranslate2) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: fair (59) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Nov 2026</sub>
+### #&#8288;90 [whisper-ctranslate2](https://github.com/softcatala/whisper-ctranslate2) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: fair (59) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Nov 2026</sub>
 
 **Faster-whisper command line client that mirrors the OpenAI Whisper CLI.**
 
@@ -1633,6 +1615,24 @@ whisper-ctranslate2 is a Python command line tool for transcribing and translati
 - **−** Batched mode ignores several options such as condition_on_previous_text
 
 <sub>GPU optional · Docker · Needs CTranslate2, faster-whisper, pyannote.audio (diarization), Silero VAD, NVIDIA cuBLAS and cuDNN 9 (GPU) · Models: Whisper (CTranslate2 format), Fine-tuned Whisper models · [Repo](https://github.com/softcatala/whisper-ctranslate2) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/whisper-ctranslate2/)</sub>
+
+<a name="whisper"></a>
+### #&#8288;91 [whisper](https://github.com/openai/whisper) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: widely used (99) · Freshness: recent (71) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 114k · MIT · Aug 2026</sub>
+
+**Multilingual speech recognition and translation model with Python and CLI interfaces.**
+
+Whisper is a Transformer sequence-to-sequence model for speech recognition, speech-to-English translation, and language identification. It ships as a pip package with a `whisper` command and a Python API, in six sizes from tiny (39M parameters) to large (1550M), plus a turbo variant. Code and weights are MIT licensed.
+
+- **+** Six model sizes (39M to 1550M parameters) trade accuracy for speed and VRAM
+- **+** Handles transcription, translation to English and language identification in one model
+- **+** Simple `whisper audio.mp3 --model turbo` CLI and a short Python API
+- **+** Code and weights both under MIT license
+- **−** No built-in HTTP server or web UI; you wrap it yourself
+- **−** The turbo model is not trained for translation and returns the original language
+- **−** Requires ffmpeg, and possibly Rust for tiktoken if no prebuilt wheel exists
+- **−** Accuracy varies widely by language; large model needs about 10 GB VRAM
+
+<sub>GPU optional · Needs ffmpeg, PyTorch, tiktoken, Rust (if no prebuilt tiktoken wheel) · Models: tiny, base, small, medium, large · [Repo](https://github.com/openai/whisper) · [📖 Docs ↗](https://github.com/openai/whisper/blob/main/model-card.md) · [🌐 Site ↗](https://openai.com/blog/whisper) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/whisper/)</sub>
 
 <a name="irodori-tts"></a>
 ### #&#8288;92 [irodori-tts](https://github.com/aratako/irodori-tts) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: niche (25) · Freshness: active (100) · Maintenance: patchy (43) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Nov 2026</sub>
@@ -1653,7 +1653,7 @@ Training and inference code for Irodori-TTS, a Japanese text-to-speech model tha
 <sub>GPU optional · Needs uv, PyTorch, Hugging Face Hub, DACVAE, SilentCipher · Models: Irodori-TTS-v4.1-Small, Irodori-TTS-v4.1-Small-MF, Irodori-TTS-v4.1-Small-Quantized, Irodori-TTS v2/v3 checkpoints, safetensors · port 7860 · [Repo](https://github.com/aratako/irodori-tts) · [▶️ Demo ↗](https://huggingface.co/spaces/Aratako/Irodori-TTS-v4.1-Small-Demo) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/irodori-tts/)</sub>
 
 <a name="chatterbox"></a>
-### #&#8288;93 [chatterbox](https://github.com/resemble-ai/chatterbox) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: widely used (91) · Freshness: recent (71) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 28k · MIT · Nov 2026</sub>
+### #&#8288;93 [chatterbox](https://github.com/resemble-ai/chatterbox) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: widely used (91) · Freshness: recent (70) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 28k · MIT · Nov 2026</sub>
 
 **Open text-to-speech models with zero-shot voice cloning in 23+ languages.**
 
@@ -1743,7 +1743,7 @@ WeNet is a PyTorch toolkit for end-to-end speech recognition, with training reci
 <sub>GPU optional · Needs PyTorch, torchaudio, sox, conda, CUDA 12.1 (recommended for training), cmake 3.14+ (runtime build) · Models: paraformer, firered, wenetspeech, whisper-large-v3, whisper-large-v3-turbo · [Repo](https://github.com/wenet-e2e/wenet) · [▶️ Demo ↗](https://huggingface.co/spaces/wenet/wenet_demo) · [📖 Docs ↗](https://wenet-e2e.github.io/wenet) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/wenet/)</sub>
 
 <a name="gpt-sovits"></a>
-### #&#8288;98 [GPT-SoVITS](https://github.com/rvc-boss/gpt-sovits) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: niche (0) · Freshness: active (100) · Maintenance: fair (62) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 75 · MIT · Nov 2026</sub>
+### #&#8288;98 [GPT-SoVITS](https://github.com/rvc-boss/gpt-sovits) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: niche (0) · Freshness: active (100) · Maintenance: fair (62) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 102 · MIT · Nov 2026</sub>
 
 **Few-shot voice cloning and TTS with a training web UI.**
 
@@ -1941,7 +1941,7 @@ VoiceCraft is a token-infilling neural codec language model that does zero-shot 
 <sub>GPU required · Docker · Needs Python 3.9, PyTorch 2.0.1, audiocraft, ffmpeg, espeak-ng, Montreal Forced Aligner, Docker with NVIDIA container toolkit (optional) · Models: VoiceCraft giga330M, VoiceCraft giga830M, 330M/830M TTS Enhanced, Encodec 56M · port 7860 · [Repo](https://github.com/jasonppy/voicecraft) · [▶️ Demo ↗](https://huggingface.co/spaces/pyp1/VoiceCraft_gradio) · [🌐 Site ↗](https://jasonppy.github.io/VoiceCraft_web/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/voicecraft/)</sub>
 
 <a name="asrt-speechrecognition"></a>
-### #&#8288;109 [asrt_speechrecognition](https://github.com/nl8590687/asrt_speechrecognition) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: popular (70) · Freshness: slowing (34) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.4k · GPL-3.0 · Apr 2026</sub>
+### #&#8288;109 [asrt_speechrecognition](https://github.com/nl8590687/asrt_speechrecognition) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: popular (70) · Freshness: slowing (33) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.4k · GPL-3.0 · Apr 2026</sub>
 
 **Mandarin speech recognition on TensorFlow Keras, with HTTP and gRPC servers.**
 
@@ -1993,7 +1993,7 @@ Willow is a C project for voice assistant hardware, with users receiving physica
 <sub>Docker · Needs Willow Inference Server · [Repo](https://github.com/heywillow/willow) · [📖 Docs ↗](https://heywillow.io) · [🌐 Site ↗](https://heywillow.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/willow/)</sub>
 
 <a name="ekho"></a>
-### #&#8288;112 [ekho](https://github.com/hgneng/ekho) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: niche (11) · Freshness: recent (70) · Maintenance: fair (56) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · GPL-2.0 · Nov 2026</sub>
+### #&#8288;112 [ekho](https://github.com/hgneng/ekho) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: niche (11) · Freshness: recent (70) · Maintenance: fair (55) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · GPL-2.0 · Nov 2026</sub>
 
 **Chinese text-to-speech engine using recorded Mandarin voice files.**
 
@@ -2064,7 +2064,7 @@ whisper-timestamped extends the openai-whisper Python package to output start/en
 <sub>GPU optional · Docker · Needs python3, ffmpeg, openai-whisper, torch, onnxruntime (VAD), torchaudio (VAD), transformers (HF models), matplotlib (plots) · Models: OpenAI Whisper models, Hugging Face fine-tuned Whisper models, local Whisper model folders · [Repo](https://github.com/linto-ai/whisper-timestamped) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/whisper-timestamped/)</sub>
 
 <a name="paddlespeech"></a>
-### #&#8288;116 [paddlespeech](https://github.com/paddlepaddle/paddlespeech) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: popular (80) · Freshness: slowing (50) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · Apache-2.0 · Jun 2026</sub>
+### #&#8288;116 [paddlespeech](https://github.com/paddlepaddle/paddlespeech) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: popular (80) · Freshness: slowing (49) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · Apache-2.0 · Jun 2026</sub>
 
 **Speech toolkit on PaddlePaddle for ASR, TTS, translation and speaker verification.**
 
@@ -2188,26 +2188,8 @@ MOSS-TTSD turns scripts tagged [S1]–[S5] into spoken conversation for 1 to 5 s
 
 <sub>GPU optional · Needs PyTorch 2.0+, Transformers, flash-attn, MOSS-Audio-Tokenizer, SGLang (OpenMOSS fork, optional) · Models: MOSS-TTSD-v1.0, MOSS-TTSD v0.7 (legacy), MOSS-Audio-Tokenizer · port 30000 · [Repo](https://github.com/openmoss/moss-ttsd) · [▶️ Demo ↗](https://huggingface.co/spaces/OpenMOSS-Team/MOSS-TTSD) · [🌐 Site ↗](https://mosi.cn/models/moss-ttsd) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/moss-ttsd/)</sub>
 
-<a name="speaches"></a>
-### #&#8288;123 [Speaches](https://github.com/speaches-ai/speaches) <sub>score [37](../README.md#-how-we-rank "Score 37/100. Adoption: popular (50) · Freshness: recent (53) · Maintenance: weak (6) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · MIT · Apr 2026</sub>
-
-**OpenAI-compatible STT and TTS server with faster-whisper, Kokoro and Piper.**
-
-Exposes OpenAI-style audio endpoints: streaming transcription and translation through faster-whisper, speech generation through Kokoro and Piper, plus a Realtime API and audio chat completions. Models load on first request and unload after inactivity, on CPU or GPU, via Docker Compose. For self-hosters who want one container that OpenAI SDKs can talk to for speech.
-
-- **+** Works with any OpenAI SDK; transcription streams over SSE
-- **+** Dynamic model loading and unloading after idle time
-- **+** Supports the Realtime API and audio-in, audio-out chat completions
-- **+** CPU and GPU Docker images with Compose files
-- **−** Last commit April 2026; development has slowed
-- **−** README is short; port, env vars and limits live only in the external docs
-- **−** TTS limited to Kokoro and Piper models
-- **−** Streaming transcription demo is marked TODO in the README
-
-<sub>GPU optional · Docker + Compose · Models: faster-whisper (CTranslate2 Whisper), Kokoro, Piper · [Repo](https://github.com/speaches-ai/speaches) · [📖 Docs ↗](https://speaches.ai/) · [🌐 Site ↗](https://speaches.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/speaches/)</sub>
-
 <a name="audionotes"></a>
-### #&#8288;124 [audionotes](https://github.com/harry0703/audionotes) <sub>score [37](../README.md#-how-we-rank "Score 37/100. Adoption: known (39) · Freshness: active (85) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · MIT · Jul 2026</sub>
+### #&#8288;123 [audionotes](https://github.com/harry0703/audionotes) <sub>score [37](../README.md#-how-we-rank "Score 37/100. Adoption: known (39) · Freshness: active (85) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · MIT · Jul 2026</sub>
 
 **Local audio and video transcription with Markdown notes and Q&A.**
 
@@ -2224,8 +2206,26 @@ AudioNotes transcribes uploaded audio, video or browser recordings with FunASR (
 
 <sub>RAM ≥ 12 GB · GPU optional · Docker + Compose · Needs Ollama, Docker Desktop, ffmpeg (source install), Python 3.12 (source install) · Models: FunAudioLLM/Fun-ASR-Nano-2512, FunAudioLLM/Fun-ASR-MLT-Nano-2512, qwen3.5:2b (Ollama) · port 15433 · [Repo](https://github.com/harry0703/audionotes) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/audionotes/)</sub>
 
+<a name="speaches"></a>
+### #&#8288;124 [Speaches](https://github.com/speaches-ai/speaches) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: popular (50) · Freshness: recent (52) · Maintenance: weak (6) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · MIT · Apr 2026</sub>
+
+**OpenAI-compatible STT and TTS server with faster-whisper, Kokoro and Piper.**
+
+Exposes OpenAI-style audio endpoints: streaming transcription and translation through faster-whisper, speech generation through Kokoro and Piper, plus a Realtime API and audio chat completions. Models load on first request and unload after inactivity, on CPU or GPU, via Docker Compose. For self-hosters who want one container that OpenAI SDKs can talk to for speech.
+
+- **+** Works with any OpenAI SDK; transcription streams over SSE
+- **+** Dynamic model loading and unloading after idle time
+- **+** Supports the Realtime API and audio-in, audio-out chat completions
+- **+** CPU and GPU Docker images with Compose files
+- **−** Last commit April 2026; development has slowed
+- **−** README is short; port, env vars and limits live only in the external docs
+- **−** TTS limited to Kokoro and Piper models
+- **−** Streaming transcription demo is marked TODO in the README
+
+<sub>GPU optional · Docker + Compose · Models: faster-whisper (CTranslate2 Whisper), Kokoro, Piper · [Repo](https://github.com/speaches-ai/speaches) · [📖 Docs ↗](https://speaches.ai/) · [🌐 Site ↗](https://speaches.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/speaches/)</sub>
+
 <a name="genie-tts"></a>
-### #&#8288;125 [genie-tts](https://github.com/high-logic/genie-tts) <sub>score [37](../README.md#-how-we-rank "Score 37/100. Adoption: niche (29) · Freshness: active (86) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Nov 2026</sub>
+### #&#8288;125 [genie-tts](https://github.com/high-logic/genie-tts) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: niche (29) · Freshness: active (86) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Nov 2026</sub>
 
 **CPU-oriented ONNX inference engine for GPT-SoVITS text-to-speech.**
 
@@ -2278,7 +2278,7 @@ Bert-VITS2 is a text-to-speech training and inference codebase that pairs the VI
 <sub>Models: VITS2, multilingual BERT · [Repo](https://github.com/fishaudio/bert-vits2) · [▶️ Demo ↗](https://www.bilibili.com/video/BV18E421371Q) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/bert-vits2/)</sub>
 
 <a name="misotts"></a>
-### #&#8288;128 [misotts](https://github.com/misolabsai/misotts) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: known (46) · Freshness: recent (70) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · custom license · Jun 2026</sub>
+### #&#8288;128 [misotts](https://github.com/misolabsai/misotts) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: known (46) · Freshness: recent (69) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · custom license · Jun 2026</sub>
 
 **8B-parameter English text-to-dialogue speech model with voice cloning from prompt audio.**
 
@@ -2350,7 +2350,7 @@ Patter is a Python and TypeScript SDK that runs the agent loop for phone calls, 
 <sub>no GPU · Docker + Compose · Needs Twilio, Telnyx or Plivo account, LLM/STT/TTS provider API keys, Cloudflare quick tunnel or ngrok · Models: OpenAI, Anthropic, Google Gemini, Groq, Cerebras · [Repo](https://github.com/patterai/patter) · [📖 Docs ↗](https://docs.getpatter.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/patter/)</sub>
 
 <a name="amphion"></a>
-### #&#8288;132 [amphion](https://github.com/open-mmlab/amphion) <sub>score [33](../README.md#-how-we-rank "Score 33/100. Adoption: popular (75) · Freshness: quiet (30) · Maintenance: weak (5) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · MIT · Mar 2026</sub>
+### #&#8288;132 [amphion](https://github.com/open-mmlab/amphion) <sub>score [33](../README.md#-how-we-rank "Score 33/100. Adoption: popular (75) · Freshness: quiet (29) · Maintenance: weak (5) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · MIT · Mar 2026</sub>
 
 **PyTorch toolkit for training and running speech, singing and audio generation models.**
 
@@ -2404,7 +2404,7 @@ FastAPI server that wraps the Chatterbox TTS family (Original, Multilingual with
 <sub>GPU optional · Docker + Compose · Needs PyTorch, FastAPI, Docker (optional) · Models: Chatterbox Original (0.5B), Chatterbox Multilingual (23 languages), Chatterbox Turbo (350M) · port 8004 · [Repo](https://github.com/devnen/chatterbox-tts-server) · [▶️ Demo ↗](https://colab.research.google.com/github/devnen/Chatterbox-TTS-Server/blob/main/Chatterbox_TTS_Colab_Demo.ipynb) · [📖 Docs ↗](https://github.com/devnen/Chatterbox-TTS-Server/blob/main/README_Colab.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/chatterbox-tts-server/)</sub>
 
 <a name="bailing"></a>
-### #&#8288;135 [bailing](https://github.com/wwbin2017/bailing) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: niche (28) · Freshness: slowing (33) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Apr 2026</sub>
+### #&#8288;135 [bailing](https://github.com/wwbin2017/bailing) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: niche (28) · Freshness: slowing (32) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Apr 2026</sub>
 
 **Voice conversation assistant chaining FunASR, silero-vad, an LLM and TTS.**
 
@@ -2421,44 +2421,8 @@ Bailing is a Python voice assistant that passes microphone audio through silero-
 
 <sub>no GPU · Needs DeepSeek API key (or OpenAI, Qwen, Gemini, 01yi), SenseVoiceSmall model weights, OpenClaw (optional), OpenSSL self-signed cert for server mode · Models: FunASR SenseVoiceSmall, silero-vad, DeepSeek, OpenAI, Qwen · port 8000 · [Repo](https://github.com/wwbin2017/bailing) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/bailing/)</sub>
 
-<a name="soulx-podcast"></a>
-### #&#8288;136 [soulx-podcast](https://github.com/soul-ailab/soulx-podcast) <sub>score [27](../README.md#-how-we-rank "Score 27/100. Adoption: popular (51) · Freshness: quiet (4) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · Apache-2.0 · Dec 2025</sub>
-
-**Multi-speaker podcast speech synthesis with dialects and voice cloning.**
-
-Inference code and 1.7B checkpoints for generating multi-turn, multi-speaker dialogue speech with zero-shot voice cloning. It supports Mandarin and English, plus Sichuanese, Henanese and Cantonese through a separate dialect model. Paralinguistic tags such as laughter, sigh and breathing can be inserted. A WebUI and an optional vLLM Docker runtime are included.
-
-- **+** Generates long-form dialogue with multiple speakers, not only single-voice TTS
-- **+** Zero-shot voice cloning works across Chinese dialects from Mandarin prompts
-- **+** Paralinguistic tags: laughter, sigh, breathing, coughing, throat clearing
-- **+** Apache-2.0 code and weights; WebUI and optional vLLM Docker runtime provided
-- **−** Streaming inference is not implemented yet (listed in TODOs)
-- **−** Dialects need the separate dialect checkpoint rather than the base model
-- **−** Languages limited to Mandarin, English and three Chinese dialects
-- **−** No tagged releases; install is a manual conda and pip setup
-
-<sub>Needs Python 3.11, Conda, Hugging Face model weights, Docker with NVIDIA runtime (optional vLLM) · Models: SoulX-Podcast-1.7B, SoulX-Podcast-1.7B-dialect · port 7860 · [Repo](https://github.com/soul-ailab/soulx-podcast) · [▶️ Demo ↗](https://huggingface.co/Soul-AILab/spaces) · [🌐 Site ↗](https://soul-ailab.github.io/soulx-podcast/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/soulx-podcast/)</sub>
-
-<a name="hi-kid"></a>
-### #&#8288;137 [hi-kid](https://github.com/xiaochong/hi-kid) <sub>score [27](../README.md#-how-we-rank "Score 27/100. Adoption: niche (11) · Freshness: recent (64) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Apr 2026</sub>
-
-**Offline macOS voice app for kids to practice spoken English.**
-
-HiKid is an Electron and React desktop app that holds spoken English conversations with children, tells stories and plays word games. It chains SoX recording with voice activity detection, a local Qwen3-ASR-0.6B recognizer, an Ollama LLM (default qwen3:0.6b) and kitten-tts-server for speech output. Everything runs on the user's machine.
-
-- **+** Full local pipeline: recording, ASR, LLM and TTS with no cloud upload
-- **+** Small models: Qwen3-ASR-0.6B and default qwen3:0.6b via Ollama
-- **+** Voice-first interface with a child-oriented cartoon UI
-- **+** MIT license
-- **−** macOS only; Windows and Linux versions are planned, not available
-- **−** Requires manual setup of SoX, ASR and TTS servers and model files
-- **−** Built from source with npm; no prebuilt installer mentioned
-- **−** Disclaimer prohibits commercial use, which conflicts with the MIT license
-
-<sub>Needs SoX, Ollama, kitten-tts-server, asr-server (Qwen3-ASR-0.6B), Node.js >= 20 · Models: Ollama (default qwen3:0.6b), Qwen3-ASR-0.6B · [Repo](https://github.com/xiaochong/hi-kid) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/hi-kid/)</sub>
-
 <a name="dia"></a>
-### #&#8288;138 [dia](https://github.com/nari-labs/dia) <sub>score [26](../README.md#-how-we-rank "Score 26/100. Adoption: widely used (86) · Freshness: quiet (0) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 19k · Apache-2.0 · Nov 2025</sub>
+### #&#8288;136 [dia](https://github.com/nari-labs/dia) <sub>score [26](../README.md#-how-we-rank "Score 26/100. Adoption: widely used (86) · Freshness: quiet (0) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 19k · Apache-2.0 · Nov 2025</sub>
 
 **1.6B text-to-speech model that generates two-speaker dialogue from a transcript.**
 
@@ -2475,8 +2439,26 @@ Dia is a 1.6B parameter English text-to-speech model from Nari Labs that turns a
 
 <sub>GPU required · Docker · Needs PyTorch 2.0+, CUDA 12.6, Descript Audio Codec · Models: Dia-1.6B-0626, Hugging Face Transformers · [Repo](https://github.com/nari-labs/dia) · [▶️ Demo ↗](https://huggingface.co/spaces/nari-labs/Dia-1.6B-0626) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/dia/)</sub>
 
+<a name="soulx-podcast"></a>
+### #&#8288;137 [soulx-podcast](https://github.com/soul-ailab/soulx-podcast) <sub>score [26](../README.md#-how-we-rank "Score 26/100. Adoption: popular (51) · Freshness: quiet (4) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · Apache-2.0 · Dec 2025</sub>
+
+**Multi-speaker podcast speech synthesis with dialects and voice cloning.**
+
+Inference code and 1.7B checkpoints for generating multi-turn, multi-speaker dialogue speech with zero-shot voice cloning. It supports Mandarin and English, plus Sichuanese, Henanese and Cantonese through a separate dialect model. Paralinguistic tags such as laughter, sigh and breathing can be inserted. A WebUI and an optional vLLM Docker runtime are included.
+
+- **+** Generates long-form dialogue with multiple speakers, not only single-voice TTS
+- **+** Zero-shot voice cloning works across Chinese dialects from Mandarin prompts
+- **+** Paralinguistic tags: laughter, sigh, breathing, coughing, throat clearing
+- **+** Apache-2.0 code and weights; WebUI and optional vLLM Docker runtime provided
+- **−** Streaming inference is not implemented yet (listed in TODOs)
+- **−** Dialects need the separate dialect checkpoint rather than the base model
+- **−** Languages limited to Mandarin, English and three Chinese dialects
+- **−** No tagged releases; install is a manual conda and pip setup
+
+<sub>Needs Python 3.11, Conda, Hugging Face model weights, Docker with NVIDIA runtime (optional vLLM) · Models: SoulX-Podcast-1.7B, SoulX-Podcast-1.7B-dialect · port 7860 · [Repo](https://github.com/soul-ailab/soulx-podcast) · [▶️ Demo ↗](https://huggingface.co/Soul-AILab/spaces) · [🌐 Site ↗](https://soul-ailab.github.io/soulx-podcast/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/soulx-podcast/)</sub>
+
 <a name="sonitranslate"></a>
-### #&#8288;139 [sonitranslate](https://github.com/r3gm/sonitranslate) <sub>score [26](../README.md#-how-we-rank "Score 26/100. Adoption: niche (17) · Freshness: recent (69) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Aug 2026</sub>
+### #&#8288;138 [sonitranslate](https://github.com/r3gm/sonitranslate) <sub>score [26](../README.md#-how-we-rank "Score 26/100. Adoption: niche (17) · Freshness: recent (69) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Aug 2026</sub>
 
 **Gradio web UI that translates and dubs videos with synced audio.**
 
@@ -2492,6 +2474,24 @@ SoniTranslate transcribes a video or audio file with WhisperX/faster-whisper, di
 - **−** Last release is May 2024; README notes some features are obsolete
 
 <sub>GPU optional · Needs ffmpeg, Hugging Face token, CUDA 11.8, conda, OpenAI API key (optional) · Models: WhisperX, faster-whisper, pyannote, edge-tts, Piper TTS · port 7860 · [Repo](https://github.com/r3gm/sonitranslate) · [▶️ Demo ↗](https://huggingface.co/spaces/r3gm/video_dubbing_sonitr_demo) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/sonitranslate/)</sub>
+
+<a name="hi-kid"></a>
+### #&#8288;139 [hi-kid](https://github.com/xiaochong/hi-kid) <sub>score [26](../README.md#-how-we-rank "Score 26/100. Adoption: niche (11) · Freshness: recent (63) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Apr 2026</sub>
+
+**Offline macOS voice app for kids to practice spoken English.**
+
+HiKid is an Electron and React desktop app that holds spoken English conversations with children, tells stories and plays word games. It chains SoX recording with voice activity detection, a local Qwen3-ASR-0.6B recognizer, an Ollama LLM (default qwen3:0.6b) and kitten-tts-server for speech output. Everything runs on the user's machine.
+
+- **+** Full local pipeline: recording, ASR, LLM and TTS with no cloud upload
+- **+** Small models: Qwen3-ASR-0.6B and default qwen3:0.6b via Ollama
+- **+** Voice-first interface with a child-oriented cartoon UI
+- **+** MIT license
+- **−** macOS only; Windows and Linux versions are planned, not available
+- **−** Requires manual setup of SoX, ASR and TTS servers and model files
+- **−** Built from source with npm; no prebuilt installer mentioned
+- **−** Disclaimer prohibits commercial use, which conflicts with the MIT license
+
+<sub>Needs SoX, Ollama, kitten-tts-server, asr-server (Qwen3-ASR-0.6B), Node.js >= 20 · Models: Ollama (default qwen3:0.6b), Qwen3-ASR-0.6B · [Repo](https://github.com/xiaochong/hi-kid) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/hi-kid/)</sub>
 
 <a name="mega-asr"></a>
 ### #&#8288;140 [mega-asr](https://github.com/xzf-thu/mega-asr) <sub>score [25](../README.md#-how-we-rank "Score 25/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 1.2k · no license · Sep 2026</sub>
@@ -2529,7 +2529,7 @@ Speech-AI-Forge runs several open text-to-speech models (ChatTTS, CosyVoice, Fis
 <sub>Docker + Compose · Needs Gradio, Docker (optional), Hugging Face or ModelScope model downloads · Models: ChatTTS, CosyVoice, FishSpeech, F5-TTS, Index-TTS · port 7870 · [Repo](https://github.com/lenml/speech-ai-forge) · [▶️ Demo ↗](https://colab.research.google.com/github/lenML/Speech-AI-Forge/blob/main/colab.ipynb) · [📖 Docs ↗](https://github.com/lenML/Speech-AI-Forge/blob/main/docs/api.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/speech-ai-forge/)</sub>
 
 <a name="stt"></a>
-### #&#8288;142 [stt](https://github.com/jianchang512/stt) <sub>score [23](../README.md#-how-we-rank "Score 23/100. Adoption: popular (57) · Freshness: quiet (19) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.9k · GPL-3.0 · Jan 2026</sub>
+### #&#8288;142 [stt](https://github.com/jianchang512/stt) <sub>score [23](../README.md#-how-we-rank "Score 23/100. Adoption: popular (57) · Freshness: quiet (18) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.9k · GPL-3.0 · Jan 2026</sub>
 
 **Offline speech-to-text web app and API built on faster-whisper.**
 
@@ -2547,7 +2547,7 @@ Transcribes audio and video files locally with faster-whisper models (tiny to la
 <sub>GPU optional · Needs Python 3.9-3.11, ffmpeg, PyTorch, CUDA and cuDNN (for GPU) · Models: faster-whisper tiny, faster-whisper base, faster-whisper small, faster-whisper medium, faster-whisper large-v3 · port 9977 · [Repo](https://github.com/jianchang512/stt) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/stt/)</sub>
 
 <a name="subsai"></a>
-### #&#8288;143 [subsai](https://github.com/absadiki/subsai) <sub>score [23](../README.md#-how-we-rank "Score 23/100. Adoption: niche (25) · Freshness: recent (52) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · GPL-3.0 · Apr 2026</sub>
+### #&#8288;143 [subsai](https://github.com/absadiki/subsai) <sub>score [23](../README.md#-how-we-rank "Score 23/100. Adoption: niche (25) · Freshness: recent (51) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · GPL-3.0 · Apr 2026</sub>
 
 **Subtitle generator with Web UI, CLI and Python API on Whisper backends.**
 
@@ -2582,26 +2582,8 @@ An Android library that chains microphone capture, voice activity detection, spe
 
 <sub>Needs Anthropic API key, OpenAI API key (optional, Whisper), ElevenLabs API key (optional), Hume AI API key (optional), Android 7.0+ (minSdk 24) · Models: Anthropic Claude (default claude-3-5-sonnet-20241022) · [Repo](https://github.com/ahmedeltaher/agnentic-voice-ai-sdk) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agnentic-voice-ai-sdk/)</sub>
 
-<a name="ai-waifu-vtuber"></a>
-### #&#8288;145 [ai-waifu-vtuber](https://github.com/ardha27/ai-waifu-vtuber) <sub>score [22](../README.md#-how-we-rank "Score 22/100. Adoption: niche (8) · Freshness: recent (67) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 1.1k · no license · May 2026</sub>
-
-**Python voice chatbot VTuber that replies in character and reads Twitch chat.**
-
-A Python script that transcribes your microphone with OpenAI Whisper, generates an in-character reply through OpenAI chat completions, and speaks it with VoiceVox (Japanese) or Silero TTS (several languages). It can also read Twitch chat over IRC and answer viewers. Audio goes into VtubeStudio through a virtual cable, and chat.txt and output.txt feed OBS captions.
-
-- **+** Covers the full loop: Whisper speech input, LLM reply, TTS output, VtubeStudio lip-sync
-- **+** Twitch chat mode with a configurable user blacklist for bots like Nightbot
-- **+** Silero TTS covers English, Russian, German, Spanish, French, Hindi and more
-- **+** Character persona is a plain text file, characterConfig/Pina/identity.txt
-- **−** Requires an OpenAI API key; Whisper and chat run in the cloud, not locally
-- **−** Pinned to openai==0.28.1 because it uses the removed legacy API
-- **−** Configured by editing source files and toggling commented lines in run.py
-- **−** VoiceVox accepts only Japanese, so replies need a translation step
-
-<sub>Needs OpenAI API (Whisper, chat completions), VoiceVox Engine, Silero TTS, DeepLX or Google Translate, VB-Cable, VtubeStudio, OBS (optional), Twitch IRC (optional) · Models: OpenAI Whisper, OpenAI chat models, VoiceVox, Silero TTS · [Repo](https://github.com/ardha27/ai-waifu-vtuber) · [▶️ Demo ↗](https://www.youtube.com/shorts/_mKVr3ZaM9Q) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ai-waifu-vtuber/)</sub>
-
 <a name="soulx-singer"></a>
-### #&#8288;146 [soulx-singer](https://github.com/soul-ailab/soulx-singer) <sub>score [22](../README.md#-how-we-rank "Score 22/100. Adoption: niche (7) · Freshness: recent (66) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · Apache-2.0 · May 2026</sub>
+### #&#8288;145 [soulx-singer](https://github.com/soul-ailab/soulx-singer) <sub>score [22](../README.md#-how-we-rank "Score 22/100. Adoption: niche (7) · Freshness: recent (65) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · Apache-2.0 · May 2026</sub>
 
 **Zero-shot singing voice synthesis and conversion models with inference code.**
 
@@ -2618,26 +2600,8 @@ SoulX-Singer is inference code and weights for zero-shot singing voice synthesis
 
 <sub>Needs Python 3.10, Conda, Hugging Face Hub · Models: SoulX-Singer (SVS), SoulX-Singer-SVC, SoulX-Singer-Preprocess models · [Repo](https://github.com/soul-ailab/soulx-singer) · [▶️ Demo ↗](https://huggingface.co/spaces/Soul-AILab/SoulX-Singer) · [🌐 Site ↗](https://soul-ailab.github.io/soulx-singer/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/soulx-singer/)</sub>
 
-<a name="auto-synced-translated-dubs"></a>
-### #&#8288;147 [auto-synced-translated-dubs](https://github.com/thiojoe/auto-synced-translated-dubs) <sub>score [21](../README.md#-how-we-rank "Score 21/100. Adoption: niche (27) · Freshness: slowing (41) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · AGPL-3.0 · May 2026</sub>
-
-**Translates SRT subtitles and dubs videos with synced cloud TTS.**
-
-Takes an existing SRT subtitle file, translates it with Google Cloud or DeepL, then synthesizes speech per line with Azure, Google Cloud or Eleven Labs. Each clip is fitted to its subtitle's duration, by stretching or a second synthesis pass at a computed speed, and placed at the original timestamp. Extra scripts add audio tracks with ffmpeg and handle YouTube titles, descriptions and captions.
-
-- **+** Fits each TTS clip to subtitle timings, so dubs stay aligned with the original video
-- **+** Batch-processes multiple languages from per-language presets in batch.ini
-- **+** Supports Azure, Google Cloud and Eleven Labs voices, with DeepL or Google for translation
-- **+** Includes scripts for adding audio tracks and updating YouTube localized titles and captions
-- **−** Needs paid cloud API accounts for translation and TTS; nothing runs locally
-- **−** Assumes a single speaker per SRT; multiple voices need separate SRT files
-- **−** Needs a human-made SRT with gaps between lines, or pauses come out too short
-- **−** Configured by editing .ini files and script headers; no GUI; last release January 2025
-
-<sub>no GPU · Needs ffmpeg, Google Cloud, Azure, DeepL or Eleven Labs API keys, rubberband (optional) · Models: Azure TTS, Google Cloud TTS, Eleven Labs, Google Translate, DeepL · [Repo](https://github.com/thiojoe/auto-synced-translated-dubs) · [📖 Docs ↗](https://github.com/ThioJoe/Auto-Synced-Translated-Dubs/wiki/Instructions:-Obtaining-an-API-Key) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/auto-synced-translated-dubs/)</sub>
-
 <a name="orpheus-tts"></a>
-### #&#8288;148 [orpheus-tts](https://github.com/canopyai/orpheus-tts) <sub>score [20](../README.md#-how-we-rank "Score 20/100. Adoption: popular (64) · Freshness: quiet (2) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.4k · Apache-2.0 · Dec 2025</sub>
+### #&#8288;146 [orpheus-tts](https://github.com/canopyai/orpheus-tts) <sub>score [20](../README.md#-how-we-rank "Score 20/100. Adoption: popular (64) · Freshness: quiet (2) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.4k · Apache-2.0 · Dec 2025</sub>
 
 **Llama-3B-based text-to-speech model with emotion tags and streaming output.**
 
@@ -2654,8 +2618,26 @@ Orpheus TTS is a speech synthesis model built on a Llama-3B backbone, released a
 
 <sub>GPU optional · Needs vllm, transformers, trl, accelerate, wandb (finetuning) · Models: orpheus-tts-0.1-finetune-prod, orpheus-tts-0.1-pretrained, Orpheus multilingual research models · [Repo](https://github.com/canopyai/orpheus-tts) · [▶️ Demo ↗](https://huggingface.co/spaces/MohamedRashad/Orpheus-TTS) · [🌐 Site ↗](https://canopylabs.ai/model-releases) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/orpheus-tts/)</sub>
 
+<a name="auto-synced-translated-dubs"></a>
+### #&#8288;147 [auto-synced-translated-dubs](https://github.com/thiojoe/auto-synced-translated-dubs) <sub>score [20](../README.md#-how-we-rank "Score 20/100. Adoption: niche (27) · Freshness: slowing (41) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · AGPL-3.0 · May 2026</sub>
+
+**Translates SRT subtitles and dubs videos with synced cloud TTS.**
+
+Takes an existing SRT subtitle file, translates it with Google Cloud or DeepL, then synthesizes speech per line with Azure, Google Cloud or Eleven Labs. Each clip is fitted to its subtitle's duration, by stretching or a second synthesis pass at a computed speed, and placed at the original timestamp. Extra scripts add audio tracks with ffmpeg and handle YouTube titles, descriptions and captions.
+
+- **+** Fits each TTS clip to subtitle timings, so dubs stay aligned with the original video
+- **+** Batch-processes multiple languages from per-language presets in batch.ini
+- **+** Supports Azure, Google Cloud and Eleven Labs voices, with DeepL or Google for translation
+- **+** Includes scripts for adding audio tracks and updating YouTube localized titles and captions
+- **−** Needs paid cloud API accounts for translation and TTS; nothing runs locally
+- **−** Assumes a single speaker per SRT; multiple voices need separate SRT files
+- **−** Needs a human-made SRT with gaps between lines, or pauses come out too short
+- **−** Configured by editing .ini files and script headers; no GUI; last release January 2025
+
+<sub>no GPU · Needs ffmpeg, Google Cloud, Azure, DeepL or Eleven Labs API keys, rubberband (optional) · Models: Azure TTS, Google Cloud TTS, Eleven Labs, Google Translate, DeepL · [Repo](https://github.com/thiojoe/auto-synced-translated-dubs) · [📖 Docs ↗](https://github.com/ThioJoe/Auto-Synced-Translated-Dubs/wiki/Instructions:-Obtaining-an-API-Key) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/auto-synced-translated-dubs/)</sub>
+
 <a name="fireredasr"></a>
-### #&#8288;149 [fireredasr](https://github.com/fireredteam/fireredasr) <sub>score [19](../README.md#-how-we-rank "Score 19/100. Adoption: known (32) · Freshness: slowing (32) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · Apache-2.0 · Feb 2026</sub>
+### #&#8288;148 [fireredasr](https://github.com/fireredteam/fireredasr) <sub>score [19](../README.md#-how-we-rank "Score 19/100. Adoption: known (32) · Freshness: slowing (32) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · Apache-2.0 · Feb 2026</sub>
 
 **Mandarin, dialect and English speech recognition models with Python inference code.**
 
@@ -2673,7 +2655,7 @@ FireRedASR provides two speech recognition models, an 1.1B attention encoder-dec
 <sub>Needs Python 3.10, ffmpeg, Qwen2-7B-Instruct (for LLM variant), Hugging Face model weights · Models: FireRedASR-AED-L, FireRedASR-LLM-L, Qwen2-7B-Instruct · [Repo](https://github.com/fireredteam/fireredasr) · [▶️ Demo ↗](https://huggingface.co/spaces/FireRedTeam/FireRedASR) · [🌐 Site ↗](https://fireredteam.github.io/demos/firered_asr/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/fireredasr/)</sub>
 
 <a name="whisper-webui"></a>
-### #&#8288;150 [whisper-webui](https://github.com/jhj0517/whisper-webui) <sub>score [18](../README.md#-how-we-rank "Score 18/100. Adoption: known (42) · Freshness: quiet (19) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · Apache-2.0 · Dec 2025</sub>
+### #&#8288;149 [whisper-webui](https://github.com/jhj0517/whisper-webui) <sub>score [18](../README.md#-how-we-rank "Score 18/100. Adoption: known (42) · Freshness: quiet (18) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · Apache-2.0 · Dec 2025</sub>
 
 **Gradio web UI for generating subtitles with Whisper models.**
 
@@ -2690,8 +2672,26 @@ Whisper-WebUI is a Gradio browser interface that transcribes audio from files, Y
 
 <sub>GPU optional · Docker + Compose · Needs FFmpeg, Python 3.10-3.12, Hugging Face token (diarization), DeepL API key (optional translation) · Models: openai/whisper, faster-whisper, insanely-fast-whisper, NLLB, pyannote · port 7860 · [Repo](https://github.com/jhj0517/whisper-webui) · [▶️ Demo ↗](https://colab.research.google.com/github/jhj0517/Whisper-WebUI/blob/master/notebook/whisper-webui.ipynb) · [📖 Docs ↗](https://github.com/jhj0517/Whisper-WebUI/wiki/Command-Line-Arguments) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/whisper-webui/)</sub>
 
+<a name="ai-waifu-vtuber"></a>
+### #&#8288;150 [ai-waifu-vtuber](https://github.com/ardha27/ai-waifu-vtuber) <sub>score [17](../README.md#-how-we-rank "Score 17/100. Adoption: niche (8) · Freshness: recent (66) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 1.1k · no license · May 2026</sub>
+
+**Python voice chatbot VTuber that replies in character and reads Twitch chat.**
+
+A Python script that transcribes your microphone with OpenAI Whisper, generates an in-character reply through OpenAI chat completions, and speaks it with VoiceVox (Japanese) or Silero TTS (several languages). It can also read Twitch chat over IRC and answer viewers. Audio goes into VtubeStudio through a virtual cable, and chat.txt and output.txt feed OBS captions.
+
+- **+** Covers the full loop: Whisper speech input, LLM reply, TTS output, VtubeStudio lip-sync
+- **+** Twitch chat mode with a configurable user blacklist for bots like Nightbot
+- **+** Silero TTS covers English, Russian, German, Spanish, French, Hindi and more
+- **+** Character persona is a plain text file, characterConfig/Pina/identity.txt
+- **−** Requires an OpenAI API key; Whisper and chat run in the cloud, not locally
+- **−** Pinned to openai==0.28.1 because it uses the removed legacy API
+- **−** Configured by editing source files and toggling commented lines in run.py
+- **−** VoiceVox accepts only Japanese, so replies need a translation step
+
+<sub>Needs OpenAI API (Whisper, chat completions), VoiceVox Engine, Silero TTS, DeepLX or Google Translate, VB-Cable, VtubeStudio, OBS (optional), Twitch IRC (optional) · Models: OpenAI Whisper, OpenAI chat models, VoiceVox, Silero TTS · [Repo](https://github.com/ardha27/ai-waifu-vtuber) · [▶️ Demo ↗](https://www.youtube.com/shorts/_mKVr3ZaM9Q) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ai-waifu-vtuber/)</sub>
+
 <a name="chattts-colab"></a>
-### #&#8288;151 [chattts_colab](https://github.com/6drf21e/chattts_colab) <sub>score [16](../README.md#-how-we-rank "Score 16/100. Adoption: known (40) · Freshness: slowing (47) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 2.6k · no license · May 2026</sub>
+### #&#8288;151 [chattts_colab](https://github.com/6drf21e/chattts_colab) <sub>score [16](../README.md#-how-we-rank "Score 16/100. Adoption: known (40) · Freshness: slowing (46) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 2.6k · no license · May 2026</sub>
 
 **Gradio web UI for ChatTTS with voice sampling and multi-role reading.**
 
@@ -2745,7 +2745,7 @@ GLM-TTS is a text-to-speech system that uses a Llama-style LLM to generate speec
 <sub>Needs Python 3.10-3.12, PyTorch, huggingface_hub or modelscope for weights, s3prl and LaughterSegmentation (optional, RL) · Models: GLM-TTS, GLM-TTS_RL, LoRA adapters · [Repo](https://github.com/zai-org/glm-tts) · [▶️ Demo ↗](https://audio.z.ai/) · [📖 Docs ↗](https://arxiv.org/abs/2512.14291) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/glm-tts/)</sub>
 
 <a name="ims-toucan"></a>
-### #&#8288;154 [ims-toucan](https://github.com/digitalphonetics/ims-toucan) <sub>score [15](../README.md#-how-we-rank "Score 15/100. Adoption: known (35) · Freshness: quiet (15) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · Apache-2.0 · Jan 2026</sub>
+### #&#8288;154 [ims-toucan](https://github.com/digitalphonetics/ims-toucan) <sub>score [15](../README.md#-how-we-rank "Score 15/100. Adoption: known (35) · Freshness: quiet (14) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · Apache-2.0 · Jan 2026</sub>
 
 **Text-to-speech toolkit for training and running TTS in 7000+ languages.**
 
@@ -2763,7 +2763,7 @@ IMS Toucan is a PyTorch toolkit from the University of Stuttgart for training, f
 <sub>GPU optional · Needs Python 3.10, PyTorch, espeak-ng, libsndfile1, ffmpeg, libportaudio2, Hugging Face (model download) · Models: ToucanTTS, FastSpeech 2, HiFi-GAN, Matcha-TTS style flow-matching PostNet · [Repo](https://github.com/digitalphonetics/ims-toucan) · [▶️ Demo ↗](https://huggingface.co/spaces/Flux9665/MassivelyMultilingualTTS) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ims-toucan/)</sub>
 
 <a name="outetts"></a>
-### #&#8288;155 [outetts](https://github.com/edwko/outetts) <sub>score [14](../README.md#-how-we-rank "Score 14/100. Adoption: niche (18) · Freshness: quiet (29) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Mar 2026</sub>
+### #&#8288;155 [outetts](https://github.com/edwko/outetts) <sub>score [14](../README.md#-how-we-rank "Score 14/100. Adoption: niche (17) · Freshness: quiet (29) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Mar 2026</sub>
 
 **Python text-to-speech library with voice cloning from a reference clip.**
 
@@ -2799,7 +2799,7 @@ Wraps VITS, Bert-VITS2, GPT-SoVITS, HuBert-soft VITS and W2V2 emotional VITS mod
 <sub>GPU optional · Docker + Compose · Needs Python 3.10, PyTorch, Docker (optional), CUDA (for GPU) · Models: VITS, Bert-VITS2, GPT-SoVITS, HuBert-soft VITS, W2V2-VITS · port 23456 · [Repo](https://github.com/artrajz/vits-simple-api) · [▶️ Demo ↗](https://huggingface.co/spaces/Artrajz/vits-simple-api) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/vits-simple-api/)</sub>
 
 <a name="tada"></a>
-### #&#8288;157 [tada](https://github.com/humeai/tada) <sub>score [13](../README.md#-how-we-rank "Score 13/100. Adoption: niche (3) · Freshness: slowing (42) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · custom license · Mar 2026</sub>
+### #&#8288;157 [tada](https://github.com/humeai/tada) <sub>score [13](../README.md#-how-we-rank "Score 13/100. Adoption: niche (3) · Freshness: slowing (41) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · custom license · Mar 2026</sub>
 
 **Llama-based text-to-speech model with one speech vector per text token.**
 

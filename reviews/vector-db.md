@@ -41,7 +41,7 @@ Qdrant is a Rust vector database exposing REST (OpenAPI 3.0) and gRPC on port 63
 <sub>GPU optional · Docker · Models: any embedding model; dense, sparse and late-interaction (ColBERT) vectors · port 6333 · [Repo](https://github.com/qdrant/qdrant) · [▶️ Demo ↗](https://qdrant.to/semantic-search-demo) · [📖 Docs ↗](https://qdrant.tech/documentation/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/qdrant/)</sub>
 
 <a name="meilisearch"></a>
-### 🥉 [Meilisearch](https://github.com/meilisearch/meilisearch) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 60k · custom license · Nov 2026</sub>
+### 🥉 [Meilisearch](https://github.com/meilisearch/meilisearch) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 60k · custom license · Nov 2026</sub>
 
 **Rust search engine with typo tolerance, filtering and hybrid semantic search.**
 
@@ -326,26 +326,8 @@ DiskANN3 is a Rust library for approximate nearest neighbor search. You implemen
 
 <sub>no GPU · Needs Garnet (optional, for Garnet provider) · [Repo](https://github.com/microsoft/diskann) · [📖 Docs ↗](https://github.com/microsoft/DiskANN/wiki/DiskANN-Project-and-Research-Overview-(2018%E2%80%90present)) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/diskann/)</sub>
 
-<a name="ngt"></a>
-### #&#8288;19 [ngt](https://github.com/ngt-labs/ngt) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Nov 2026</sub>
-
-**C++ library and CLI for approximate nearest neighbor vector search.**
-
-NGT is a C++ library with command-line tools (ngt, qbg) for approximate nearest neighbor search over vectors of tens to thousands of dimensions. It offers a graph-and-tree index, plus quantized graph (QG) and quantized blob graph (QBG) methods, with bindings for Python, Rust, Go, Ruby and PHP. It is an embedded index library; server modes live in separate projects.
-
-- **+** Three index methods: graph and tree, quantized graph (QG), quantized blob graph (QBG)
-- **+** QBG is stated to handle billions of objects; memory-mapped option for indexes beyond RAM
-- **+** Distance functions include L1, L2, cosine, Hamming, Jaccard, Poincare, Lorentz, inner product
-- **+** Bindings for Python, Ruby, PHP, Rust, Go, C, C++; LlamaIndex vector store on PyPI
-- **−** Built from source with CMake; Homebrew is the only pre-built package listed
-- **−** QG and QBG need BLAS/LAPACK and are not supported on Windows
-- **−** Shared-memory indexes have no locking, so multi-process use must be read-only
-- **−** Server mode relies on separate projects (ngtd, vald), not this repository
-
-<sub>no GPU · Needs CMake, BLAS, LAPACK, OpenMP · Models: float32, float16, uint8 vectors, scalar quantization, product quantization · [Repo](https://github.com/ngt-labs/ngt) · [📖 Docs ↗](https://github.com/NGT-labs/NGT/wiki) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ngt/)</sub>
-
 <a name="jvector"></a>
-### #&#8288;20 [jvector](https://github.com/datastax/jvector) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;19 [jvector](https://github.com/datastax/jvector) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · Apache-2.0 · Nov 2026</sub>
 
 **Java graph-based vector index combining HNSW layers with DiskANN's Vamana.**
 
@@ -361,6 +343,24 @@ JVector is an embeddable Java library for approximate nearest neighbor search. I
 - **−** Building native library requires g++ 11+, Meson, Ninja and a git submodule
 
 <sub>no GPU · Needs Java 11+ (Java 20+ for Vector API, 22+ for native SIMD), Maven, g++ 11+, Meson, Ninja (native build only) · [Repo](https://github.com/datastax/jvector) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/jvector/)</sub>
+
+<a name="ngt"></a>
+### #&#8288;20 [ngt](https://github.com/ngt-labs/ngt) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Nov 2026</sub>
+
+**C++ library and CLI for approximate nearest neighbor vector search.**
+
+NGT is a C++ library with command-line tools (ngt, qbg) for approximate nearest neighbor search over vectors of tens to thousands of dimensions. It offers a graph-and-tree index, plus quantized graph (QG) and quantized blob graph (QBG) methods, with bindings for Python, Rust, Go, Ruby and PHP. It is an embedded index library; server modes live in separate projects.
+
+- **+** Three index methods: graph and tree, quantized graph (QG), quantized blob graph (QBG)
+- **+** QBG is stated to handle billions of objects; memory-mapped option for indexes beyond RAM
+- **+** Distance functions include L1, L2, cosine, Hamming, Jaccard, Poincare, Lorentz, inner product
+- **+** Bindings for Python, Ruby, PHP, Rust, Go, C, C++; LlamaIndex vector store on PyPI
+- **−** Built from source with CMake; Homebrew is the only pre-built package listed
+- **−** QG and QBG need BLAS/LAPACK and are not supported on Windows
+- **−** Shared-memory indexes have no locking, so multi-process use must be read-only
+- **−** Server mode relies on separate projects (ngtd, vald), not this repository
+
+<sub>no GPU · Needs CMake, BLAS, LAPACK, OpenMP · Models: float32, float16, uint8 vectors, scalar quantization, product quantization · [Repo](https://github.com/ngt-labs/ngt) · [📖 Docs ↗](https://github.com/NGT-labs/NGT/wiki) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ngt/)</sub>
 
 <a name="qdrant-client"></a>
 ### #&#8288;21 [qdrant-client](https://github.com/qdrant/qdrant-client) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Oct 2026</sub>
@@ -381,7 +381,7 @@ Python SDK for Qdrant with type definitions for the whole API, over REST or gRPC
 <sub>GPU optional · Needs Qdrant server (optional, local mode needs none), FastEmbed (optional), orjson (optional) · Models: sentence-transformers/all-MiniLM-L6-v2 (via FastEmbed, example) · [Repo](https://github.com/qdrant/qdrant-client) · [📖 Docs ↗](https://qdrant.tech/documentation/) · [🌐 Site ↗](https://qdrant.tech) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/qdrant-client/)</sub>
 
 <a name="hnswlib"></a>
-### #&#8288;22 [hnswlib](https://github.com/nmslib/hnswlib) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: popular (55) · Freshness: active (95) · Maintenance: fair (55) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.4k · Apache-2.0 · Sep 2026</sub>
+### #&#8288;22 [hnswlib](https://github.com/nmslib/hnswlib) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: popular (55) · Freshness: active (94) · Maintenance: fair (55) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.4k · Apache-2.0 · Sep 2026</sub>
 
 **Header-only C++ library for approximate nearest neighbor search with HNSW graphs.**
 
@@ -434,26 +434,8 @@ pgvectorscale is a Rust extension (built with PGRX) that adds a StreamingDiskANN
 
 <sub>no GPU · Needs PostgreSQL, pgvector, Rust toolchain (source build) · [Repo](https://github.com/timescale/pgvectorscale) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pgvectorscale/)</sub>
 
-<a name="vald"></a>
-### #&#8288;25 [vald](https://github.com/vdaas/vald) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Nov 2026</sub>
-
-**Distributed approximate nearest neighbor vector search engine for Kubernetes.**
-
-Vald is a distributed dense-vector search engine written in Go that uses the NGT algorithm for approximate nearest neighbor search. It runs as a set of Kubernetes components (agents, discoverer, gateways, index manager, sidecar) installed with Helm, with automatic indexing and index backup. It targets horizontal scaling to billions of vectors and has official client SDKs.
-
-- **+** Horizontal scaling across Kubernetes pods, aimed at billions of vectors
-- **+** Automatic vector indexing and index backup
-- **+** Separate lb-gateway and filter-gateway components for routing and filtering
-- **+** Official SDKs and a Helm operator for managing deployments
-- **−** Requires Kubernetes 1.19+; no single-node setup described
-- **−** Agent NGT needs AVX2 CPU instructions
-- **−** Search is built on NGT; no other index algorithms listed
-- **−** Default Helm values install nightly images, not a release
-
-<sub>no GPU · Needs Kubernetes 1.19+, Helm, AVX2-capable CPUs · [Repo](https://github.com/vdaas/vald) · [📖 Docs ↗](https://vald.vdaas.org/docs/tutorial/get-started) · [🌐 Site ↗](https://vald.vdaas.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/vald/)</sub>
-
 <a name="sptag"></a>
-### #&#8288;26 [sptag](https://github.com/microsoft/sptag) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.0k · MIT · Sep 2026</sub>
+### #&#8288;25 [sptag](https://github.com/microsoft/sptag) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.0k · MIT · Sep 2026</sub>
 
 **C++ library for approximate nearest neighbor search over large vector sets.**
 
@@ -471,7 +453,7 @@ SPTAG is a Microsoft Research and Bing library for approximate nearest neighbor 
 <sub>Docker · Needs swig >= 4.0.2, cmake >= 3.12.0, boost >= 1.67.0, SPDK (optional), RocksDB (optional) · [Repo](https://github.com/microsoft/sptag) · [📖 Docs ↗](https://github.com/microsoft/SPTAG/blob/master/docs/GettingStart.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/sptag/)</sub>
 
 <a name="pymilvus"></a>
-### #&#8288;27 [pymilvus](https://github.com/milvus-io/pymilvus) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;26 [pymilvus](https://github.com/milvus-io/pymilvus) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Nov 2026</sub>
 
 **Official Python client for the Milvus vector database.**
 
@@ -489,7 +471,7 @@ PyMilvus is the Python SDK for talking to a Milvus server, installed with pip on
 <sub>no GPU · Docker · Needs Milvus server · [Repo](https://github.com/milvus-io/pymilvus) · [📖 Docs ↗](https://milvus.io/api-reference/pymilvus/v2.6.x/About.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pymilvus/)</sub>
 
 <a name="vectordbbench"></a>
-### #&#8288;28 [vectordbbench](https://github.com/zilliztech/vectordbbench) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: niche (6) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Nov 2026</sub>
+### #&#8288;27 [vectordbbench](https://github.com/zilliztech/vectordbbench) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: niche (6) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Nov 2026</sub>
 
 **Benchmark tool for comparing vector databases on insert, search and full-text workloads.**
 
@@ -506,8 +488,26 @@ VectorDBBench (VDBBench) runs repeatable insertion, vector search, filtered sear
 
 <sub>no GPU · Docker · Needs Python >= 3.11, Target vector database to benchmark · [Repo](https://github.com/zilliztech/vectordbbench) · [🌐 Site ↗](https://zilliz.com/vdbbench-leaderboard) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/vectordbbench/)</sub>
 
+<a name="vald"></a>
+### #&#8288;28 [vald](https://github.com/vdaas/vald) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: patchy (42) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Nov 2026</sub>
+
+**Distributed approximate nearest neighbor vector search engine for Kubernetes.**
+
+Vald is a distributed dense-vector search engine written in Go that uses the NGT algorithm for approximate nearest neighbor search. It runs as a set of Kubernetes components (agents, discoverer, gateways, index manager, sidecar) installed with Helm, with automatic indexing and index backup. It targets horizontal scaling to billions of vectors and has official client SDKs.
+
+- **+** Horizontal scaling across Kubernetes pods, aimed at billions of vectors
+- **+** Automatic vector indexing and index backup
+- **+** Separate lb-gateway and filter-gateway components for routing and filtering
+- **+** Official SDKs and a Helm operator for managing deployments
+- **−** Requires Kubernetes 1.19+; no single-node setup described
+- **−** Agent NGT needs AVX2 CPU instructions
+- **−** Search is built on NGT; no other index algorithms listed
+- **−** Default Helm values install nightly images, not a release
+
+<sub>no GPU · Needs Kubernetes 1.19+, Helm, AVX2-capable CPUs · [Repo](https://github.com/vdaas/vald) · [📖 Docs ↗](https://vald.vdaas.org/docs/tutorial/get-started) · [🌐 Site ↗](https://vald.vdaas.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/vald/)</sub>
+
 <a name="deeplake"></a>
-### #&#8288;29 [deeplake](https://github.com/activeloopai/deeplake) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: popular (71) · Freshness: recent (65) · Maintenance: weak (27) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.3k · Apache-2.0 · May 2026</sub>
+### #&#8288;29 [deeplake](https://github.com/activeloopai/deeplake) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: popular (71) · Freshness: recent (64) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.3k · Apache-2.0 · May 2026</sub>
 
 **Serverless database for vectors and raw AI data, with versioning and ML dataloaders.**
 
@@ -524,26 +524,8 @@ Deep Lake is a Python-installed database that stores embeddings alongside raw da
 
 <sub>no GPU · Needs Python (pip install deeplake), Deep Lake App account for full features, Optional S3/GCP/Azure storage · Models: PyTorch, TensorFlow, LangChain, LlamaIndex · [Repo](https://github.com/activeloopai/deeplake) · [📖 Docs ↗](https://docs.deeplake.ai/) · [🌐 Site ↗](https://www.deeplake.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deeplake/)</sub>
 
-<a name="ann-benchmarks"></a>
-### #&#8288;30 [ann-benchmarks](https://github.com/erikbern/ann-benchmarks) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: popular (57) · Freshness: active (81) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.8k · MIT · Jul 2026</sub>
-
-**Benchmark harness comparing approximate nearest neighbor libraries on recall versus speed.**
-
-ANN-Benchmarks runs approximate nearest neighbor algorithms, each built in its own Docker container, against pre-split HDF5 datasets such as SIFT, GloVe, GIST and NYTimes. It sweeps hyperparameters, keeps the precision-performance frontier, and plots recall against queries per second. The README states the project is no longer actively maintained and points to VIBE as a successor.
-
-- **+** Covers about 40 implementations including FAISS, hnswlib, Annoy, pgvector, Qdrant, Milvus and DiskANN
-- **+** Datasets ship pre-split with top-100 ground truth in HDF5, with Euclidean, angular and Jaccard metrics
-- **+** Each algorithm has a Dockerfile, config.yml and CI test, so results are reproducible
-- **+** Adding an algorithm needs a Python wrapper, a Dockerfile and a config file
-- **−** No longer actively maintained; README recommends VIBE instead
-- **−** Published plots are from April 2025, and the README has a TODO to update the website plots
-- **−** Full run can take days; the Docker image build alone takes 10-30 minutes
-- **−** Single-CPU, in-RAM datasets only; GPU support exists just for FAISS and needs a local build
-
-<sub>GPU optional · Needs Docker, Python 3.10 · Models: HDF5 datasets · [Repo](https://github.com/erikbern/ann-benchmarks) · [🌐 Site ↗](http://ann-benchmarks.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ann-benchmarks/)</sub>
-
 <a name="sqlite-vec"></a>
-### #&#8288;31 [sqlite-vec](https://github.com/asg017/sqlite-vec) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: popular (68) · Freshness: recent (68) · Maintenance: weak (2) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.3k · Apache-2.0 · May 2026</sub>
+### #&#8288;30 [sqlite-vec](https://github.com/asg017/sqlite-vec) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: popular (68) · Freshness: recent (68) · Maintenance: weak (2) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.3k · Apache-2.0 · May 2026</sub>
 
 **Vector search extension for SQLite, written in pure C.**
 
@@ -559,6 +541,24 @@ sqlite-vec adds vec0 virtual tables to SQLite for storing float, int8 and binary
 - **−** Embedded library only; no standalone server mode
 
 <sub>no GPU · Needs SQLite · Models: float vectors, int8 vectors, binary vectors · [Repo](https://github.com/asg017/sqlite-vec) · [📖 Docs ↗](https://alexgarcia.xyz/sqlite-vec/installation.html) · [🌐 Site ↗](https://alexgarcia.xyz/sqlite-vec/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/sqlite-vec/)</sub>
+
+<a name="ann-benchmarks"></a>
+### #&#8288;31 [ann-benchmarks](https://github.com/erikbern/ann-benchmarks) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: popular (57) · Freshness: active (81) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.8k · MIT · Jul 2026</sub>
+
+**Benchmark harness comparing approximate nearest neighbor libraries on recall versus speed.**
+
+ANN-Benchmarks runs approximate nearest neighbor algorithms, each built in its own Docker container, against pre-split HDF5 datasets such as SIFT, GloVe, GIST and NYTimes. It sweeps hyperparameters, keeps the precision-performance frontier, and plots recall against queries per second. The README states the project is no longer actively maintained and points to VIBE as a successor.
+
+- **+** Covers about 40 implementations including FAISS, hnswlib, Annoy, pgvector, Qdrant, Milvus and DiskANN
+- **+** Datasets ship pre-split with top-100 ground truth in HDF5, with Euclidean, angular and Jaccard metrics
+- **+** Each algorithm has a Dockerfile, config.yml and CI test, so results are reproducible
+- **+** Adding an algorithm needs a Python wrapper, a Dockerfile and a config file
+- **−** No longer actively maintained; README recommends VIBE instead
+- **−** Published plots are from April 2025, and the README has a TODO to update the website plots
+- **−** Full run can take days; the Docker image build alone takes 10-30 minutes
+- **−** Single-CPU, in-RAM datasets only; GPU support exists just for FAISS and needs a local build
+
+<sub>GPU optional · Needs Docker, Python 3.10 · Models: HDF5 datasets · [Repo](https://github.com/erikbern/ann-benchmarks) · [🌐 Site ↗](http://ann-benchmarks.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ann-benchmarks/)</sub>
 
 <a name="dingo"></a>
 ### #&#8288;32 [dingo](https://github.com/dingodb/dingo) <sub>score [37](../README.md#-how-we-rank "Score 37/100. Adoption: niche (19) · Freshness: recent (70) · Maintenance: patchy (34) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Sep 2026</sub>
