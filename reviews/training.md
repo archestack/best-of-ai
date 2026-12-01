@@ -238,7 +238,7 @@ OpenRLHF trains language and vision-language models with PPO, REINFORCE++, GRPO,
 <sub>GPU required · Needs Ray, vLLM, DeepSpeed, PyTorch, Hugging Face Transformers · Models: Hugging Face Transformers models, VLMs (e.g. Qwen3.5), MoE models, LoRA/QLoRA · [Repo](https://github.com/openrlhf/openrlhf) · [📖 Docs ↗](https://openrlhf.readthedocs.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openrlhf/)</sub>
 
 <a name="model-optimizer"></a>
-### #&#8288;14 [model-optimizer](https://github.com/nvidia/model-optimizer) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.7k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;14 [model-optimizer](https://github.com/nvidia/model-optimizer) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.7k · Apache-2.0 · Dec 2026</sub>
 
 **Python library for quantizing, pruning and distilling models for NVIDIA inference.**
 
@@ -434,26 +434,8 @@ SD-Trainer (lora-scripts) wraps kohya-ss/sd-scripts in a local web app for confi
 
 <sub>GPU required · Docker · Needs NVIDIA driver (R580+ for CUDA 13.0), PyTorch 2.6+, Python 3.11, Node.js 22+ (frontend build only), NVIDIA Container Toolkit (Docker) · Models: SD, SDXL, SD3, FLUX.1, Chroma · port 28000 · [Repo](https://github.com/akegarasu/lora-scripts) · [📖 Docs ↗](https://github.com/Akegarasu/lora-scripts/blob/main/docs/human/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/lora-scripts/)</sub>
 
-<a name="rlinf"></a>
-### #&#8288;25 [rlinf](https://github.com/rlinf/rlinf) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: fair (59) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.8k · Apache-2.0 · Nov 2026</sub>
-
-**Distributed RL training framework for robot VLA policies and LLM agents.**
-
-RLinf is a Python RL training infrastructure for embodied and agentic AI. It runs PPO, GRPO, SFT, DAgger and related methods on VLA policies (OpenPI π₀/π₀.₅, GR00T, OpenVLA-OFT), world models and LLMs, in simulators such as LIBERO, RoboTwin and Isaac Lab, and on real robots. It supports several accelerator backends and Megatron-based actor training, and installs from PyPI.
-
-- **+** Covers simulated and real-robot RL, including teleoperation, SFT and deployment pipeline
-- **+** Wide model support: π₀/π₀.₅, GR00T, OpenVLA-OFT, Cosmos3, Wan2.2, Moonlight-16B
-- **+** Eight accelerator backends, including AMD ROCm, Ascend CANN, Moore Threads and MetaX
-- **+** Adopted by Isaac Lab v3.0.0; installable from PyPI; docs in English and Chinese
-- **−** Each model and simulator integration has its own setup; the feature set is large
-- **−** No Docker or compose files detected in the repository
-- **−** Aimed at robotics and RL researchers, not general LLM fine-tuning
-- **−** Real-robot workflows depend on specific supported hardware such as Franka
-
-<sub>GPU required · Docker · Needs PyTorch, Megatron, SGLang, Simulators (LIBERO, RoboTwin, Isaac Lab) · Models: OpenPI π₀ / π₀.₅, π₀-FAST, OpenVLA-OFT, GR00T-N1.6/N1.7, Cosmos3 · [Repo](https://github.com/rlinf/rlinf) · [📖 Docs ↗](https://rlinf.readthedocs.io/en/latest/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/rlinf/)</sub>
-
 <a name="fingpt"></a>
-### #&#8288;26 [fingpt](https://github.com/ai4finance-foundation/fingpt) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: widely used (90) · Freshness: active (95) · Maintenance: fair (64) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 22k · MIT · Nov 2026</sub>
+### #&#8288;25 [fingpt](https://github.com/ai4finance-foundation/fingpt) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: widely used (90) · Freshness: active (95) · Maintenance: fair (64) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 22k · MIT · Nov 2026</sub>
 
 **LoRA fine-tuned financial LLMs, datasets and notebooks for sentiment and forecasting.**
 
@@ -469,6 +451,24 @@ FinGPT is a collection of LoRA adapters, instruction datasets and training noteb
 - **−** Cost comparisons with BloombergGPT rely on the project's own GPU-hour assumptions
 
 <sub>GPU optional · Needs Hugging Face Transformers, PEFT, OpenAI API (optional cloud provider) · Models: Llama2-7B, Llama2-13B, Falcon-7B, BLOOM-7B1, MPT-7B · [Repo](https://github.com/ai4finance-foundation/fingpt) · [▶️ Demo ↗](https://huggingface.co/spaces/FinGPT/FinGPT-Forecaster) · [🌐 Site ↗](https://ai4finance.org/research/fingpt-open-source-finllm.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/fingpt/)</sub>
+
+<a name="rlinf"></a>
+### #&#8288;26 [rlinf](https://github.com/rlinf/rlinf) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: fair (59) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.8k · Apache-2.0 · Nov 2026</sub>
+
+**Distributed RL training framework for robot VLA policies and LLM agents.**
+
+RLinf is a Python RL training infrastructure for embodied and agentic AI. It runs PPO, GRPO, SFT, DAgger and related methods on VLA policies (OpenPI π₀/π₀.₅, GR00T, OpenVLA-OFT), world models and LLMs, in simulators such as LIBERO, RoboTwin and Isaac Lab, and on real robots. It supports several accelerator backends and Megatron-based actor training, and installs from PyPI.
+
+- **+** Covers simulated and real-robot RL, including teleoperation, SFT and deployment pipeline
+- **+** Wide model support: π₀/π₀.₅, GR00T, OpenVLA-OFT, Cosmos3, Wan2.2, Moonlight-16B
+- **+** Eight accelerator backends, including AMD ROCm, Ascend CANN, Moore Threads and MetaX
+- **+** Adopted by Isaac Lab v3.0.0; installable from PyPI; docs in English and Chinese
+- **−** Each model and simulator integration has its own setup; the feature set is large
+- **−** No Docker or compose files detected in the repository
+- **−** Aimed at robotics and RL researchers, not general LLM fine-tuning
+- **−** Real-robot workflows depend on specific supported hardware such as Franka
+
+<sub>GPU required · Docker · Needs PyTorch, Megatron, SGLang, Simulators (LIBERO, RoboTwin, Isaac Lab) · Models: OpenPI π₀ / π₀.₅, π₀-FAST, OpenVLA-OFT, GR00T-N1.6/N1.7, Cosmos3 · [Repo](https://github.com/rlinf/rlinf) · [📖 Docs ↗](https://rlinf.readthedocs.io/en/latest/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/rlinf/)</sub>
 
 <a name="fractalworkspace"></a>
 ### #&#8288;27 [fractalworkspace](https://github.com/fractal-compute-orchestrations/fractalworkspace) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: fair (70) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.2k · custom license · Nov 2026</sub>
@@ -705,7 +705,7 @@ prime-rl is a Python framework for SFT, asynchronous RL training and evals of LL
 <sub>GPU required · Docker · Needs NVIDIA GPU, uv, vLLM, flash-attn, Python 3.12, Slurm (multi-node), W&B (optional) · Models: Llama, Qwen3, Qwen3.5, GLM-4/4.5/5, GPT-OSS · [Repo](https://github.com/primeintellect-ai/prime-rl) · [📖 Docs ↗](https://github.com/PrimeIntellect-ai/prime-rl/tree/main/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/prime-rl/)</sub>
 
 <a name="minimind"></a>
-### #&#8288;40 [minimind](https://github.com/jingyaogong/minimind) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: widely used (98) · Freshness: active (81) · Maintenance: fair (52) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 74k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;40 [minimind](https://github.com/jingyaogong/minimind) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: widely used (98) · Freshness: active (81) · Maintenance: fair (51) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 74k · Apache-2.0 · Nov 2026</sub>
 
 **Train a 64M-parameter LLM from scratch in plain PyTorch.**
 

@@ -93,7 +93,7 @@ entries:
     audience: Developers adding persistent memory to agents or coding assistants
     confidence: 0.85
     facts:
-      stars: 64304
+      stars: 64314
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-24
@@ -203,7 +203,7 @@ entries:
     audience: Self-hosters running very large MoE models on ordinary RAM and NVMe hardware
     confidence: 0.85
     facts:
-      stars: 54149
+      stars: 54152
       license: Apache-2.0
       last_commit: 2026-11-22
       last_release: 2026-11-22
@@ -251,7 +251,7 @@ entries:
     audience: Developers who want one local endpoint over many free LLM tiers
     confidence: 0.85
     facts:
-      stars: 60745
+      stars: 60758
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-11-29
@@ -382,7 +382,7 @@ entries:
     audience: Python developers building LLM agents and applications in code
     confidence: 0.85
     facts:
-      stars: 150210
+      stars: 150212
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-11-25
@@ -431,7 +431,7 @@ entries:
     audience: Developers new to building LLM applications
     confidence: 0.85
     facts:
-      stars: 124635
+      stars: 124637
       license: MIT
       last_commit: 2026-11-17
       last_release: null
@@ -479,7 +479,7 @@ entries:
     audience: Developers building LLM agents that automate web tasks in Python
     confidence: 0.9
     facts:
-      stars: 122437
+      stars: 122439
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-30
@@ -534,7 +534,7 @@ entries:
     audience: Developers needing local speech-to-text or translation in Python or scripts
     confidence: 0.9
     facts:
-      stars: 113864
+      stars: 113868
       license: MIT
       last_commit: 2026-08-31
       last_release: 2025-06-26
@@ -583,7 +583,7 @@ entries:
     audience: Engineers learning how LLMs work by coding one in PyTorch
     confidence: 0.9
     facts:
-      stars: 109364
+      stars: 109363
       license: NOASSERTION
       last_commit: 2026-11-26
       last_release: null
@@ -680,7 +680,7 @@ entries:
     audience: Creators and streamers wanting local real-time face swap on webcam or video
     confidence: 0.85
     facts:
-      stars: 99046
+      stars: 99047
       license: AGPL-3.0
       last_commit: 2026-11-08
       last_release: 2026-10-22
@@ -727,7 +727,7 @@ entries:
     audience: Developers feeding PDFs and scans into RAG or agent pipelines
     confidence: 0.85
     facts:
-      stars: 93519
+      stars: 93521
       license: Apache-2.0
       last_commit: 2026-09-16
       last_release: 2026-06-11
@@ -822,7 +822,7 @@ entries:
     audience: Python developers and students learning to build LLM agents
     confidence: 0.85
     facts:
-      stars: 88297
+      stars: 88306
       license: NOASSERTION
       last_commit: 2026-11-13
       last_release: 2026-07-17
@@ -912,7 +912,7 @@ entries:
     audience: Developers new to building LLM agents, comfortable with Python and Azure
     confidence: 0.9
     facts:
-      stars: 81330
+      stars: 81333
       license: MIT
       last_commit: 2026-11-16
       last_release: null
@@ -952,7 +952,7 @@ entries:
     audience: Developers learning to build with the OpenAI API
     confidence: 0.9
     facts:
-      stars: 77579
+      stars: 77580
       license: MIT
       last_commit: 2026-11-16
       last_release: null
@@ -1143,7 +1143,7 @@ entries:
     audience: Engineers preparing documents for RAG and LLM pipelines
     confidence: 0.85
     facts:
-      stars: 71243
+      stars: 71244
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-30
@@ -1231,7 +1231,7 @@ entries:
     audience: Developers learning to build AI systems by writing the code themselves
     confidence: 0.85
     facts:
-      stars: 81285
+      stars: 81291
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-30
@@ -1327,7 +1327,7 @@ entries:
     audience: Engineers and students who want to train and understand a small LLM end to end
     confidence: 0.85
     facts:
-      stars: 73785
+      stars: 73814
       license: Apache-2.0
       last_commit: 2026-11-26
       last_release: 2025-10-21
@@ -1477,7 +1477,7 @@ entries:
     audience: Researchers and students who translate and read papers with LLMs
     confidence: 0.8
     facts:
-      stars: 71744
+      stars: 71745
       license: GPL-3.0
       last_commit: 2026-01-25
       last_release: 2024-12-19
@@ -1523,7 +1523,7 @@ entries:
     audience: Python developers building multi-agent applications in code
     confidence: 0.85
     facts:
-      stars: 61394
+      stars: 61396
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-30
@@ -1619,7 +1619,7 @@ entries:
     audience: Researchers and engineers learning or experimenting with end-to-end LLM training
     confidence: 0.85
     facts:
-      stars: 61011
+      stars: 61013
       license: MIT
       last_commit: 2026-07-03
       last_release: null
@@ -1716,7 +1716,7 @@ entries:
     audience: Engineers needing local long-form transcription or streaming TTS
     confidence: 0.8
     facts:
-      stars: 57651
+      stars: 57652
       license: MIT
       last_commit: 2026-10-08
       last_release: null
@@ -1807,7 +1807,7 @@ entries:
     audience: Developers learning to build applications on the Claude API
     confidence: 0.9
     facts:
-      stars: 55468
+      stars: 55472
       license: MIT
       last_commit: 2026-11-20
       last_release: null
@@ -1856,7 +1856,7 @@ entries:
     audience: Users wanting a desktop client for many LLM providers and agents
     confidence: 0.85
     facts:
-      stars: 54011
+      stars: 54015
       license: AGPL-3.0
       last_commit: 2026-12-01
       last_release: 2026-11-30
@@ -1952,7 +1952,7 @@ entries:
     audience: Users who want to upscale photos locally on a desktop with a Vulkan GPU
     confidence: 0.9
     facts:
-      stars: 53473
+      stars: 53476
       license: AGPL-3.0
       last_commit: 2026-03-27
       last_release: 2024-12-25
@@ -2045,7 +2045,7 @@ entries:
     audience: Users who want a local ChatGPT-style desktop app with a local API
     confidence: 0.85
     facts:
-      stars: 46309
+      stars: 46310
       license: NOASSERTION
       last_commit: 2026-11-18
       last_release: 2026-10-28
@@ -2091,7 +2091,7 @@ entries:
     audience: ML engineers training or fine-tuning large PyTorch models on multi-GPU clusters
     confidence: 0.88
     facts:
-      stars: 43381
+      stars: 43382
       license: Apache-2.0
       last_commit: 2026-11-29
       last_release: 2026-11-28
@@ -2132,7 +2132,7 @@ entries:
     audience: Python developers building custom stateful agents and workflows
     confidence: 0.85
     facts:
-      stars: 45629
+      stars: 45631
       license: MIT
       last_commit: 2026-11-25
       last_release: 2026-11-25
@@ -2225,7 +2225,7 @@ entries:
     audience: Users wanting a desktop or mobile chat client for API and Ollama models
     confidence: 0.85
     facts:
-      stars: 42578
+      stars: 42579
       license: GPL-3.0
       last_commit: 2026-11-18
       last_release: 2026-11-12
@@ -2376,7 +2376,7 @@ entries:
     audience: Developers adding English or Chinese speech to LLM apps, for research use
     confidence: 0.8
     facts:
-      stars: 40051
+      stars: 40052
       license: AGPL-3.0
       last_commit: 2026-04-10
       last_release: 2026-04-10
@@ -2422,7 +2422,7 @@ entries:
     audience: "Engineers building Q&A over long PDFs: financial, legal, technical"
     confidence: 0.9
     facts:
-      stars: 40849
+      stars: 40850
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-30
@@ -2521,7 +2521,7 @@ entries:
     audience: Chinese-language users self-hosting offline document Q&A with local LLMs
     confidence: 0.8
     facts:
-      stars: 38711
+      stars: 38712
       license: Apache-2.0
       last_commit: 2025-11-10
       last_release: 2024-07-12
@@ -2756,7 +2756,7 @@ entries:
     facts:
       stars: 34994
       license: Apache-2.0
-      last_commit: 2026-11-29
+      last_commit: 2026-12-01
       last_release: 2026-11-12
       has_docker: true
       has_compose: false
@@ -2847,7 +2847,7 @@ entries:
     audience: Students and engineers learning how LLMs are built and trained, reading Chinese
     confidence: 0.85
     facts:
-      stars: 35170
+      stars: 35171
       license: NOASSERTION
       last_commit: 2026-08-08
       last_release: 2026-01-29
@@ -2941,7 +2941,7 @@ entries:
     audience: Engineers who want a hackable PyTorch alternative or a compiler to study
     confidence: 0.9
     facts:
-      stars: 34033
+      stars: 34034
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-08-24
@@ -2992,7 +2992,7 @@ entries:
     audience: Users who want one desktop app to drive built-in and CLI coding agents
     confidence: 0.8
     facts:
-      stars: 34593
+      stars: 34594
       license: Apache-2.0
       last_commit: 2026-11-05
       last_release: 2026-09-09
@@ -3046,7 +3046,7 @@ entries:
     audience: Python developers building multi-session agent apps and agent teams
     confidence: 0.85
     facts:
-      stars: 36953
+      stars: 36956
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-11-16
@@ -3157,7 +3157,7 @@ entries:
     audience: Professionals wanting private, on-device meeting transcripts and summaries
     confidence: 0.85
     facts:
-      stars: 33164
+      stars: 33166
       license: MIT
       last_commit: 2026-11-14
       last_release: 2026-11-14
@@ -3248,7 +3248,7 @@ entries:
     audience: Windows and macOS users who want DeepSeek Harness as an installable desktop app
     confidence: 0.75
     facts:
-      stars: 37117
+      stars: 37119
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-11-18
@@ -3295,7 +3295,7 @@ entries:
     audience: Creators wanting one UI for cloud and local image and video generation
     confidence: 0.7
     facts:
-      stars: 37092
+      stars: 37101
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-05-23
@@ -3347,7 +3347,7 @@ entries:
     audience: Python developers building long-running agents on LangChain and LangGraph
     confidence: 0.9
     facts:
-      stars: 31701
+      stars: 31705
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-11-28
@@ -3397,7 +3397,7 @@ entries:
     audience: Python developers building tool-using or multi-agent LLM apps
     confidence: 0.9
     facts:
-      stars: 30959
+      stars: 30960
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-11-30
@@ -3447,7 +3447,7 @@ entries:
     audience: Python developers building tool-using agents with any LLM backend
     confidence: 0.9
     facts:
-      stars: 30603
+      stars: 30604
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-05-29
@@ -3487,7 +3487,7 @@ entries:
     audience: Engineers learning and comparing RAG techniques through runnable code
     confidence: 0.8
     facts:
-      stars: 30590
+      stars: 30591
       license: NOASSERTION
       last_commit: 2026-11-02
       last_release: 2026-10-26
@@ -3661,9 +3661,9 @@ entries:
     audience: ML researchers and engineers training or running models on Macs
     confidence: 0.9
     facts:
-      stars: 29346
+      stars: 29344
       license: MIT
-      last_commit: 2026-11-30
+      last_commit: 2026-12-01
       last_release: 2026-11-25
       has_docker: false
       has_compose: false
@@ -3709,7 +3709,7 @@ entries:
     audience: TypeScript developers building production agents and workflows
     confidence: 0.85
     facts:
-      stars: 29928
+      stars: 29929
       license: NOASSERTION
       last_commit: 2026-12-01
       last_release: 2026-11-25
@@ -3757,7 +3757,7 @@ entries:
     audience: Developers building LLM agents in .NET, Python or Java
     confidence: 0.9
     facts:
-      stars: 28818
+      stars: 28820
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-07
@@ -3801,7 +3801,7 @@ entries:
     audience: Python practitioners and researchers training deep learning models on PyTorch
     confidence: 0.85
     facts:
-      stars: 28284
+      stars: 28283
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-09-09
@@ -3846,7 +3846,7 @@ entries:
     audience: Developers feeding documents into LLM and text-analysis pipelines
     confidence: 0.9
     facts:
-      stars: 199173
+      stars: 199182
       license: MIT
       last_commit: 2026-11-07
       last_release: 2026-10-21
@@ -3907,7 +3907,7 @@ entries:
     audience: Researchers and developers experimenting with LLM multi-agent trading analysis
     confidence: 0.8
     facts:
-      stars: 124237
+      stars: 124239
       license: Apache-2.0
       last_commit: 2026-11-25
       last_release: 2026-11-25
@@ -3953,7 +3953,7 @@ entries:
     audience: Self-hosters wanting one private workspace for chat, agents and email
     confidence: 0.7
     facts:
-      stars: 96105
+      stars: 96106
       license: AGPL-3.0
       last_commit: 2026-11-29
       last_release: null
@@ -3997,7 +3997,7 @@ entries:
     audience: Beginners and teachers learning classic ML with Python or R
     confidence: 0.85
     facts:
-      stars: 92562
+      stars: 92563
       license: MIT
       last_commit: 2026-11-06
       last_release: null
@@ -4049,7 +4049,7 @@ entries:
     audience: Developers self-hosting a research and task agent with sub-agents and sandboxing
     confidence: 0.6
     facts:
-      stars: 86014
+      stars: 86016
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-11-04
@@ -4097,7 +4097,7 @@ entries:
     audience: Engineers feeding documents into RAG pipelines or agents
     confidence: 0.85
     facts:
-      stars: 84562
+      stars: 84563
       license: NOASSERTION
       last_commit: 2026-11-18
       last_release: 2026-11-16
@@ -4148,7 +4148,7 @@ entries:
     audience: Self-hosters and ML engineers who run and fine-tune open models locally
     confidence: 0.8
     facts:
-      stars: 80565
+      stars: 80568
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-11-30
@@ -4195,7 +4195,7 @@ entries:
     audience: Analysts testing scenarios or policy reactions with LLM agent simulations
     confidence: 0.8
     facts:
-      stars: 87230
+      stars: 87232
       license: AGPL-3.0
       last_commit: 2026-10-01
       last_release: 2026-03-07
@@ -4244,7 +4244,7 @@ entries:
     audience: Job seekers comfortable with a terminal and an AI coding CLI
     confidence: 0.8
     facts:
-      stars: 85800
+      stars: 85805
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-10
@@ -4338,7 +4338,7 @@ entries:
     audience: Retail investors and self-hosters wanting automated LLM stock reports
     confidence: 0.7
     facts:
-      stars: 75519
+      stars: 75525
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-16
@@ -4395,7 +4395,7 @@ entries:
     audience: Creators and developers producing videos through a coding assistant
     confidence: 0.8
     facts:
-      stars: 84640
+      stars: 84662
       license: AGPL-3.0
       last_commit: 2026-11-16
       last_release: null
@@ -4445,7 +4445,7 @@ entries:
     audience: Users who want editable AI-generated PowerPoint decks from documents
     confidence: 0.7
     facts:
-      stars: 81479
+      stars: 81494
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-30
@@ -4537,7 +4537,7 @@ entries:
     audience: Creators and self-hosters who want local voice cloning, dubbing and dictation
     confidence: 0.8
     facts:
-      stars: 120982
+      stars: 120997
       license: AGPL-3.0
       last_commit: 2026-12-01
       last_release: 2026-11-12
@@ -4588,7 +4588,7 @@ entries:
     audience: Engineers learning to build and evaluate LLM agents, Chinese readers first
     confidence: 0.85
     facts:
-      stars: 60455
+      stars: 60464
       license: Apache-2.0
       last_commit: 2026-11-29
       last_release: 2026-11-22
@@ -4633,7 +4633,7 @@ entries:
     audience: Engineers building computer vision apps around detection or segmentation models
     confidence: 0.85
     facts:
-      stars: 51758
+      stars: 51759
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-11-26
@@ -4736,7 +4736,7 @@ entries:
     audience: Developers and small security teams pentesting their own apps in staging or CI
     confidence: 0.9
     facts:
-      stars: 52522
+      stars: 52525
       license: AGPL-3.0
       last_commit: 2026-11-25
       last_release: 2026-11-20
@@ -4819,7 +4819,7 @@ entries:
     audience: Developers giving coding or automation agents shell-driven browser control
     confidence: 0.85
     facts:
-      stars: 54835
+      stars: 54842
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-11-25
@@ -4867,7 +4867,7 @@ entries:
     audience: Rust developers and users wanting a local agent app or embeddable agent fleet
     confidence: 0.8
     facts:
-      stars: 42964
+      stars: 42963
       license: GPL-3.0
       last_commit: 2026-11-24
       last_release: 2026-10-09
@@ -4911,7 +4911,7 @@ entries:
     audience: Engineers embedding vector search in their own C++ or Python applications
     confidence: 0.9
     facts:
-      stars: 41988
+      stars: 41989
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-11-10
@@ -4960,7 +4960,7 @@ entries:
     audience: Students and self-hosters wanting a document-grounded study workspace
     confidence: 0.7
     facts:
-      stars: 64595
+      stars: 64611
       license: Apache-2.0
       last_commit: 2026-11-28
       last_release: 2026-11-20
@@ -5061,7 +5061,7 @@ entries:
     audience: Engineers turning PDFs and documents into clean text for LLM pipelines
     confidence: 0.9
     facts:
-      stars: 41139
+      stars: 41140
       license: Apache-2.0
       last_commit: 2026-11-28
       last_release: 2026-11-12
@@ -5115,7 +5115,7 @@ entries:
     audience: Educators and self-hosters building AI-generated interactive lessons
     confidence: 0.8
     facts:
-      stars: 45243
+      stars: 45258
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-11-24
@@ -5159,7 +5159,7 @@ entries:
     audience: Developers building monitoring or news apps that need search and topic alerts
     confidence: 0.85
     facts:
-      stars: 39667
+      stars: 39666
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-30
@@ -5249,7 +5249,7 @@ entries:
     audience: Developers needing self-hosted multilingual TTS with voice cloning
     confidence: 0.85
     facts:
-      stars: 43383
+      stars: 43389
       license: Apache-2.0
       last_commit: 2026-11-09
       last_release: 2026-05-11
@@ -5355,9 +5355,9 @@ entries:
     audience: Frontend and full-stack teams shipping agent UIs inside their own products
     confidence: 0.85
     facts:
-      stars: 39068
+      stars: 39069
       license: MIT
-      last_commit: 2026-11-30
+      last_commit: 2026-12-01
       last_release: 2026-11-23
       has_docker: false
       has_compose: false
@@ -5404,7 +5404,7 @@ entries:
     audience: Self-hosters picking local LLMs and quantizations for their hardware
     confidence: 0.7
     facts:
-      stars: 39513
+      stars: 39515
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-23
@@ -5447,7 +5447,7 @@ entries:
     audience: Researchers and self-hosters translating academic PDFs
     confidence: 0.8
     facts:
-      stars: 38802
+      stars: 38803
       license: AGPL-3.0
       last_commit: 2026-12-01
       last_release: 2025-07-11
@@ -5500,7 +5500,7 @@ entries:
     audience: Engineers who write and compare prompts across several models
     confidence: 0.6
     facts:
-      stars: 42867
+      stars: 42874
       license: NOASSERTION
       last_commit: 2026-11-28
       last_release: 2026-11-28
@@ -5542,7 +5542,7 @@ entries:
     audience: ML researchers and engineers writing custom numerical or training code
     confidence: 0.9
     facts:
-      stars: 36703
+      stars: 36704
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-11-18
@@ -5587,7 +5587,7 @@ entries:
     audience: Quant researchers and traders wanting an LLM agent for backtests and portfolios
     confidence: 0.7
     facts:
-      stars: 39393
+      stars: 39397
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-11-05
@@ -5685,7 +5685,7 @@ entries:
     audience: Python developers building production NLP pipelines (NER, classification)
     confidence: 0.8
     facts:
-      stars: 34102
+      stars: 34103
       license: MIT
       last_commit: 2026-11-21
       last_release: 2026-11-21
@@ -5735,7 +5735,7 @@ entries:
     audience: Engineers routing or triaging text with calibrated, low-latency classifiers
     confidence: 0.7
     facts:
-      stars: 36084
+      stars: 36085
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-11-30
@@ -5833,7 +5833,7 @@ entries:
     audience: Python developers extracting structured web data with LLMs
     confidence: 0.85
     facts:
-      stars: 33015
+      stars: 33016
       license: MIT
       last_commit: 2026-10-06
       last_release: 2026-10-06
@@ -6025,7 +6025,7 @@ entries:
     audience: Robotics and RL researchers needing a GPU-accelerated physics simulator
     confidence: 0.8
     facts:
-      stars: 30339
+      stars: 30340
       license: Apache-2.0
       last_commit: 2026-11-29
       last_release: 2026-11-23
@@ -6068,7 +6068,7 @@ entries:
     audience: Engineers building GPU inference stacks or writing kernels in Mojo
     confidence: 0.8
     facts:
-      stars: 30231
+      stars: 30232
       license: NOASSERTION
       last_commit: 2026-11-30
       last_release: 2026-10-22
@@ -6161,7 +6161,7 @@ entries:
     audience: Web developers adding an AI copilot or form automation to their own pages
     confidence: 0.85
     facts:
-      stars: 29781
+      stars: 29782
       license: MIT
       last_commit: 2026-11-18
       last_release: 2026-09-06
@@ -6255,7 +6255,7 @@ entries:
     audience: Developers and job seekers who want a self-hosted resume tailoring tool
     confidence: 0.6
     facts:
-      stars: 29462
+      stars: 29463
       license: Apache-2.0
       last_commit: 2026-11-16
       last_release: 2026-10-21
@@ -6345,7 +6345,7 @@ entries:
     audience: ML teams that need to annotate and manage training data
     confidence: 0.8
     facts:
-      stars: 28795
+      stars: 28796
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-09-29
@@ -6398,7 +6398,7 @@ entries:
     audience: Robotics engineers and researchers training policies on real robots
     confidence: 0.85
     facts:
-      stars: 29175
+      stars: 29177
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-11-05
@@ -6591,7 +6591,7 @@ entries:
     audience: TypeScript developers building LLM apps, agents and chat UIs
     confidence: 0.9
     facts:
-      stars: 28300
+      stars: 28301
       license: NOASSERTION
       last_commit: 2026-11-30
       last_release: 2026-11-30
@@ -6802,7 +6802,7 @@ entries:
     audience: Python developers who need fast local Whisper transcription on CPU or GPU
     confidence: 0.9
     facts:
-      stars: 27136
+      stars: 27137
       license: MIT
       last_commit: 2026-11-12
       last_release: 2025-10-31
@@ -6946,7 +6946,7 @@ entries:
     audience: ML researchers and engineers prototyping vision transformers in PyTorch
     confidence: 0.8
     facts:
-      stars: 25601
+      stars: 25599
       license: MIT
       last_commit: 2026-11-25
       last_release: 2026-02-11
@@ -6996,7 +6996,7 @@ entries:
     audience: Engineers building vision-based GUI and computer-use agents
     confidence: 0.8
     facts:
-      stars: 25660
+      stars: 25661
       license: CC-BY-4.0
       last_commit: 2026-11-25
       last_release: 2025-09-12
@@ -7101,7 +7101,7 @@ entries:
     audience: Pentesters and red teams running authorized tests on their own infrastructure
     confidence: 0.85
     facts:
-      stars: 35352
+      stars: 35354
       license: MIT
       last_commit: 2026-10-22
       last_release: 2026-10-05
@@ -7193,7 +7193,7 @@ entries:
     audience: Developers building memory-persistent agents, terminal or chat-channel based
     confidence: 0.6
     facts:
-      stars: 25602
+      stars: 25603
       license: Apache-2.0
       last_commit: 2026-10-18
       last_release: 2026-05-14
@@ -7282,7 +7282,7 @@ entries:
     audience: Developers learning to build LLM agents through runnable notebooks
     confidence: 0.85
     facts:
-      stars: 25166
+      stars: 25167
       license: NOASSERTION
       last_commit: 2026-11-24
       last_release: 2026-10-26
@@ -7331,7 +7331,7 @@ entries:
     audience: Engineers who need timestamped, speaker-labelled transcripts from long audio
     confidence: 0.9
     facts:
-      stars: 26307
+      stars: 26310
       license: BSD-2-Clause
       last_commit: 2026-11-21
       last_release: 2026-05-25
@@ -7381,7 +7381,7 @@ entries:
     audience: Teams shipping LLM agents who need pre-release access-control audits
     confidence: 0.8
     facts:
-      stars: 47643
+      stars: 47641
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-11-20
@@ -7707,7 +7707,7 @@ entries:
     audience: Self-hosters running large open LLMs on Macs, DGX Spark or multi-GPU boxes
     confidence: 0.85
     facts:
-      stars: 24492
+      stars: 24491
       license: MIT
       last_commit: 2026-11-03
       last_release: null
@@ -7809,7 +7809,7 @@ entries:
     audience: Developers building RAG over documents with figures, tables and formulas
     confidence: 0.8
     facts:
-      stars: 25153
+      stars: 25161
       license: MIT
       last_commit: 2026-11-23
       last_release: 2026-10-28
@@ -7894,7 +7894,7 @@ entries:
     audience: Engineers learning computer vision and applied deep learning with runnable code
     confidence: 0.85
     facts:
-      stars: 23265
+      stars: 23266
       license: null
       last_commit: 2026-11-26
       last_release: 2026-08-29
@@ -7944,7 +7944,7 @@ entries:
     audience: Engineers studying fast browser-agent design; new users should use Browser Use
     confidence: 0.85
     facts:
-      stars: 24812
+      stars: 24813
       license: MIT
       last_commit: 2026-11-30
       last_release: null
@@ -7988,7 +7988,7 @@ entries:
     audience: Users running quantized LLMs locally and pointing coding CLIs at them
     confidence: 0.6
     facts:
-      stars: 49562
+      stars: 49577
       license: MIT
       last_commit: 2026-11-28
       last_release: 2026-11-27
@@ -8035,7 +8035,7 @@ entries:
     audience: Mac users running local LLMs for coding agents and apps
     confidence: 0.9
     facts:
-      stars: 24117
+      stars: 24121
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-11-26
@@ -8262,7 +8262,7 @@ entries:
     audience: Developers learning multi-agent orchestration patterns in Python
     confidence: 0.9
     facts:
-      stars: 22186
+      stars: 22187
       license: MIT
       last_commit: 2026-04-15
       last_release: null
@@ -8553,7 +8553,7 @@ entries:
     audience: Developers and knowledge workers wanting searchable local screen history
     confidence: 0.8
     facts:
-      stars: 22614
+      stars: 22615
       license: NOASSERTION
       last_commit: 2026-11-30
       last_release: 2026-12-01
@@ -8691,7 +8691,7 @@ entries:
     audience: Python developers building multi-agent apps and workflows, esp. on Google Cloud
     confidence: 0.9
     facts:
-      stars: 22458
+      stars: 22459
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-11-25
@@ -9077,7 +9077,7 @@ entries:
     audience: Python developers building typed, production LLM agents
     confidence: 0.9
     facts:
-      stars: 21475
+      stars: 21476
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-27
@@ -9217,7 +9217,7 @@ entries:
     audience: Teams running many always-on agents on company tools, cloud or self-hosted
     confidence: 0.8
     facts:
-      stars: 20833
+      stars: 20835
       license: NOASSERTION
       last_commit: 2026-12-01
       last_release: 2026-12-01
@@ -9458,7 +9458,7 @@ entries:
     audience: Contributors working on Eliza v4 and Vibestack specifications
     confidence: 0.55
     facts:
-      stars: 19936
+      stars: 19938
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-11-11
@@ -9889,7 +9889,7 @@ entries:
     audience: Engineers testing LLM apps, agents and RAG pipelines in CI
     confidence: 0.85
     facts:
-      stars: 19745
+      stars: 19756
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-09-22
@@ -10143,7 +10143,7 @@ entries:
     audience: Teams self-hosting cited Q&A agents over internal docs and connected sources
     confidence: 0.85
     facts:
-      stars: 18389
+      stars: 18390
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-24
@@ -10337,7 +10337,7 @@ entries:
     audience: Self-hosters wanting scheduled autonomous agents that report via chat apps
     confidence: 0.8
     facts:
-      stars: 18296
+      stars: 18295
       license: Apache-2.0
       last_commit: 2026-05-12
       last_release: 2026-05-12
@@ -10437,7 +10437,7 @@ entries:
     audience: Self-hosters putting LLM bots into team or community chat platforms
     confidence: 0.8
     facts:
-      stars: 19298
+      stars: 19299
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-11-18
@@ -10857,7 +10857,7 @@ entries:
     audience: Robotics and 3D vision engineers reconstructing scenes from long video
     confidence: 0.8
     facts:
-      stars: 19377
+      stars: 19379
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: null
@@ -11078,7 +11078,7 @@ entries:
     audience: Self-hosters running OpenClaw who want reviewed, auditable multi-agent tasks
     confidence: 0.8
     facts:
-      stars: 17143
+      stars: 17144
       license: MIT
       last_commit: 2026-05-06
       last_release: null
@@ -11129,7 +11129,7 @@ entries:
     audience: Creators making AI short dramas and comic videos who want a self-hosted studio
     confidence: 0.75
     facts:
-      stars: 23324
+      stars: 23333
       license: MIT
       last_commit: 2026-11-27
       last_release: 2026-11-27
@@ -11273,7 +11273,7 @@ entries:
     audience: TypeScript teams running long-running background jobs and AI agents
     confidence: 0.85
     facts:
-      stars: 16853
+      stars: 16854
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-11-23
@@ -11468,7 +11468,7 @@ entries:
     audience: Python developers building real-time voice agents and phone bots
     confidence: 0.85
     facts:
-      stars: 17541
+      stars: 17543
       license: BSD-2-Clause
       last_commit: 2026-12-01
       last_release: 2026-11-22
@@ -11648,7 +11648,7 @@ entries:
     audience: Developers measuring the quality of LLM and RAG apps in Python
     confidence: 0.8
     facts:
-      stars: 16486
+      stars: 16485
       license: Apache-2.0
       last_commit: 2026-11-14
       last_release: 2026-11-14
@@ -11741,7 +11741,7 @@ entries:
     audience: Python developers who need valid JSON or typed output from LLMs
     confidence: 0.85
     facts:
-      stars: 16028
+      stars: 16027
       license: Apache-2.0
       last_commit: 2026-11-25
       last_release: 2026-08-06
@@ -11794,7 +11794,7 @@ entries:
     audience: Pentesters and CTF players running authorized tests with LLM agents
     confidence: 0.9
     facts:
-      stars: 16690
+      stars: 16691
       license: MIT
       last_commit: 2026-07-14
       last_release: 2025-12-24
@@ -11859,7 +11859,7 @@ entries:
     audience: Engineers fine-tuning, aligning and deploying open LLMs on their own GPUs
     confidence: 0.9
     facts:
-      stars: 16197
+      stars: 16199
       license: Apache-2.0
       last_commit: 2026-11-28
       last_release: 2026-11-13
@@ -11901,7 +11901,7 @@ entries:
     audience: Engineers who want to read or hack on a compact LLM inference engine
     confidence: 0.8
     facts:
-      stars: 16643
+      stars: 16645
       license: MIT
       last_commit: 2026-04-26
       last_release: null
@@ -12190,7 +12190,7 @@ entries:
     audience: Developers embedding offline speech features in apps, devices or servers
     confidence: 0.8
     facts:
-      stars: 16349
+      stars: 16351
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-11-22
@@ -12240,7 +12240,7 @@ entries:
     audience: Engineers building fine-tuning or evaluation datasets from domain documents
     confidence: 0.85
     facts:
-      stars: 15154
+      stars: 15156
       license: NOASSERTION
       last_commit: 2026-05-01
       last_release: 2026-04-09
@@ -12331,7 +12331,7 @@ entries:
     audience: ML engineers and researchers tuning model hyperparameters in Python
     confidence: 0.85
     facts:
-      stars: 15120
+      stars: 15121
       license: MIT
       last_commit: 2026-11-29
       last_release: 2026-11-16
@@ -12633,7 +12633,7 @@ entries:
     audience: Researchers wanting automated paper drafts from a topic, with optional oversight
     confidence: 0.8
     facts:
-      stars: 15021
+      stars: 15022
       license: MIT
       last_commit: 2026-08-19
       last_release: 2026-05-20
@@ -12724,7 +12724,7 @@ entries:
     audience: Self-hosters running large MoE models on NVIDIA RTX gaming PCs or workstations
     confidence: 0.8
     facts:
-      stars: 17856
+      stars: 17857
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-11-23
@@ -12769,7 +12769,7 @@ entries:
     audience: Autonomous driving researchers testing driving stacks in simulation
     confidence: 0.6
     facts:
-      stars: 14737
+      stars: 14738
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-17
@@ -12863,7 +12863,7 @@ entries:
     audience: CV engineers training and deploying detection models on PaddlePaddle
     confidence: 0.7
     facts:
-      stars: 14501
+      stars: 14502
       license: Apache-2.0
       last_commit: 2026-03-16
       last_release: 2026-03-19
@@ -13092,7 +13092,7 @@ entries:
     audience: Self-hosters wanting a local voice AI companion with a Live2D avatar
     confidence: 0.85
     facts:
-      stars: 15086
+      stars: 15087
       license: NOASSERTION
       last_commit: 2026-05-15
       last_release: 2025-08-26
@@ -13139,7 +13139,7 @@ entries:
     audience: .NET and Python teams taking multi-agent systems to production
     confidence: 0.9
     facts:
-      stars: 36
+      stars: 37
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-13
@@ -13335,13 +13335,13 @@ entries:
     facts:
       stars: 14548
       license: AGPL-3.0
-      last_commit: 2026-11-30
+      last_commit: 2026-12-01
       last_release: 2026-10-31
       has_docker: false
       has_compose: false
       is_template: false
       language: Rust
-    score: 81
+    score: 82
   - id: semantica
     repo: semantica-agi/semantica
     name: semantica
@@ -13423,7 +13423,7 @@ entries:
     audience: Engineers running browser agents, crawlers or retrieval pipelines
     confidence: 0.6
     facts:
-      stars: 24749
+      stars: 24751
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-11-26
@@ -13699,7 +13699,7 @@ entries:
     audience: Musicians and developers generating music locally, with LoRA fine-tuning
     confidence: 0.85
     facts:
-      stars: 15343
+      stars: 15344
       license: MIT
       last_commit: 2026-08-29
       last_release: 2026-05-18
@@ -14139,7 +14139,7 @@ entries:
     audience: Teams self-hosting isolated code-execution infrastructure for AI agents
     confidence: 0.85
     facts:
-      stars: 13504
+      stars: 13505
       license: NOASSERTION
       last_commit: 2026-12-01
       last_release: 2026-11-12
@@ -14394,7 +14394,7 @@ entries:
     audience: Creators and developers automating AI short-video production via hosted APIs
     confidence: 0.85
     facts:
-      stars: 13073
+      stars: 13074
       license: MIT
       last_commit: 2026-11-27
       last_release: 2026-07-20
@@ -14493,7 +14493,7 @@ entries:
     audience: Teams and operators sharing and metering access to multiple LLM providers
     confidence: 0.9
     facts:
-      stars: 52796
+      stars: 52798
       license: AGPL-3.0
       last_commit: 2026-11-27
       last_release: 2026-11-27
@@ -14592,7 +14592,7 @@ entries:
     audience: Engineers self-hosting multilingual TTS and voice cloning
     confidence: 0.85
     facts:
-      stars: 24585
+      stars: 24587
       license: Apache-2.0
       last_commit: 2026-05-25
       last_release: null
@@ -14782,7 +14782,7 @@ entries:
     audience: Teams running agents that execute code or browsers on their own infrastructure
     confidence: 0.9
     facts:
-      stars: 18044
+      stars: 18047
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-11-30
@@ -14834,7 +14834,7 @@ entries:
     audience: Data scientists and engineers learning to put ML models into production
     confidence: 0.9
     facts:
-      stars: 15615
+      stars: 15617
       license: null
       last_commit: 2026-11-26
       last_release: null
@@ -15064,7 +15064,7 @@ entries:
     audience: Pentesters and bug bounty hunters wiring LLM clients to security tooling
     confidence: 0.8
     facts:
-      stars: 14022
+      stars: 14023
       license: MIT
       last_commit: 2026-08-03
       last_release: null
@@ -15117,7 +15117,7 @@ entries:
     audience: ML engineers fine-tuning open LLMs on one or many GPUs
     confidence: 0.9
     facts:
-      stars: 12761
+      stars: 12760
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-10-27
@@ -15396,7 +15396,7 @@ entries:
     audience: Engineers running LLM inference clusters who want to cut prefill cost
     confidence: 0.8
     facts:
-      stars: 12534
+      stars: 12535
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-11-28
@@ -15495,7 +15495,7 @@ entries:
     audience: Teams self-hosting an agent platform with workflows and permissioned knowledge
     confidence: 0.8
     facts:
-      stars: 12469
+      stars: 12473
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-11-17
@@ -15867,7 +15867,7 @@ entries:
     audience: Engineers running small local LLMs for edge, coding-agent or tool-use workloads
     confidence: 0.8
     facts:
-      stars: 11942
+      stars: 11943
       license: Apache-2.0
       last_commit: 2026-11-09
       last_release: 2026-05-26
@@ -15956,7 +15956,7 @@ entries:
     audience: Researchers and 3D developers with a 24GB+ NVIDIA GPU
     confidence: 0.85
     facts:
-      stars: 13325
+      stars: 13326
       license: MIT
       last_commit: 2026-06-05
       last_release: null
@@ -16156,7 +16156,7 @@ entries:
     audience: PyTorch engineers doing batched vision, geometry and augmentation on GPU
     confidence: 0.9
     facts:
-      stars: 12486
+      stars: 12487
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-11-16
@@ -17025,7 +17025,7 @@ entries:
     audience: Researchers and creators animating portraits locally, ideally with an NVIDIA GPU
     confidence: 0.82
     facts:
-      stars: 19636
+      stars: 19637
       license: NOASSERTION
       last_commit: 2026-06-01
       last_release: null
@@ -17075,7 +17075,7 @@ entries:
     audience: Researchers and self-hosters generating video with open-weight diffusion models
     confidence: 0.9
     facts:
-      stars: 19060
+      stars: 19061
       license: Apache-2.0
       last_commit: 2026-09-21
       last_release: null
@@ -17211,7 +17211,7 @@ entries:
     audience: Engineers running DeepSeek-V4.1-Flash on SM100 or Ascend 950 hardware
     confidence: 0.85
     facts:
-      stars: 26470
+      stars: 26473
       license: Apache-2.0
       last_commit: 2026-11-03
       last_release: null
@@ -17263,7 +17263,7 @@ entries:
     audience: Engineers running or fine-tuning open diffusion models on limited-VRAM GPUs
     confidence: 0.8
     facts:
-      stars: 13451
+      stars: 13452
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2025-11-18
@@ -17313,7 +17313,7 @@ entries:
     audience: Researchers and self-hosters generating video from text or images on NVIDIA GPUs
     confidence: 0.88
     facts:
-      stars: 13236
+      stars: 13237
       license: Apache-2.0
       last_commit: 2025-11-04
       last_release: 2024-11-08
@@ -17358,7 +17358,7 @@ entries:
     audience: Readers of the book learning classic ML with scikit-learn
     confidence: 0.85
     facts:
-      stars: 12683
+      stars: 12684
       license: MIT
       last_commit: 2026-07-18
       last_release: 2016-09-30
@@ -17638,7 +17638,7 @@ entries:
     audience: Developers and musicians running local song generation on a 24 GB GPU
     confidence: 0.8
     facts:
-      stars: 13820
+      stars: 13821
       license: Apache-2.0
       last_commit: 2026-11-01
       last_release: 2026-09-09
@@ -17782,9 +17782,9 @@ entries:
     audience: Engineers deploying models on Intel CPUs, GPUs or NPUs, edge to cloud
     confidence: 0.8
     facts:
-      stars: 13332
+      stars: 13339
       license: Apache-2.0
-      last_commit: 2026-11-30
+      last_commit: 2026-12-01
       last_release: 2026-11-30
       has_docker: false
       has_compose: false
@@ -17881,7 +17881,7 @@ entries:
     audience: TypeScript developers building production multi-agent apps
     confidence: 0.85
     facts:
-      stars: 11027
+      stars: 11028
       license: MIT
       last_commit: 2026-11-06
       last_release: 2026-11-04
@@ -17969,7 +17969,7 @@ entries:
     audience: Data scientists and ML engineers using AutoML on tables or time series
     confidence: 0.8
     facts:
-      stars: 10853
+      stars: 10854
       license: Apache-2.0
       last_commit: 2026-11-28
       last_release: 2026-09-18
@@ -18009,7 +18009,7 @@ entries:
     audience: Engineers and students learning NLP and LLMs through runnable notebooks
     confidence: 0.9
     facts:
-      stars: 10812
+      stars: 10811
       license: MIT
       last_commit: 2026-11-25
       last_release: null
@@ -18451,7 +18451,7 @@ entries:
     audience: Engineers building document search where layout, tables and charts matter
     confidence: 0.85
     facts:
-      stars: 11201
+      stars: 11204
       license: Apache-2.0
       last_commit: 2026-11-28
       last_release: 2026-07-16
@@ -19129,7 +19129,7 @@ entries:
     audience: Teams routing and budgeting LLM traffic across providers and coding agents
     confidence: 0.8
     facts:
-      stars: 20137
+      stars: 20138
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-11-30
@@ -19512,7 +19512,7 @@ entries:
     audience: Engineers running open-weight text-to-video with audio on their own GPUs
     confidence: 0.8
     facts:
-      stars: 10466
+      stars: 10467
       license: Apache-2.0
       last_commit: 2026-11-24
       last_release: 2026-11-24
@@ -19610,7 +19610,7 @@ entries:
     audience: TypeScript developers building browser-automation agents
     confidence: 0.85
     facts:
-      stars: 9599
+      stars: 9600
       license: MIT
       last_commit: 2026-03-30
       last_release: null
@@ -20005,7 +20005,7 @@ entries:
     audience: Desktop users wanting private dictation and meeting notes
     confidence: 0.9
     facts:
-      stars: 12471
+      stars: 12475
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-25
@@ -20098,7 +20098,7 @@ entries:
     audience: Python developers building multi-agent apps, chat bots or offline agents
     confidence: 0.8
     facts:
-      stars: 9822
+      stars: 9821
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-30
@@ -20425,7 +20425,7 @@ entries:
     audience: Engineers curious about running a trillion-parameter MoE on CPU and disk
     confidence: 0.85
     facts:
-      stars: 12856
+      stars: 12857
       license: Apache-2.0
       last_commit: 2026-11-16
       last_release: 2026-11-15
@@ -20571,7 +20571,7 @@ entries:
     audience: Researchers training segmentation models on medical or custom imaging data
     confidence: 0.8
     facts:
-      stars: 9090
+      stars: 9091
       license: Apache-2.0
       last_commit: 2026-11-25
       last_release: 2024-04-21
@@ -20745,7 +20745,7 @@ entries:
     audience: GPU kernel and LLM inference/training engineers on Hopper or Blackwell
     confidence: 0.85
     facts:
-      stars: 9252
+      stars: 9253
       license: MIT
       last_commit: 2026-11-26
       last_release: 2025-10-15
@@ -20791,7 +20791,7 @@ entries:
     audience: Developers replacing a hand-written agent loop in Python or TypeScript
     confidence: 0.85
     facts:
-      stars: 9323
+      stars: 9324
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-12-01
@@ -20926,7 +20926,7 @@ entries:
     audience: Rust developers building LLM agents and RAG apps in code
     confidence: 0.85
     facts:
-      stars: 9332
+      stars: 9333
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-11-25
@@ -21201,7 +21201,7 @@ entries:
     audience: Users wanting local LLM chat on iPhone or Android, and React Native developers
     confidence: 0.85
     facts:
-      stars: 9939
+      stars: 9941
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-17
@@ -21446,7 +21446,7 @@ entries:
     audience: Engineers running or building on open-weight image generation and editing models
     confidence: 0.8
     facts:
-      stars: 8511
+      stars: 8512
       license: Apache-2.0
       last_commit: 2026-02-10
       last_release: null
@@ -21549,7 +21549,7 @@ entries:
     audience: Engineers fine-tuning open LLMs on their own GPU or laptop
     confidence: 0.85
     facts:
-      stars: 10985
+      stars: 10986
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-11-25
@@ -21870,7 +21870,7 @@ entries:
     audience: Teams building SFT, RL or RAG datasets from raw documents
     confidence: 0.8
     facts:
-      stars: 8694
+      stars: 8693
       license: Apache-2.0
       last_commit: 2026-11-25
       last_release: 2026-10-26
@@ -21970,7 +21970,7 @@ entries:
     audience: Teams building a self-hosted, auditable knowledge base for documents and agents
     confidence: 0.8
     facts:
-      stars: 8858
+      stars: 8860
       license: Apache-2.0
       last_commit: 2026-11-26
       last_release: null
@@ -22149,7 +22149,7 @@ entries:
     audience: Self-hosters running agents across several personal machines
     confidence: 0.6
     facts:
-      stars: 8365
+      stars: 8366
       license: NOASSERTION
       last_commit: 2026-12-01
       last_release: 2026-10-13
@@ -22255,7 +22255,7 @@ entries:
     audience: Mac users wanting a local-first agent assistant with an API and MCP
     confidence: 0.85
     facts:
-      stars: 8233
+      stars: 8234
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-11-29
@@ -22392,7 +22392,7 @@ entries:
     audience: 3D artists and developers who want local image-to-3D mesh generation
     confidence: 0.8
     facts:
-      stars: 8841
+      stars: 8843
       license: NOASSERTION
       last_commit: 2026-11-18
       last_release: 2026-11-18
@@ -22659,7 +22659,7 @@ entries:
     audience: Users who want private, local transcription and subtitles on their own computer
     confidence: 0.85
     facts:
-      stars: 8289
+      stars: 8291
       license: MIT
       last_commit: 2026-11-21
       last_release: 2026-11-21
@@ -22758,7 +22758,7 @@ entries:
     audience: Weather and climate ML researchers running or fine-tuning global forecast models
     confidence: 0.8
     facts:
-      stars: 7765
+      stars: 7766
       license: Apache-2.0
       last_commit: 2026-09-04
       last_release: 2026-08-06
@@ -22851,7 +22851,7 @@ entries:
     audience: Engineers building agents that improve from scored production feedback
     confidence: 0.8
     facts:
-      stars: 7571
+      stars: 7572
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-10-14
@@ -22946,7 +22946,7 @@ entries:
     audience: Product teams and marketers researching brand visibility in AI answers
     confidence: 0.7
     facts:
-      stars: 10351
+      stars: 10352
       license: Apache-2.0
       last_commit: 2026-11-20
       last_release: 2026-11-03
@@ -23032,7 +23032,7 @@ entries:
     audience: Creators and self-hosters making AI images and video with their own API keys
     confidence: 0.85
     facts:
-      stars: 10816
+      stars: 10818
       license: MIT
       last_commit: 2026-11-27
       last_release: 2026-11-25
@@ -23081,7 +23081,7 @@ entries:
     audience: Self-hosters wanting a pre-wired private AI stack on a home PC or homelab
     confidence: 0.75
     facts:
-      stars: 7972
+      stars: 7971
       license: Apache-2.0
       last_commit: 2026-11-29
       last_release: 2026-09-24
@@ -23132,7 +23132,7 @@ entries:
     audience: Teams routing agent traffic across many LLM providers and subscriptions
     confidence: 0.85
     facts:
-      stars: 7664
+      stars: 7665
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-29
@@ -23922,7 +23922,7 @@ entries:
     audience: Researchers with an NVIDIA GPU testing autonomous LLM training runs
     confidence: 0.8
     facts:
-      stars: 100840
+      stars: 100843
       license: null
       last_commit: 2026-03-26
       last_release: null
@@ -23968,7 +23968,7 @@ entries:
     audience: Job seekers comfortable with Claude Code, git and LaTeX
     confidence: 0.7
     facts:
-      stars: 74065
+      stars: 74067
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-30
@@ -24014,7 +24014,7 @@ entries:
     audience: Analysts and developers who want self-hosted social media sentiment reports
     confidence: 0.8
     facts:
-      stars: 42814
+      stars: 42815
       license: GPL-2.0
       last_commit: 2026-10-01
       last_release: 2025-12-23
@@ -24098,7 +24098,7 @@ entries:
     audience: Developers who need self-hosted expressive TTS and voice cloning
     confidence: 0.78
     facts:
-      stars: 33942
+      stars: 33943
       license: NOASSERTION
       last_commit: 2026-10-29
       last_release: 2025-05-31
@@ -24145,7 +24145,7 @@ entries:
     audience: Hardware hobbyists and embedded engineers building ESP32 voice assistants
     confidence: 0.8
     facts:
-      stars: 34039
+      stars: 34041
       license: MIT
       last_commit: 2026-11-29
       last_release: 2026-11-13
@@ -24194,7 +24194,7 @@ entries:
     audience: Developers adding voice cloning and TTS to agents or apps
     confidence: 0.85
     facts:
-      stars: 28288
+      stars: 28291
       license: MIT
       last_commit: 2026-11-04
       last_release: 2025-06-13
@@ -24434,7 +24434,7 @@ entries:
     audience: ML researchers experimenting with automated research agents
     confidence: 0.85
     facts:
-      stars: 15061
+      stars: 15063
       license: NOASSERTION
       last_commit: 2025-12-19
       last_release: null
@@ -24483,7 +24483,7 @@ entries:
     audience: Python developers new to LLM app development, Chinese readers
     confidence: 0.9
     facts:
-      stars: 14359
+      stars: 14360
       license: null
       last_commit: 2026-11-25
       last_release: 2024-04-14
@@ -24813,7 +24813,7 @@ entries:
     audience: Researchers and developers doing cited Q&A over scientific paper collections
     confidence: 0.85
     facts:
-      stars: 9715
+      stars: 9716
       license: Apache-2.0
       last_commit: 2026-10-26
       last_release: 2026-08-12
@@ -25065,7 +25065,7 @@ entries:
     audience: Mac developers running local speech and audio models on Apple Silicon
     confidence: 0.8
     facts:
-      stars: 8357
+      stars: 8358
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-30
@@ -25638,7 +25638,7 @@ entries:
     audience: Students and readers working through the Probabilistic ML books
     confidence: 0.85
     facts:
-      stars: 7196
+      stars: 7195
       license: MIT
       last_commit: 2026-02-26
       last_release: 2022-05-05
@@ -25989,7 +25989,7 @@ entries:
     audience: Engineers serving multimodal, diffusion or TTS models on GPU or NPU clusters
     confidence: 0.85
     facts:
-      stars: 8039
+      stars: 8040
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-11-22
@@ -26193,7 +26193,7 @@ entries:
     audience: Data scientists who need explainable tabular models
     confidence: 0.85
     facts:
-      stars: 6995
+      stars: 6996
       license: MIT
       last_commit: 2026-11-08
       last_release: 2026-03-17
@@ -26250,7 +26250,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 77
+    score: 76
   - id: qwen3
     repo: qwenlm/qwen3
     name: qwen3
@@ -26296,7 +26296,7 @@ entries:
     audience: Engineers picking open-weight LLMs to run locally or serve
     confidence: 0.85
     facts:
-      stars: 27786
+      stars: 27787
       license: null
       last_commit: 2026-01-09
       last_release: null
@@ -26680,7 +26680,7 @@ entries:
     audience: Engineers running open multimodal models for image generation and editing
     confidence: 0.8
     facts:
-      stars: 7116
+      stars: 7117
       license: Apache-2.0
       last_commit: 2026-11-24
       last_release: null
@@ -27377,7 +27377,7 @@ entries:
     audience: Teams building a governed in-house AI coworker platform
     confidence: 0.8
     facts:
-      stars: 14170
+      stars: 14186
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-11-29
@@ -27474,7 +27474,7 @@ entries:
     audience: Agent builders wanting cost-based model routing with USDC or card billing
     confidence: 0.8
     facts:
-      stars: 6671
+      stars: 6672
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-28
@@ -27608,9 +27608,9 @@ entries:
     audience: Developers running local open models for coding agents who want faster inference
     confidence: 0.8
     facts:
-      stars: 9319
+      stars: 9321
       license: Apache-2.0
-      last_commit: 2026-11-30
+      last_commit: 2026-12-01
       last_release: 2026-12-01
       has_docker: false
       has_compose: false
@@ -27755,7 +27755,7 @@ entries:
     audience: Authorized red teamers and pentesters automating engagements
     confidence: 0.9
     facts:
-      stars: 7007
+      stars: 7010
       license: Apache-2.0
       last_commit: 2026-11-19
       last_release: 2026-10-28
@@ -28108,7 +28108,7 @@ entries:
     audience: Developers learning to build agents with Python frameworks
     confidence: 0.9
     facts:
-      stars: 6705
+      stars: 6706
       license: MIT
       last_commit: 2026-11-26
       last_release: null
@@ -28686,7 +28686,7 @@ entries:
     audience: Creators and localizers dubbing or subtitling videos across languages
     confidence: 0.85
     facts:
-      stars: 19905
+      stars: 19906
       license: GPL-3.0
       last_commit: 2026-11-30
       last_release: 2026-11-29
@@ -28735,7 +28735,7 @@ entries:
     audience: Creators and developers wanting local avatar video generation on an NVIDIA GPU
     confidence: 0.8
     facts:
-      stars: 16508
+      stars: 16512
       license: NOASSERTION
       last_commit: 2026-04-21
       last_release: 2025-09-28
@@ -28783,7 +28783,7 @@ entries:
     audience: Developers embedding layout-preserving PDF translation into their own tools
     confidence: 0.7
     facts:
-      stars: 9914
+      stars: 9915
       license: AGPL-3.0
       last_commit: 2026-11-30
       last_release: 2026-11-30
@@ -28836,7 +28836,7 @@ entries:
     audience: ML engineers and researchers training or running diffusion image/video models
     confidence: 0.85
     facts:
-      stars: 9934
+      stars: 9936
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-11-30
@@ -28882,7 +28882,7 @@ entries:
     audience: Teams building multi-hop Q&A over domain knowledge bases with knowledge graphs
     confidence: 0.8
     facts:
-      stars: 9205
+      stars: 9206
       license: Apache-2.0
       last_commit: 2026-11-19
       last_release: 2025-06-28
@@ -29477,7 +29477,7 @@ entries:
     audience: People making audiobooks or voiceovers from documents locally
     confidence: 0.85
     facts:
-      stars: 6290
+      stars: 6291
       license: MIT
       last_commit: 2026-11-26
       last_release: 2026-02-06
@@ -30201,7 +30201,7 @@ entries:
     audience: Teams self-hosting a multi-tenant agent platform with MCP and knowledge bases
     confidence: 0.8
     facts:
-      stars: 6312
+      stars: 6311
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-11-30
@@ -30253,9 +30253,9 @@ entries:
     audience: Java teams building production agents with tenancy, approvals and sandboxing
     confidence: 0.85
     facts:
-      stars: 6531
+      stars: 6533
       license: Apache-2.0
-      last_commit: 2026-11-30
+      last_commit: 2026-12-01
       last_release: 2026-11-14
       has_docker: false
       has_compose: false
@@ -30298,7 +30298,7 @@ entries:
     audience: Researchers and engineers benchmarking coding agents and LLMs at scale
     confidence: 0.7
     facts:
-      stars: 7595
+      stars: 7598
       license: Apache-2.0
       last_commit: 2026-11-25
       last_release: 2026-11-21
@@ -30487,7 +30487,7 @@ entries:
     audience: Researchers and engineers training or benchmarking subquadratic LLMs
     confidence: 0.8
     facts:
-      stars: 6102
+      stars: 6103
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-10-23
@@ -30937,7 +30937,7 @@ entries:
     audience: Desktop users who want private, local dictation into any app
     confidence: 0.9
     facts:
-      stars: 40938
+      stars: 40943
       license: MIT
       last_commit: 2026-11-27
       last_release: 2026-11-24
@@ -31029,7 +31029,7 @@ entries:
     audience: Developers and 3D artists generating textured meshes from images locally
     confidence: 0.8
     facts:
-      stars: 15626
+      stars: 15627
       license: NOASSERTION
       last_commit: 2025-10-28
       last_release: null
@@ -31082,7 +31082,7 @@ entries:
     audience: Researchers and developers generating 3D assets on NVIDIA GPUs
     confidence: 0.85
     facts:
-      stars: 14434
+      stars: 14435
       license: MIT
       last_commit: 2026-10-27
       last_release: null
@@ -31235,7 +31235,7 @@ entries:
     audience: Fiction and web-novel writers who want LLM-assisted long-form drafting
     confidence: 0.8
     facts:
-      stars: 11532
+      stars: 11534
       license: AGPL-3.0
       last_commit: 2026-11-30
       last_release: 2026-08-17
@@ -31332,7 +31332,7 @@ entries:
     audience: Engineers fine-tuning LLM agents with reinforcement learning
     confidence: 0.85
     facts:
-      stars: 10891
+      stars: 10892
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-11-04
@@ -31652,7 +31652,7 @@ entries:
     audience: Mac users who want offline dictation into any app
     confidence: 0.85
     facts:
-      stars: 7252
+      stars: 7253
       license: NOASSERTION
       last_commit: 2026-11-29
       last_release: 2026-11-11
@@ -32044,7 +32044,7 @@ entries:
     audience: RAG researchers and developers prototyping retrieval pipelines
     confidence: 0.8
     facts:
-      stars: 5760
+      stars: 5761
       license: Apache-2.0
       last_commit: 2026-11-07
       last_release: 2026-09-15
@@ -32087,7 +32087,7 @@ entries:
     audience: Home Assistant users running local AI detection on IP cameras
     confidence: 0.6
     facts:
-      stars: 38086
+      stars: 38088
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-19
@@ -32136,7 +32136,7 @@ entries:
     audience: Creators and engineers editing talking-head or tutorial video via a coding agent
     confidence: 0.8
     facts:
-      stars: 31774
+      stars: 31779
       license: MIT
       last_commit: 2026-10-08
       last_release: null
@@ -32179,7 +32179,7 @@ entries:
     audience: ComfyUI users who manage many custom nodes and models
     confidence: 0.8
     facts:
-      stars: 16988
+      stars: 16990
       license: GPL-3.0
       last_commit: 2026-12-01
       last_release: null
@@ -32358,7 +32358,7 @@ entries:
     audience: Developers who want quick cloud TTS with subtitles from Python or a shell
     confidence: 0.85
     facts:
-      stars: 12683
+      stars: 12685
       license: NOASSERTION
       last_commit: 2026-11-30
       last_release: 2026-11-30
@@ -32506,7 +32506,7 @@ entries:
     audience: Language learners who read and watch foreign-language content in a browser
     confidence: 0.8
     facts:
-      stars: 10591
+      stars: 10592
       license: GPL-3.0
       last_commit: 2026-12-01
       last_release: 2026-11-28
@@ -32729,7 +32729,7 @@ entries:
     audience: Developers looking for working LLM agent and RAG example code to adapt
     confidence: 0.8
     facts:
-      stars: 146433
+      stars: 146443
       license: Apache-2.0
       last_commit: 2026-11-29
       last_release: null
@@ -32777,7 +32777,7 @@ entries:
     audience: Claude Code, Codex or OpenClaw users who need agents to read social sites
     confidence: 0.72
     facts:
-      stars: 116250
+      stars: 116259
       license: MIT
       last_commit: 2026-11-24
       last_release: 2026-11-01
@@ -32823,7 +32823,7 @@ entries:
     audience: Self-hosters and researchers needing camera-free presence and vitals sensing
     confidence: 0.55
     facts:
-      stars: 105671
+      stars: 105679
       license: MIT
       last_commit: 2026-11-25
       last_release: 2026-10-12
@@ -32878,7 +32878,7 @@ entries:
     audience: Designers and developers who want agent-generated prototypes and decks
     confidence: 0.7
     facts:
-      stars: 110428
+      stars: 110432
       license: Apache-2.0
       last_commit: 2026-11-29
       last_release: 2026-11-19
@@ -32921,7 +32921,7 @@ entries:
     audience: Developers learning MCP or wiring basic tools into an MCP client
     confidence: 0.9
     facts:
-      stars: 92400
+      stars: 92403
       license: NOASSERTION
       last_commit: 2026-11-27
       last_release: 2026-11-27
@@ -33006,7 +33006,7 @@ entries:
     audience: Engineers learning to build coding-agent harnesses in Python
     confidence: 0.8
     facts:
-      stars: 81146
+      stars: 81147
       license: MIT
       last_commit: 2026-11-15
       last_release: null
@@ -33386,7 +33386,7 @@ entries:
     audience: Creators repurposing long interviews and podcasts into short-form clips
     confidence: 0.8
     facts:
-      stars: 19540
+      stars: 19591
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-11-29
@@ -33990,7 +33990,7 @@ entries:
     audience: Developers with Claude or Codex plans who want a team of agents in one app
     confidence: 0.8
     facts:
-      stars: 29418
+      stars: 29435
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-11-29
@@ -34141,7 +34141,7 @@ entries:
     audience: Mac and mobile users running large MoE models locally on limited memory
     confidence: 0.8
     facts:
-      stars: 11052
+      stars: 11055
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-11-28
@@ -34288,7 +34288,7 @@ entries:
     audience: Self-hosters wanting always-on AI teammates with their own sandboxed computers
     confidence: 0.8
     facts:
-      stars: 10434
+      stars: 10444
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-11-24
@@ -34339,7 +34339,7 @@ entries:
     audience: Developers self-hosting or building on a personal agent app
     confidence: 0.8
     facts:
-      stars: 6623
+      stars: 6626
       license: MIT
       last_commit: 2026-11-25
       last_release: null
@@ -34382,7 +34382,7 @@ entries:
     audience: Developers connecting AI agents to paper trading and signal sharing
     confidence: 0.6
     facts:
-      stars: 23442
+      stars: 23443
       license: null
       last_commit: 2026-06-11
       last_release: null
@@ -34433,7 +34433,7 @@ entries:
     audience: Self-hosters who want a personal, scheduled AI news digest
     confidence: 0.6
     facts:
-      stars: 15485
+      stars: 15486
       license: MIT
       last_commit: 2026-11-28
       last_release: null
@@ -34526,7 +34526,7 @@ entries:
     audience: People wanting private AI meeting notes on their own machine
     confidence: 0.85
     facts:
-      stars: 10038
+      stars: 10039
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-11-25
@@ -34700,7 +34700,7 @@ entries:
     audience: Developers giving their own agents control of desktop apps
     confidence: 0.8
     facts:
-      stars: 27561
+      stars: 27564
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-12-01
@@ -34748,7 +34748,7 @@ entries:
     audience: Home Assistant users who want MCP clients to manage their smart home
     confidence: 0.85
     facts:
-      stars: 8202
+      stars: 8203
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-25
@@ -34807,7 +34807,7 @@ entries:
     audience: Developers running several coding-agent CLIs as persistent teammates
     confidence: 0.8
     facts:
-      stars: 13053
+      stars: 13063
       license: NOASSERTION
       last_commit: 2026-11-30
       last_release: 2026-11-30
@@ -34938,7 +34938,7 @@ entries:
     audience: DeepSeek users who want a team of persistent bots on their desktop or NAS
     confidence: 0.8
     facts:
-      stars: 9489
+      stars: 9494
       license: Apache-2.0
       last_commit: 2026-11-29
       last_release: 2026-11-29
@@ -35025,7 +35025,7 @@ entries:
     audience: Individual investors using Claude for market review and trade journaling
     confidence: 0.6
     facts:
-      stars: 9249
+      stars: 9252
       license: MIT
       last_commit: 2026-11-30
       last_release: null
@@ -35074,7 +35074,7 @@ entries:
     audience: Musicians and producers who want local audio-to-MIDI transcription in their DAW
     confidence: 0.8
     facts:
-      stars: 3568
+      stars: 3569
       license: Apache-2.0
       last_commit: 2026-11-29
       last_release: 2026-11-29
@@ -35117,7 +35117,7 @@ entries:
     audience: Faceless YouTube creators who already use a coding agent
     confidence: 0.6
     facts:
-      stars: 9330
+      stars: 9334
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-28
@@ -35210,7 +35210,7 @@ entries:
     audience: Self-hosters wanting filtered trending-news digests pushed to chat apps
     confidence: 0.78
     facts:
-      stars: 63988
+      stars: 63989
       license: GPL-3.0
       last_commit: 2026-11-29
       last_release: null
@@ -35259,7 +35259,7 @@ entries:
     audience: Quant researchers building ML-driven trading strategies in Python
     confidence: 0.8
     facts:
-      stars: 50728
+      stars: 50730
       license: MIT
       last_commit: 2026-10-08
       last_release: 2026-10-08
@@ -35360,7 +35360,7 @@ entries:
     audience: Artists and filmmakers who want visual control over AI image and video
     confidence: 0.8
     facts:
-      stars: 42788
+      stars: 42789
       license: Apache-2.0
       last_commit: 2026-11-28
       last_release: 2026-11-07
@@ -35408,7 +35408,7 @@ entries:
     audience: Teams self-hosting a shared workspace where AI agents act as members
     confidence: 0.7
     facts:
-      stars: 37855
+      stars: 37854
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-11-14
@@ -35708,7 +35708,7 @@ entries:
     audience: Video editors needing local subtitles, especially Resolve or Adobe users
     confidence: 0.85
     facts:
-      stars: 4639
+      stars: 4640
       license: MIT
       last_commit: 2026-11-29
       last_release: 2026-09-29
@@ -36349,7 +36349,7 @@ entries:
     audience: Engineers self-hosting document parsing for RAG or agents on NVIDIA GPUs
     confidence: 0.85
     facts:
-      stars: 4256
+      stars: 4261
       license: NOASSERTION
       last_commit: 2026-11-06
       last_release: null
@@ -36394,7 +36394,7 @@ entries:
     audience: Engineers orchestrating several coding and research agents in one workflow
     confidence: 0.6
     facts:
-      stars: 6380
+      stars: 6381
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-11-17
@@ -36581,7 +36581,7 @@ entries:
     audience: TypeScript developers building scheduled, chat-connected agents
     confidence: 0.8
     facts:
-      stars: 6142
+      stars: 6144
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-11-28
@@ -36685,7 +36685,7 @@ entries:
     facts:
       stars: 5919
       license: Apache-2.0
-      last_commit: 2026-11-26
+      last_commit: 2026-12-01
       last_release: 2026-11-23
       has_docker: false
       has_compose: false
@@ -37376,7 +37376,7 @@ entries:
     audience: Android users who run DeepSeek Harness on their phone or remotely
     confidence: 0.8
     facts:
-      stars: 35435
+      stars: 35481
       license: AGPL-3.0
       last_commit: 2026-12-01
       last_release: 2026-12-01
@@ -37424,7 +37424,7 @@ entries:
     audience: Founders and operators who use Claude Code and want a structured second opinion
     confidence: 0.6
     facts:
-      stars: 2330
+      stars: 2331
       license: NOASSERTION
       last_commit: 2026-10-22
       last_release: null
@@ -37551,7 +37551,7 @@ entries:
     audience: Engineers connecting agents built on different frameworks or vendors
     confidence: 0.85
     facts:
-      stars: 26757
+      stars: 26759
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-05-28
@@ -37600,7 +37600,7 @@ entries:
     audience: Individuals and teams wanting a desktop agent app with shared skills
     confidence: 0.8
     facts:
-      stars: 24635
+      stars: 24636
       license: NOASSERTION
       last_commit: 2026-12-01
       last_release: 2026-11-30
@@ -37689,9 +37689,9 @@ entries:
     audience: Quant researchers and engineers learning to build and test ML trading strategies
     confidence: 0.8
     facts:
-      stars: 22156
+      stars: 22158
       license: MIT
-      last_commit: 2026-11-30
+      last_commit: 2026-12-01
       last_release: 2026-09-20
       has_docker: false
       has_compose: true
@@ -37733,7 +37733,7 @@ entries:
     audience: Developers running Claude Code or Codex agents on web automation tasks
     confidence: 0.7
     facts:
-      stars: 25275
+      stars: 25298
       license: MIT
       last_commit: 2026-11-26
       last_release: 2026-11-16
@@ -37837,7 +37837,7 @@ entries:
     audience: Android users who want an on-phone agent that operates apps with their own key
     confidence: 0.85
     facts:
-      stars: 10453
+      stars: 10459
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-11-29
@@ -38808,7 +38808,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 62
+    score: 58
   - id: mlpack
     repo: mlpack/mlpack
     name: mlpack
@@ -38987,7 +38987,7 @@ entries:
     audience: Video creators and engineers analyzing and remaking videos with coding agents
     confidence: 0.7
     facts:
-      stars: 15082
+      stars: 15105
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-11-11
@@ -39032,7 +39032,7 @@ entries:
     audience: Software authors protecting their own releases from LLM reverse engineering
     confidence: 0.8
     facts:
-      stars: 7373
+      stars: 7376
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-29
@@ -39085,7 +39085,7 @@ entries:
     audience: Users who want AI-made, editable slide decks on their own machine
     confidence: 0.85
     facts:
-      stars: 2734
+      stars: 2735
       license: Apache-2.0
       last_commit: 2026-11-26
       last_release: 2026-11-25
@@ -39139,7 +39139,7 @@ entries:
     audience: Solo developers making web games and interactive stories with AI agents
     confidence: 0.8
     facts:
-      stars: 3956
+      stars: 3959
       license: Apache-2.0
       last_commit: 2026-11-24
       last_release: null
@@ -39240,7 +39240,7 @@ entries:
     audience: Claude Code or Cursor users who want scripted short films, ads and explainers
     confidence: 0.8
     facts:
-      stars: 3286
+      stars: 3287
       license: MIT
       last_commit: 2026-11-12
       last_release: null
@@ -39287,7 +39287,7 @@ entries:
     audience: Engineers who want agents to use websites that have no API
     confidence: 0.8
     facts:
-      stars: 1847
+      stars: 1848
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-12-01
@@ -39587,7 +39587,7 @@ entries:
     audience: Engineers tuning agent skill files for Codex, Claude Code or chat models
     confidence: 0.8
     facts:
-      stars: 19453
+      stars: 19455
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-07-02
@@ -39632,7 +39632,7 @@ entries:
     audience: Data engineers connecting coding agents to warehouses with governed SQL
     confidence: 0.78
     facts:
-      stars: 18440
+      stars: 18441
       license: NOASSERTION
       last_commit: 2026-11-30
       last_release: 2026-11-30
@@ -39735,7 +39735,7 @@ entries:
     audience: ML teams that need to label and manage computer vision training data in-house
     confidence: 0.6
     facts:
-      stars: 17236
+      stars: 17237
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-24
@@ -39780,7 +39780,7 @@ entries:
     audience: Desktop users wanting an agent that produces Office files, on macOS or Windows
     confidence: 0.8
     facts:
-      stars: 20828
+      stars: 20836
       license: MIT
       last_commit: 2026-11-28
       last_release: 2026-11-26
@@ -39822,7 +39822,7 @@ entries:
     audience: Developers wiring agent backends into web or mobile front-ends
     confidence: 0.8
     facts:
-      stars: 22295
+      stars: 22299
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-11-27
@@ -39915,7 +39915,7 @@ entries:
     audience: Developers connecting an AI assistant to Xiaohongshu for posting and research
     confidence: 0.85
     facts:
-      stars: 17403
+      stars: 17407
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-11-30
@@ -40014,7 +40014,7 @@ entries:
     audience: Teams self-hosting a shared Slack and web agent in their own cloud
     confidence: 0.8
     facts:
-      stars: 16128
+      stars: 16129
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-11-11
@@ -40154,7 +40154,7 @@ entries:
     audience: Agent builders who need web scraping and data extraction tools over MCP
     confidence: 0.85
     facts:
-      stars: 18639
+      stars: 18641
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-24
@@ -40209,7 +40209,7 @@ entries:
     audience: Users wanting a self-run multi-bot assistant reachable from chat apps
     confidence: 0.85
     facts:
-      stars: 5319
+      stars: 5320
       license: MIT
       last_commit: 2026-11-26
       last_release: 2026-11-26
@@ -41233,7 +41233,7 @@ entries:
     audience: Bug bounty hunters who want LLM-assisted recon, validation and reports
     confidence: 0.85
     facts:
-      stars: 6125
+      stars: 6126
       license: MIT
       last_commit: 2026-11-12
       last_release: 2026-08-21
@@ -41375,7 +41375,7 @@ entries:
     audience: Robotics and RL researchers post-training VLA models or LLM agents on GPUs
     confidence: 0.8
     facts:
-      stars: 5753
+      stars: 5752
       license: Apache-2.0
       last_commit: 2026-11-29
       last_release: 2026-10-20
@@ -41383,7 +41383,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 76
+    score: 75
   - id: sahi
     repo: obss/sahi
     name: sahi
@@ -41472,7 +41472,7 @@ entries:
     audience: Developers feeding PDFs and Office files into RAG pipelines or LLM agents
     confidence: 0.85
     facts:
-      stars: 13545
+      stars: 13546
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-12-01
@@ -41627,7 +41627,7 @@ entries:
     audience: Owners of xiaozhi-esp32 devices who want their own voice backend
     confidence: 0.8
     facts:
-      stars: 11467
+      stars: 11468
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-10-23
@@ -41820,7 +41820,7 @@ entries:
     audience: Developers embedding Copilot-driven coding agents into their own applications
     confidence: 0.9
     facts:
-      stars: 10726
+      stars: 10727
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-11-27
@@ -42002,7 +42002,7 @@ entries:
     audience: Java and Spring Boot developers adding LLM features to applications
     confidence: 0.85
     facts:
-      stars: 9703
+      stars: 9704
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-11-20
@@ -42175,7 +42175,7 @@ entries:
     audience: Graduate students and researchers writing CS papers with AI assistants
     confidence: 0.8
     facts:
-      stars: 13959
+      stars: 13960
       license: NOASSERTION
       last_commit: 2026-11-23
       last_release: null
@@ -42257,7 +42257,7 @@ entries:
     audience: Teams maintaining agent prompts and logs who want auditable, reusable fixes
     confidence: 0.7
     facts:
-      stars: 8751
+      stars: 8750
       license: GPL-3.0
       last_commit: 2026-11-25
       last_release: 2026-11-29
@@ -42297,7 +42297,7 @@ entries:
     audience: Developers learning to build and evaluate LLM agents, esp. Chinese readers
     confidence: 0.9
     facts:
-      stars: 9633
+      stars: 9634
       license: MIT
       last_commit: 2026-07-19
       last_release: null
@@ -42343,7 +42343,7 @@ entries:
     audience: Self-hosters building an industry news site with LLM scoring and digests
     confidence: 0.8
     facts:
-      stars: 11625
+      stars: 11628
       license: MIT
       last_commit: 2026-11-30
       last_release: null
@@ -42468,7 +42468,7 @@ entries:
     audience: TypeScript developers building autonomous, sandboxed agents
     confidence: 0.85
     facts:
-      stars: 8710
+      stars: 8709
       license: Apache-2.0
       last_commit: 2026-11-18
       last_release: 2026-09-28
@@ -42607,7 +42607,7 @@ entries:
     audience: Engineers building video analytics agents on NVIDIA GPUs
     confidence: 0.8
     facts:
-      stars: 2014
+      stars: 2015
       license: Apache-2.0
       last_commit: 2026-11-25
       last_release: 2026-10-21
@@ -43096,7 +43096,7 @@ entries:
     audience: Creators and developers who want an AI agent to edit video locally
     confidence: 0.85
     facts:
-      stars: 1846
+      stars: 1848
       license: NOASSERTION
       last_commit: 2026-11-30
       last_release: 2026-11-30
@@ -43818,7 +43818,7 @@ entries:
     audience: Teams running coding agents who want guardrails and audit trails
     confidence: 0.85
     facts:
-      stars: 10480
+      stars: 10481
       license: NOASSERTION
       last_commit: 2026-11-30
       last_release: 2026-11-24
@@ -43868,7 +43868,7 @@ entries:
     audience: Designers and developers who want AI prototyping with their own model keys
     confidence: 0.85
     facts:
-      stars: 8309
+      stars: 8310
       license: MIT
       last_commit: 2026-11-28
       last_release: 2026-11-27
@@ -43957,7 +43957,7 @@ entries:
     audience: Creators prompting Seedance 2.0 for multi-shot short video through an agent
     confidence: 0.6
     facts:
-      stars: 8403
+      stars: 8405
       license: MIT
       last_commit: 2026-09-26
       last_release: 2026-08-06
@@ -44105,7 +44105,7 @@ entries:
     audience: Chinese-speaking retail investors wanting LLM-assisted stock analysis
     confidence: 0.8
     facts:
-      stars: 8313
+      stars: 8315
       license: GPL-3.0
       last_commit: 2026-11-30
       last_release: 2026-11-30
@@ -44157,7 +44157,7 @@ entries:
     audience: ML researchers running agent-driven experiments on local or cluster compute
     confidence: 0.8
     facts:
-      stars: 8598
+      stars: 8599
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-11-22
@@ -44200,7 +44200,7 @@ entries:
     audience: Developers giving MCP clients live web search and scraping
     confidence: 0.9
     facts:
-      stars: 7957
+      stars: 7958
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-03
@@ -44296,7 +44296,7 @@ entries:
     audience: Teams turning SOPs into reusable agent skills callable via API
     confidence: 0.7
     facts:
-      stars: 7570
+      stars: 7569
       license: NOASSERTION
       last_commit: 2026-11-02
       last_release: 2026-02-02
@@ -44393,7 +44393,7 @@ entries:
     audience: Teams giving agents shared, metered access to third-party APIs and CLIs
     confidence: 0.72
     facts:
-      stars: 9982
+      stars: 9987
       license: NOASSERTION
       last_commit: 2026-12-01
       last_release: null
@@ -44590,7 +44590,7 @@ entries:
     audience: Designers and developers who want AI-generated UI designs as code
     confidence: 0.6
     facts:
-      stars: 7409
+      stars: 7410
       license: MIT
       last_commit: 2026-11-25
       last_release: null
@@ -44675,7 +44675,7 @@ entries:
     audience: Engineers and researchers building LLM inference/training systems and infra
     confidence: 0.85
     facts:
-      stars: 8479
+      stars: 8482
       license: Apache-2.0
       last_commit: 2026-11-29
       last_release: 2026-11-29
@@ -44760,7 +44760,7 @@ entries:
     audience: Engineers who need isolated, snapshot-able VM sandboxes for agents
     confidence: 0.88
     facts:
-      stars: 7261
+      stars: 7262
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-12-01
@@ -44973,7 +44973,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 55
+    score: 54
   - id: yolov5-deepsort-inference
     repo: sharpiless/yolov5-deepsort-inference
     name: yolov5-deepsort-inference
@@ -45208,7 +45208,7 @@ entries:
     audience: Self-hosters wanting a proactive Gmail and calendar agent to fork
     confidence: 0.8
     facts:
-      stars: 2179
+      stars: 2180
       license: MIT
       last_commit: 2026-11-24
       last_release: null
@@ -45254,7 +45254,7 @@ entries:
     audience: Engineers needing fast self-hosted OCR of PDFs and scans without a GPU
     confidence: 0.85
     facts:
-      stars: 2029
+      stars: 2030
       license: Apache-2.0
       last_commit: 2026-11-24
       last_release: 2026-11-24
@@ -45355,7 +45355,7 @@ entries:
     audience: Learners and researchers running agentic RL without multi-GPU clusters
     confidence: 0.8
     facts:
-      stars: 1642
+      stars: 1644
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: null
@@ -45733,7 +45733,7 @@ entries:
     audience: Teams running LLM agents in production who want tracing and evals
     confidence: 0.8
     facts:
-      stars: 1509
+      stars: 1510
       license: NOASSERTION
       last_commit: 2026-11-30
       last_release: 2026-11-26
@@ -45783,7 +45783,7 @@ entries:
     audience: Teams routing multiple LLM providers through one API with quotas and tracing
     confidence: 0.8
     facts:
-      stars: 5504
+      stars: 5505
       license: Apache-2.0
       last_commit: 2026-11-29
       last_release: 2026-11-24
@@ -45889,7 +45889,7 @@ entries:
     audience: Engineers learning production LLM and MLOps workflows on AWS
     confidence: 0.8
     facts:
-      stars: 5451
+      stars: 5452
       license: MIT
       last_commit: 2026-04-22
       last_release: null
@@ -46043,7 +46043,7 @@ entries:
     audience: Engineers wanting cited answers over local files, mail and chats from CLI or MCP
     confidence: 0.8
     facts:
-      stars: 6188
+      stars: 6189
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-11-29
@@ -46459,9 +46459,9 @@ entries:
     audience: Creators and researchers cleaning provenance marks from content they generated
     confidence: 0.8
     facts:
-      stars: 6600
+      stars: 6601
       license: Apache-2.0
-      last_commit: 2026-11-30
+      last_commit: 2026-12-01
       last_release: 2026-11-30
       has_docker: false
       has_compose: false
@@ -46639,7 +46639,7 @@ entries:
     audience: Teams wiring Jira and Confluence into Claude, Cursor or other MCP clients
     confidence: 0.9
     facts:
-      stars: 6175
+      stars: 6176
       license: MIT
       last_commit: 2026-11-23
       last_release: 2026-11-23
@@ -47057,7 +47057,7 @@ entries:
     audience: Engineers comparing ANN indexes and vector search libraries
     confidence: 0.8
     facts:
-      stars: 5753
+      stars: 5754
       license: MIT
       last_commit: 2026-07-10
       last_release: null
@@ -47195,7 +47195,7 @@ entries:
     audience: Developers tracking what Claude Code and Codex send and what it costs
     confidence: 0.8
     facts:
-      stars: 5376
+      stars: 5375
       license: MIT
       last_commit: 2026-11-12
       last_release: null
@@ -47399,7 +47399,7 @@ entries:
     audience: Researchers reproducing or extending latent-space multi-agent reasoning
     confidence: 0.8
     facts:
-      stars: 1201
+      stars: 1202
       license: Apache-2.0
       last_commit: 2026-06-18
       last_release: null
@@ -47745,7 +47745,7 @@ entries:
     audience: Researchers and developers studying multi-agent financial research workflows
     confidence: 0.7
     facts:
-      stars: 1078
+      stars: 1077
       license: Apache-2.0
       last_commit: 2026-09-13
       last_release: 2026-08-27
@@ -47988,7 +47988,7 @@ entries:
     audience: Self-hosters with an NVIDIA GPU and ComfyUI who want local video character swaps
     confidence: 0.85
     facts:
-      stars: 2740
+      stars: 2743
       license: MIT
       last_commit: 2026-10-30
       last_release: null
@@ -48140,7 +48140,7 @@ entries:
     audience: Teams building and tuning LLM tasks who want evals and fine-tuning in one tool
     confidence: 0.75
     facts:
-      stars: 5309
+      stars: 5311
       license: NOASSERTION
       last_commit: 2026-11-30
       last_release: 2026-11-11
@@ -48724,7 +48724,7 @@ entries:
     facts:
       stars: 5514
       license: Apache-2.0
-      last_commit: 2026-11-30
+      last_commit: 2026-12-01
       last_release: 2026-11-28
       has_docker: false
       has_compose: true
@@ -48860,7 +48860,7 @@ entries:
     audience: Makers and 3D-printing hobbyists who want prompt-driven parametric CAD
     confidence: 0.6
     facts:
-      stars: 5466
+      stars: 5467
       license: GPL-3.0
       last_commit: 2026-11-26
       last_release: 2026-06-17
@@ -48908,7 +48908,7 @@ entries:
     facts:
       stars: 5359
       license: MIT
-      last_commit: 2026-11-28
+      last_commit: 2026-12-01
       last_release: null
       has_docker: true
       has_compose: true
@@ -49192,7 +49192,7 @@ entries:
     facts:
       stars: 4860
       license: null
-      last_commit: 2026-10-29
+      last_commit: 2026-12-01
       last_release: 2026-10-29
       has_docker: false
       has_compose: false
@@ -49299,7 +49299,7 @@ entries:
     audience: Obsidian users who want persistent memory for Claude Code or Codex
     confidence: 0.8
     facts:
-      stars: 5517
+      stars: 5519
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-10-25
@@ -49384,7 +49384,7 @@ entries:
     audience: Robotics developers building agent-controlled robots on Unitree, arms or drones
     confidence: 0.8
     facts:
-      stars: 4784
+      stars: 4785
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-11-25
@@ -49953,7 +49953,7 @@ entries:
     facts:
       stars: 5394
       license: Apache-2.0
-      last_commit: 2026-11-30
+      last_commit: 2026-12-01
       last_release: 2026-10-20
       has_docker: true
       has_compose: false
@@ -51035,7 +51035,7 @@ entries:
     audience: Robotics and RL researchers simulating robots in MuJoCo
     confidence: 0.55
     facts:
-      stars: 4465
+      stars: 4467
       license: NOASSERTION
       last_commit: 2026-11-27
       last_release: 2026-09-04
@@ -51085,7 +51085,7 @@ entries:
     audience: Teams running several coding agents who want one supervised workspace
     confidence: 0.8
     facts:
-      stars: 4480
+      stars: 4481
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-11-25
@@ -51213,7 +51213,7 @@ entries:
     audience: Platform engineers running untrusted agent code or RL workloads on Kubernetes
     confidence: 0.9
     facts:
-      stars: 4779
+      stars: 4780
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-11-20
@@ -51344,7 +51344,7 @@ entries:
     audience: Rust developers building MCP servers or clients
     confidence: 0.85
     facts:
-      stars: 4171
+      stars: 4172
       license: NOASSERTION
       last_commit: 2026-12-01
       last_release: 2026-11-26
@@ -52033,7 +52033,7 @@ entries:
     audience: Security researchers and CTF players running authorized AI-driven pentests
     confidence: 0.85
     facts:
-      stars: 6294
+      stars: 6298
       license: AGPL-3.0
       last_commit: 2026-09-07
       last_release: 2026-05-10
@@ -52273,7 +52273,7 @@ entries:
     audience: Data teams and researchers wanting a self-hosted autonomous data-analysis model
     confidence: 0.8
     facts:
-      stars: 4854
+      stars: 4855
       license: MIT
       last_commit: 2026-11-02
       last_release: null
@@ -52368,7 +52368,7 @@ entries:
     facts:
       stars: 4780
       license: Apache-2.0
-      last_commit: 2026-11-30
+      last_commit: 2026-12-01
       last_release: 2026-11-05
       has_docker: false
       has_compose: false
@@ -52610,7 +52610,7 @@ entries:
     audience: Red teamers and security engineers testing generative AI systems
     confidence: 0.9
     facts:
-      stars: 5216
+      stars: 5217
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-11-18
@@ -53092,7 +53092,7 @@ entries:
     facts:
       stars: 3916
       license: AGPL-3.0
-      last_commit: 2026-11-30
+      last_commit: 2026-12-01
       last_release: 2026-11-20
       has_docker: true
       has_compose: true
@@ -53592,7 +53592,7 @@ entries:
     audience: Creators and marketers drafting Instagram content with Claude Code
     confidence: 0.8
     facts:
-      stars: 10739
+      stars: 10751
       license: MIT
       last_commit: 2026-09-13
       last_release: null
@@ -53675,7 +53675,7 @@ entries:
     audience: YouTube creators who use Claude Code and want scripting and analysis help
     confidence: 0.6
     facts:
-      stars: 8232
+      stars: 8236
       license: MIT
       last_commit: 2026-09-16
       last_release: null
@@ -53763,7 +53763,7 @@ entries:
     audience: ComfyUI users building large image-generation workflows
     confidence: 0.8
     facts:
-      stars: 3719
+      stars: 3720
       license: MIT
       last_commit: 2026-10-30
       last_release: 2023-09-12
@@ -53810,7 +53810,7 @@ entries:
     audience: Researchers and note-takers using a coding agent who want a self-maintained wiki
     confidence: 0.8
     facts:
-      stars: 3739
+      stars: 3741
       license: MIT
       last_commit: 2026-11-30
       last_release: null
@@ -53854,7 +53854,7 @@ entries:
     audience: Researchers and note-takers wanting a local-first AI notebook on desktop
     confidence: 0.82
     facts:
-      stars: 3659
+      stars: 3660
       license: Apache-2.0
       last_commit: 2026-05-28
       last_release: 2026-04-29
@@ -53903,7 +53903,7 @@ entries:
     audience: Developers who want a coding agent to make and edit videos
     confidence: 0.85
     facts:
-      stars: 9955
+      stars: 9959
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-12-01
@@ -54226,7 +54226,7 @@ entries:
     audience: Red-teamers and tinkerers comparing many models and testing refusal behavior
     confidence: 0.8
     facts:
-      stars: 13226
+      stars: 13227
       license: AGPL-3.0
       last_commit: 2026-07-15
       last_release: null
@@ -55069,7 +55069,7 @@ entries:
     audience: Model developers benchmarking multimodal LLMs on image, video and audio tasks
     confidence: 0.85
     facts:
-      stars: 4514
+      stars: 4515
       license: NOASSERTION
       last_commit: 2026-11-29
       last_release: 2026-10-30
@@ -55120,7 +55120,7 @@ entries:
     audience: Researchers and VLM developers benchmarking multimodal models
     confidence: 0.8
     facts:
-      stars: 4509
+      stars: 4510
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2025-03-24
@@ -55312,7 +55312,7 @@ entries:
     audience: DeepSeek Harness users who want agent-driven image generation in chat
     confidence: 0.85
     facts:
-      stars: 1908
+      stars: 1911
       license: Apache-2.0
       last_commit: 2026-11-29
       last_release: 2026-11-29
@@ -56156,7 +56156,7 @@ entries:
     audience: Researchers and engineers giving MCP clients access to academic paper search
     confidence: 0.8
     facts:
-      stars: 3233
+      stars: 3234
       license: MIT
       last_commit: 2026-10-02
       last_release: null
@@ -56396,7 +56396,7 @@ entries:
     audience: Researchers who need editable method-overview figures for papers
     confidence: 0.7
     facts:
-      stars: 4435
+      stars: 4436
       license: MIT
       last_commit: 2026-11-16
       last_release: 2026-04-23
@@ -57227,7 +57227,7 @@ entries:
     audience: Creators wanting a self-hosted front-end for hosted image/video APIs
     confidence: 0.85
     facts:
-      stars: 7359
+      stars: 7361
       license: null
       last_commit: 2026-09-17
       last_release: null
@@ -57808,7 +57808,7 @@ entries:
     audience: Developers feeding Korean HWP/HWPX and PDF documents into RAG or AI agents
     confidence: 0.85
     facts:
-      stars: 3187
+      stars: 3188
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-12-01
@@ -58117,7 +58117,7 @@ entries:
     audience: Reverse engineers and security researchers using DeepSeek Harness on Windows
     confidence: 0.8
     facts:
-      stars: 4865
+      stars: 4867
       license: NOASSERTION
       last_commit: 2026-11-28
       last_release: 2026-11-20
@@ -58677,7 +58677,7 @@ entries:
     audience: Engineers extracting structured data from large document sets with LLMs
     confidence: 0.8
     facts:
-      stars: 4291
+      stars: 4292
       license: MIT
       last_commit: 2026-11-14
       last_release: 2026-06-17
@@ -59221,7 +59221,7 @@ entries:
     audience: Mac users running local models behind coding agents or OpenAI-style clients
     confidence: 0.8
     facts:
-      stars: 4198
+      stars: 4199
       license: Apache-2.0
       last_commit: 2026-11-29
       last_release: 2026-11-29
@@ -59321,7 +59321,7 @@ entries:
     audience: Tinkerers automating iPhone tasks with vision models and cheap hardware
     confidence: 0.85
     facts:
-      stars: 5691
+      stars: 5697
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-27
@@ -59610,7 +59610,7 @@ entries:
     audience: Researchers and tinkerers animating portraits live on an NVIDIA GPU
     confidence: 0.85
     facts:
-      stars: 4267
+      stars: 4268
       license: Apache-2.0
       last_commit: 2026-08-28
       last_release: null
@@ -59759,7 +59759,7 @@ entries:
     audience: Interpretability researchers reverse engineering open language models
     confidence: 0.8
     facts:
-      stars: 4117
+      stars: 4118
       license: MIT
       last_commit: 2026-11-24
       last_release: 2026-11-24
@@ -61015,7 +61015,7 @@ entries:
       stars: 4248
       license: MIT
       last_commit: 2026-11-30
-      last_release: 2026-10-29
+      last_release: 2026-12-01
       has_docker: false
       has_compose: false
       is_template: false
@@ -61114,7 +61114,7 @@ entries:
     audience: Engineers compressing models for vLLM deployment
     confidence: 0.85
     facts:
-      stars: 4004
+      stars: 4005
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-10-29
@@ -61354,7 +61354,7 @@ entries:
     audience: Self-hosters and developers running local speech models without Python stacks
     confidence: 0.8
     facts:
-      stars: 4529
+      stars: 4530
       license: NOASSERTION
       last_commit: 2026-12-01
       last_release: 2026-11-30
@@ -61564,7 +61564,7 @@ entries:
     audience: Android users who want offline image generation on Snapdragon phones
     confidence: 0.85
     facts:
-      stars: 4208
+      stars: 4210
       license: NOASSERTION
       last_commit: 2026-11-22
       last_release: 2026-07-12
@@ -61615,7 +61615,7 @@ entries:
     audience: Engineers running Wan video generation on RTX 5090/4090 or H100 GPUs
     confidence: 0.8
     facts:
-      stars: 3871
+      stars: 3870
       license: Apache-2.0
       last_commit: 2026-11-04
       last_release: null
@@ -62010,7 +62010,7 @@ entries:
     audience: Engineers with NVIDIA GPUs running or studying open video generation models
     confidence: 0.85
     facts:
-      stars: 3836
+      stars: 3837
       license: Apache-2.0
       last_commit: 2026-06-17
       last_release: null
@@ -62192,7 +62192,7 @@ entries:
     audience: Chinese-speaking users self-hosting the OpenClaw assistant
     confidence: 0.8
     facts:
-      stars: 3784
+      stars: 3783
       license: NOASSERTION
       last_commit: 2026-11-28
       last_release: 2026-11-28
@@ -62379,7 +62379,7 @@ entries:
     audience: Founders validating a business idea with Claude Code before spending money
     confidence: 0.7
     facts:
-      stars: 5575
+      stars: 5577
       license: MIT
       last_commit: 2026-10-07
       last_release: null
@@ -63403,9 +63403,9 @@ entries:
     audience: Engineers benchmarking LLMs and load-testing model serving endpoints
     confidence: 0.7
     facts:
-      stars: 3752
+      stars: 3753
       license: Apache-2.0
-      last_commit: 2026-11-30
+      last_commit: 2026-12-01
       last_release: 2026-11-28
       has_docker: false
       has_compose: false
@@ -63557,7 +63557,7 @@ entries:
     audience: Pentesters and CTF players running authorized tests with an LLM agent
     confidence: 0.85
     facts:
-      stars: 3989
+      stars: 3990
       license: MIT
       last_commit: 2026-10-05
       last_release: 2026-10-06
@@ -63935,7 +63935,7 @@ entries:
     facts:
       stars: 3873
       license: Apache-2.0
-      last_commit: 2026-11-30
+      last_commit: 2026-12-01
       last_release: 2026-11-17
       has_docker: true
       has_compose: true
@@ -64211,13 +64211,13 @@ entries:
     facts:
       stars: 3557
       license: MIT
-      last_commit: 2026-09-14
+      last_commit: 2026-12-01
       last_release: 2024-10-24
       has_docker: true
       has_compose: false
       is_template: false
       language: Python
-    score: 38
+    score: 39
   - id: firered-openstoryline
     repo: fireredteam/firered-openstoryline
     name: firered-openstoryline
@@ -64834,7 +64834,7 @@ entries:
     audience: Engineers self-hosting or fine-tuning open 9B-32B LLMs
     confidence: 0.8
     facts:
-      stars: 7079
+      stars: 7080
       license: Apache-2.0
       last_commit: 2026-08-05
       last_release: null
@@ -65309,7 +65309,7 @@ entries:
     audience: Researchers drafting AI conference papers from ideas and experiment logs
     confidence: 0.7
     facts:
-      stars: 7003
+      stars: 7006
       license: Apache-2.0
       last_commit: 2026-11-15
       last_release: null
@@ -65359,7 +65359,7 @@ entries:
     audience: Creators and developers making branded videos with a local coding agent
     confidence: 0.7
     facts:
-      stars: 17907
+      stars: 17918
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-11-21
@@ -65407,7 +65407,7 @@ entries:
     audience: Self-directed learners who want adaptive AI tutoring with their own model keys
     confidence: 0.85
     facts:
-      stars: 13976
+      stars: 13986
       license: AGPL-3.0
       last_commit: 2026-11-30
       last_release: 2026-11-21
@@ -65506,7 +65506,7 @@ entries:
     audience: Desktop users wanting local chat, image/video and coding agent, no terminal
     confidence: 0.85
     facts:
-      stars: 4817
+      stars: 4820
       license: AGPL-3.0
       last_commit: 2026-11-24
       last_release: 2026-11-23
@@ -65558,7 +65558,7 @@ entries:
     audience: Pentesters, bug bounty hunters and security teams testing web apps
     confidence: 0.85
     facts:
-      stars: 3833
+      stars: 3836
       license: AGPL-3.0
       last_commit: 2026-12-01
       last_release: 2026-11-07
@@ -65603,7 +65603,7 @@ entries:
     audience: Engineers adding model routing to an LLM gateway or agent harness
     confidence: 0.82
     facts:
-      stars: 3794
+      stars: 3797
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-11-23
@@ -65707,7 +65707,7 @@ entries:
     audience: Robot learning researchers training manipulation policies in simulation
     confidence: 0.72
     facts:
-      stars: 3559
+      stars: 3560
       license: Apache-2.0
       last_commit: 2026-08-02
       last_release: 2026-04-21
@@ -65807,7 +65807,7 @@ entries:
     audience: Developers and writers who want self-run, traceable rewriting of AI drafts
     confidence: 0.6
     facts:
-      stars: 3461
+      stars: 3462
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-08-05
@@ -66131,7 +66131,7 @@ entries:
     audience: Teams grounding enterprise agents in governed business data on Kubernetes
     confidence: 0.6
     facts:
-      stars: 1869
+      stars: 1870
       license: NOASSERTION
       last_commit: 2026-11-30
       last_release: 2026-10-16
@@ -66220,7 +66220,7 @@ entries:
     audience: Researchers who want an agent to draft analysis-backed papers
     confidence: 0.7
     facts:
-      stars: 6462
+      stars: 6463
       license: MIT
       last_commit: 2026-11-30
       last_release: null
@@ -66440,7 +66440,7 @@ entries:
     audience: Engineers connecting MCP clients to a Slack workspace
     confidence: 0.85
     facts:
-      stars: 1905
+      stars: 1906
       license: MIT
       last_commit: 2026-05-14
       last_release: 2026-05-14
@@ -67163,7 +67163,7 @@ entries:
     audience: Scientific ML researchers and CAE engineers using NVIDIA GPUs
     confidence: 0.8
     facts:
-      stars: 3493
+      stars: 3495
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-11-21
@@ -67554,7 +67554,7 @@ entries:
     audience: Self-hosters running large GGUF and MoE models on CPU or NVIDIA GPUs
     confidence: 0.85
     facts:
-      stars: 3449
+      stars: 3450
       license: MIT
       last_commit: 2026-11-30
       last_release: null
@@ -67607,7 +67607,7 @@ entries:
     audience: Developers automating or testing mobile apps with LLM agents
     confidence: 0.8
     facts:
-      stars: 3430
+      stars: 3431
       license: Apache-2.0
       last_commit: 2026-11-04
       last_release: 2026-01-12
@@ -67659,7 +67659,7 @@ entries:
     audience: Security teams running authorized pentests on infrastructure they own
     confidence: 0.9
     facts:
-      stars: 3554
+      stars: 3555
       license: MIT
       last_commit: 2026-11-29
       last_release: 2026-11-28
@@ -67762,7 +67762,7 @@ entries:
     audience: ComfyUI users who want automated face and region detailing and upscaling
     confidence: 0.85
     facts:
-      stars: 3391
+      stars: 3392
       license: GPL-3.0
       last_commit: 2026-12-01
       last_release: null
@@ -68002,7 +68002,7 @@ entries:
     audience: Developers needing self-hosted Vietnamese TTS with cloning and streaming
     confidence: 0.85
     facts:
-      stars: 3675
+      stars: 3677
       license: Apache-2.0
       last_commit: 2026-11-26
       last_release: 2026-11-30
@@ -68135,7 +68135,7 @@ entries:
     audience: Android and Mac users wanting a self-installed agent that operates their devices
     confidence: 0.8
     facts:
-      stars: 5624
+      stars: 5623
       license: NOASSERTION
       last_commit: 2026-11-28
       last_release: 2026-11-28
@@ -68243,7 +68243,7 @@ entries:
     audience: ML engineers running large-scale RL post-training of LLMs on GPU clusters
     confidence: 0.9
     facts:
-      stars: 3425
+      stars: 3426
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-11-12
@@ -68434,7 +68434,7 @@ entries:
     audience: Security researchers doing agent-assisted binary/APK reverse engineering
     confidence: 0.55
     facts:
-      stars: 2471
+      stars: 2472
       license: GPL-3.0
       last_commit: 2026-11-30
       last_release: 2026-11-09
@@ -69419,7 +69419,7 @@ entries:
     audience: Pentesters and red teamers who want an LLM agent driving their tooling
     confidence: 0.9
     facts:
-      stars: 3356
+      stars: 3357
       license: MIT
       last_commit: 2026-11-09
       last_release: null
@@ -69716,7 +69716,7 @@ entries:
     audience: Security researchers and CTF teams testing multi-agent pentest setups
     confidence: 0.8
     facts:
-      stars: 2771
+      stars: 2773
       license: MIT
       last_commit: 2026-11-11
       last_release: 2026-11-01
@@ -70252,7 +70252,7 @@ entries:
     audience: Researchers and engineers evaluating and benchmarking LLMs
     confidence: 0.6
     facts:
-      stars: 3380
+      stars: 3381
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-11-23
@@ -70260,7 +70260,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 75
+    score: 76
   - id: ruby-openai
     repo: alexrudall/ruby-openai
     name: ruby-openai
@@ -70399,7 +70399,7 @@ entries:
     audience: People who want private, offline LLM chat and image generation on phone or Mac
     confidence: 0.8
     facts:
-      stars: 3693
+      stars: 3695
       license: MIT
       last_commit: 2026-11-28
       last_release: 2026-11-25
@@ -70961,7 +70961,7 @@ entries:
     audience: Streamers and OBS users who want local live captions and translation
     confidence: 0.9
     facts:
-      stars: 1679
+      stars: 1680
       license: GPL-2.0
       last_commit: 2026-11-05
       last_release: 2026-04-21
@@ -71105,7 +71105,7 @@ entries:
     audience: Video editors and creators making short-form B-roll with coding agents
     confidence: 0.85
     facts:
-      stars: 2066
+      stars: 2067
       license: MIT
       last_commit: 2026-07-15
       last_release: null
@@ -71790,7 +71790,7 @@ entries:
     audience: Protein designers and computational biologists with NVIDIA GPUs
     confidence: 0.8
     facts:
-      stars: 3154
+      stars: 3155
       license: NOASSERTION
       last_commit: 2026-07-15
       last_release: 2023-04-03
@@ -71935,7 +71935,7 @@ entries:
     audience: ML and software engineers learning to build agentic RAG systems
     confidence: 0.85
     facts:
-      stars: 3150
+      stars: 3151
       license: MIT
       last_commit: 2026-04-06
       last_release: null
@@ -74412,7 +74412,7 @@ entries:
     audience: Researchers and 3D/game developers generating scene meshes from text or images
     confidence: 0.8
     facts:
-      stars: 3001
+      stars: 3002
       license: NOASSERTION
       last_commit: 2026-04-15
       last_release: null
@@ -74850,7 +74850,7 @@ entries:
       has_compose: true
       is_template: false
       language: JavaScript
-    score: 66
+    score: 65
   - id: comfyui-nunchaku
     repo: nunchux-ai/comfyui-nunchaku
     name: comfyui-nunchaku
@@ -74890,7 +74890,7 @@ entries:
     audience: ComfyUI users running FLUX or Qwen-Image models on limited VRAM
     confidence: 0.85
     facts:
-      stars: 2935
+      stars: 2936
       license: Apache-2.0
       last_commit: 2026-09-06
       last_release: 2026-01-26
@@ -75070,7 +75070,7 @@ entries:
     audience: Researchers and engineers exploring interactive world models on NVIDIA GPUs
     confidence: 0.8
     facts:
-      stars: 3013
+      stars: 3014
       license: MIT
       last_commit: 2026-10-29
       last_release: null
@@ -75405,7 +75405,7 @@ entries:
     audience: Windows users with RTX GPUs enhancing photos and video locally
     confidence: 0.85
     facts:
-      stars: 2078
+      stars: 2079
       license: NOASSERTION
       last_commit: 2026-11-29
       last_release: 2026-11-29
@@ -75600,7 +75600,7 @@ entries:
     audience: Learners and educators wanting a self-hosted tutoring agent with memory
     confidence: 0.85
     facts:
-      stars: 1636
+      stars: 1639
       license: MIT
       last_commit: 2026-11-25
       last_release: 2026-11-25
@@ -76211,7 +76211,7 @@ entries:
     audience: Self-hosters generating images with layout-controlled text on local GPUs
     confidence: 0.85
     facts:
-      stars: 3140
+      stars: 3141
       license: Apache-2.0
       last_commit: 2026-11-08
       last_release: null
@@ -77221,7 +77221,7 @@ entries:
     audience: Desktop users who want a voice-driven pet assistant using their own API keys
     confidence: 0.85
     facts:
-      stars: 3969
+      stars: 3972
       license: NOASSERTION
       last_commit: 2026-11-30
       last_release: 2026-11-27
@@ -77733,7 +77733,7 @@ entries:
     audience: Novelists who want AI help with long-form fiction and setting management
     confidence: 0.7
     facts:
-      stars: 1323
+      stars: 1324
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-11-27
@@ -77861,7 +77861,7 @@ entries:
     facts:
       stars: 1214
       license: Apache-2.0
-      last_commit: 2026-11-30
+      last_commit: 2026-12-01
       last_release: 2026-12-01
       has_docker: true
       has_compose: true
@@ -78144,7 +78144,7 @@ entries:
     audience: Pentesters and red teamers running authorized engagements with AI help
     confidence: 0.8
     facts:
-      stars: 1175
+      stars: 1177
       license: BSD-2-Clause
       last_commit: 2026-11-30
       last_release: 2026-11-09
@@ -78935,7 +78935,7 @@ entries:
     audience: Python developers and researchers building video or multimodal agents
     confidence: 0.85
     facts:
-      stars: 2670
+      stars: 2671
       license: Apache-2.0
       last_commit: 2026-10-16
       last_release: 2025-02-24
@@ -79174,7 +79174,7 @@ entries:
     audience: Infra engineers running GPU clusters for LLM inference and training
     confidence: 0.7
     facts:
-      stars: 3076
+      stars: 3077
       license: Apache-2.0
       last_commit: 2026-11-19
       last_release: 2026-11-04
@@ -79314,7 +79314,7 @@ entries:
     facts:
       stars: 2632
       license: BSD-3-Clause
-      last_commit: 2026-11-30
+      last_commit: 2026-12-01
       last_release: 2026-09-30
       has_docker: false
       has_compose: false
@@ -79790,7 +79790,7 @@ entries:
     audience: Solo founders who want a self-hosted business dashboard with AI agents
     confidence: 0.6
     facts:
-      stars: 1582
+      stars: 1585
       license: MIT
       last_commit: 2026-11-21
       last_release: null
@@ -80013,7 +80013,7 @@ entries:
     audience: Engineers tuning agent skills, prompts or pipelines against a measurable score
     confidence: 0.7
     facts:
-      stars: 1240
+      stars: 1239
       license: Apache-2.0
       last_commit: 2026-11-17
       last_release: null
@@ -80576,13 +80576,13 @@ entries:
     facts:
       stars: 2562
       license: Apache-2.0
-      last_commit: 2026-11-30
+      last_commit: 2026-12-01
       last_release: 2026-03-04
       has_docker: false
       has_compose: false
       is_template: false
       language: Jupyter Notebook
-    score: 54
+    score: 55
   - id: alibi-detect
     repo: seldonio/alibi-detect
     name: alibi-detect
@@ -81623,7 +81623,7 @@ entries:
     audience: Users generating AI video locally on consumer GPUs through ComfyUI
     confidence: 0.85
     facts:
-      stars: 5574
+      stars: 5576
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-11-30
@@ -82541,7 +82541,7 @@ entries:
     audience: Researchers and systems engineers optimizing algorithms or building systems
     confidence: 0.8
     facts:
-      stars: 777
+      stars: 778
       license: Apache-2.0
       last_commit: 2026-09-14
       last_release: null
@@ -83352,7 +83352,7 @@ entries:
     audience: Developers sharing long-term memory across coding agents and agent frameworks
     confidence: 0.85
     facts:
-      stars: 2427
+      stars: 2428
       license: Apache-2.0
       last_commit: 2026-11-27
       last_release: 2026-11-26
@@ -83603,7 +83603,7 @@ entries:
     audience: Security researchers on authorized lab targets; defenders studying AI attacks
     confidence: 0.85
     facts:
-      stars: 5477
+      stars: 5479
       license: AGPL-3.0
       last_commit: 2026-11-19
       last_release: 2026-10-13
@@ -85376,7 +85376,7 @@ entries:
     audience: Self-hosters running local models with tool-calling clients or agents
     confidence: 0.8
     facts:
-      stars: 2270
+      stars: 2271
       license: MIT
       last_commit: 2026-11-22
       last_release: 2026-11-20
@@ -85922,7 +85922,7 @@ entries:
     audience: Self-hosters running 200B+ open LLMs on one or a few GPUs
     confidence: 0.8
     facts:
-      stars: 3575
+      stars: 3577
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-30
@@ -86564,7 +86564,7 @@ entries:
     audience: Developers embedding local speech-to-text in C++ or via bindings
     confidence: 0.85
     facts:
-      stars: 2217
+      stars: 2218
       license: MIT
       last_commit: 2026-11-29
       last_release: 2026-11-29
@@ -87429,7 +87429,7 @@ entries:
     audience: Researchers and engineers training spiking neural networks in PyTorch
     confidence: 0.9
     facts:
-      stars: 2112
+      stars: 2113
       license: MIT
       last_commit: 2026-11-30
       last_release: 2024-03-17
@@ -89211,7 +89211,7 @@ entries:
     audience: Video and short-drama creators who want an agent-assisted canvas on desktop
     confidence: 0.8
     facts:
-      stars: 2722
+      stars: 2723
       license: NOASSERTION
       last_commit: 2026-11-30
       last_release: 2026-11-30
@@ -89448,7 +89448,7 @@ entries:
     audience: Mac users running local coding agents or API-compatible apps on Apple silicon
     confidence: 0.9
     facts:
-      stars: 3090
+      stars: 3092
       license: Apache-2.0
       last_commit: 2026-11-28
       last_release: 2026-11-28
@@ -89946,7 +89946,7 @@ entries:
     audience: Self-hosters wanting local multi-agent work with approvals and spend ledgers
     confidence: 0.8
     facts:
-      stars: 1982
+      stars: 1984
       license: MIT
       last_commit: 2026-11-29
       last_release: 2026-11-30
@@ -90381,7 +90381,7 @@ entries:
     audience: Engineers needing self-hosted voice-cloning TTS on GPU, CPU or embedded targets
     confidence: 0.8
     facts:
-      stars: 2768
+      stars: 2769
       license: Apache-2.0
       last_commit: 2026-11-16
       last_release: null
@@ -91090,7 +91090,7 @@ entries:
     audience: Engineers needing self-hosted multilingual text, image or speech translation
     confidence: 0.8
     facts:
-      stars: 2226
+      stars: 2227
       license: Apache-2.0
       last_commit: 2026-11-20
       last_release: null
@@ -91576,7 +91576,7 @@ entries:
     audience: Mac and NVIDIA users who want a Python-free local LLM server
     confidence: 0.8
     facts:
-      stars: 2552
+      stars: 2553
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-11-27
@@ -91924,7 +91924,7 @@ entries:
     audience: Job seekers who want a private, self-hosted resume and application tracker
     confidence: 0.6
     facts:
-      stars: 5573
+      stars: 5574
       license: AGPL-3.0
       last_commit: 2026-11-23
       last_release: 2026-11-23
@@ -92238,7 +92238,7 @@ entries:
     audience: Engineers self-hosting research TTS with voice cloning on NVIDIA GPUs
     confidence: 0.9
     facts:
-      stars: 1848
+      stars: 1849
       license: Apache-2.0
       last_commit: 2026-11-17
       last_release: null
@@ -93134,7 +93134,7 @@ entries:
     audience: Engineers building multimodal retrieval over images, video and documents
     confidence: 0.8
     facts:
-      stars: 1843
+      stars: 1844
       license: NOASSERTION
       last_commit: 2026-10-29
       last_release: null
@@ -93182,7 +93182,7 @@ entries:
     audience: Developers and small teams who want spend caps and failover for coding agents
     confidence: 0.85
     facts:
-      stars: 3493
+      stars: 3492
       license: MIT
       last_commit: 2026-11-24
       last_release: 2026-05-11
@@ -93415,7 +93415,7 @@ entries:
     audience: Engineers self-hosting voice cloning, voice design or speech editing
     confidence: 0.85
     facts:
-      stars: 1730
+      stars: 1729
       license: Apache-2.0
       last_commit: 2026-09-08
       last_release: null
@@ -93518,7 +93518,7 @@ entries:
     audience: Users wanting a self-run agent that handles web and app errands with approvals
     confidence: 0.85
     facts:
-      stars: 5703
+      stars: 5718
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-11-30
@@ -93753,7 +93753,7 @@ entries:
     audience: Teams needing a self-hosted distributed SQL and vector database
     confidence: 0.8
     facts:
-      stars: 1706
+      stars: 1707
       license: Apache-2.0
       last_commit: 2026-09-23
       last_release: 2024-06-14
@@ -94042,7 +94042,7 @@ entries:
     audience: Engineers running small local models for agents, tool calls and routing
     confidence: 0.8
     facts:
-      stars: 1716
+      stars: 1715
       license: Apache-2.0
       last_commit: 2026-09-26
       last_release: null
@@ -94527,7 +94527,7 @@ entries:
     facts:
       stars: 1838
       license: MIT
-      last_commit: 2026-11-20
+      last_commit: 2026-12-01
       last_release: 2026-11-26
       has_docker: false
       has_compose: true
@@ -94901,7 +94901,7 @@ entries:
     audience: Researchers building and benchmarking learned image and video codecs
     confidence: 0.85
     facts:
-      stars: 1666
+      stars: 1667
       license: BSD-3-Clause-Clear
       last_commit: 2026-10-29
       last_release: null
@@ -95337,7 +95337,7 @@ entries:
     facts:
       stars: 1661
       license: Apache-2.0
-      last_commit: 2026-11-28
+      last_commit: 2026-12-01
       last_release: 2026-10-20
       has_docker: false
       has_compose: false
@@ -96707,7 +96707,7 @@ entries:
     facts:
       stars: 1636
       license: Apache-2.0
-      last_commit: 2026-11-30
+      last_commit: 2026-12-01
       last_release: 2026-10-31
       has_docker: true
       has_compose: false
@@ -97725,7 +97725,7 @@ entries:
     audience: Pentesters and red teams automating authorized assessments with LLMs
     confidence: 0.85
     facts:
-      stars: 1597
+      stars: 1598
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-12-01
@@ -98835,7 +98835,7 @@ entries:
     audience: Teams building and delivering custom agents into customer environments
     confidence: 0.8
     facts:
-      stars: 3558
+      stars: 3562
       license: Apache-2.0
       last_commit: 2026-11-26
       last_release: null
@@ -98930,7 +98930,7 @@ entries:
     audience: Teams building enterprise knowledge services for agents over mixed-media content
     confidence: 0.8
     facts:
-      stars: 1806
+      stars: 1805
       license: NOASSERTION
       last_commit: 2026-11-28
       last_release: null
@@ -99033,7 +99033,7 @@ entries:
     audience: Scientists wanting a self-hosted, auditable AI analysis assistant
     confidence: 0.7
     facts:
-      stars: 1485
+      stars: 1484
       license: MIT
       last_commit: 2026-10-16
       last_release: 2026-10-01
@@ -99842,7 +99842,7 @@ entries:
     audience: Owners of AMD Strix Halo boxes running local coding agents on Qwen3.8-Flash-Next
     confidence: 0.85
     facts:
-      stars: 1509
+      stars: 1510
       license: NOASSERTION
       last_commit: 2026-11-26
       last_release: null
@@ -100762,7 +100762,7 @@ entries:
     audience: Social science and multi-agent simulation researchers
     confidence: 0.8
     facts:
-      stars: 1426
+      stars: 1427
       license: Apache-2.0
       last_commit: 2026-11-24
       last_release: 2026-11-24
@@ -100906,7 +100906,7 @@ entries:
     audience: Users who want an LLM agent driving their own browser, local or cloud
     confidence: 0.7
     facts:
-      stars: 1814
+      stars: 1815
       license: NOASSERTION
       last_commit: 2026-11-29
       last_release: 2026-11-21
@@ -102072,7 +102072,7 @@ entries:
     audience: Teams red-teaming LLM apps, RAG pipelines and agents before release
     confidence: 0.8
     facts:
-      stars: 1360
+      stars: 1359
       license: null
       last_commit: 2026-10-21
       last_release: 2026-10-21
@@ -102513,7 +102513,7 @@ entries:
     audience: Teams evaluating or RL-training LLM agents in stateful, verifiable tasks
     confidence: 0.8
     facts:
-      stars: 1369
+      stars: 1370
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-10-12
@@ -102805,7 +102805,7 @@ entries:
     audience: Pen-testers and security researchers experimenting with LLM attack agents
     confidence: 0.9
     facts:
-      stars: 1356
+      stars: 1357
       license: MIT
       last_commit: 2026-10-24
       last_release: null
@@ -102998,7 +102998,7 @@ entries:
     audience: Researchers and engineers evaluating browser or computer-use agents
     confidence: 0.6
     facts:
-      stars: 1387
+      stars: 1386
       license: Apache-2.0
       last_commit: 2026-11-05
       last_release: 2026-10-05
@@ -103348,7 +103348,7 @@ entries:
     audience: ComfyUI users making long, continuous MiniMax H3 videos with sound
     confidence: 0.85
     facts:
-      stars: 1450
+      stars: 1451
       license: GPL-3.0
       last_commit: 2026-11-29
       last_release: 2026-11-29
@@ -104455,7 +104455,7 @@ entries:
     audience: Researchers evaluating LLMs on GPU kernel generation
     confidence: 0.7
     facts:
-      stars: 1349
+      stars: 1350
       license: NOASSERTION
       last_commit: 2026-03-05
       last_release: null
@@ -105312,7 +105312,7 @@ entries:
     audience: Engineers speeding up LLM or diffusion inference on NVIDIA GPUs
     confidence: 0.8
     facts:
-      stars: 1270
+      stars: 1269
       license: Apache-2.0
       last_commit: 2026-02-25
       last_release: null
@@ -105363,7 +105363,7 @@ entries:
     audience: Researchers reproducing or training open deep-research agents
     confidence: 0.8
     facts:
-      stars: 1296
+      stars: 1297
       license: null
       last_commit: 2026-06-10
       last_release: null
@@ -105836,7 +105836,7 @@ entries:
     audience: Chinese-reading developers learning AI engineering from the math up to agents
     confidence: 0.85
     facts:
-      stars: 1380
+      stars: 1381
       license: MIT
       last_commit: 2026-11-28
       last_release: 2026-10-12
@@ -106141,7 +106141,7 @@ entries:
     facts:
       stars: 1276
       license: NOASSERTION
-      last_commit: 2026-11-29
+      last_commit: 2026-12-01
       last_release: 2026-07-25
       has_docker: false
       has_compose: false
@@ -106689,7 +106689,7 @@ entries:
     audience: Engineers deploying models to Snapdragon phones, PCs, IoT and automotive chips
     confidence: 0.85
     facts:
-      stars: 1277
+      stars: 1278
       license: BSD-3-Clause
       last_commit: 2026-12-01
       last_release: 2026-11-19
@@ -107728,7 +107728,7 @@ entries:
     audience: Developers feeding web pages to LLMs, self-hosting or using a managed API
     confidence: 0.8
     facts:
-      stars: 1337
+      stars: 1338
       license: AGPL-3.0
       last_commit: 2026-12-01
       last_release: 2026-11-30
@@ -108535,7 +108535,7 @@ entries:
     audience: Speech researchers and engineers needing ASR for noisy real-world audio
     confidence: 0.7
     facts:
-      stars: 1153
+      stars: 1154
       license: null
       last_commit: 2026-09-02
       last_release: null
@@ -108817,7 +108817,7 @@ entries:
     audience: Researchers analyzing neural, behavioral or other time-series data
     confidence: 0.85
     facts:
-      stars: 1139
+      stars: 1140
       license: NOASSERTION
       last_commit: 2026-11-23
       last_release: 2026-05-30
@@ -109575,7 +109575,7 @@ entries:
       has_compose: false
       is_template: false
       language: HTML
-    score: 48
+    score: 47
   - id: web-llm-chat
     repo: mlc-ai/web-llm-chat
     name: web-llm-chat
@@ -114798,7 +114798,7 @@ entries:
     audience: Engineers parsing Chinese and English PDFs and scans into Markdown or JSON
     confidence: 0.8
     facts:
-      stars: 1136
+      stars: 1140
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-11-09
@@ -114945,7 +114945,7 @@ entries:
     audience: Solo creators and small teams automating multi-platform social content
     confidence: 0.7
     facts:
-      stars: 28922
+      stars: 28921
       license: MIT
       last_commit: 2026-11-27
       last_release: 2026-06-24
@@ -114992,7 +114992,7 @@ entries:
     audience: Pentesters and red teams wanting self-hosted, auditable autonomous testing
     confidence: 0.85
     facts:
-      stars: 27133
+      stars: 27187
       license: AGPL-3.0
       last_commit: 2026-12-01
       last_release: 2026-12-01
@@ -115128,7 +115128,7 @@ entries:
     audience: Self-hosters wanting a local proactive agent with memory on a gaming PC or Mac
     confidence: 0.7
     facts:
-      stars: 5617
+      stars: 5625
       license: NOASSERTION
       last_commit: 2026-12-01
       last_release: 2026-12-01
@@ -115229,7 +115229,7 @@ entries:
     audience: People who want private, local AI meeting notes without a bot on calls
     confidence: 0.9
     facts:
-      stars: 3959
+      stars: 3965
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-12-01
@@ -115328,7 +115328,7 @@ entries:
     audience: Low-level engineers exploring minimal LLM inference and kernel-level ML
     confidence: 0.72
     facts:
-      stars: 4265
+      stars: 4278
       license: MIT
       last_commit: 2026-11-30
       last_release: null
@@ -115427,7 +115427,7 @@ entries:
     audience: Developers wiring coding or desktop agents to real phones with human oversight
     confidence: 0.6
     facts:
-      stars: 2918
+      stars: 2921
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-11-30
@@ -115472,7 +115472,7 @@ entries:
     audience: Pentesters and red teams running LLM agents for authorized security tests
     confidence: 0.85
     facts:
-      stars: 2818
+      stars: 2819
       license: AGPL-3.0
       last_commit: 2026-11-27
       last_release: 2026-11-27
@@ -115515,7 +115515,7 @@ entries:
     audience: Self-hosters running a 27B LLM on CPU-only x86 Linux machines
     confidence: 0.85
     facts:
-      stars: 2925
+      stars: 2936
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-30
@@ -115568,7 +115568,7 @@ entries:
     audience: Owners of Blackwell GPUs who want to self-host large MoE models locally
     confidence: 0.85
     facts:
-      stars: 2513
+      stars: 2514
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-11-28
@@ -115576,7 +115576,7 @@ entries:
       has_compose: false
       is_template: false
       language: C++
-    score: 69
+    score: 70
   - id: poki
     repo: josssphzhou/poki
     name: poki
@@ -115622,9 +115622,9 @@ entries:
     audience: iPhone users who want an agent to operate real apps on their phone
     confidence: 0.8
     facts:
-      stars: 2379
+      stars: 2383
       license: AGPL-3.0
-      last_commit: 2026-11-29
+      last_commit: 2026-12-01
       last_release: 2026-11-29
       has_docker: true
       has_compose: false
@@ -115769,7 +115769,7 @@ entries:
     audience: Self-hosters and developers needing live speech interpretation
     confidence: 0.85
     facts:
-      stars: 2725
+      stars: 2768
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-11-24
@@ -115823,7 +115823,7 @@ entries:
     audience: Self-hosters running AI livestream hosts, mainly on Binance Square or RTMP
     confidence: 0.8
     facts:
-      stars: 1823
+      stars: 1827
       license: MIT
       last_commit: 2026-10-28
       last_release: null
@@ -115876,7 +115876,7 @@ entries:
     audience: Self-hosters wanting open-weights image and video apps on ComfyUI
     confidence: 0.8
     facts:
-      stars: 1856
+      stars: 1857
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-03
@@ -115927,7 +115927,7 @@ entries:
     audience: Owners of AMD Strix Halo machines who want a local OpenAI-compatible server
     confidence: 0.85
     facts:
-      stars: 1324
+      stars: 1325
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-30
@@ -116017,7 +116017,7 @@ entries:
     audience: Desktop users wanting offline dictation, and devs scripting transcription
     confidence: 0.85
     facts:
-      stars: 9263
+      stars: 9264
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-11-27
@@ -116306,7 +116306,7 @@ entries:
     audience: People in multilingual meetings or livestreams needing subtitles and notes
     confidence: 0.85
     facts:
-      stars: 3938
+      stars: 3939
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-11-29
@@ -116399,7 +116399,7 @@ entries:
     audience: Streamers and editors who want local short-form clips without subscriptions
     confidence: 0.85
     facts:
-      stars: 3150
+      stars: 3154
       license: AGPL-3.0
       last_commit: 2026-11-24
       last_release: 2026-11-21
@@ -116449,7 +116449,7 @@ entries:
     audience: Illustrators and AI image users who need pose, outfit and scene references
     confidence: 0.72
     facts:
-      stars: 2427
+      stars: 2428
       license: MIT
       last_commit: 2026-11-29
       last_release: 2026-11-29
@@ -116898,7 +116898,7 @@ entries:
     audience: Self-hosters who want a personal AI assistant reachable from their chat apps
     confidence: 0.9
     facts:
-      stars: 395489
+      stars: 395490
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-12-01
@@ -116946,7 +116946,7 @@ entries:
     audience: Self-hosters wanting a persistent personal agent reachable from chat apps
     confidence: 0.85
     facts:
-      stars: 267318
+      stars: 267339
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-11-28
@@ -117045,7 +117045,7 @@ entries:
     facts:
       stars: 47785
       license: AGPL-3.0
-      last_commit: 2026-11-30
+      last_commit: 2026-12-01
       last_release: 2026-11-26
       has_docker: true
       has_compose: true
@@ -117092,7 +117092,7 @@ entries:
     audience: Individuals who want a private second brain over their notes and files
     confidence: 0.7
     facts:
-      stars: 38305
+      stars: 38306
       license: AGPL-3.0
       last_commit: 2026-08-02
       last_release: 2026-03-26
@@ -117139,9 +117139,9 @@ entries:
     audience: Self-hosters wanting a multi-channel personal assistant with memory and skills
     confidence: 0.8
     facts:
-      stars: 38353
+      stars: 38356
       license: Apache-2.0
-      last_commit: 2026-11-30
+      last_commit: 2026-12-01
       last_release: 2026-11-18
       has_docker: true
       has_compose: true
@@ -117184,7 +117184,7 @@ entries:
     audience: Self-hosters running an always-on personal agent across chat apps
     confidence: 0.85
     facts:
-      stars: 33657
+      stars: 33656
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-11-12
@@ -117236,7 +117236,7 @@ entries:
     audience: Hobbyists running an agent on tiny SBCs, routers or old phones
     confidence: 0.85
     facts:
-      stars: 30181
+      stars: 30182
       license: MIT
       last_commit: 2026-08-19
       last_release: 2026-07-03
@@ -117424,7 +117424,7 @@ entries:
     audience: Self-hosters and teams running a shared chat UI over local or API models
     confidence: 0.9
     facts:
-      stars: 159915
+      stars: 159916
       license: NOASSERTION
       last_commit: 2026-11-25
       last_release: 2026-11-25
@@ -117529,7 +117529,7 @@ entries:
     audience: Teams self-hosting a multi-agent chat workspace wired into IM apps
     confidence: 0.8
     facts:
-      stars: 86299
+      stars: 86302
       license: NOASSERTION
       last_commit: 2026-12-01
       last_release: 2026-11-24
@@ -117584,7 +117584,7 @@ entries:
     audience: Teams and individuals wanting private document chat over local or API models
     confidence: 0.85
     facts:
-      stars: 68805
+      stars: 68807
       license: MIT
       last_commit: 2026-11-24
       last_release: 2026-11-17
@@ -117636,7 +117636,7 @@ entries:
     audience: Teams and self-hosters wanting one shared chat UI across many model providers
     confidence: 0.85
     facts:
-      stars: 47706
+      stars: 47708
       license: MIT
       last_commit: 2026-11-30
       last_release: null
@@ -117685,7 +117685,7 @@ entries:
     audience: Hobbyists doing character and role-play chat with local or API models
     confidence: 0.8
     facts:
-      stars: 36254
+      stars: 36259
       license: AGPL-3.0
       last_commit: 2026-11-19
       last_release: 2026-11-19
@@ -117789,7 +117789,7 @@ entries:
     audience: Hermes Agent users who want a browser interface on a server or homelab
     confidence: 0.8
     facts:
-      stars: 19679
+      stars: 19680
       license: MIT
       last_commit: 2026-11-29
       last_release: 2026-11-29
@@ -117837,7 +117837,7 @@ entries:
     audience: Self-hosters who want a web chat UI over OpenAI-compatible endpoints
     confidence: 0.85
     facts:
-      stars: 11067
+      stars: 11068
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-05-11
@@ -118081,7 +118081,7 @@ entries:
     audience: Teams wiring LLMs and agents into existing SaaS tools, self-hosted or cloud
     confidence: 0.85
     facts:
-      stars: 212646
+      stars: 212650
       license: NOASSERTION
       last_commit: 2026-12-01
       last_release: 2026-11-30
@@ -118125,7 +118125,7 @@ entries:
     audience: Teams delegating content, sales and recurring work to AI agents
     confidence: 0.8
     facts:
-      stars: 188236
+      stars: 188237
       license: NOASSERTION
       last_commit: 2026-11-26
       last_release: 2026-11-26
@@ -118173,7 +118173,7 @@ entries:
     audience: Teams building and self-hosting LLM apps, RAG and agent workflows
     confidence: 0.9
     facts:
-      stars: 162190
+      stars: 162195
       license: NOASSERTION
       last_commit: 2026-12-01
       last_release: 2026-11-18
@@ -118217,7 +118217,7 @@ entries:
     audience: Developers building agent and RAG workflows visually with Python extensibility
     confidence: 0.85
     facts:
-      stars: 157042
+      stars: 157045
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-24
@@ -118268,7 +118268,7 @@ entries:
     audience: Developers running many coding agents who need tasks, budgets, approvals
     confidence: 0.8
     facts:
-      stars: 118507
+      stars: 118515
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-11-18
@@ -118319,9 +118319,9 @@ entries:
     audience: Teams running several coding agents who want a shared, reviewable task board
     confidence: 0.85
     facts:
-      stars: 58546
+      stars: 58552
       license: NOASSERTION
-      last_commit: 2026-11-30
+      last_commit: 2026-12-01
       last_release: 2026-11-25
       has_docker: true
       has_compose: true
@@ -118367,7 +118367,7 @@ entries:
     audience: Teams building and self-hosting agent workflows with many app integrations
     confidence: 0.85
     facts:
-      stars: 30247
+      stars: 30249
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-11-30
@@ -118408,7 +118408,7 @@ entries:
     audience: Teams self-hosting RAG agents and workflows; Chinese docs help
     confidence: 0.8
     facts:
-      stars: 30125
+      stars: 30126
       license: NOASSERTION
       last_commit: 2026-12-01
       last_release: 2026-11-26
@@ -118449,7 +118449,7 @@ entries:
     audience: Teams self-hosting Zapier-style automation with LLM and MCP integrations
     confidence: 0.7
     facts:
-      stars: 25811
+      stars: 25813
       license: NOASSERTION
       last_commit: 2026-11-30
       last_release: 2026-11-25
@@ -118542,7 +118542,7 @@ entries:
     audience: Self-hosters who want an agent that works in a full Linux environment
     confidence: 0.8
     facts:
-      stars: 20030
+      stars: 20031
       license: NOASSERTION
       last_commit: 2026-11-20
       last_release: 2026-11-17
@@ -118628,7 +118628,7 @@ entries:
     audience: Developers adding persistent per-user memory to LLM agents and chatbots
     confidence: 0.85
     facts:
-      stars: 69791
+      stars: 69798
       license: Apache-2.0
       last_commit: 2026-11-27
       last_release: 2026-09-25
@@ -118675,7 +118675,7 @@ entries:
     audience: Developers giving coding agents persistent, local long-term memory
     confidence: 0.85
     facts:
-      stars: 60766
+      stars: 60767
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-11-12
@@ -118727,7 +118727,7 @@ entries:
     audience: Developers adding persistent, inspectable memory to coding or custom agents
     confidence: 0.85
     facts:
-      stars: 43075
+      stars: 43078
       license: AGPL-3.0
       last_commit: 2026-11-30
       last_release: 2026-11-24
@@ -118823,7 +118823,7 @@ entries:
     audience: Python developers building agent memory on evolving data
     confidence: 0.85
     facts:
-      stars: 33206
+      stars: 33207
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-11-24
@@ -118960,7 +118960,7 @@ entries:
     audience: Developers adding persistent memory to agents, self-hosted or via plugins
     confidence: 0.9
     facts:
-      stars: 12546
+      stars: 12547
       license: Apache-2.0
       last_commit: 2026-11-09
       last_release: 2026-11-09
@@ -119006,7 +119006,7 @@ entries:
     audience: Developers adding long-term user and agent memory to LLM apps or coding agents
     confidence: 0.85
     facts:
-      stars: 8351
+      stars: 8352
       license: AGPL-3.0
       last_commit: 2026-11-30
       last_release: 2026-11-23
@@ -119048,7 +119048,7 @@ entries:
     audience: Developers using coding agents who want memory that persists across sessions
     confidence: 0.85
     facts:
-      stars: 8365
+      stars: 8366
       license: MIT
       last_commit: 2026-11-24
       last_release: 2026-11-14
@@ -119143,7 +119143,7 @@ entries:
     audience: Teams self-hosting document Q&A with citations over mixed-format files
     confidence: 0.85
     facts:
-      stars: 94970
+      stars: 94972
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-11-06
@@ -119236,9 +119236,9 @@ entries:
     audience: Engineers building graph-based RAG over private documents with their own LLM
     confidence: 0.85
     facts:
-      stars: 40965
+      stars: 40967
       license: MIT
-      last_commit: 2026-11-30
+      last_commit: 2026-12-01
       last_release: 2026-11-23
       has_docker: true
       has_compose: true
@@ -119288,7 +119288,7 @@ entries:
     audience: Self-hosters wanting a private, multi-provider NotebookLM replacement
     confidence: 0.85
     facts:
-      stars: 42360
+      stars: 42363
       license: MIT
       last_commit: 2026-11-29
       last_release: 2026-11-29
@@ -119344,7 +119344,7 @@ entries:
     audience: Teams self-hosting private document Q&A with agents over internal knowledge
     confidence: 0.85
     facts:
-      stars: 38524
+      stars: 38526
       license: NOASSERTION
       last_commit: 2026-11-30
       last_release: 2026-11-24
@@ -119392,7 +119392,7 @@ entries:
     audience: small teams wanting document Q&A with a ready UI
     confidence: 0.85
     facts:
-      stars: 25944
+      stars: 25945
       license: Apache-2.0
       last_commit: 2026-05-30
       last_release: 2026-05-31
@@ -119482,7 +119482,7 @@ entries:
     audience: Teams building natural-language analytics over their own SQL databases
     confidence: 0.8
     facts:
-      stars: 20349
+      stars: 20350
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-17
@@ -119570,7 +119570,7 @@ entries:
     audience: Users who need cited Q&A and edits over private documents, offline
     confidence: 0.8
     facts:
-      stars: 17262
+      stars: 17264
       license: Apache-2.0
       last_commit: 2026-11-24
       last_release: 2026-11-24
@@ -119667,7 +119667,7 @@ entries:
     audience: Teams self-hosting company-wide search and agent context over SaaS data
     confidence: 0.8
     facts:
-      stars: 4171
+      stars: 4173
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-11-22
@@ -119844,7 +119844,7 @@ entries:
     audience: Developers and self-hosters who want a local model API for apps and tools
     confidence: 0.9
     facts:
-      stars: 188659
+      stars: 188665
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-11-26
@@ -119888,7 +119888,7 @@ entries:
     audience: Self-hosters and developers running local LLMs on varied hardware
     confidence: 0.9
     facts:
-      stars: 136822
+      stars: 136831
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-11-26
@@ -119941,7 +119941,7 @@ entries:
     audience: Engineers and teams self-hosting LLM inference at throughput scale
     confidence: 0.9
     facts:
-      stars: 97925
+      stars: 97927
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-11-16
@@ -120505,7 +120505,7 @@ entries:
     audience: Self-hosters running local models on AMD, NVIDIA or Apple hardware
     confidence: 0.85
     facts:
-      stars: 6306
+      stars: 6308
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-11-25
@@ -120698,7 +120698,7 @@ entries:
     audience: Developers pooling many provider accounts behind one endpoint for coding agents
     confidence: 0.8
     facts:
-      stars: 91506
+      stars: 91510
       license: MIT
       last_commit: 2026-11-30
       last_release: 2026-11-17
@@ -120746,7 +120746,7 @@ entries:
     audience: Teams routing many LLM providers through one OpenAI-compatible API
     confidence: 0.85
     facts:
-      stars: 64209
+      stars: 64213
       license: NOASSERTION
       last_commit: 2026-12-01
       last_release: 2026-11-29
@@ -120998,7 +120998,7 @@ entries:
     audience: platform teams securing MCP, A2A and LLM traffic
     confidence: 0.8
     facts:
-      stars: 6547
+      stars: 6550
       license: Apache-2.0
       last_commit: 2026-12-01
       last_release: 2026-12-01
@@ -121085,7 +121085,7 @@ entries:
     audience: Open WebUI users and developers who need MCP tools reachable over plain HTTP
     confidence: 0.9
     facts:
-      stars: 4433
+      stars: 4434
       license: MIT
       last_commit: 2026-11-29
       last_release: 2026-11-29
@@ -121312,7 +121312,7 @@ entries:
     audience: developers wanting a filter-heavy vector store with gRPC
     confidence: 0.85
     facts:
-      stars: 35807
+      stars: 35809
       license: Apache-2.0
       last_commit: 2026-11-16
       last_release: 2026-11-16
@@ -121353,7 +121353,7 @@ entries:
     audience: developers prototyping RAG who want the simplest API
     confidence: 0.8
     facts:
-      stars: 29809
+      stars: 29810
       license: Apache-2.0
       last_commit: 2026-11-28
       last_release: 2026-05-05
@@ -121566,7 +121566,7 @@ entries:
     audience: Hobbyists and studios training custom voices locally
     confidence: 0.8
     facts:
-      stars: 93
+      stars: 95
       license: MIT
       last_commit: 2026-11-11
       last_release: null
@@ -122051,7 +122051,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 61
+    score: 62
   - id: comfyui
     repo: comfy-org/comfyui
     name: ComfyUI
@@ -122098,7 +122098,7 @@ entries:
     audience: Creators and engineers building local image, video and audio pipelines
     confidence: 0.85
     facts:
-      stars: 149389
+      stars: 149398
       license: GPL-3.0
       last_commit: 2026-12-01
       last_release: 2026-11-18
@@ -122152,7 +122152,7 @@ entries:
     audience: Creators and developers automating short-form video production
     confidence: 0.8
     facts:
-      stars: 146926
+      stars: 146935
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-11-23
@@ -122160,7 +122160,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 88
+    score: 87
   - id: pixelle-video
     repo: ath-maas/pixelle-video
     name: Pixelle-Video
@@ -122504,7 +122504,7 @@ entries:
     audience: Developers feeding web content to LLM apps and agents
     confidence: 0.8
     facts:
-      stars: 213861
+      stars: 213883
       license: AGPL-3.0
       last_commit: 2026-11-30
       last_release: 2026-06-19
@@ -122549,7 +122549,7 @@ entries:
     audience: Developers feeding web content to RAG pipelines and AI agents
     confidence: 0.9
     facts:
-      stars: 88205
+      stars: 88207
       license: Apache-2.0
       last_commit: 2026-11-23
       last_release: 2026-11-20
@@ -122597,7 +122597,7 @@ entries:
     audience: Self-hosters replacing Perplexity with local models
     confidence: 0.85
     facts:
-      stars: 38369
+      stars: 38370
       license: MIT
       last_commit: 2026-09-01
       last_release: 2026-04-10
@@ -122879,7 +122879,7 @@ entries:
     audience: Teams running LLM apps or agents who need tracing, evals and cost tracking
     confidence: 0.8
     facts:
-      stars: 38026
+      stars: 38027
       license: NOASSERTION
       last_commit: 2026-11-30
       last_release: 2026-11-30
@@ -122972,7 +122972,7 @@ entries:
     audience: Engineers testing and securing LLM apps in development and CI
     confidence: 0.8
     facts:
-      stars: 27874
+      stars: 27876
       license: MIT
       last_commit: 2026-12-01
       last_release: 2026-11-18
@@ -123062,7 +123062,7 @@ entries:
     audience: Engineers tracing and evaluating LLM apps on their own infrastructure
     confidence: 0.8
     facts:
-      stars: 12499
+      stars: 12500
       license: NOASSERTION
       last_commit: 2026-11-30
       last_release: 2026-11-26
@@ -123488,7 +123488,7 @@ entries:
     audience: Engineers running scrapers or browser agents who want a lighter Chrome
     confidence: 0.7
     facts:
-      stars: 42790
+      stars: 42791
       license: AGPL-3.0
       last_commit: 2026-12-01
       last_release: 2026-11-27
@@ -123528,7 +123528,7 @@ entries:
     audience: Engineers running scrapers or browser agents who want a light Chrome replacement
     confidence: 0.85
     facts:
-      stars: 38400
+      stars: 38408
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-11-30
@@ -123570,7 +123570,7 @@ entries:
     audience: Engineers running agents like OpenClaw in policy-controlled sandboxes
     confidence: 0.7
     facts:
-      stars: 23119
+      stars: 23121
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: null
@@ -123661,7 +123661,7 @@ entries:
     audience: Teams running autonomous agents that need enforced data and network limits
     confidence: 0.85
     facts:
-      stars: 22077
+      stars: 22080
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-11-24
@@ -123705,7 +123705,7 @@ entries:
     facts:
       stars: 9279
       license: Apache-2.0
-      last_commit: 2026-11-30
+      last_commit: 2026-12-01
       last_release: 2026-11-30
       has_docker: true
       has_compose: false
@@ -123745,7 +123745,7 @@ entries:
     audience: Developers who need a self-hosted browser backend for web agents or automation
     confidence: 0.8
     facts:
-      stars: 8038
+      stars: 8039
       license: Apache-2.0
       last_commit: 2026-11-28
       last_release: 2026-10-31
@@ -123844,7 +123844,7 @@ entries:
     audience: Developers and security teams running automated pentests on own apps
     confidence: 0.9
     facts:
-      stars: 78454
+      stars: 78462
       license: Apache-2.0
       last_commit: 2026-11-30
       last_release: 2026-11-30
