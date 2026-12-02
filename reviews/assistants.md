@@ -149,19 +149,20 @@ NanoClaw is a small TypeScript host process that routes messages from chat chann
 <a name="astrbot"></a>
 ### #&#8288;9 [AstrBot](https://github.com/astrbotdevs/astrbot) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (94) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 48k · AGPL-3.0 · Dec 2026</sub>
 
-**Agent chatbot platform connecting LLMs to QQ, Telegram, Slack and other chat apps.**
+**Chatbot platform connecting LLMs to QQ, Telegram, Slack and other messengers.**
 
-AstrBot is a Python chatbot platform that connects LLM providers to messaging apps such as QQ, Telegram, Feishu, DingTalk, Slack and Discord. It supports agents, MCP, skills, a knowledge base, personas and automatic context compression, with a WebUI and web chat. Behavior is extended through a plugin marketplace, and code execution can run in an agent sandbox.
+AstrBot is a Python chatbot and agent platform that connects LLM providers to messaging apps such as QQ, WeChat, Feishu, DingTalk, Telegram, Slack and Discord. It includes a built-in agent harness, an agent sandbox for isolated code and shell execution, a web ChatUI and a plugin marketplace. It installs via script, Docker, a desktop app or from source.
 
-- **+** Official adapters for 15 messaging platforms, including QQ, Telegram, Slack, Discord, LINE and Feishu
-- **+** Works with OpenAI-compatible APIs, Anthropic, Gemini, Ollama and LM Studio, plus Dify, Coze and Bailian
-- **+** Speech-to-text and text-to-speech integrations such as Whisper, SenseVoice, Edge TTS and FishAudio
-- **+** Installs via uv, Docker or Compose, or a desktop app; has a WebUI and plugin marketplace
-- **−** AGPL-3.0 license carries copyleft obligations for network-hosted modifications
-- **−** Platform list leans toward Chinese services such as QQ and WeChat
+- **+** Official adapters for 15 messaging platforms, including QQ, Feishu, DingTalk, Telegram and Slack
+- **+** Works with OpenAI-compatible APIs, Anthropic, Gemini, Ollama and LM Studio, plus Dify and Coze
+- **+** Agent sandbox for isolated code and shell execution
+- **+** Plugin marketplace lists 3000+ plugins; STT and TTS providers supported
+- **−** AGPL-3.0 license adds obligations for modified network-hosted deployments
 - **−** WhatsApp support is listed as coming soon
+- **−** Matrix, Rocket.Chat and VoceChat adapters are community plugins, not official
+- **−** Several providers and platforms target the Chinese market; README links are mostly Chinese services
 
-<sub>no GPU · Docker + Compose · Needs Python 3.12+, uv, Docker (optional) · Models: OpenAI-compatible, Anthropic, Google Gemini, DeepSeek, Moonshot AI · [Repo](https://github.com/astrbotdevs/astrbot) · [📖 Docs ↗](https://docs.astrbot.app/) · [🌐 Site ↗](https://astrbot.app/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/astrbot/)</sub>
+<sub>no GPU · Docker + Compose · Needs Python 3.12+, uv, LLM provider API or Ollama/LM Studio · Models: OpenAI-compatible, Anthropic, Google Gemini, Ollama, LM Studio · [Repo](https://github.com/astrbotdevs/astrbot) · [📖 Docs ↗](https://docs.astrbot.app/) · [🌐 Site ↗](https://astrbot.app/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/astrbot/)</sub>
 
 <a name="nanobot"></a>
 ### #&#8288;10 [nanobot](https://github.com/hkuds/nanobot) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 50k · MIT · Dec 2026</sub>
@@ -220,19 +221,20 @@ xiaobei is an agent distribution built on the OpenClaw engine for small business
 <a name="hermes-agent"></a>
 ### #&#8288;13 [Hermes Agent](https://github.com/nousresearch/hermes-agent) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 268k · MIT · Dec 2026</sub>
 
-**Self-hosted agent with skill learning, memory and Telegram/Discord/Slack gateway.**
+**Self-hosted agent with persistent memory, skills and a messaging gateway.**
 
-Hermes Agent is a Python agent from Nous Research that runs from a terminal UI or a single gateway process serving Telegram, Discord, Slack, WhatsApp, Signal and email. It keeps persistent memory, creates and refines skills after complex tasks, searches past sessions with FTS5, and runs cron-scheduled jobs. Model providers are switchable with `hermes model`, and tools can run on seven backends including local, Docker, SSH and Modal.
+Hermes Agent, from Nous Research, is a Python agent you run from a terminal UI or reach through Telegram, Discord, Slack, WhatsApp, Signal and Email via one gateway process. It keeps memory across sessions, writes reusable skills after complex tasks, searches past conversations with FTS5, and runs cron-scheduled jobs. Tools execute on local, Docker, SSH, Modal, Daytona or Vercel Sandbox backends, with any provider selectable via `hermes model`.
 
-- **+** One gateway process serves Telegram, Discord, Slack, WhatsApp, Signal and email with shared history
-- **+** Seven terminal backends, including Docker, SSH, Modal, Daytona and Vercel Sandbox
-- **+** Built-in cron scheduler, FTS5 session search and agent-created skills compatible with agentskills.io
-- **+** Works with Nous Portal, OpenRouter, OpenAI or any custom endpoint; MCP servers supported
-- **−** Windows installer may trigger antivirus false positives on the bundled uv.exe
-- **−** Installs via a curl-piped shell script rather than a pinned package on desktop
-- **−** Skill self-improvement and user modeling behavior is described, but no benchmarks are given
+- **+** Single gateway process serves Telegram, Discord, Slack, WhatsApp, Signal and Email
+- **+** Six terminal backends, including Modal and Daytona that hibernate when idle
+- **+** Built-in cron scheduler, subagents and MCP client for extending tools
+- **+** Imports settings, memories and skills from OpenClaw, Claude Code, Codex CLI and Cursor
+- **−** Skill self-improvement and user modeling depend on external services such as Honcho
+- **−** Native Windows support is recent; README asks users to file bugs
+- **−** Tool Gateway for search, image and TTS requires a paid Nous Portal subscription
+- **−** Installs via curl-to-bash script that pulls Python, Node and other dependencies
 
-<sub>no GPU · Docker + Compose · Needs Python, Node.js, ripgrep, FFmpeg, Honcho (user modeling) · Models: Nous Portal, OpenRouter, OpenAI, custom endpoints · [Repo](https://github.com/nousresearch/hermes-agent) · [📖 Docs ↗](https://hermes-agent.nousresearch.com/docs/) · [🌐 Site ↗](https://hermes-agent.nousresearch.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/hermes-agent/)</sub>
+<sub>no GPU · Docker + Compose · Needs Python, Node.js, ripgrep, FFmpeg, Honcho (optional) · Models: Nous Portal, OpenRouter, OpenAI, custom OpenAI-compatible endpoints · [Repo](https://github.com/nousresearch/hermes-agent) · [📖 Docs ↗](https://hermes-agent.nousresearch.com/docs/) · [🌐 Site ↗](https://hermes-agent.nousresearch.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/hermes-agent/)</sub>
 
 <a name="cowagent"></a>
 ### #&#8288;14 [cowagent](https://github.com/zhayujie/cowagent) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 48k · MIT · Dec 2026</sub>
@@ -633,18 +635,18 @@ Reads a conversation on screen, works out the other person's intent and the risk
 
 **Installer that sets up a local AI server stack on Linux, macOS and Windows.**
 
-ODS installs and wires together llama-server inference, Open WebUI, a control dashboard, Whisper and Kokoro voice, n8n, Qdrant, SearXNG and ComfyUI, picking a model for the detected hardware. It runs on Linux, macOS Apple Silicon and Windows via WSL2, with an optional cloud mode using OpenAI, Anthropic or Together. The current release is a V3 pre-release installed from the main branch.
+ODS installs and wires together llama-server inference, Open WebUI, a control dashboard, LiteLLM, n8n, Qdrant, SearXNG, Whisper, Kokoro and ComfyUI. It detects the GPU, picks a model, and runs each service as an extension toggled with `ods enable`. Windows installs go through WSL2 and Docker Desktop; a cloud mode uses OpenAI, Anthropic or Together APIs instead of local inference.
 
-- **+** One command installs inference, chat UI, dashboard, voice, workflows, RAG and image generation
 - **+** Detects GPU and picks a model; bootstrap mode lets you chat while the full model downloads
-- **+** Supports NVIDIA, AMD Strix Halo and Apple Silicon Metal; cloud mode for hosts without a GPU
-- **+** States no telemetry; default outbound traffic limited to downloads, release checks and agent web searches
-- **−** V3 pre-release: installers pull current main, not a signed release
-- **−** Requires Docker on Linux and macOS; Windows needs WSL2 and Docker Desktop
-- **−** Intel Arc (SYCL) support is experimental
-- **−** License is Apache 2.0 plus a Pixel ODS-only term; check LICENSING.md
+- **+** Bundles inference, chat, voice, RAG, workflows and image generation, already wired together
+- **+** Each service is an extension toggled with `ods enable`
+- **+** Cloud mode (`--cloud`) runs the same stack without a local GPU
+- **−** Installers pull current `main`, not a signed release; no release has reached the verified channel
+- **−** Default install is piped `curl | bash`; Linux and macOS need Docker already running
+- **−** Portal agent needs qualified Ubuntu, Debian 12 or macOS hosts; not the native PowerShell installer
+- **−** Intel Arc on Linux is experimental; Windows needs 40 GB free disk and a restart
 
-<sub>GPU optional · Needs Docker, WSL2 (Windows), Docker Desktop (Windows/macOS) · Models: GGUF, llama.cpp, OpenAI API, Anthropic API, Together API · port 3001 · [Repo](https://github.com/osmantic/ods) · [▶️ Demo ↗](https://youtu.be/nO8xFNHX-HA) · [🌐 Site ↗](https://osmantic.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ods/)</sub>
+<sub>GPU optional · Needs Docker, Docker Desktop (macOS, Windows), WSL2 (Windows) · Models: GGUF, OpenAI API, Anthropic API, Together API · port 3000 · [Repo](https://github.com/osmantic/ods) · [▶️ Demo ↗](https://youtu.be/nO8xFNHX-HA) · [🌐 Site ↗](https://osmantic.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ods/)</sub>
 
 <a name="opensquilla"></a>
 ### #&#8288;37 [opensquilla](https://github.com/tokenrhythm/opensquilla) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.2k · Apache-2.0 · Nov 2026</sub>

@@ -61,20 +61,20 @@ Cherry Studio is an Electron-style desktop app for Windows, macOS and Linux that
 <a name="hermes-desktop"></a>
 ### #&#8288;4 [fathah/hermes-desktop](https://github.com/fathah/hermes-desktop) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · MIT · Nov 2026</sub>
 
-**Desktop GUI for installing and chatting with Hermes Agent.**
+**Electron desktop GUI for installing and chatting with Hermes Agent.**
 
-Community-maintained desktop app that installs Hermes Agent into ~/.hermes with the official script, then provides a GUI for chat, sessions, profiles, memory, skills, toolsets, cron schedules and messaging gateways. It can run Hermes locally on 127.0.0.1:8642 or connect to a remote Hermes API server with a URL and key. Not affiliated with Nous Research.
+Community-maintained Electron app that installs the upstream Hermes Agent into ~/.hermes via its official script, or connects to a remote Hermes API server. It provides streaming chat, session search, profiles, memory, skills, toolsets, cron schedules and configuration of 16 messaging gateways. Not affiliated with Nous Research; agent behavior comes from Hermes Agent.
 
-- **+** Guided first-run install resolves Git, uv and Python 3.11+ for the Hermes backend
-- **+** Local or remote Hermes backend, with presets for Ollama, LM Studio, vLLM and llama.cpp
-- **+** 16 messaging gateways and cron scheduling with delivery targets configurable in the UI
-- **+** Optional command-based secrets provider for pass, 1Password, Bitwarden and similar helpers
+- **+** Guided install of Hermes Agent with Git, uv and Python 3.11+ dependency resolution
+- **+** Local mode or remote Hermes API server via URL and API key
+- **+** Covers OpenRouter, Anthropic, OpenAI, Gemini, Groq, plus Ollama, vLLM, llama.cpp and LM Studio presets
+- **+** Optional command-based secrets provider (pass, 1Password, Bitwarden) instead of plaintext .env
 - **−** Depends on upstream Hermes Agent for all agent behavior and tool execution
-- **−** Windows installer is unsigned; Fedora RPM is not GPG-signed and has no auto-update
-- **−** README says the project is in active development and some things may break
-- **−** Command secrets provider is POSIX-only; Windows stays on plaintext .env keys
+- **−** Windows installer is not code-signed; SmartScreen warns on first launch
+- **−** Fedora .rpm is not GPG-signed and has no auto-update
+- **−** Command secrets provider is POSIX-only; Windows stays on plaintext .env
 
-<sub>GPU optional · Needs Hermes Agent, Git, uv, Python 3.11+ · Models: OpenRouter, Anthropic, OpenAI, Google Gemini, xAI Grok · port 8642 · [Repo](https://github.com/fathah/hermes-desktop) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/hermes-desktop/)</sub>
+<sub>no GPU · Needs Hermes Agent, Git, uv, Python 3.11+ · Models: OpenRouter, Anthropic, OpenAI, Google Gemini, xAI Grok · port 8642 · [Repo](https://github.com/fathah/hermes-desktop) · [🌐 Site ↗](https://hermesone.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/hermes-desktop/)</sub>
 
 <a name="prompt-optimizer"></a>
 ### #&#8288;5 [prompt-optimizer](https://github.com/linshenkx/prompt-optimizer) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 43k · custom license · Dec 2026</sub>

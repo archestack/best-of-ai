@@ -77,20 +77,20 @@ Invoke runs a local web server with a React UI for generating and editing images
 <a name="stable-diffusion-cpp"></a>
 ### #&#8288;5 [stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.2k · MIT · Dec 2026</sub>
 
-**C/C++ inference for Stable Diffusion, Flux, Qwen-Image and Wan video models.**
+**Diffusion image and video model inference in plain C/C++ on ggml.**
 
-Runs diffusion models for image and video generation in plain C/C++ on top of ggml, the same way llama.cpp does for LLMs. It loads ckpt, safetensors and GGUF weights and runs on CPU, CUDA, Vulkan, Metal, OpenCL or SYCL. The main interface is the sd-cli command-line tool, and the README mentions an embedded web UI.
+stable-diffusion.cpp runs diffusion models (SD1.x/2.x, SDXL, SD3, FLUX, Qwen Image, Z-Image, Wan and LTX video, and many others) in C/C++ on ggml, the same base as llama.cpp. It ships a CLI (sd-cli) and an HTTP server (sd-server) with an embedded web UI on port 1234. Backends include CPU, CUDA, Vulkan, Metal, OpenCL and SYCL, and weights load from ckpt, safetensors or GGUF.
 
-- **+** Backends: CPU (AVX/AVX2/AVX512), CUDA, Vulkan, Metal, OpenCL and SYCL
-- **+** Covers SD1.x to SDXL, SD3, FLUX, Qwen-Image, Z-Image, plus Wan and LTX video
-- **+** Reads .ckpt, .safetensors and .gguf; convert mode writes .gguf or .safetensors
-- **+** Flash attention, VAE tiling and TAESD cut memory use; bindings for Go, C#, Python, Rust
+- **+** Wide model coverage: SD, SDXL, FLUX, Qwen Image, Wan, LTX, HunyuanVideo, plus editing and upscaling
+- **+** Runs on CPU, CUDA, Vulkan, Metal, OpenCL and SYCL across Linux, macOS, Windows and Android
+- **+** Reads ckpt, safetensors and GGUF, and converts weights to GGUF or safetensors
+- **+** Built-in web UI and CLI, no external dependencies; pre-built binaries on the releases page
 - **−** README warns API and command-line options may change frequently
-- **−** ControlNet support is stated only for SD 1.5
-- **−** Shorter sampler list than stable-diffusion-webui
-- **−** No node-graph UI in the README; separate projects supply GUIs
+- **−** Web UI is a generator front-end, not a node-graph tool like ComfyUI
+- **−** ControlNet support is listed for SD 1.5 only
+- **−** Each model needs separate weight and component downloads, set up per model guide
 
-<sub>GPU optional · Docker · Models: SD1.x, SD2.x, SDXL, SD3/SD3.5, FLUX.1 · [Repo](https://github.com/leejet/stable-diffusion.cpp) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/stable-diffusion-cpp/)</sub>
+<sub>GPU optional · Docker · Models: SD1.x/2.x, SDXL, SD3/3.5, FLUX.1/2/3, Qwen Image · port 1234 · [Repo](https://github.com/leejet/stable-diffusion.cpp) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/stable-diffusion-cpp/)</sub>
 
 <a name="civitai"></a>
 ### #&#8288;6 [civitai](https://github.com/civitai/civitai) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.3k · Apache-2.0 · Dec 2026</sub>

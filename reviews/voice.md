@@ -79,20 +79,20 @@ Meetily is a Tauri desktop app with a Rust backend and Next.js frontend. It capt
 <a name="agents"></a>
 ### #&#8288;5 [livekit/agents](https://github.com/livekit/agents) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · Apache-2.0 · Dec 2026</sub>
 
-**Python framework for realtime voice and multimodal agents on LiveKit WebRTC.**
+**Python framework for realtime voice agents with STT, LLM and TTS pipelines.**
 
-LiveKit Agents is a Python framework for building server-side agents that join LiveKit rooms as realtime participants. It wires together VAD, STT, LLM and TTS (or a realtime model API) through plugins, with tool calling, multi-agent handoff, job dispatch, SIP telephony and MCP tool support. A built-in test framework can run agent sessions and judge replies with an LLM.
+LiveKit Agents is a Python framework for building server-side voice and multimodal agents that join LiveKit rooms as participants. It wires together STT, LLM, TTS or realtime model APIs through provider plugins, and adds job dispatch, SIP telephony, MCP tool support and a pytest-based test harness. Agents connect to LiveKit Cloud or a self-hosted LiveKit server.
 
-- **+** Mix STT, LLM, TTS or realtime APIs via plugins (OpenAI, Deepgram, Cartesia, Google)
-- **+** Built-in job dispatch and AgentServer for scheduling sessions across processes
-- **+** Telephony via LiveKit SIP for inbound and outbound calls
-- **+** Test framework asserts on tool calls and uses LLM judges for replies
-- **−** Needs a LiveKit server (Cloud or self-hosted) and credentials beyond console mode
-- **−** README examples default to LiveKit Inference, a LiveKit Cloud service
+- **+** Plugins for mixing STT, LLM, TTS and realtime APIs, e.g. Deepgram, OpenAI, Cartesia
+- **+** Built-in job dispatch plus SIP telephony for inbound and outbound calls
+- **+** Semantic turn detection model and multi-agent handoff within one session
+- **+** Test framework with LLM judges; console mode runs locally without a server
+- **−** dev and start modes need a LiveKit server or LiveKit Cloud
 - **−** Turn detection models use the LiveKit Model License, not Apache-2.0
-- **−** This repo is Python only; the JS/TS library is a separate repository
+- **−** Python only; the JS/TS library is a separate repository
+- **−** Example defaults use LiveKit Inference, a hosted LiveKit Cloud API
 
-<sub>no GPU · Needs LiveKit server or LiveKit Cloud, STT/LLM/TTS provider API keys or LiveKit Inference · Models: OpenAI, Deepgram, Cartesia, Google Gemini, OpenAI Realtime API · [Repo](https://github.com/livekit/agents) · [▶️ Demo ↗](https://agents-playground.livekit.io/) · [📖 Docs ↗](https://docs.livekit.io/agents/) · [🌐 Site ↗](https://livekit.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agents/)</sub>
+<sub>no GPU · Needs LiveKit server or LiveKit Cloud, STT/LLM/TTS provider keys or LiveKit Inference · Models: Deepgram STT, OpenAI LLM and Realtime API, Cartesia TTS, Google Gemini · [Repo](https://github.com/livekit/agents) · [▶️ Demo ↗](https://agents-playground.livekit.io/) · [📖 Docs ↗](https://docs.livekit.io/agents/) · [🌐 Site ↗](https://livekit.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agents/)</sub>
 
 <a name="voicebox"></a>
 ### #&#8288;6 [Voicebox](https://github.com/jamiepine/voicebox) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 62k · MIT · Dec 2026</sub>
