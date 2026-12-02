@@ -115,19 +115,20 @@ Experiential is a pip-installed gateway that exposes hosted, BYOK and local mode
 <a name="llm-gateway"></a>
 ### #&#8288;7 [llm-gateway](https://github.com/mnfst/llm-gateway) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.7k · MIT · Nov 2026</sub>
 
-**OpenAI-compatible gateway routing requests across providers, subscriptions, local models.**
+**OpenAI-compatible LLM gateway with routing, fallbacks, cost tracking and request logs.**
 
-Manifest LLM Gateway exposes one OpenAI-compatible endpoint in front of 35 built-in provider connections, 18 subscription flows, local runtimes and custom endpoints. Sending "model": "auto" lets it pick the model. It logs full request bodies for successes and errors, tracks spend with limits and notifications, and falls back to other models when a query fails.
+Manifest LLM Gateway puts API keys, provider subscriptions and local models behind one OpenAI-compatible endpoint. Sending "model": "auto" lets it pick a model, and it falls back to other models when a query fails. It logs full request and response bodies, tracks spend, and supports notifications and limits, across 35 built-in provider connections plus custom endpoints.
 
-- **+** Supports 35 provider connections plus any custom /v1/chat/completions or /v1/messages endpoint
-- **+** Can route through 18 subscription flows (e.g. ChatGPT, Claude, Copilot), not only API keys
-- **+** Connects local runtimes: Ollama, LM Studio (port 1234), llama.cpp (port 8080)
-- **+** Full body logs, cost tracking, limits and model fallback on failure
-- **−** Self-hosting is Docker-only; the npm-based path is no longer supported
-- **−** Volume-backed templates are single-instance; scaling out needs S3-compatible storage
-- **−** Needs a database and recording storage; Postgres appears in the hosted templates
+- **+** Reuses 18 subscription flows (ChatGPT, Claude, Copilot and others) alongside API keys
+- **+** Routes to local backends such as Ollama, LM Studio and llama.cpp
+- **+** Full body logs for successes and errors, with cost tracking and limits
+- **+** Fallback to other models on failure; MIT licensed with one-command Docker install
+- **−** Cloud version costs $19/month; self-hosting is the free path
+- **−** Request recordings need persistent or S3-compatible storage; volume setups are single-instance
+- **−** Old npm-based self-hosting is no longer supported; Docker only
+- **−** README does not explain how the auto router chooses a model
 
-<sub>no GPU · Docker + Compose · Needs Docker, PostgreSQL, S3-compatible storage (for scaled deployments) · Models: OpenAI, Anthropic, Google Gemini, AWS Bedrock, OpenRouter · port 2099 · [Repo](https://github.com/mnfst/llm-gateway) · [📖 Docs ↗](https://manifest.build/llm-gateway/docs/introduction/) · [🌐 Site ↗](https://app.manifest.build) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/llm-gateway/)</sub>
+<sub>no GPU · Docker + Compose · Needs Docker, PostgreSQL (one-click templates), S3-compatible storage or persistent volume for request recordings · Models: OpenAI, Anthropic, Google Gemini, AWS Bedrock, OpenRouter · port 2099 · [Repo](https://github.com/mnfst/llm-gateway) · [📖 Docs ↗](https://manifest.build/llm-gateway/docs/introduction/) · [🌐 Site ↗](https://manifest.build) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/llm-gateway/)</sub>
 
 <a name="litellm"></a>
 ### #&#8288;8 [LiteLLM](https://github.com/berriai/litellm) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (97) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 64k · custom license · Dec 2026</sub>
@@ -471,20 +472,20 @@ Archestra is a self-hosted platform that puts an LLM gateway (Anthropic, OpenAI,
 <a name="mcp-context-forge"></a>
 ### #&#8288;27 [ContextForge MCP Gateway](https://github.com/ibm/mcp-context-forge) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.9k · Apache-2.0 · Dec 2026</sub>
 
-**Registry and proxy federating MCP servers, A2A agents and REST/gRPC APIs.**
+**Registry and proxy federating MCP servers, A2A agents, and REST/gRPC APIs.**
 
-ContextForge puts MCP servers, A2A agents and REST/gRPC services behind one gateway endpoint with auth, rate limiting, retries and OpenTelemetry tracing. It wraps non-MCP APIs as virtual MCP servers and translates gRPC via reflection. It ships an Admin UI, an optional separate Web UI and 40+ plugins, and runs from PyPI, Docker Compose (PostgreSQL, Redis, Nginx) or a Helm chart.
+ContextForge is a Python gateway that registers MCP servers, A2A agents, and REST or gRPC services behind one endpoint. It wraps non-MCP APIs as virtual MCP tools, bundles tools into virtual servers, and applies auth, retries, and rate limiting. It includes an Admin UI, OpenTelemetry tracing, 40+ plugins, and runs from PyPI, Docker Compose, or Helm with Redis-backed federation.
 
-- **+** Wraps REST and gRPC (via reflection) services as virtual MCP servers
-- **+** Exports OpenTelemetry traces to Phoenix, Jaeger, Zipkin and other OTLP backends
-- **+** Installs from PyPI or GHCR image; Helm chart and Redis-backed federation available
-- **+** Built-in Admin UI plus 40+ plugins for extra transports and integrations
-- **−** Gateway refuses to start without JWT_SECRET_KEY and AUTH_ENCRYPTION_SECRET set
+- **+** Translates REST and gRPC (via reflection) services into MCP tools
+- **+** OpenTelemetry export to Phoenix, Jaeger, Zipkin, and other OTLP backends
+- **+** Multiple transports: SSE, Streamable HTTP, WebSocket, JSON-RPC, plus stdio bridging
+- **+** Ships Compose stack with PostgreSQL, Redis, Nginx, and a Helm chart
+- **−** JWT_SECRET_KEY and AUTH_ENCRYPTION_SECRET required even in local development
 - **−** arm64 containers not supported in production; Apple Silicon needs Rosetta or PyPI
-- **−** Local Docker image build needs a CI-produced wheel closure; must pull from GHCR
-- **−** Full compose stack runs PostgreSQL, Redis and Nginx, heavy for small setups
+- **−** Local Docker image build needs CI-produced wheels; must pull the GHCR image
+- **−** Full stack is heavy: PostgreSQL, Redis, Nginx, and a separate container for the new Web UI
 
-<sub>no GPU · Docker + Compose · Needs PostgreSQL, Redis, Nginx, Python 3.11+ · port 4444 · [Repo](https://github.com/ibm/mcp-context-forge) · [📖 Docs ↗](https://ibm.github.io/mcp-context-forge/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mcp-context-forge/)</sub>
+<sub>no GPU · Docker + Compose · Needs Python 3.11+, PostgreSQL, Redis, Nginx, Docker or Podman, Kubernetes (optional) · port 4444 · [Repo](https://github.com/ibm/mcp-context-forge) · [📖 Docs ↗](https://ibm.github.io/mcp-context-forge/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mcp-context-forge/)</sub>
 
 <a name="latitude-llm"></a>
 ### #&#8288;28 [Latitude](https://github.com/latitude-dev/latitude-llm) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.8k · MIT · Dec 2026</sub>
@@ -578,20 +579,19 @@ DeepEval is a Python library that runs LLM app tests through `deepeval test run`
 <a name="plano"></a>
 ### #&#8288;33 [Plano](https://github.com/katanemo/plano) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: fair (68) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.1k · Apache-2.0 · Dec 2026</sub>
 
-**Envoy-based data plane that routes, traces and guards agent traffic.**
+**Envoy-based proxy that routes agents and LLMs, with tracing and guardrails.**
 
-Plano is an Envoy-based proxy for agentic apps: a YAML file declares agents (HTTP servers with an OpenAI chat endpoint), model providers and listeners, and Plano routes each turn to the right agent with its 4B orchestrator model (hosted free or run locally). It also routes LLM calls by model name, alias or preference, captures OpenTelemetry traces with no instrumentation and applies guardrails via filter chains.
+Plano is an out-of-process proxy and data plane, built on Envoy and written in Rust, that sits between your app, your agents and model providers. A YAML config declares agent URLs, model providers and listeners; Plano routes requests to agents using a 4B-parameter orchestrator model, routes LLM calls by model name, alias or preference, and emits OpenTelemetry traces. Filter chains handle guardrails, moderation and memory hooks.
 
-- **+** Declarative multi-agent orchestration; agents are plain OpenAI-compatible HTTP servers
-- **+** Zero-code OpenTelemetry traces and agentic signals for every request
-- **+** Filter chains add moderation, jailbreak checks and memory out of process
-- **+** Model routing by name, alias or preference across providers
-- **−** Agent routing depends on Plano's own orchestrator model; hosted by default
-- **−** Install prerequisites live in external docs; README shows only YAML and curl
-- **−** Envoy underneath; heavier than a single-binary proxy
-- **−** No port or resource guidance beyond example listeners
+- **+** Agents are plain HTTP servers with OpenAI-compatible endpoints, so any language or framework works
+- **+** Automatic OpenTelemetry traces and metrics across agents without instrumentation code
+- **+** LLM routing by model name, alias or preference across OpenAI, Anthropic and other providers
+- **+** Filter chains add guardrails and moderation outside application code
+- **−** Agent routing uses Plano-Orchestrator, hosted free in US-central; production needs local or API keys
+- **−** Adds a separate proxy process to deploy and operate alongside the app
+- **−** Agent logic itself is not provided; you still write each agent as an HTTP service
 
-<sub>no GPU · Docker · Needs Plano-Orchestrator routing model (hosted or local) · Models: OpenAI, Anthropic and other providers configured as model_providers · [Repo](https://github.com/katanemo/plano) · [📖 Docs ↗](https://docs.planoai.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/plano/)</sub>
+<sub>Docker · Needs Envoy, OpenAI or Anthropic API keys (or other providers), Plano-Orchestrator model (hosted or local) · Models: OpenAI, Anthropic, Plano-Orchestrator (4B) · [Repo](https://github.com/katanemo/plano) · [📖 Docs ↗](https://docs.planoai.dev) · [🌐 Site ↗](https://planoai.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/plano/)</sub>
 
 <a name="semantic-router"></a>
 ### #&#8288;34 [vllm-project/semantic-router](https://github.com/vllm-project/semantic-router) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: fair (77) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.6k · Apache-2.0 · Dec 2026</sub>

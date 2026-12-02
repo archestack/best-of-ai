@@ -12551,34 +12551,32 @@ entries:
     repo: livekit/agents
     name: livekit/agents
     status: listed
-    tagline: Python framework for realtime voice and multimodal agents on LiveKit WebRTC
-    summary: LiveKit Agents is a Python framework for building server-side agents that join LiveKit rooms as realtime participants. It wires together VAD, STT, LLM and TTS (or a realtime model API) through plugins, with tool calling, multi-agent handoff, job dispatch, SIP telephony and MCP tool support. A built-in test framework can run agent sessions and judge replies with an LLM.
+    tagline: Python framework for realtime voice agents with STT, LLM and TTS pipelines
+    summary: LiveKit Agents is a Python framework for building server-side voice and multimodal agents that join LiveKit rooms as participants. It wires together STT, LLM, TTS or realtime model APIs through provider plugins, and adds job dispatch, SIP telephony, MCP tool support and a pytest-based test harness. Agents connect to LiveKit Cloud or a self-hosted LiveKit server.
     categories:
       - voice
       - agent-frameworks
     strengths:
-      - Mix STT, LLM, TTS or realtime APIs via plugins (OpenAI, Deepgram, Cartesia, Google)
-      - Built-in job dispatch and AgentServer for scheduling sessions across processes
-      - Telephony via LiveKit SIP for inbound and outbound calls
-      - Test framework asserts on tool calls and uses LLM judges for replies
+      - Plugins for mixing STT, LLM, TTS and realtime APIs, e.g. Deepgram, OpenAI, Cartesia
+      - Built-in job dispatch plus SIP telephony for inbound and outbound calls
+      - Semantic turn detection model and multi-agent handoff within one session
+      - Test framework with LLM judges; console mode runs locally without a server
     weaknesses:
-      - Needs a LiveKit server (Cloud or self-hosted) and credentials beyond console mode
-      - README examples default to LiveKit Inference, a LiveKit Cloud service
+      - dev and start modes need a LiveKit server or LiveKit Cloud
       - Turn detection models use the LiveKit Model License, not Apache-2.0
-      - This repo is Python only; the JS/TS library is a separate repository
+      - Python only; the JS/TS library is a separate repository
+      - Example defaults use LiveKit Inference, a hosted LiveKit Cloud API
     specs:
       ram_min_gb: null
       gpu: none
       external_deps:
         - LiveKit server or LiveKit Cloud
-        - STT/LLM/TTS provider API keys or LiveKit Inference
+        - STT/LLM/TTS provider keys or LiveKit Inference
       model_support:
-        - OpenAI
-        - Deepgram
-        - Cartesia
+        - Deepgram STT
+        - OpenAI LLM and Realtime API
+        - Cartesia TTS
         - Google Gemini
-        - OpenAI Realtime API
-        - LiveKit Inference
       web_port: null
     links:
       demo: https://agents-playground.livekit.io/
@@ -12876,24 +12874,24 @@ entries:
     repo: fathah/hermes-desktop
     name: fathah/hermes-desktop
     status: listed
-    tagline: Desktop GUI for installing and chatting with Hermes Agent
-    summary: Community-maintained desktop app that installs Hermes Agent into ~/.hermes with the official script, then provides a GUI for chat, sessions, profiles, memory, skills, toolsets, cron schedules and messaging gateways. It can run Hermes locally on 127.0.0.1:8642 or connect to a remote Hermes API server with a URL and key. Not affiliated with Nous Research.
+    tagline: Electron desktop GUI for installing and chatting with Hermes Agent
+    summary: Community-maintained Electron app that installs the upstream Hermes Agent into ~/.hermes via its official script, or connects to a remote Hermes API server. It provides streaming chat, session search, profiles, memory, skills, toolsets, cron schedules and configuration of 16 messaging gateways. Not affiliated with Nous Research; agent behavior comes from Hermes Agent.
     categories:
       - desktop-apps
       - assistants
     strengths:
-      - Guided first-run install resolves Git, uv and Python 3.11+ for the Hermes backend
-      - Local or remote Hermes backend, with presets for Ollama, LM Studio, vLLM and llama.cpp
-      - 16 messaging gateways and cron scheduling with delivery targets configurable in the UI
-      - Optional command-based secrets provider for pass, 1Password, Bitwarden and similar helpers
+      - Guided install of Hermes Agent with Git, uv and Python 3.11+ dependency resolution
+      - Local mode or remote Hermes API server via URL and API key
+      - Covers OpenRouter, Anthropic, OpenAI, Gemini, Groq, plus Ollama, vLLM, llama.cpp and LM Studio presets
+      - Optional command-based secrets provider (pass, 1Password, Bitwarden) instead of plaintext .env
     weaknesses:
       - Depends on upstream Hermes Agent for all agent behavior and tool execution
-      - Windows installer is unsigned; Fedora RPM is not GPG-signed and has no auto-update
-      - README says the project is in active development and some things may break
-      - Command secrets provider is POSIX-only; Windows stays on plaintext .env keys
+      - Windows installer is not code-signed; SmartScreen warns on first launch
+      - Fedora .rpm is not GPG-signed and has no auto-update
+      - Command secrets provider is POSIX-only; Windows stays on plaintext .env
     specs:
       ram_min_gb: null
-      gpu: optional
+      gpu: none
       external_deps:
         - Hermes Agent
         - Git
@@ -12910,17 +12908,13 @@ entries:
         - MiniMax
         - Hugging Face
         - Groq
-        - Ollama
-        - LM Studio
-        - vLLM
-        - llama.cpp
-        - OpenAI-compatible endpoints
+        - OpenAI-compatible endpoints (LM Studio, Ollama, vLLM, llama.cpp)
       web_port: 8642
     links:
       demo: null
-      website: null
+      website: https://hermesone.org
       docs: null
-    audience: Hermes Agent users who want a native GUI instead of the CLI
+    audience: Hermes Agent users who want a GUI instead of the CLI
     confidence: 0.85
     facts:
       stars: 14660
@@ -13105,27 +13099,27 @@ entries:
     repo: microsoft/agent-framework
     name: agent-framework
     status: listed
-    tagline: Microsoft's Python and .NET framework for agents and multi-agent workflows
-    summary: Microsoft Agent Framework is a code-first library for building agents and graph-based multi-agent workflows in Python and .NET. Workflows support sequential, concurrent, handoff and group patterns, with checkpointing, streaming and human-in-the-loop. It includes middleware, OpenTelemetry tracing, YAML declarative agents, and a DevUI for testing. It is positioned as the successor path for Semantic Kernel and AutoGen users.
+    tagline: Microsoft's Python and .NET framework for multi-agent workflows with checkpointing
+    summary: Microsoft Agent Framework is a library for building agents and graph-based multi-agent workflows in Python and .NET, with a separate Go SDK. It supports sequential, concurrent, handoff and group orchestration, plus middleware, checkpointing, human-in-the-loop, OpenTelemetry tracing, YAML declarative agents and a DevUI. Providers include Microsoft Foundry, Azure OpenAI, OpenAI and the GitHub Copilot SDK.
     categories:
       - agent-frameworks
       - agent-platforms
     strengths:
-      - Same agent and workflow APIs in Python and .NET, with a separate Go SDK
+      - Same agent and workflow APIs in Python and .NET, installed via pip or NuGet
       - Graph workflows with checkpointing, streaming, human-in-the-loop and time-travel
-      - Built-in OpenTelemetry tracing and a middleware pipeline
+      - Built-in OpenTelemetry tracing and a middleware pipeline for request handling
       - Migration guides from Semantic Kernel and AutoGen
     weaknesses:
-      - Quickstarts target Microsoft Foundry and Azure credentials; other providers need extra setup
-      - Durable Task and Azure Functions hosting live in a separate extension repo
-      - Experimental features sit in a separate lab package
-      - Go SDK is maintained in a different repository
+      - Quickstarts target Microsoft Foundry and Azure credentials first
+      - Go SDK lives in a separate repository
+      - Durable Task and Azure Functions samples are in a separate extension repo
+      - Foundry hosted agents deployment ties hosting to Microsoft infrastructure
     specs:
       ram_min_gb: null
-      gpu: none
+      gpu: unknown
       external_deps:
-        - Microsoft Foundry or Azure OpenAI or OpenAI (LLM provider)
-        - Azure CLI (for az login in quickstart)
+        - Microsoft Foundry or other LLM provider credentials
+        - Azure CLI (az login) for Azure auth
       model_support:
         - Microsoft Foundry
         - Azure OpenAI
@@ -13136,8 +13130,8 @@ entries:
       demo: null
       website: https://devblogs.microsoft.com/agent-framework/
       docs: https://learn.microsoft.com/en-us/agent-framework/
-    audience: .NET and Python teams taking multi-agent systems to production
-    confidence: 0.9
+    audience: Python and .NET teams taking multi-agent workflows to production
+    confidence: 0.85
     facts:
       stars: 94
       license: MIT
@@ -13758,37 +13752,41 @@ entries:
     repo: langchain4j/langchain4j
     name: langchain4j
     status: listed
-    tagline: Java library for building LLM apps with unified provider and vector store APIs
-    summary: LangChain4j is a Java library that puts 20+ LLM providers and 30+ embedding stores behind one API, so providers can be swapped without rewriting code. It covers prompt templating, chat memory, function calling, RAG pipelines and agents, with integrations for Quarkus, Spring Boot, Helidon and Micronaut. It is independent of the Python LangChain project.
+    tagline: Java library for building LLM apps and agents with tools, RAG and memory
+    summary: LangChain4j is a Java library (Java 17+) that wraps 20+ LLM providers and 40+ embedding stores behind one API. You declare an AI Service as a Java interface and it handles tool calls, chat memory, RAG, structured outputs, guardrails and agent workflows. It integrates with Quarkus, Spring Boot, Helidon, Micronaut and Jakarta EE. It is independent of the Python LangChain.
     categories:
       - agent-frameworks
     strengths:
-      - Unified API across 20+ LLM providers and 30+ embedding stores
-      - Integrates with Quarkus, Spring Boot, Helidon and Micronaut
-      - Covers prompt templates, chat memory, tool calling, RAG and agents
-      - Separate examples repo with plain Java and framework samples
+      - Interface-based AI Services with annotated tools and typed structured outputs, in plain Java
+      - 20+ LLM providers and 40+ vector stores behind one API
+      - Official integrations for Quarkus, Spring Boot, Helidon, Micronaut and Jakarta EE
+      - Includes MCP, A2A, guardrails, observability and mock-model testing support
     weaknesses:
-      - JVM only; no Python or JavaScript support
-      - README says some features are still being worked on
-      - Quarkus, Helidon and Micronaut support is in separate dependencies
-      - Documentation chatbot is marked experimental
+      - "JVM only: Java 17 or newer, with Kotlin coroutine support as the one other language"
+      - Modules marked -beta and @Experimental APIs can change between releases
+      - Minor releases about every three weeks, so version alignment through the BOM is needed
+      - Feature support such as tool calling and multimodal input varies by provider integration
     specs:
       ram_min_gb: null
       gpu: none
       external_deps:
-        - JVM
-        - LLM provider API
+        - Java 17+
+        - Maven or Gradle
+        - LLM provider API or local model such as Ollama
       model_support:
         - OpenAI
-        - Google Vertex AI
-        - Pinecone
-        - Milvus
+        - Anthropic
+        - Google Gemini
+        - Amazon Bedrock
+        - Azure OpenAI
+        - Mistral AI
+        - Ollama
       web_port: null
     links:
-      demo: null
-      website: null
-      docs: https://docs.langchain4j.dev
-    audience: Java and JVM developers adding LLMs, RAG or agents to applications
+      demo: https://chat.langchain4j.dev/
+      website: https://docs.langchain4j.dev
+      docs: https://docs.langchain4j.dev/get-started
+    audience: Java and Kotlin developers adding LLM features or agents to JVM services
     confidence: 0.9
     facts:
       stars: 13466
@@ -17178,29 +17176,29 @@ entries:
     repo: deepseek-ai/deepinfer
     name: deepinfer
     status: listed
-    tagline: Offline inference engine for DeepSeek-V4.1-Flash on NVIDIA SM100 and Ascend 950
-    summary: DeepInfer is the inference framework DeepSeek uses for its production services, released here with offline inference only. It runs DeepSeek-V4.1-Flash with custom kernels, attention data parallelism, MoE expert parallelism with load balancing, draft-token decoding, and structured outputs. A complete serving stack still needs a KV cache system, prefill/decode disaggregation and load balancing, which are not included.
+    tagline: Offline inference engine for DeepSeek-V4.1-Flash on SM100 GPUs and Ascend NPUs
+    summary: "DeepInfer is DeepSeek's inference framework, released here as offline inference for DeepSeek-V4.1-Flash. It bundles custom kernels (FlashMLA, DeepGEMM, DeepEP, TileLang), attention data parallelism, MoE expert parallelism with load balancing, draft-token decoding, and batch-invariant and deterministic sampling. A full serving stack is not included: KV cache, prefill/decode disaggregation and load balancing are left out."
     categories:
       - model-serving
     strengths:
-      - Batch-invariant inference and deterministic sampling with a fixed seq_seed (NVIDIA only)
+      - Batch-invariant inference and deterministic sampling via env flags and a fixed seq_seed
       - Structured outputs constrained by regex, JSON schema or EBNF grammar
       - Supports both NVIDIA SM100 GPUs and Huawei Ascend 950 NPUs
-      - Asynchronous batch scheduling is on by default; benchmark sweep script is included
+      - Publishes prefill and decode Pareto benchmarks with sweep instructions to reproduce them
     weaknesses:
-      - "Supports only one model: DeepSeek-V4.1-Flash"
-      - Offline inference only; no HTTP server or API in this release
-      - KV cache, disaggregation and load balancing are not included
-      - Needs Python 3.12, GCC 13+, CUDA 13 or CANN 9.2, and a source build
+      - Supports only one model, DeepSeek-V4.1-Flash
+      - Offline inference only; the README describes no HTTP server or API
+      - KV cache, disaggregation and load balancing needed for production are not included
+      - Requires SM100 GPUs or Ascend 950 NPUs, CUDA 13.2+ or CANN 9.3, and a source build
     specs:
       ram_min_gb: null
       gpu: required
       external_deps:
-        - CUDA 13
-        - CANN 9.2
-        - GCC >= 13
         - Python 3.12
-        - Hugging Face model download
+        - GCC >= 13
+        - CUDA >= 13.2 (NVIDIA)
+        - CANN 9.3 (Ascend)
+        - Linux
       model_support:
         - DeepSeek-V4.1-Flash
       web_port: null
@@ -17208,7 +17206,7 @@ entries:
       demo: null
       website: null
       docs: null
-    audience: Engineers running DeepSeek-V4.1-Flash on SM100 or Ascend 950 hardware
+    audience: Infra engineers running DeepSeek-V4.1-Flash on SM100 GPUs or Ascend 950 NPUs
     confidence: 0.85
     facts:
       stars: 27096
@@ -23046,40 +23044,39 @@ entries:
     name: ods
     status: listed
     tagline: Installer that sets up a local AI server stack on Linux, macOS and Windows
-    summary: ODS installs and wires together llama-server inference, Open WebUI, a control dashboard, Whisper and Kokoro voice, n8n, Qdrant, SearXNG and ComfyUI, picking a model for the detected hardware. It runs on Linux, macOS Apple Silicon and Windows via WSL2, with an optional cloud mode using OpenAI, Anthropic or Together. The current release is a V3 pre-release installed from the main branch.
+    summary: ODS installs and wires together llama-server inference, Open WebUI, a control dashboard, LiteLLM, n8n, Qdrant, SearXNG, Whisper, Kokoro and ComfyUI. It detects the GPU, picks a model, and runs each service as an extension toggled with `ods enable`. Windows installs go through WSL2 and Docker Desktop; a cloud mode uses OpenAI, Anthropic or Together APIs instead of local inference.
     categories:
       - assistants
       - chat-ui
     strengths:
-      - One command installs inference, chat UI, dashboard, voice, workflows, RAG and image generation
       - Detects GPU and picks a model; bootstrap mode lets you chat while the full model downloads
-      - Supports NVIDIA, AMD Strix Halo and Apple Silicon Metal; cloud mode for hosts without a GPU
-      - States no telemetry; default outbound traffic limited to downloads, release checks and agent web searches
+      - Bundles inference, chat, voice, RAG, workflows and image generation, already wired together
+      - Each service is an extension toggled with `ods enable`
+      - Cloud mode (`--cloud`) runs the same stack without a local GPU
     weaknesses:
-      - "V3 pre-release: installers pull current main, not a signed release"
-      - Requires Docker on Linux and macOS; Windows needs WSL2 and Docker Desktop
-      - Intel Arc (SYCL) support is experimental
-      - License is Apache 2.0 plus a Pixel ODS-only term; check LICENSING.md
+      - Installers pull current `main`, not a signed release; no release has reached the verified channel
+      - Default install is piped `curl | bash`; Linux and macOS need Docker already running
+      - Portal agent needs qualified Ubuntu, Debian 12 or macOS hosts; not the native PowerShell installer
+      - Intel Arc on Linux is experimental; Windows needs 40 GB free disk and a restart
     specs:
       ram_min_gb: null
       gpu: optional
       external_deps:
         - Docker
+        - Docker Desktop (macOS, Windows)
         - WSL2 (Windows)
-        - Docker Desktop (Windows/macOS)
       model_support:
         - GGUF
-        - llama.cpp
         - OpenAI API
         - Anthropic API
         - Together API
-      web_port: 3001
+      web_port: 3000
     links:
       demo: https://youtu.be/nO8xFNHX-HA
       website: https://osmantic.com
       docs: null
-    audience: Self-hosters wanting a pre-wired private AI stack on a home PC or homelab
-    confidence: 0.75
+    audience: Homelab users who want a private local AI stack without wiring services by hand
+    confidence: 0.6
     facts:
       stars: 7986
       license: Apache-2.0
@@ -23094,26 +23091,27 @@ entries:
     repo: mnfst/llm-gateway
     name: llm-gateway
     status: listed
-    tagline: OpenAI-compatible gateway routing requests across providers, subscriptions, local models
-    summary: 'Manifest LLM Gateway exposes one OpenAI-compatible endpoint in front of 35 built-in provider connections, 18 subscription flows, local runtimes and custom endpoints. Sending "model": "auto" lets it pick the model. It logs full request bodies for successes and errors, tracks spend with limits and notifications, and falls back to other models when a query fails.'
+    tagline: OpenAI-compatible LLM gateway with routing, fallbacks, cost tracking and request logs
+    summary: 'Manifest LLM Gateway puts API keys, provider subscriptions and local models behind one OpenAI-compatible endpoint. Sending "model": "auto" lets it pick a model, and it falls back to other models when a query fails. It logs full request and response bodies, tracks spend, and supports notifications and limits, across 35 built-in provider connections plus custom endpoints.'
     categories:
       - gateways
     strengths:
-      - Supports 35 provider connections plus any custom /v1/chat/completions or /v1/messages endpoint
-      - Can route through 18 subscription flows (e.g. ChatGPT, Claude, Copilot), not only API keys
-      - "Connects local runtimes: Ollama, LM Studio (port 1234), llama.cpp (port 8080)"
-      - Full body logs, cost tracking, limits and model fallback on failure
+      - Reuses 18 subscription flows (ChatGPT, Claude, Copilot and others) alongside API keys
+      - Routes to local backends such as Ollama, LM Studio and llama.cpp
+      - Full body logs for successes and errors, with cost tracking and limits
+      - Fallback to other models on failure; MIT licensed with one-command Docker install
     weaknesses:
-      - Self-hosting is Docker-only; the npm-based path is no longer supported
-      - Volume-backed templates are single-instance; scaling out needs S3-compatible storage
-      - Needs a database and recording storage; Postgres appears in the hosted templates
+      - Cloud version costs $19/month; self-hosting is the free path
+      - Request recordings need persistent or S3-compatible storage; volume setups are single-instance
+      - Old npm-based self-hosting is no longer supported; Docker only
+      - README does not explain how the auto router chooses a model
     specs:
       ram_min_gb: null
       gpu: none
       external_deps:
         - Docker
-        - PostgreSQL
-        - S3-compatible storage (for scaled deployments)
+        - PostgreSQL (one-click templates)
+        - S3-compatible storage or persistent volume for request recordings
       model_support:
         - OpenAI
         - Anthropic
@@ -23127,9 +23125,9 @@ entries:
       web_port: 2099
     links:
       demo: null
-      website: https://app.manifest.build
+      website: https://manifest.build
       docs: https://manifest.build/llm-gateway/docs/introduction/
-    audience: Teams routing agent traffic across many LLM providers and subscriptions
+    audience: Teams routing agents across many LLM providers and subscriptions
     confidence: 0.85
     facts:
       stars: 7667
@@ -23145,32 +23143,30 @@ entries:
     repo: leejet/stable-diffusion.cpp
     name: stable-diffusion.cpp
     status: listed
-    tagline: C/C++ inference for Stable Diffusion, Flux, Qwen-Image and Wan video models
-    summary: Runs diffusion models for image and video generation in plain C/C++ on top of ggml, the same way llama.cpp does for LLMs. It loads ckpt, safetensors and GGUF weights and runs on CPU, CUDA, Vulkan, Metal, OpenCL or SYCL. The main interface is the sd-cli command-line tool, and the README mentions an embedded web UI.
+    tagline: Diffusion image and video model inference in plain C/C++ on ggml
+    summary: stable-diffusion.cpp runs diffusion models (SD1.x/2.x, SDXL, SD3, FLUX, Qwen Image, Z-Image, Wan and LTX video, and many others) in C/C++ on ggml, the same base as llama.cpp. It ships a CLI (sd-cli) and an HTTP server (sd-server) with an embedded web UI on port 1234. Backends include CPU, CUDA, Vulkan, Metal, OpenCL and SYCL, and weights load from ckpt, safetensors or GGUF.
     categories:
       - image-video
       - model-serving
     strengths:
-      - "Backends: CPU (AVX/AVX2/AVX512), CUDA, Vulkan, Metal, OpenCL and SYCL"
-      - Covers SD1.x to SDXL, SD3, FLUX, Qwen-Image, Z-Image, plus Wan and LTX video
-      - Reads .ckpt, .safetensors and .gguf; convert mode writes .gguf or .safetensors
-      - Flash attention, VAE tiling and TAESD cut memory use; bindings for Go, C#, Python, Rust
+      - "Wide model coverage: SD, SDXL, FLUX, Qwen Image, Wan, LTX, HunyuanVideo, plus editing and upscaling"
+      - Runs on CPU, CUDA, Vulkan, Metal, OpenCL and SYCL across Linux, macOS, Windows and Android
+      - Reads ckpt, safetensors and GGUF, and converts weights to GGUF or safetensors
+      - Built-in web UI and CLI, no external dependencies; pre-built binaries on the releases page
     weaknesses:
       - README warns API and command-line options may change frequently
-      - ControlNet support is stated only for SD 1.5
-      - Shorter sampler list than stable-diffusion-webui
-      - No node-graph UI in the README; separate projects supply GUIs
+      - Web UI is a generator front-end, not a node-graph tool like ComfyUI
+      - ControlNet support is listed for SD 1.5 only
+      - Each model needs separate weight and component downloads, set up per model guide
     specs:
       ram_min_gb: null
       gpu: optional
       external_deps: []
       model_support:
-        - SD1.x
-        - SD2.x
+        - SD1.x/2.x
         - SDXL
-        - SD3/SD3.5
-        - FLUX.1
-        - FLUX.2
+        - SD3/3.5
+        - FLUX.1/2/3
         - Qwen Image
         - Z-Image
         - Wan2.1/2.2
@@ -23178,13 +23174,14 @@ entries:
         - HunyuanVideo 1.5
         - GGUF
         - safetensors
-      web_port: null
+        - ckpt
+      web_port: 1234
     links:
       demo: null
       website: null
       docs: null
-    audience: Developers and self-hosters running diffusion models locally without Python
-    confidence: 0.8
+    audience: Self-hosters running diffusion models locally without a Python stack
+    confidence: 0.85
     facts:
       stars: 8175
       license: MIT
@@ -23499,44 +23496,43 @@ entries:
     repo: eleutherai/gpt-neox
     name: gpt-neox
     status: listed
-    tagline: EleutherAI's Megatron/DeepSpeed library for pretraining large language models
-    summary: GPT-NeoX is a training library for autoregressive language models with billions of parameters, built on NVIDIA Megatron and DeepSpeed with ZeRO and 3D parallelism. It launches through Slurm, MPI, pdsh or the IBM Job Step Manager and runs on NVIDIA and AMD GPUs. The README says it targets from-scratch large-scale training and recommends Hugging Face transformers for generic inference.
+    tagline: Library for pretraining billion-parameter language models on GPU clusters
+    summary: GPT-NeoX is EleutherAI's training library for autoregressive language models, built on NVIDIA Megatron-LM and DeepSpeed (via the DeeperSpeed fork). It provides ZeRO and 3D parallelism, flash attention, Transformer Engine support, and preset configs for Pythia, PaLM, Falcon and LLaMA 1 and 2. Jobs are launched with deepy.py from a YAML config through Slurm, MPI or pdsh.
     categories:
       - training
     strengths:
-      - Used by 40+ organizations to train 50+ models, including Pythia and StableLM
-      - ZeRO and 3D parallelism, flash attention, Transformer Engine, rotary and ALiBi embeddings
+      - Used to train Pythia, StableLM and RedPajama-INCITE; run at scale on NVIDIA and AMD GPUs
+      - ZeRO and 3D parallelism with Slurm, MPI, pdsh and IBM Job Step Manager launchers
       - Preset configs for Pythia, PaLM, Falcon and LLaMA 1 and 2
       - Exports to Hugging Face; logs to WandB, Comet or TensorBoard
     weaknesses:
-      - Not meant for small-scale training or generic inference, per the README
-      - Depends on DeeperSpeed, a DeepSpeed fork; environment isolation strongly advised
-      - Tested on Python 3.8-3.10 and PyTorch 1.8-2.0; other versions not guaranteed
-      - Last tagged release is from March 2023
+      - README says it is the wrong tool unless training billion-parameter models from scratch
+      - Last tagged release is from 2023-03, so users track the main branch
+      - Tested mainly on Python 3.8-3.10 and PyTorch 1.8-2.0 per README
+      - Needs the DeeperSpeed fork; isolated environment required to avoid breaking other DeepSpeed projects
     specs:
       ram_min_gb: null
       gpu: required
       external_deps:
-        - PyTorch
         - DeeperSpeed
-        - Slurm, MPI or pdsh for multi-node
-        - Flash Attention (optional)
+        - PyTorch
+        - Slurm, MPI or pdsh (multi-node)
+        - Flash-Attention (optional)
         - Transformer Engine (optional)
-        - WandB, Comet or TensorBoard (optional)
       model_support:
         - GPT-NeoX
         - Pythia
-        - LLaMA 1 and 2
-        - Falcon
         - PaLM
+        - Falcon
+        - LLaMA 1 and 2
         - Hugging Face export
       web_port: null
     links:
       demo: null
       website: null
       docs: null
-    audience: Teams pretraining billion-parameter LLMs on multi-GPU clusters
-    confidence: 0.9
+    audience: Research teams pretraining large LLMs on multi-GPU clusters
+    confidence: 0.85
     facts:
       stars: 7474
       license: Apache-2.0
@@ -23604,46 +23600,39 @@ entries:
     repo: xerrors/yuxi
     name: yuxi
     status: listed
-    tagline: Multi-tenant agent platform with Milvus RAG, Neo4j graphs and LangGraph agents
-    summary: Yuxi is a self-hosted, multi-user platform that combines document RAG (Milvus, MinerU/PaddleX/RapidOCR parsing, rerank), a Neo4j knowledge graph, and LangGraph-based agents with SubAgents, Skills, MCP and sandboxed file tools. Admins manage users, departments, model credentials and sharing scopes. The stack is Vue, FastAPI and PostgreSQL, started with Docker Compose.
+    tagline: Self-hosted enterprise agent platform with knowledge bases and team permissions
+    summary: Yuxi lets teams configure shared agents from internal documents, tools and Skills, then expose them to users and departments through a web workspace or an Agents API. Knowledge bases use Milvus hybrid retrieval, with optional Neo4j graphs and RAG evaluation. Agents can spawn sub-agents, run commands in an isolated sandbox with human approval, and return files to a project workspace.
     categories:
       - agent-platforms
       - rag-knowledge
     strengths:
-      - Per-user, department and tenant permissions over knowledge bases, agents, Skills and models
-      - Built-in RAG evaluation and retrieval testing with embedding and rerank scores
-      - Supports MCP, Skills, SubAgents and sandboxed file output with in-browser preview
-      - Connects OpenAI, Anthropic, DeepSeek, Qwen and OpenAI-compatible endpoints such as vLLM
+      - Per-user and per-department resource permissions, including on knowledge retrieval
+      - Built-in RAG evaluation with retrieval testing, reranking and QA set generation
+      - Exposes agents via Agents API and knowledge bases via MCP
+      - Usage dashboard tracks model, tool and token consumption
     weaknesses:
-      - "Heavy stack: Milvus, Neo4j, PostgreSQL, MinerU and PaddleOCR all run in Compose"
-      - README is mainly Chinese; English version is a separate file
-      - Upgrading from v0.7.1 or v0.7.2 needs downtime, backup and migration
+      - README and UI are primarily Chinese; English README is a separate file
+      - Setup expects a SiliconFlow API key for initialization
+      - Stack includes several services such as Milvus and Neo4j, so footprint is large
+      - Third-party image licenses need review before commercial redistribution
     specs:
       ram_min_gb: null
       gpu: unknown
       external_deps:
-        - Docker Compose
+        - Docker Compose v2
         - Milvus
         - Neo4j
-        - PostgreSQL
-        - MinerU
-        - PaddleOCR
-        - LangGraph
-        - LLM API
+        - SiliconFlow API key
       model_support:
-        - OpenAI
-        - Anthropic
-        - DeepSeek
-        - Qwen
         - SiliconFlow
-        - OpenAI-compatible endpoints (vLLM)
-      web_port: 5173
+        - configurable model providers
+      web_port: 5050
     links:
-      demo: null
+      demo: https://www.bilibili.com/video/BV1erE26iEgv/
       website: https://xerrors.github.io/Yuxi/
-      docs: https://xerrors.github.io/Yuxi/intro/quick-start
-    audience: Teams self-hosting a multi-user agent and knowledge platform with access control
-    confidence: 0.85
+      docs: https://xerrors.github.io/Yuxi/
+    audience: Teams self-hosting shared, permissioned agents over internal documents
+    confidence: 0.8
     facts:
       stars: 7768
       license: MIT
@@ -116911,19 +116900,20 @@ entries:
     repo: nousresearch/hermes-agent
     name: Hermes Agent
     status: listed
-    tagline: Self-hosted agent with skill learning, memory and Telegram/Discord/Slack gateway
-    summary: Hermes Agent is a Python agent from Nous Research that runs from a terminal UI or a single gateway process serving Telegram, Discord, Slack, WhatsApp, Signal and email. It keeps persistent memory, creates and refines skills after complex tasks, searches past sessions with FTS5, and runs cron-scheduled jobs. Model providers are switchable with `hermes model`, and tools can run on seven backends including local, Docker, SSH and Modal.
+    tagline: Self-hosted agent with persistent memory, skills and a messaging gateway
+    summary: Hermes Agent, from Nous Research, is a Python agent you run from a terminal UI or reach through Telegram, Discord, Slack, WhatsApp, Signal and Email via one gateway process. It keeps memory across sessions, writes reusable skills after complex tasks, searches past conversations with FTS5, and runs cron-scheduled jobs. Tools execute on local, Docker, SSH, Modal, Daytona or Vercel Sandbox backends, with any provider selectable via `hermes model`.
     categories:
       - assistants
     strengths:
-      - One gateway process serves Telegram, Discord, Slack, WhatsApp, Signal and email with shared history
-      - Seven terminal backends, including Docker, SSH, Modal, Daytona and Vercel Sandbox
-      - Built-in cron scheduler, FTS5 session search and agent-created skills compatible with agentskills.io
-      - Works with Nous Portal, OpenRouter, OpenAI or any custom endpoint; MCP servers supported
+      - Single gateway process serves Telegram, Discord, Slack, WhatsApp, Signal and Email
+      - Six terminal backends, including Modal and Daytona that hibernate when idle
+      - Built-in cron scheduler, subagents and MCP client for extending tools
+      - Imports settings, memories and skills from OpenClaw, Claude Code, Codex CLI and Cursor
     weaknesses:
-      - Windows installer may trigger antivirus false positives on the bundled uv.exe
-      - Installs via a curl-piped shell script rather than a pinned package on desktop
-      - Skill self-improvement and user modeling behavior is described, but no benchmarks are given
+      - Skill self-improvement and user modeling depend on external services such as Honcho
+      - Native Windows support is recent; README asks users to file bugs
+      - Tool Gateway for search, image and TTS requires a paid Nous Portal subscription
+      - Installs via curl-to-bash script that pulls Python, Node and other dependencies
     specs:
       ram_min_gb: null
       gpu: none
@@ -116932,18 +116922,18 @@ entries:
         - Node.js
         - ripgrep
         - FFmpeg
-        - Honcho (user modeling)
+        - Honcho (optional)
       model_support:
         - Nous Portal
         - OpenRouter
         - OpenAI
-        - custom endpoints
+        - custom OpenAI-compatible endpoints
       web_port: null
     links:
       demo: null
       website: https://hermes-agent.nousresearch.com/
       docs: https://hermes-agent.nousresearch.com/docs/
-    audience: Self-hosters wanting a persistent personal agent reachable from chat apps
+    audience: Self-hosters wanting a persistent agent reachable from chat apps
     confidence: 0.85
     facts:
       stars: 267554
@@ -117004,35 +116994,36 @@ entries:
     repo: astrbotdevs/astrbot
     name: AstrBot
     status: listed
-    tagline: Agent chatbot platform connecting LLMs to QQ, Telegram, Slack and other chat apps
-    summary: AstrBot is a Python chatbot platform that connects LLM providers to messaging apps such as QQ, Telegram, Feishu, DingTalk, Slack and Discord. It supports agents, MCP, skills, a knowledge base, personas and automatic context compression, with a WebUI and web chat. Behavior is extended through a plugin marketplace, and code execution can run in an agent sandbox.
+    tagline: Chatbot platform connecting LLMs to QQ, Telegram, Slack and other messengers
+    summary: AstrBot is a Python chatbot and agent platform that connects LLM providers to messaging apps such as QQ, WeChat, Feishu, DingTalk, Telegram, Slack and Discord. It includes a built-in agent harness, an agent sandbox for isolated code and shell execution, a web ChatUI and a plugin marketplace. It installs via script, Docker, a desktop app or from source.
     categories:
       - assistants
     strengths:
-      - Official adapters for 15 messaging platforms, including QQ, Telegram, Slack, Discord, LINE and Feishu
-      - Works with OpenAI-compatible APIs, Anthropic, Gemini, Ollama and LM Studio, plus Dify, Coze and Bailian
-      - Speech-to-text and text-to-speech integrations such as Whisper, SenseVoice, Edge TTS and FishAudio
-      - Installs via uv, Docker or Compose, or a desktop app; has a WebUI and plugin marketplace
+      - Official adapters for 15 messaging platforms, including QQ, Feishu, DingTalk, Telegram and Slack
+      - Works with OpenAI-compatible APIs, Anthropic, Gemini, Ollama and LM Studio, plus Dify and Coze
+      - Agent sandbox for isolated code and shell execution
+      - Plugin marketplace lists 3000+ plugins; STT and TTS providers supported
     weaknesses:
-      - AGPL-3.0 license carries copyleft obligations for network-hosted modifications
-      - Platform list leans toward Chinese services such as QQ and WeChat
+      - AGPL-3.0 license adds obligations for modified network-hosted deployments
       - WhatsApp support is listed as coming soon
+      - Matrix, Rocket.Chat and VoceChat adapters are community plugins, not official
+      - Several providers and platforms target the Chinese market; README links are mostly Chinese services
     specs:
       ram_min_gb: null
       gpu: none
       external_deps:
         - Python 3.12+
         - uv
-        - Docker (optional)
+        - LLM provider API or Ollama/LM Studio
       model_support:
         - OpenAI-compatible
         - Anthropic
         - Google Gemini
+        - Ollama
+        - LM Studio
         - DeepSeek
         - Moonshot AI
         - Zhipu AI
-        - Ollama
-        - LM Studio
         - Dify
         - Coze
       web_port: null
@@ -117040,7 +117031,7 @@ entries:
       demo: null
       website: https://astrbot.app/
       docs: https://docs.astrbot.app/
-    audience: Self-hosters running LLM chatbots and agents inside chat platforms
+    audience: Self-hosters and teams putting LLM agents into QQ, WeChat, Telegram or Slack
     confidence: 0.85
     facts:
       stars: 47823
@@ -118049,25 +118040,26 @@ entries:
     repo: n8n-io/n8n
     name: n8n
     status: listed
-    tagline: Visual workflow automation with AI agent nodes and 1500+ integrations
-    summary: n8n is a node-based canvas for building workflows and multi-step AI agents, with JavaScript, Python and npm packages usable inside nodes. It connects to OpenAI, Anthropic, Google and open-source models, and lists 1500+ integrations and 9,000+ workflow templates. It runs self-hosted or on n8n Cloud, under the Sustainable Use License rather than an OSI license.
+    tagline: Visual workflow builder with AI agent nodes and 1500+ integrations
+    summary: n8n is a node-based workflow automation platform written in TypeScript, with AI agent and LangChain nodes alongside integrations for 1500+ services. Workflows can include JavaScript, Python and npm packages, and connect to OpenAI, Anthropic, Google or open-source models. It can be self-hosted or run in n8n's cloud, under the Sustainable Use License (fair-code, not OSI open source).
     categories:
       - automation
       - agent-platforms
     strengths:
-      - 1500+ integrations and 9,000+ templates cover most common SaaS wiring
-      - Visual canvas with JavaScript, Python and npm code when needed
-      - "Model-agnostic: OpenAI, Anthropic, Google or open-source models"
-      - Supports human approvals and observability for multi-step AI workflows
+      - 1500+ integrations and 9,000+ workflow templates
+      - Mixes visual nodes with JavaScript, Python and npm packages
+      - "Not tied to one model provider: OpenAI, Anthropic, Google or open models"
+      - Supports human approval steps in AI workflows
     weaknesses:
-      - Fair-code Sustainable Use License, not OSI open source; use is restricted
-      - Role-based access and audit trails fall under the Enterprise License
-      - Documented quick start requires Docker
+      - Sustainable Use License limits commercial use; not OSI open source
+      - Role-based access and audit trails are tied to the Enterprise license
+      - Source-available fair-code license may block some self-hosting uses
+      - Enterprise features are separated from the community edition
     specs:
       ram_min_gb: null
-      gpu: none
+      gpu: unknown
       external_deps:
-        - Docker
+        - Docker (for quick start)
       model_support:
         - OpenAI
         - Anthropic
@@ -118076,9 +118068,9 @@ entries:
       web_port: 5678
     links:
       demo: null
-      website: null
+      website: https://n8n.io
       docs: https://docs.n8n.io
-    audience: Teams wiring LLMs and agents into existing SaaS tools, self-hosted or cloud
+    audience: Teams wiring AI agents and models into existing tools via workflows
     confidence: 0.85
     facts:
       stars: 212795
@@ -118230,25 +118222,26 @@ entries:
     repo: paperclipai/paperclip
     name: Paperclip
     status: listed
-    tagline: Task manager and org chart for coordinating teams of AI coding agents
-    summary: Paperclip is a Node.js server with a React UI that orchestrates external agents (Claude Code, Codex, Cursor, Gemini CLI, OpenCode, OpenClaw, and others) as a company with an org chart, goals, budgets and approval gates. Agents are woken by heartbeats for assigned tasks or schedules, and work, comments and run history are kept per task. It supports multiple organizations per deployment, routines on cron/webhook/API triggers, shared skills, and MCP-based connections.
+    tagline: Org-chart and task-manager control plane for teams of AI coding agents
+    summary: Paperclip is a Node.js server with a React UI that coordinates external agents (Claude Code, Codex, Cursor, Gemini CLI, OpenCode, OpenClaw and others) as an org chart with tasks, goals and budgets. Agents wake on heartbeats, check out tasks atomically, and report spend against company, agent and project budgets with approval gates and hard stops. It also has cron/webhook routines, shared skills, MCP-based connections and multi-organization deployments.
     categories:
       - agent-platforms
     strengths:
-      - Works with many agent runtimes via adapters, plus custom processes and HTTP endpoints
+      - "Works with many agent runtimes: Claude Code, Codex, Cursor, Gemini CLI, OpenCode, HTTP bots"
       - Budgets per company, agent and project with warning thresholds and hard stops
-      - Atomic task checkout with execution locks prevents two runs claiming one task
-      - Approval stages, revisioned config changes with rollback, and multi-organization separation
+      - Atomic task checkout with execution locks stops two runs claiming one task
+      - Approval stages, revisioned config with rollback, multiple organizations per deployment
     weaknesses:
-      - Does not run models itself; needs separately configured agents and provider access
-      - Budget stops rely on reported spend, so in-flight work can overrun limits
-      - Agent Chat and chat/email connectors are experimental and need enabling
+      - Orchestrates external agents; it does not run models itself
+      - Budget stops rely on reported spend, so in-flight work can overrun
+      - Agent Chat and chat/email connectors are experimental
+      - Large surface (org chart, governance, plugins) is heavy for single-agent use
     specs:
       ram_min_gb: null
       gpu: none
       external_deps:
         - Node.js
-        - External agent runtimes (Claude Code, Codex, etc.)
+        - Agent CLIs or HTTP agents you bring (Claude Code, Codex, etc.)
       model_support:
         - Claude Code
         - Codex
@@ -118265,7 +118258,7 @@ entries:
       demo: null
       website: https://paperclip.ing
       docs: https://docs.paperclip.ing
-    audience: Developers running many coding agents who need tasks, budgets, approvals
+    audience: Teams running many coding agents who need task tracking, budgets and approvals
     confidence: 0.8
     facts:
       stars: 118751
@@ -120375,26 +120368,26 @@ entries:
     repo: ericlbuehler/mistral.rs
     name: mistral.rs
     status: listed
-    tagline: Rust inference engine with OpenAI and Anthropic compatible APIs
-    summary: mistral.rs is a Rust inference engine that loads Hugging Face models and GGUF files, detects architecture and chat template, and serves them via `mistralrs serve` on OpenAI-compatible /v1 and Anthropic Messages endpoints. It supports CUDA, Metal, PagedAttention, continuous batching, ISQ and UQFF quantization, and multi-GPU. It also includes a built-in web UI, Python and Rust SDKs, and a server-side agentic loop with web search, code and shell execution, and an MCP client.
+    tagline: Rust engine serving local LLMs over OpenAI and Anthropic APIs
+    summary: mistral.rs is a Rust inference engine that loads Hugging Face models and GGUF files and serves them with `mistralrs serve`. It exposes OpenAI-compatible `/v1` and Anthropic-compatible `/v1/messages` endpoints, a built-in web UI at `/ui`, and Prometheus metrics. It also ships Python and Rust SDKs, in-situ quantization, paged attention, and a server-side agent loop with web search, code and shell execution.
     categories:
       - model-serving
     strengths:
-      - Serves both OpenAI /v1 and Anthropic /v1/messages APIs from one process
-      - "Quantization options: ISQ, UQFF, GGUF 2-8 bit, GPTQ, AWQ, HQQ, FP8, BNB"
-      - Python and Rust SDKs allow in-process inference without running a server
-      - README benchmarks show higher Q8 prefill than llama.cpp on GB10, B200 and H100
+      - Reads GGUF, GPTQ, AWQ, HQQ, FP8 and BNB, and quantizes Hugging Face models in situ
+      - Serves OpenAI and Anthropic Messages APIs, so Claude Code and Codex can use local models
+      - Covers text, vision, video, audio, speech, image generation and embeddings across 45+ architectures
+      - Built-in agent loop, MCP client, web UI, and Python and Rust SDKs
     weaknesses:
-      - README's BF16 benchmarks show much lower Gemma 4 26B-A4B prefill than vLLM
-      - v0.9.5 changed memory and device-mapping options, so upgrades need migration
-      - Install is via a curl-to-shell script; separate wheels per accelerator for Python
-      - Built-in agent features (shell, code execution) add setup and sandboxing concerns
+      - Its own benchmarks show BF16 prefill on Gemma 4 26B-A4B far behind vLLM (2766 vs 26296 TPS, H100)
+      - v0.9.5 changed memory and device-mapping options, so existing configs may need migration
+      - Default install is a curl-to-shell script; no compose file is provided
+      - New architectures must be added to the loader registry, so unsupported models need an issue request
     specs:
       ram_min_gb: null
       gpu: optional
       external_deps: []
       model_support:
-        - Hugging Face models
+        - Hugging Face
         - GGUF
         - UQFF
         - GPTQ
@@ -120409,7 +120402,7 @@ entries:
       demo: null
       website: https://mistralrs.dev
       docs: https://docs.mistralrs.dev/
-    audience: Engineers self-hosting local LLM inference with an API, on CUDA, Metal or CPU
+    audience: Self-hosters and developers running local LLMs behind an API or embedded SDK
     confidence: 0.9
     facts:
       stars: 7885
@@ -120928,34 +120921,37 @@ entries:
     repo: katanemo/plano
     name: Plano
     status: listed
-    tagline: Envoy-based data plane that routes, traces and guards agent traffic
-    summary: "Plano is an Envoy-based proxy for agentic apps: a YAML file declares agents (HTTP servers with an OpenAI chat endpoint), model providers and listeners, and Plano routes each turn to the right agent with its 4B orchestrator model (hosted free or run locally). It also routes LLM calls by model name, alias or preference, captures OpenTelemetry traces with no instrumentation and applies guardrails via filter chains."
+    tagline: Envoy-based proxy that routes agents and LLMs, with tracing and guardrails
+    summary: Plano is an out-of-process proxy and data plane, built on Envoy and written in Rust, that sits between your app, your agents and model providers. A YAML config declares agent URLs, model providers and listeners; Plano routes requests to agents using a 4B-parameter orchestrator model, routes LLM calls by model name, alias or preference, and emits OpenTelemetry traces. Filter chains handle guardrails, moderation and memory hooks.
     categories:
       - gateways
     strengths:
-      - Declarative multi-agent orchestration; agents are plain OpenAI-compatible HTTP servers
-      - Zero-code OpenTelemetry traces and agentic signals for every request
-      - Filter chains add moderation, jailbreak checks and memory out of process
-      - Model routing by name, alias or preference across providers
+      - Agents are plain HTTP servers with OpenAI-compatible endpoints, so any language or framework works
+      - Automatic OpenTelemetry traces and metrics across agents without instrumentation code
+      - LLM routing by model name, alias or preference across OpenAI, Anthropic and other providers
+      - Filter chains add guardrails and moderation outside application code
     weaknesses:
-      - Agent routing depends on Plano's own orchestrator model; hosted by default
-      - Install prerequisites live in external docs; README shows only YAML and curl
-      - Envoy underneath; heavier than a single-binary proxy
-      - No port or resource guidance beyond example listeners
+      - Agent routing uses Plano-Orchestrator, hosted free in US-central; production needs local or API keys
+      - Adds a separate proxy process to deploy and operate alongside the app
+      - Agent logic itself is not provided; you still write each agent as an HTTP service
     specs:
       ram_min_gb: null
-      gpu: none
+      gpu: unknown
       external_deps:
-        - Plano-Orchestrator routing model (hosted or local)
+        - Envoy
+        - OpenAI or Anthropic API keys (or other providers)
+        - Plano-Orchestrator model (hosted or local)
       model_support:
-        - OpenAI, Anthropic and other providers configured as model_providers
+        - OpenAI
+        - Anthropic
+        - Plano-Orchestrator (4B)
       web_port: null
     links:
       demo: null
-      website: null
+      website: https://planoai.dev
       docs: https://docs.planoai.dev
-    audience: teams shipping multi-agent apps that need routing and tracing
-    confidence: 0.75
+    audience: Teams shipping multi-agent apps who want routing and tracing outside app code
+    confidence: 0.8
     facts:
       stars: 7131
       license: Apache-2.0
@@ -121011,36 +121007,38 @@ entries:
     repo: ibm/mcp-context-forge
     name: ContextForge MCP Gateway
     status: listed
-    tagline: Registry and proxy federating MCP servers, A2A agents and REST/gRPC APIs
-    summary: ContextForge puts MCP servers, A2A agents and REST/gRPC services behind one gateway endpoint with auth, rate limiting, retries and OpenTelemetry tracing. It wraps non-MCP APIs as virtual MCP servers and translates gRPC via reflection. It ships an Admin UI, an optional separate Web UI and 40+ plugins, and runs from PyPI, Docker Compose (PostgreSQL, Redis, Nginx) or a Helm chart.
+    tagline: Registry and proxy federating MCP servers, A2A agents, and REST/gRPC APIs
+    summary: ContextForge is a Python gateway that registers MCP servers, A2A agents, and REST or gRPC services behind one endpoint. It wraps non-MCP APIs as virtual MCP tools, bundles tools into virtual servers, and applies auth, retries, and rate limiting. It includes an Admin UI, OpenTelemetry tracing, 40+ plugins, and runs from PyPI, Docker Compose, or Helm with Redis-backed federation.
     categories:
       - gateways
     strengths:
-      - Wraps REST and gRPC (via reflection) services as virtual MCP servers
-      - Exports OpenTelemetry traces to Phoenix, Jaeger, Zipkin and other OTLP backends
-      - Installs from PyPI or GHCR image; Helm chart and Redis-backed federation available
-      - Built-in Admin UI plus 40+ plugins for extra transports and integrations
+      - Translates REST and gRPC (via reflection) services into MCP tools
+      - OpenTelemetry export to Phoenix, Jaeger, Zipkin, and other OTLP backends
+      - "Multiple transports: SSE, Streamable HTTP, WebSocket, JSON-RPC, plus stdio bridging"
+      - Ships Compose stack with PostgreSQL, Redis, Nginx, and a Helm chart
     weaknesses:
-      - Gateway refuses to start without JWT_SECRET_KEY and AUTH_ENCRYPTION_SECRET set
+      - JWT_SECRET_KEY and AUTH_ENCRYPTION_SECRET required even in local development
       - arm64 containers not supported in production; Apple Silicon needs Rosetta or PyPI
-      - Local Docker image build needs a CI-produced wheel closure; must pull from GHCR
-      - Full compose stack runs PostgreSQL, Redis and Nginx, heavy for small setups
+      - Local Docker image build needs CI-produced wheels; must pull the GHCR image
+      - "Full stack is heavy: PostgreSQL, Redis, Nginx, and a separate container for the new Web UI"
     specs:
       ram_min_gb: null
       gpu: none
       external_deps:
+        - Python 3.11+
         - PostgreSQL
         - Redis
         - Nginx
-        - Python 3.11+
+        - Docker or Podman
+        - Kubernetes (optional)
       model_support: []
       web_port: 4444
     links:
       demo: null
       website: null
       docs: https://ibm.github.io/mcp-context-forge/
-    audience: Platform teams centralizing MCP, A2A and REST tool access for AI clients
-    confidence: 0.85
+    audience: Platform teams centralizing MCP, A2A, and REST tool access with governance
+    confidence: 0.8
     facts:
       stars: 4928
       license: Apache-2.0
@@ -121202,23 +121200,24 @@ entries:
     repo: meilisearch/meilisearch
     name: Meilisearch
     status: listed
-    tagline: Rust search engine with typo tolerance, filtering and hybrid semantic search
-    summary: Meilisearch is a search engine with a RESTful API for full-text, semantic and hybrid search, including typo tolerance, facets, sorting, synonyms and geosearch. It runs as a single binary or Docker image on port 7700, and ships an experimental MCP server at /mcp plus a LangChain vector store integration. The Community Edition is MIT licensed; sharding is in the Enterprise Edition.
+    tagline: Rust search engine with typo tolerance, filters, and hybrid semantic search
+    summary: Meilisearch is a search engine written in Rust that serves full-text, semantic and hybrid search over a REST API, with typo tolerance, filtering, facets, sorting, synonyms and geosearch. It runs as a single binary or Docker image on port 7700, and is also offered as the managed Meilisearch Cloud. It includes an experimental MCP server at /mcp, a LangChain vector store integration, and conversational search.
     categories:
       - vector-db
       - rag-knowledge
     strengths:
-      - Single binary or Docker image; quick start is one command on port 7700
-      - Typo tolerance, facets, filters, sorting, synonyms and geosearch built in
-      - Hybrid full-text plus semantic search through one REST API
-      - SDKs for JavaScript, Python, PHP, Ruby, Go and Rust, plus a React integration
+      - Single binary or Docker image; quick start needs no external database
+      - Hybrid search combines full-text and semantic results; typo tolerance built in
+      - SDKs for JavaScript, Python, PHP, Ruby, Go, Rust, plus a React integration
+      - API keys with fine-grained permissions and tenant tokens for multi-tenant apps
     weaknesses:
-      - Sharding and other advanced features need the Enterprise Edition and a commercial agreement
-      - README recommends Meilisearch Cloud over self-hosting
-      - MCP server at /mcp is marked experimental
+      - Sharding needs the Enterprise Edition, with a commercial agreement for production
+      - Native MCP server is marked experimental
+      - Indexing is asynchronous, so new documents may not be searchable immediately
+      - License detected as NOASSERTION; README badge says MIT, Enterprise terms differ
     specs:
       ram_min_gb: null
-      gpu: none
+      gpu: unknown
       external_deps: []
       model_support:
         - embedding models for semantic search (providers unknown)
@@ -121227,7 +121226,7 @@ entries:
       demo: https://where2watch.meilisearch.com/
       website: https://www.meilisearch.com
       docs: https://www.meilisearch.com/docs
-    audience: Developers adding site, app or product search, self-hosted or managed
+    audience: Developers adding fast site or app search, including hybrid and semantic search
     confidence: 0.8
     facts:
       stars: 60081
@@ -122562,39 +122561,40 @@ entries:
     repo: itzcrazykns/vane
     name: Vane
     status: listed
-    tagline: Self-hosted answer engine with cited sources over SearXNG
-    summary: Next.js answer engine (formerly Perplexica) that runs searches through a bundled SearXNG instance, then answers with citations using Ollama, OpenAI-compatible servers, OpenAI, Anthropic, Gemini or Groq models. Offers Speed, Balanced and Quality modes, web, discussion and academic sources, image and video search, file uploads and a search API. One container on port 3000; a slim image uses your own SearXNG.
+    tagline: Self-hosted AI answering engine with cited web search via SearxNG
+    summary: Vane answers questions by running web searches through SearxNG and passing the results to a local model (Ollama, Lemonade, OpenAI-compatible servers) or a cloud model (OpenAI, Claude, Gemini, Groq). Answers come with cited sources. It has Speed, Balanced and Quality modes, source selection (web, discussions, academic), file upload Q&A, image and video search, and an HTTP search API. It is a Next.js app that keeps search history locally.
     categories:
       - rag-knowledge
     strengths:
-      - Single Docker image bundles SearXNG; no search API key needed
-      - Local models via Ollama or any OpenAI-compatible server, plus cloud providers
-      - Browser search-engine shortcut via /?q=%s and a REST search API
-      - Slim image works with an existing SearXNG (JSON format and Wolfram Alpha enabled)
+      - Default Docker image bundles SearxNG, so one command starts a working instance
+      - Works with Ollama, OpenAI-compatible servers, OpenAI, Claude, Gemini and Groq
+      - Answers include cited sources; three search modes trade speed for depth
+      - Exposes an HTTP search API and a browser search-engine shortcut
     weaknesses:
-      - No authentication yet; listed as an upcoming feature
-      - Own-SearXNG setups must enable JSON output and Wolfram Alpha or searches fail
-      - Tavily and Exa search backends are marked coming soon
-      - Ollama on Linux must listen on 0.0.0.0 for the container to reach it
+      - Authentication is listed as an upcoming feature, so no built-in user accounts
+      - Tavily and Exa search backends are not yet supported; SearxNG only
+      - Own SearxNG needs JSON format and Wolfram Alpha enabled
+      - Local model connections from Docker need manual host URL and bind address fixes
     specs:
       ram_min_gb: null
-      gpu: none
+      gpu: optional
       external_deps:
-        - SearXNG (bundled in the default image)
-        - LLM provider (Ollama, OpenAI-compatible server or cloud API)
+        - SearxNG (bundled in default Docker image)
+        - Ollama or a cloud LLM provider API
       model_support:
         - Ollama
+        - Lemonade
+        - OpenAI-compatible servers
         - OpenAI
         - Anthropic Claude
         - Google Gemini
         - Groq
-        - OpenAI-compatible servers (e.g. Lemonade)
       web_port: 3000
     links:
       demo: null
       website: null
-      docs: null
-    audience: Self-hosters replacing Perplexity with local models
+      docs: https://github.com/ItzCrazyKns/Vane/tree/master/docs/installation
+    audience: Self-hosters wanting a private, Perplexity-style search with local or API models
     confidence: 0.85
     facts:
       stars: 38388

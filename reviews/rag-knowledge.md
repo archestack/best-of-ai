@@ -1047,20 +1047,20 @@ Takes a research topic or paper PDF and runs deterministic source retrieval, the
 <a name="vane"></a>
 ### #&#8288;59 [Vane](https://github.com/itzcrazykns/vane) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: widely used (93) · Freshness: active (95) · Maintenance: weak (13) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 38k · MIT · Dec 2026</sub>
 
-**Self-hosted answer engine with cited sources over SearXNG.**
+**Self-hosted AI answering engine with cited web search via SearxNG.**
 
-Next.js answer engine (formerly Perplexica) that runs searches through a bundled SearXNG instance, then answers with citations using Ollama, OpenAI-compatible servers, OpenAI, Anthropic, Gemini or Groq models. Offers Speed, Balanced and Quality modes, web, discussion and academic sources, image and video search, file uploads and a search API. One container on port 3000; a slim image uses your own SearXNG.
+Vane answers questions by running web searches through SearxNG and passing the results to a local model (Ollama, Lemonade, OpenAI-compatible servers) or a cloud model (OpenAI, Claude, Gemini, Groq). Answers come with cited sources. It has Speed, Balanced and Quality modes, source selection (web, discussions, academic), file upload Q&A, image and video search, and an HTTP search API. It is a Next.js app that keeps search history locally.
 
-- **+** Single Docker image bundles SearXNG; no search API key needed
-- **+** Local models via Ollama or any OpenAI-compatible server, plus cloud providers
-- **+** Browser search-engine shortcut via /?q=%s and a REST search API
-- **+** Slim image works with an existing SearXNG (JSON format and Wolfram Alpha enabled)
-- **−** No authentication yet; listed as an upcoming feature
-- **−** Own-SearXNG setups must enable JSON output and Wolfram Alpha or searches fail
-- **−** Tavily and Exa search backends are marked coming soon
-- **−** Ollama on Linux must listen on 0.0.0.0 for the container to reach it
+- **+** Default Docker image bundles SearxNG, so one command starts a working instance
+- **+** Works with Ollama, OpenAI-compatible servers, OpenAI, Claude, Gemini and Groq
+- **+** Answers include cited sources; three search modes trade speed for depth
+- **+** Exposes an HTTP search API and a browser search-engine shortcut
+- **−** Authentication is listed as an upcoming feature, so no built-in user accounts
+- **−** Tavily and Exa search backends are not yet supported; SearxNG only
+- **−** Own SearxNG needs JSON format and Wolfram Alpha enabled
+- **−** Local model connections from Docker need manual host URL and bind address fixes
 
-<sub>no GPU · Docker + Compose · Needs SearXNG (bundled in the default image), LLM provider (Ollama, OpenAI-compatible server or cloud API) · Models: Ollama, OpenAI, Anthropic Claude, Google Gemini, Groq · port 3000 · [Repo](https://github.com/itzcrazykns/vane) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/vane/)</sub>
+<sub>GPU optional · Docker + Compose · Needs SearxNG (bundled in default Docker image), Ollama or a cloud LLM provider API · Models: Ollama, Lemonade, OpenAI-compatible servers, OpenAI, Anthropic Claude · port 3000 · [Repo](https://github.com/itzcrazykns/vane) · [📖 Docs ↗](https://github.com/ItzCrazyKns/Vane/tree/master/docs/installation) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/vane/)</sub>
 
 <a name="obsidian-smart-connections"></a>
 ### #&#8288;60 [obsidian-smart-connections](https://github.com/brianpetro/obsidian-smart-connections) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: patchy (38) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.6k · custom license · Nov 2026</sub>

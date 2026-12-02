@@ -7,19 +7,20 @@ Workflow and integration platforms with AI steps or agent nodes, for wiring mode
 <a name="n8n"></a>
 ### 🥇 [n8n](https://github.com/n8n-io/n8n) <sub>score [95](../README.md#-how-we-rank "Score 95/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 213k · custom license · Dec 2026</sub>
 
-**Visual workflow automation with AI agent nodes and 1500+ integrations.**
+**Visual workflow builder with AI agent nodes and 1500+ integrations.**
 
-n8n is a node-based canvas for building workflows and multi-step AI agents, with JavaScript, Python and npm packages usable inside nodes. It connects to OpenAI, Anthropic, Google and open-source models, and lists 1500+ integrations and 9,000+ workflow templates. It runs self-hosted or on n8n Cloud, under the Sustainable Use License rather than an OSI license.
+n8n is a node-based workflow automation platform written in TypeScript, with AI agent and LangChain nodes alongside integrations for 1500+ services. Workflows can include JavaScript, Python and npm packages, and connect to OpenAI, Anthropic, Google or open-source models. It can be self-hosted or run in n8n's cloud, under the Sustainable Use License (fair-code, not OSI open source).
 
-- **+** 1500+ integrations and 9,000+ templates cover most common SaaS wiring
-- **+** Visual canvas with JavaScript, Python and npm code when needed
-- **+** Model-agnostic: OpenAI, Anthropic, Google or open-source models
-- **+** Supports human approvals and observability for multi-step AI workflows
-- **−** Fair-code Sustainable Use License, not OSI open source; use is restricted
-- **−** Role-based access and audit trails fall under the Enterprise License
-- **−** Documented quick start requires Docker
+- **+** 1500+ integrations and 9,000+ workflow templates
+- **+** Mixes visual nodes with JavaScript, Python and npm packages
+- **+** Not tied to one model provider: OpenAI, Anthropic, Google or open models
+- **+** Supports human approval steps in AI workflows
+- **−** Sustainable Use License limits commercial use; not OSI open source
+- **−** Role-based access and audit trails are tied to the Enterprise license
+- **−** Source-available fair-code license may block some self-hosting uses
+- **−** Enterprise features are separated from the community edition
 
-<sub>no GPU · Needs Docker · Models: OpenAI, Anthropic, Google, open-source models · port 5678 · [Repo](https://github.com/n8n-io/n8n) · [📖 Docs ↗](https://docs.n8n.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/n8n/)</sub>
+<sub>Needs Docker (for quick start) · Models: OpenAI, Anthropic, Google, open-source models · port 5678 · [Repo](https://github.com/n8n-io/n8n) · [📖 Docs ↗](https://docs.n8n.io) · [🌐 Site ↗](https://n8n.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/n8n/)</sub>
 
 <a name="activepieces"></a>
 ### 🥈 [Activepieces](https://github.com/activepieces/activepieces) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 26k · custom license · Dec 2026</sub>

@@ -473,20 +473,20 @@ GenieX runs GGUF models through llama.cpp, or pre-compiled Qualcomm AI Hub bundl
 <a name="mistral-rs"></a>
 ### #&#8288;27 [mistral.rs](https://github.com/ericlbuehler/mistral.rs) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.9k · MIT · Nov 2026</sub>
 
-**Rust inference engine with OpenAI and Anthropic compatible APIs.**
+**Rust engine serving local LLMs over OpenAI and Anthropic APIs.**
 
-mistral.rs is a Rust inference engine that loads Hugging Face models and GGUF files, detects architecture and chat template, and serves them via `mistralrs serve` on OpenAI-compatible /v1 and Anthropic Messages endpoints. It supports CUDA, Metal, PagedAttention, continuous batching, ISQ and UQFF quantization, and multi-GPU. It also includes a built-in web UI, Python and Rust SDKs, and a server-side agentic loop with web search, code and shell execution, and an MCP client.
+mistral.rs is a Rust inference engine that loads Hugging Face models and GGUF files and serves them with `mistralrs serve`. It exposes OpenAI-compatible `/v1` and Anthropic-compatible `/v1/messages` endpoints, a built-in web UI at `/ui`, and Prometheus metrics. It also ships Python and Rust SDKs, in-situ quantization, paged attention, and a server-side agent loop with web search, code and shell execution.
 
-- **+** Serves both OpenAI /v1 and Anthropic /v1/messages APIs from one process
-- **+** Quantization options: ISQ, UQFF, GGUF 2-8 bit, GPTQ, AWQ, HQQ, FP8, BNB
-- **+** Python and Rust SDKs allow in-process inference without running a server
-- **+** README benchmarks show higher Q8 prefill than llama.cpp on GB10, B200 and H100
-- **−** README's BF16 benchmarks show much lower Gemma 4 26B-A4B prefill than vLLM
-- **−** v0.9.5 changed memory and device-mapping options, so upgrades need migration
-- **−** Install is via a curl-to-shell script; separate wheels per accelerator for Python
-- **−** Built-in agent features (shell, code execution) add setup and sandboxing concerns
+- **+** Reads GGUF, GPTQ, AWQ, HQQ, FP8 and BNB, and quantizes Hugging Face models in situ
+- **+** Serves OpenAI and Anthropic Messages APIs, so Claude Code and Codex can use local models
+- **+** Covers text, vision, video, audio, speech, image generation and embeddings across 45+ architectures
+- **+** Built-in agent loop, MCP client, web UI, and Python and Rust SDKs
+- **−** Its own benchmarks show BF16 prefill on Gemma 4 26B-A4B far behind vLLM (2766 vs 26296 TPS, H100)
+- **−** v0.9.5 changed memory and device-mapping options, so existing configs may need migration
+- **−** Default install is a curl-to-shell script; no compose file is provided
+- **−** New architectures must be added to the loader registry, so unsupported models need an issue request
 
-<sub>GPU optional · Docker · Models: Hugging Face models, GGUF, UQFF, GPTQ, AWQ · port 1234 · [Repo](https://github.com/ericlbuehler/mistral.rs) · [📖 Docs ↗](https://docs.mistralrs.dev/) · [🌐 Site ↗](https://mistralrs.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mistral-rs/)</sub>
+<sub>GPU optional · Docker · Models: Hugging Face, GGUF, UQFF, GPTQ, AWQ · port 1234 · [Repo](https://github.com/ericlbuehler/mistral.rs) · [📖 Docs ↗](https://docs.mistralrs.dev/) · [🌐 Site ↗](https://mistralrs.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mistral-rs/)</sub>
 
 <a name="mlx-lm"></a>
 ### #&#8288;28 [mlx-lm](https://github.com/ml-explore/mlx-lm) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.8k · MIT · Dec 2026</sub>
@@ -1443,20 +1443,20 @@ xLLM is a C++ LLM inference framework with a service layer for scheduling and av
 <a name="deepinfer"></a>
 ### #&#8288;81 [deepinfer](https://github.com/deepseek-ai/deepinfer) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: widely used (90) · Freshness: active (100) · Maintenance: patchy (30) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 27k · Apache-2.0 · Dec 2026</sub>
 
-**Offline inference engine for DeepSeek-V4.1-Flash on NVIDIA SM100 and Ascend 950.**
+**Offline inference engine for DeepSeek-V4.1-Flash on SM100 GPUs and Ascend NPUs.**
 
-DeepInfer is the inference framework DeepSeek uses for its production services, released here with offline inference only. It runs DeepSeek-V4.1-Flash with custom kernels, attention data parallelism, MoE expert parallelism with load balancing, draft-token decoding, and structured outputs. A complete serving stack still needs a KV cache system, prefill/decode disaggregation and load balancing, which are not included.
+DeepInfer is DeepSeek's inference framework, released here as offline inference for DeepSeek-V4.1-Flash. It bundles custom kernels (FlashMLA, DeepGEMM, DeepEP, TileLang), attention data parallelism, MoE expert parallelism with load balancing, draft-token decoding, and batch-invariant and deterministic sampling. A full serving stack is not included: KV cache, prefill/decode disaggregation and load balancing are left out.
 
-- **+** Batch-invariant inference and deterministic sampling with a fixed seq_seed (NVIDIA only)
+- **+** Batch-invariant inference and deterministic sampling via env flags and a fixed seq_seed
 - **+** Structured outputs constrained by regex, JSON schema or EBNF grammar
 - **+** Supports both NVIDIA SM100 GPUs and Huawei Ascend 950 NPUs
-- **+** Asynchronous batch scheduling is on by default; benchmark sweep script is included
-- **−** Supports only one model: DeepSeek-V4.1-Flash
-- **−** Offline inference only; no HTTP server or API in this release
-- **−** KV cache, disaggregation and load balancing are not included
-- **−** Needs Python 3.12, GCC 13+, CUDA 13 or CANN 9.2, and a source build
+- **+** Publishes prefill and decode Pareto benchmarks with sweep instructions to reproduce them
+- **−** Supports only one model, DeepSeek-V4.1-Flash
+- **−** Offline inference only; the README describes no HTTP server or API
+- **−** KV cache, disaggregation and load balancing needed for production are not included
+- **−** Requires SM100 GPUs or Ascend 950 NPUs, CUDA 13.2+ or CANN 9.3, and a source build
 
-<sub>GPU required · Needs CUDA 13, CANN 9.2, GCC >= 13, Python 3.12, Hugging Face model download · Models: DeepSeek-V4.1-Flash · [Repo](https://github.com/deepseek-ai/deepinfer) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deepinfer/)</sub>
+<sub>GPU required · Needs Python 3.12, GCC >= 13, CUDA >= 13.2 (NVIDIA), CANN 9.3 (Ascend), Linux · Models: DeepSeek-V4.1-Flash · [Repo](https://github.com/deepseek-ai/deepinfer) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deepinfer/)</sub>
 
 <a name="mlc-llm"></a>
 ### #&#8288;82 [mlc-llm](https://github.com/mlc-ai/mlc-llm) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 23k · Apache-2.0 · Nov 2026</sub>

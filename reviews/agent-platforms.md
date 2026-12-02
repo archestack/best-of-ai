@@ -366,19 +366,20 @@ OpenResearch is a desktop app and `orx` CLI that wraps coding agents (Claude Cod
 <a name="paperclip"></a>
 ### #&#8288;21 [Paperclip](https://github.com/paperclipai/paperclip) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 119k · MIT · Dec 2026</sub>
 
-**Task manager and org chart for coordinating teams of AI coding agents.**
+**Org-chart and task-manager control plane for teams of AI coding agents.**
 
-Paperclip is a Node.js server with a React UI that orchestrates external agents (Claude Code, Codex, Cursor, Gemini CLI, OpenCode, OpenClaw, and others) as a company with an org chart, goals, budgets and approval gates. Agents are woken by heartbeats for assigned tasks or schedules, and work, comments and run history are kept per task. It supports multiple organizations per deployment, routines on cron/webhook/API triggers, shared skills, and MCP-based connections.
+Paperclip is a Node.js server with a React UI that coordinates external agents (Claude Code, Codex, Cursor, Gemini CLI, OpenCode, OpenClaw and others) as an org chart with tasks, goals and budgets. Agents wake on heartbeats, check out tasks atomically, and report spend against company, agent and project budgets with approval gates and hard stops. It also has cron/webhook routines, shared skills, MCP-based connections and multi-organization deployments.
 
-- **+** Works with many agent runtimes via adapters, plus custom processes and HTTP endpoints
+- **+** Works with many agent runtimes: Claude Code, Codex, Cursor, Gemini CLI, OpenCode, HTTP bots
 - **+** Budgets per company, agent and project with warning thresholds and hard stops
-- **+** Atomic task checkout with execution locks prevents two runs claiming one task
-- **+** Approval stages, revisioned config changes with rollback, and multi-organization separation
-- **−** Does not run models itself; needs separately configured agents and provider access
-- **−** Budget stops rely on reported spend, so in-flight work can overrun limits
-- **−** Agent Chat and chat/email connectors are experimental and need enabling
+- **+** Atomic task checkout with execution locks stops two runs claiming one task
+- **+** Approval stages, revisioned config with rollback, multiple organizations per deployment
+- **−** Orchestrates external agents; it does not run models itself
+- **−** Budget stops rely on reported spend, so in-flight work can overrun
+- **−** Agent Chat and chat/email connectors are experimental
+- **−** Large surface (org chart, governance, plugins) is heavy for single-agent use
 
-<sub>no GPU · Docker + Compose · Needs Node.js, External agent runtimes (Claude Code, Codex, etc.) · Models: Claude Code, Codex, Cursor, Gemini CLI, OpenCode · [Repo](https://github.com/paperclipai/paperclip) · [📖 Docs ↗](https://docs.paperclip.ing) · [🌐 Site ↗](https://paperclip.ing) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/paperclip/)</sub>
+<sub>no GPU · Docker + Compose · Needs Node.js, Agent CLIs or HTTP agents you bring (Claude Code, Codex, etc.) · Models: Claude Code, Codex, Cursor, Gemini CLI, OpenCode · [Repo](https://github.com/paperclipai/paperclip) · [📖 Docs ↗](https://docs.paperclip.ing) · [🌐 Site ↗](https://paperclip.ing) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/paperclip/)</sub>
 
 <a name="trigger-dev"></a>
 ### #&#8288;22 [trigger.dev](https://github.com/triggerdotdev/trigger.dev) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · Apache-2.0 · Dec 2026</sub>
@@ -527,19 +528,20 @@ Hive is a Python and Node runtime for agent colonies. A persistent queen agent d
 <a name="yuxi"></a>
 ### #&#8288;30 [yuxi](https://github.com/xerrors/yuxi) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.8k · MIT · Dec 2026</sub>
 
-**Multi-tenant agent platform with Milvus RAG, Neo4j graphs and LangGraph agents.**
+**Self-hosted enterprise agent platform with knowledge bases and team permissions.**
 
-Yuxi is a self-hosted, multi-user platform that combines document RAG (Milvus, MinerU/PaddleX/RapidOCR parsing, rerank), a Neo4j knowledge graph, and LangGraph-based agents with SubAgents, Skills, MCP and sandboxed file tools. Admins manage users, departments, model credentials and sharing scopes. The stack is Vue, FastAPI and PostgreSQL, started with Docker Compose.
+Yuxi lets teams configure shared agents from internal documents, tools and Skills, then expose them to users and departments through a web workspace or an Agents API. Knowledge bases use Milvus hybrid retrieval, with optional Neo4j graphs and RAG evaluation. Agents can spawn sub-agents, run commands in an isolated sandbox with human approval, and return files to a project workspace.
 
-- **+** Per-user, department and tenant permissions over knowledge bases, agents, Skills and models
-- **+** Built-in RAG evaluation and retrieval testing with embedding and rerank scores
-- **+** Supports MCP, Skills, SubAgents and sandboxed file output with in-browser preview
-- **+** Connects OpenAI, Anthropic, DeepSeek, Qwen and OpenAI-compatible endpoints such as vLLM
-- **−** Heavy stack: Milvus, Neo4j, PostgreSQL, MinerU and PaddleOCR all run in Compose
-- **−** README is mainly Chinese; English version is a separate file
-- **−** Upgrading from v0.7.1 or v0.7.2 needs downtime, backup and migration
+- **+** Per-user and per-department resource permissions, including on knowledge retrieval
+- **+** Built-in RAG evaluation with retrieval testing, reranking and QA set generation
+- **+** Exposes agents via Agents API and knowledge bases via MCP
+- **+** Usage dashboard tracks model, tool and token consumption
+- **−** README and UI are primarily Chinese; English README is a separate file
+- **−** Setup expects a SiliconFlow API key for initialization
+- **−** Stack includes several services such as Milvus and Neo4j, so footprint is large
+- **−** Third-party image licenses need review before commercial redistribution
 
-<sub>Docker + Compose · Needs Docker Compose, Milvus, Neo4j, PostgreSQL, MinerU, PaddleOCR, LangGraph, LLM API · Models: OpenAI, Anthropic, DeepSeek, Qwen, SiliconFlow · port 5173 · [Repo](https://github.com/xerrors/yuxi) · [📖 Docs ↗](https://xerrors.github.io/Yuxi/intro/quick-start) · [🌐 Site ↗](https://xerrors.github.io/Yuxi/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/yuxi/)</sub>
+<sub>Docker + Compose · Needs Docker Compose v2, Milvus, Neo4j, SiliconFlow API key · Models: SiliconFlow, configurable model providers · port 5050 · [Repo](https://github.com/xerrors/yuxi) · [▶️ Demo ↗](https://www.bilibili.com/video/BV1erE26iEgv/) · [📖 Docs ↗](https://xerrors.github.io/Yuxi/) · [🌐 Site ↗](https://xerrors.github.io/Yuxi/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/yuxi/)</sub>
 
 <a name="reef"></a>
 ### #&#8288;31 [reef](https://github.com/human-agent-society/reef) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.6k · Apache-2.0 · Dec 2026</sub>

@@ -1098,20 +1098,20 @@ OpenUI defines OpenUI Lang, a compact streaming-first language that models emit 
 <a name="langchain4j"></a>
 ### #&#8288;62 [langchain4j](https://github.com/langchain4j/langchain4j) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · Apache-2.0 · Dec 2026</sub>
 
-**Java library for building LLM apps with unified provider and vector store APIs.**
+**Java library for building LLM apps and agents with tools, RAG and memory.**
 
-LangChain4j is a Java library that puts 20+ LLM providers and 30+ embedding stores behind one API, so providers can be swapped without rewriting code. It covers prompt templating, chat memory, function calling, RAG pipelines and agents, with integrations for Quarkus, Spring Boot, Helidon and Micronaut. It is independent of the Python LangChain project.
+LangChain4j is a Java library (Java 17+) that wraps 20+ LLM providers and 40+ embedding stores behind one API. You declare an AI Service as a Java interface and it handles tool calls, chat memory, RAG, structured outputs, guardrails and agent workflows. It integrates with Quarkus, Spring Boot, Helidon, Micronaut and Jakarta EE. It is independent of the Python LangChain.
 
-- **+** Unified API across 20+ LLM providers and 30+ embedding stores
-- **+** Integrates with Quarkus, Spring Boot, Helidon and Micronaut
-- **+** Covers prompt templates, chat memory, tool calling, RAG and agents
-- **+** Separate examples repo with plain Java and framework samples
-- **−** JVM only; no Python or JavaScript support
-- **−** README says some features are still being worked on
-- **−** Quarkus, Helidon and Micronaut support is in separate dependencies
-- **−** Documentation chatbot is marked experimental
+- **+** Interface-based AI Services with annotated tools and typed structured outputs, in plain Java
+- **+** 20+ LLM providers and 40+ vector stores behind one API
+- **+** Official integrations for Quarkus, Spring Boot, Helidon, Micronaut and Jakarta EE
+- **+** Includes MCP, A2A, guardrails, observability and mock-model testing support
+- **−** JVM only: Java 17 or newer, with Kotlin coroutine support as the one other language
+- **−** Modules marked -beta and @Experimental APIs can change between releases
+- **−** Minor releases about every three weeks, so version alignment through the BOM is needed
+- **−** Feature support such as tool calling and multimodal input varies by provider integration
 
-<sub>no GPU · Needs JVM, LLM provider API · Models: OpenAI, Google Vertex AI, Pinecone, Milvus · [Repo](https://github.com/langchain4j/langchain4j) · [📖 Docs ↗](https://docs.langchain4j.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/langchain4j/)</sub>
+<sub>no GPU · Needs Java 17+, Maven or Gradle, LLM provider API or local model such as Ollama · Models: OpenAI, Anthropic, Google Gemini, Amazon Bedrock, Azure OpenAI · [Repo](https://github.com/langchain4j/langchain4j) · [▶️ Demo ↗](https://chat.langchain4j.dev/) · [📖 Docs ↗](https://docs.langchain4j.dev/get-started) · [🌐 Site ↗](https://docs.langchain4j.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/langchain4j/)</sub>
 
 <a name="voltagent"></a>
 ### #&#8288;63 [voltagent](https://github.com/voltagent/voltagent) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Nov 2026</sub>
@@ -2781,20 +2781,20 @@ Drives a Mac toward a plain-English goal by reading the screen with Vision OCR a
 <a name="agent-framework"></a>
 ### #&#8288;156 [agent-framework](https://github.com/microsoft/agent-framework) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: niche (0) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 94 · MIT · Dec 2026</sub>
 
-**Microsoft's Python and .NET framework for agents and multi-agent workflows.**
+**Microsoft's Python and .NET framework for multi-agent workflows with checkpointing.**
 
-Microsoft Agent Framework is a code-first library for building agents and graph-based multi-agent workflows in Python and .NET. Workflows support sequential, concurrent, handoff and group patterns, with checkpointing, streaming and human-in-the-loop. It includes middleware, OpenTelemetry tracing, YAML declarative agents, and a DevUI for testing. It is positioned as the successor path for Semantic Kernel and AutoGen users.
+Microsoft Agent Framework is a library for building agents and graph-based multi-agent workflows in Python and .NET, with a separate Go SDK. It supports sequential, concurrent, handoff and group orchestration, plus middleware, checkpointing, human-in-the-loop, OpenTelemetry tracing, YAML declarative agents and a DevUI. Providers include Microsoft Foundry, Azure OpenAI, OpenAI and the GitHub Copilot SDK.
 
-- **+** Same agent and workflow APIs in Python and .NET, with a separate Go SDK
+- **+** Same agent and workflow APIs in Python and .NET, installed via pip or NuGet
 - **+** Graph workflows with checkpointing, streaming, human-in-the-loop and time-travel
-- **+** Built-in OpenTelemetry tracing and a middleware pipeline
+- **+** Built-in OpenTelemetry tracing and a middleware pipeline for request handling
 - **+** Migration guides from Semantic Kernel and AutoGen
-- **−** Quickstarts target Microsoft Foundry and Azure credentials; other providers need extra setup
-- **−** Durable Task and Azure Functions hosting live in a separate extension repo
-- **−** Experimental features sit in a separate lab package
-- **−** Go SDK is maintained in a different repository
+- **−** Quickstarts target Microsoft Foundry and Azure credentials first
+- **−** Go SDK lives in a separate repository
+- **−** Durable Task and Azure Functions samples are in a separate extension repo
+- **−** Foundry hosted agents deployment ties hosting to Microsoft infrastructure
 
-<sub>no GPU · Needs Microsoft Foundry or Azure OpenAI or OpenAI (LLM provider), Azure CLI (for az login in quickstart) · Models: Microsoft Foundry, Azure OpenAI, OpenAI, GitHub Copilot SDK · [Repo](https://github.com/microsoft/agent-framework) · [📖 Docs ↗](https://learn.microsoft.com/en-us/agent-framework/) · [🌐 Site ↗](https://devblogs.microsoft.com/agent-framework/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agent-framework/)</sub>
+<sub>Needs Microsoft Foundry or other LLM provider credentials, Azure CLI (az login) for Azure auth · Models: Microsoft Foundry, Azure OpenAI, OpenAI, GitHub Copilot SDK · [Repo](https://github.com/microsoft/agent-framework) · [📖 Docs ↗](https://learn.microsoft.com/en-us/agent-framework/) · [🌐 Site ↗](https://devblogs.microsoft.com/agent-framework/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agent-framework/)</sub>
 
 <a name="openmanus"></a>
 ### #&#8288;157 [openmanus](https://github.com/foundationagents/openmanus) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: widely used (97) · Freshness: recent (65) · Maintenance: weak (24) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 59k · MIT · Aug 2026</sub>

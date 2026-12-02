@@ -43,19 +43,20 @@ Qdrant is a Rust vector database exposing REST (OpenAPI 3.0) and gRPC on port 63
 <a name="meilisearch"></a>
 ### 🥉 [Meilisearch](https://github.com/meilisearch/meilisearch) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 60k · custom license · Nov 2026</sub>
 
-**Rust search engine with typo tolerance, filtering and hybrid semantic search.**
+**Rust search engine with typo tolerance, filters, and hybrid semantic search.**
 
-Meilisearch is a search engine with a RESTful API for full-text, semantic and hybrid search, including typo tolerance, facets, sorting, synonyms and geosearch. It runs as a single binary or Docker image on port 7700, and ships an experimental MCP server at /mcp plus a LangChain vector store integration. The Community Edition is MIT licensed; sharding is in the Enterprise Edition.
+Meilisearch is a search engine written in Rust that serves full-text, semantic and hybrid search over a REST API, with typo tolerance, filtering, facets, sorting, synonyms and geosearch. It runs as a single binary or Docker image on port 7700, and is also offered as the managed Meilisearch Cloud. It includes an experimental MCP server at /mcp, a LangChain vector store integration, and conversational search.
 
-- **+** Single binary or Docker image; quick start is one command on port 7700
-- **+** Typo tolerance, facets, filters, sorting, synonyms and geosearch built in
-- **+** Hybrid full-text plus semantic search through one REST API
-- **+** SDKs for JavaScript, Python, PHP, Ruby, Go and Rust, plus a React integration
-- **−** Sharding and other advanced features need the Enterprise Edition and a commercial agreement
-- **−** README recommends Meilisearch Cloud over self-hosting
-- **−** MCP server at /mcp is marked experimental
+- **+** Single binary or Docker image; quick start needs no external database
+- **+** Hybrid search combines full-text and semantic results; typo tolerance built in
+- **+** SDKs for JavaScript, Python, PHP, Ruby, Go, Rust, plus a React integration
+- **+** API keys with fine-grained permissions and tenant tokens for multi-tenant apps
+- **−** Sharding needs the Enterprise Edition, with a commercial agreement for production
+- **−** Native MCP server is marked experimental
+- **−** Indexing is asynchronous, so new documents may not be searchable immediately
+- **−** License detected as NOASSERTION; README badge says MIT, Enterprise terms differ
 
-<sub>no GPU · Docker · Models: embedding models for semantic search (providers unknown) · port 7700 · [Repo](https://github.com/meilisearch/meilisearch) · [▶️ Demo ↗](https://where2watch.meilisearch.com/) · [📖 Docs ↗](https://www.meilisearch.com/docs) · [🌐 Site ↗](https://www.meilisearch.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/meilisearch/)</sub>
+<sub>Docker · Models: embedding models for semantic search (providers unknown) · port 7700 · [Repo](https://github.com/meilisearch/meilisearch) · [▶️ Demo ↗](https://where2watch.meilisearch.com/) · [📖 Docs ↗](https://www.meilisearch.com/docs) · [🌐 Site ↗](https://www.meilisearch.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/meilisearch/)</sub>
 
 <a name="leann"></a>
 ### #&#8288;4 [leann](https://github.com/startrail-org/leann) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · MIT · Nov 2026</sub>

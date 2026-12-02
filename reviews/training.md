@@ -1135,20 +1135,20 @@ SetFit fine-tunes a pretrained Sentence Transformer body plus a classification h
 <a name="gpt-neox"></a>
 ### #&#8288;64 [gpt-neox](https://github.com/eleutherai/gpt-neox) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: popular (72) · Freshness: recent (70) · Maintenance: fair (56) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.5k · Apache-2.0 · Dec 2026</sub>
 
-**EleutherAI's Megatron/DeepSpeed library for pretraining large language models.**
+**Library for pretraining billion-parameter language models on GPU clusters.**
 
-GPT-NeoX is a training library for autoregressive language models with billions of parameters, built on NVIDIA Megatron and DeepSpeed with ZeRO and 3D parallelism. It launches through Slurm, MPI, pdsh or the IBM Job Step Manager and runs on NVIDIA and AMD GPUs. The README says it targets from-scratch large-scale training and recommends Hugging Face transformers for generic inference.
+GPT-NeoX is EleutherAI's training library for autoregressive language models, built on NVIDIA Megatron-LM and DeepSpeed (via the DeeperSpeed fork). It provides ZeRO and 3D parallelism, flash attention, Transformer Engine support, and preset configs for Pythia, PaLM, Falcon and LLaMA 1 and 2. Jobs are launched with deepy.py from a YAML config through Slurm, MPI or pdsh.
 
-- **+** Used by 40+ organizations to train 50+ models, including Pythia and StableLM
-- **+** ZeRO and 3D parallelism, flash attention, Transformer Engine, rotary and ALiBi embeddings
+- **+** Used to train Pythia, StableLM and RedPajama-INCITE; run at scale on NVIDIA and AMD GPUs
+- **+** ZeRO and 3D parallelism with Slurm, MPI, pdsh and IBM Job Step Manager launchers
 - **+** Preset configs for Pythia, PaLM, Falcon and LLaMA 1 and 2
 - **+** Exports to Hugging Face; logs to WandB, Comet or TensorBoard
-- **−** Not meant for small-scale training or generic inference, per the README
-- **−** Depends on DeeperSpeed, a DeepSpeed fork; environment isolation strongly advised
-- **−** Tested on Python 3.8-3.10 and PyTorch 1.8-2.0; other versions not guaranteed
-- **−** Last tagged release is from March 2023
+- **−** README says it is the wrong tool unless training billion-parameter models from scratch
+- **−** Last tagged release is from 2023-03, so users track the main branch
+- **−** Tested mainly on Python 3.8-3.10 and PyTorch 1.8-2.0 per README
+- **−** Needs the DeeperSpeed fork; isolated environment required to avoid breaking other DeepSpeed projects
 
-<sub>GPU required · Docker + Compose · Needs PyTorch, DeeperSpeed, Slurm, MPI or pdsh for multi-node, Flash Attention (optional), Transformer Engine (optional), WandB, Comet or TensorBoard (optional) · Models: GPT-NeoX, Pythia, LLaMA 1 and 2, Falcon, PaLM · [Repo](https://github.com/eleutherai/gpt-neox) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/gpt-neox/)</sub>
+<sub>GPU required · Docker + Compose · Needs DeeperSpeed, PyTorch, Slurm, MPI or pdsh (multi-node), Flash-Attention (optional), Transformer Engine (optional) · Models: GPT-NeoX, Pythia, PaLM, Falcon, LLaMA 1 and 2 · [Repo](https://github.com/eleutherai/gpt-neox) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/gpt-neox/)</sub>
 
 <a name="rllm"></a>
 ### #&#8288;65 [rllm](https://github.com/rllm-org/rllm) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (65) · Freshness: active (97) · Maintenance: weak (30) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.9k · Apache-2.0 · Nov 2026</sub>
