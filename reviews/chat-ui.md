@@ -5,7 +5,7 @@ Web front-ends for local or API models, usually with user accounts, chat history
 <sub>🌐 Also on the web: [Chat UIs on archestack.com](https://archestack.com/best-of-ai/chat-ui/), each project on its own page.</sub>
 
 <a name="onyx"></a>
-### 🥇 [Onyx](https://github.com/onyx-dot-app/onyx) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 34k · custom license · Dec 2026</sub>
+### 🥇 [Onyx](https://github.com/onyx-dot-app/onyx) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 34k · custom license · Dec 2026</sub>
 
 **Team knowledge search and chat that indexes 50+ connected apps with permissions.**
 
@@ -59,7 +59,7 @@ LobeHub is a TypeScript (Next.js plus Vite SPA) web app for running agents and a
 <sub>no GPU · Docker + Compose · Needs PostgreSQL, Redis, RustFS, SearXNG · Models: 40+ providers, local models · port 3210 · [Repo](https://github.com/lobehub/lobehub) · [📖 Docs ↗](https://lobehub.com/docs/usage/start) · [🌐 Site ↗](https://lobehub.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/lobehub/)</sub>
 
 <a name="assistant-ui"></a>
-### #&#8288;4 [assistant-ui](https://github.com/assistant-ui/assistant-ui) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · MIT · Dec 2026</sub>
+### #&#8288;4 [assistant-ui](https://github.com/assistant-ui/assistant-ui) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · MIT · Dec 2026</sub>
 
 **React library of chat UI primitives for building AI chat interfaces.**
 
@@ -95,7 +95,7 @@ AnythingLLM ingests documents (PDF, TXT, DOCX and others) into workspaces and an
 <sub>GPU optional · Docker + Compose · Needs Docker (for server install), LLM provider (local or API) · Models: llama.cpp-compatible models, OpenAI, Anthropic, Azure OpenAI, AWS Bedrock · [Repo](https://github.com/mintplex-labs/anything-llm) · [📖 Docs ↗](https://docs.anythingllm.com) · [🌐 Site ↗](https://anythingllm.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/anything-llm/)</sub>
 
 <a name="librechat"></a>
-### #&#8288;6 [LibreChat](https://github.com/librechat-ai/librechat) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 48k · MIT · Nov 2026</sub>
+### #&#8288;6 [LibreChat](https://github.com/librechat-ai/librechat) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 48k · MIT · Dec 2026</sub>
 
 **Self-hosted multi-provider chat UI with agents, MCP tools and multi-user auth.**
 
@@ -274,25 +274,8 @@ Odysseus is a self-hosted web workspace that combines chat with local or API mod
 
 <sub>GPU optional · Docker + Compose · Needs Docker, Docker Compose · Models: local models, API models, MCP · port 7011 · [Repo](https://github.com/odysseus-dev/odysseus) · [▶️ Demo ↗](https://odysseus-dev.github.io/odysseus/) · [📖 Docs ↗](https://github.com/odysseus-dev/odysseus/blob/dev/website/setup.md) · [🌐 Site ↗](https://odysseus-dev.github.io/odysseus/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/odysseus/)</sub>
 
-<a name="jupyter-ai"></a>
-### #&#8288;16 [jupyter-ai](https://github.com/jupyterlab/jupyter-ai) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (49) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.5k · BSD-3-Clause · Nov 2026</sub>
-
-**JupyterLab chat extension that connects ACP coding agents to notebooks.**
-
-Jupyter AI adds a chat panel to JupyterLab that talks to external agents over the Agent Client Protocol, including Claude, Codex, GitHub Copilot, Gemini, Goose, Kiro, Mistral Vibe and OpenCode. Agents can read and write files, run terminal commands and edit notebooks through a built-in Jupyter MCP server, with approval prompts before writes and commands. Custom MCP servers and personas can be added.
-
-- **+** Supports many agents via ACP, auto-detected once their dependencies are installed
-- **+** Agents must request approval before writing files or running commands
-- **+** Drag and drop files or notebook cells into chat as context
-- **+** Real-time shared chats between users on the same server
-- **−** Does not run models itself; requires installing a separate agent
-- **−** Tied to JupyterLab, not usable outside it
-- **−** Project is still under incubation in the JupyterLab organization
-
-<sub>Needs JupyterLab, An ACP-compatible agent (e.g. Claude, Codex, Gemini, OpenCode) · Models: Claude, Codex, GitHub Copilot, Gemini, Goose · [Repo](https://github.com/jupyterlab/jupyter-ai) · [📖 Docs ↗](https://jupyter-ai.readthedocs.io/en/stable/getting-started.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/jupyter-ai/)</sub>
-
 <a name="chat-ollama"></a>
-### #&#8288;17 [chat-ollama](https://github.com/sugarforever/chat-ollama) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (42) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · custom license · Nov 2026</sub>
+### #&#8288;16 [chat-ollama](https://github.com/sugarforever/chat-ollama) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (42) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · custom license · Dec 2026</sub>
 
 **Self-hosted chat app with knowledge bases and MCP tools on SQLite.**
 
@@ -310,7 +293,7 @@ ChatOllama is a SvelteKit/TypeScript chat workspace that runs as one Node.js ser
 <sub>no GPU · Docker + Compose · Needs OpenAI-compatible chat endpoint, OpenAI-compatible embedding endpoint (for knowledge bases), Node.js 24.22.2 and pnpm 10.8.1 (non-Docker install) · Models: OpenAI-compatible APIs, Ollama (via /v1), ChatGPT/Claude subscriptions · port 3000 · [Repo](https://github.com/sugarforever/chat-ollama) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/chat-ollama/)</sub>
 
 <a name="huggingface-chat-ui"></a>
-### #&#8288;18 [HuggingChat UI](https://github.com/huggingface/chat-ui) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: popular (73) · Freshness: active (98) · Maintenance: patchy (36) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;17 [HuggingChat UI](https://github.com/huggingface/chat-ui) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: popular (73) · Freshness: active (98) · Maintenance: patchy (36) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · Apache-2.0 · Nov 2026</sub>
 
 **SvelteKit chat front-end for OpenAI-compatible APIs, the code behind HuggingChat.**
 
@@ -328,7 +311,7 @@ Chat UI is a SvelteKit web app that talks to any OpenAI-compatible endpoint set 
 <sub>no GPU · Docker + Compose · Needs MongoDB 6/7 (embedded fallback for dev), OpenAI-compatible API endpoint · Models: OpenAI-compatible API, Hugging Face Inference Providers router, llama.cpp server, Ollama, OpenRouter · port 3000 · [Repo](https://github.com/huggingface/chat-ui) · [▶️ Demo ↗](https://huggingface.co/chat) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/huggingface-chat-ui/)</sub>
 
 <a name="synaplan"></a>
-### #&#8288;19 [synaplan](https://github.com/metadist/synaplan) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;18 [synaplan](https://github.com/metadist/synaplan) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Dec 2026</sub>
 
 **Team AI platform that answers on web, WhatsApp, email and Outlook from your files.**
 
@@ -344,6 +327,23 @@ Synaplan is a Symfony and Vue application for chat over your own documents, with
 - **−** Hosted version needs a paid plan or invitation code
 
 <sub>RAM ≥ 8 GB · GPU optional · Compose · Needs Docker Compose v2, MariaDB VECTOR or Qdrant, Redis, Ollama (optional) · Models: Ollama, OpenAI, Anthropic, Google, Mistral · port 5173 · [Repo](https://github.com/metadist/synaplan) · [▶️ Demo ↗](https://web.synaplan.com/) · [📖 Docs ↗](https://docs.synaplan.com/) · [🌐 Site ↗](https://www.synaplan.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/synaplan/)</sub>
+
+<a name="jupyter-ai"></a>
+### #&#8288;19 [jupyter-ai](https://github.com/jupyterlab/jupyter-ai) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: known (49) · Freshness: active (100) · Maintenance: fair (59) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.5k · BSD-3-Clause · Nov 2026</sub>
+
+**JupyterLab chat extension that connects ACP coding agents to notebooks.**
+
+Jupyter AI adds a chat panel to JupyterLab that talks to external agents over the Agent Client Protocol, including Claude, Codex, GitHub Copilot, Gemini, Goose, Kiro, Mistral Vibe and OpenCode. Agents can read and write files, run terminal commands and edit notebooks through a built-in Jupyter MCP server, with approval prompts before writes and commands. Custom MCP servers and personas can be added.
+
+- **+** Supports many agents via ACP, auto-detected once their dependencies are installed
+- **+** Agents must request approval before writing files or running commands
+- **+** Drag and drop files or notebook cells into chat as context
+- **+** Real-time shared chats between users on the same server
+- **−** Does not run models itself; requires installing a separate agent
+- **−** Tied to JupyterLab, not usable outside it
+- **−** Project is still under incubation in the JupyterLab organization
+
+<sub>Needs JupyterLab, An ACP-compatible agent (e.g. Claude, Codex, Gemini, OpenCode) · Models: Claude, Codex, GitHub Copilot, Gemini, Goose · [Repo](https://github.com/jupyterlab/jupyter-ai) · [📖 Docs ↗](https://jupyter-ai.readthedocs.io/en/stable/getting-started.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/jupyter-ai/)</sub>
 
 <a name="deeix-chat"></a>
 ### #&#8288;20 [deeix-chat](https://github.com/deeix-ai/deeix-chat) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · Apache-2.0 · Nov 2026</sub>
@@ -454,7 +454,7 @@ NextChat is a Next.js chat front-end that talks to hosted APIs (OpenAI, Azure, A
 <sub>no GPU · Docker + Compose · Needs OpenAI or other LLM API key, Node.js >= 18, Docker >= 20 (optional), UpStash (optional, chat sync) · Models: OpenAI, Azure OpenAI, Anthropic Claude, Google Gemini, DeepSeek · port 3000 · [Repo](https://github.com/chatgptnextweb/nextchat) · [▶️ Demo ↗](https://app.nextchat.club) · [🌐 Site ↗](https://nextchat.club) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/nextchat/)</sub>
 
 <a name="generative-ai-use-cases"></a>
-### #&#8288;26 [generative-ai-use-cases](https://github.com/aws-samples/generative-ai-use-cases) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT-0 · Dec 2026</sub>
+### #&#8288;26 [generative-ai-use-cases](https://github.com/aws-samples/generative-ai-use-cases) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: fair (62) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT-0 · Dec 2026</sub>
 
 **AWS CDK web app with business generative AI use cases on Amazon Bedrock.**
 
@@ -471,8 +471,26 @@ GenU is a web application deployed to your AWS account with CDK. It provides cha
 
 <sub>no GPU · Compose · Needs AWS account, Amazon Bedrock, AWS CDK, Amazon Cognito, Node.js/npm · Models: Amazon Bedrock models · [Repo](https://github.com/aws-samples/generative-ai-use-cases) · [📖 Docs ↗](https://aws-samples.github.io/generative-ai-use-cases/index.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/generative-ai-use-cases/)</sub>
 
+<a name="mirrai"></a>
+### #&#8288;27 [mirrai](https://github.com/ch1rpys/mirrai) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Dec 2026</sub>
+
+**Rebuilds a person's chat persona from uploaded logs, with a built-in goodbye flow.**
+
+Mirrai takes uploaded chat logs and photos, runs a multi-stage distillation pipeline to build a structured persona, and lets you chat with it in a web UI, WeChat (ClawBot) or Feishu. It adds a six-state emotion machine, visible memory recall, a safety layer, and a graduation flow that ends with a farewell letter. Stack is React 19, Express, tRPC and PostgreSQL, with 12 LLM providers including Ollama.
+
+- **+** Supports 12 LLM providers, including Ollama for fully local inference
+- **+** Official WeChat ClawBot channel and Feishu long-connection channel, no public IP needed for Feishu
+- **+** Ships an eval harness (n-gram likelihood, overlap) plus a deterministic CI fidelity gate
+- **+** macOS and Windows installers bundle Node and PostgreSQL; Docker compose also provided
+- **−** README and UI are mainly Chinese; full internationalization is still unchecked on the roadmap
+- **−** Persona fidelity depends on real chat logs; consent of the person modeled is left to the user
+- **−** Source install needs PostgreSQL 14+ and Node 24+, plus Python 3.9+ for the distillation engine
+- **−** Phase 4 and 5 roadmap items are described as not yet implemented
+
+<sub>GPU optional · Docker + Compose · Needs PostgreSQL 14+, Node.js 24+, pnpm, Python 3.9+ (optional), Redis (optional) · Models: OpenAI, Claude, DeepSeek, Kimi, Qwen (Tongyi) · port 3000 · [Repo](https://github.com/ch1rpys/mirrai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mirrai/)</sub>
+
 <a name="sourceweft"></a>
-### #&#8288;27 [sourceweft](https://github.com/sourceweft/sourceweft) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 646 · custom license · Dec 2026</sub>
+### #&#8288;28 [sourceweft](https://github.com/sourceweft/sourceweft) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 652 · custom license · Dec 2026</sub>
 
 **Self-hosted AI workspace with sub-agents, cited knowledge sources and MCP tools.**
 
@@ -490,7 +508,7 @@ SourceWeft is a ChatGPT/NotebookLM-style workstation with a web app and macOS, W
 <sub>Docker + Compose · Needs Docker, Model provider or API key · Models: BYOK via supported model providers · port 3000 · README: alternative to ChatGPT, NotebookLM · [Repo](https://github.com/sourceweft/sourceweft) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/sourceweft/)</sub>
 
 <a name="chathub"></a>
-### #&#8288;28 [chathub](https://github.com/chathub-dev/chathub) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: weak (23) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · GPL-3.0 · Oct 2026</sub>
+### #&#8288;29 [chathub](https://github.com/chathub-dev/chathub) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: weak (23) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · GPL-3.0 · Oct 2026</sub>
 
 **Browser extension that chats with several AI chatbots side by side.**
 
@@ -506,24 +524,6 @@ ChatHub is a Chromium browser extension that puts multiple chatbots in one windo
 - **−** No tagged releases; install from the web store or build from source
 
 <sub>no GPU · Needs Chromium-based browser, Node.js with corepack and yarn (build only) · Models: ChatGPT, Gemini, Claude, Grok, DeepSeek · [Repo](https://github.com/chathub-dev/chathub) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/chathub/)</sub>
-
-<a name="mirrai"></a>
-### #&#8288;29 [mirrai](https://github.com/ch1rpys/mirrai) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Dec 2026</sub>
-
-**Rebuilds a person's chat persona from uploaded logs, with a built-in goodbye flow.**
-
-Mirrai takes uploaded chat logs and photos, runs a multi-stage distillation pipeline to build a structured persona, and lets you chat with it in a web UI, WeChat (ClawBot) or Feishu. It adds a six-state emotion machine, visible memory recall, a safety layer, and a graduation flow that ends with a farewell letter. Stack is React 19, Express, tRPC and PostgreSQL, with 12 LLM providers including Ollama.
-
-- **+** Supports 12 LLM providers, including Ollama for fully local inference
-- **+** Official WeChat ClawBot channel and Feishu long-connection channel, no public IP needed for Feishu
-- **+** Ships an eval harness (n-gram likelihood, overlap) plus a deterministic CI fidelity gate
-- **+** macOS and Windows installers bundle Node and PostgreSQL; Docker compose also provided
-- **−** README and UI are mainly Chinese; full internationalization is still unchecked on the roadmap
-- **−** Persona fidelity depends on real chat logs; consent of the person modeled is left to the user
-- **−** Source install needs PostgreSQL 14+ and Node 24+, plus Python 3.9+ for the distillation engine
-- **−** Phase 4 and 5 roadmap items are described as not yet implemented
-
-<sub>GPU optional · Docker + Compose · Needs PostgreSQL 14+, Node.js 24+, pnpm, Python 3.9+ (optional), Redis (optional) · Models: OpenAI, Claude, DeepSeek, Kimi, Qwen (Tongyi) · port 3000 · [Repo](https://github.com/ch1rpys/mirrai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mirrai/)</sub>
 
 <a name="sqlchat"></a>
 ### #&#8288;30 [sqlchat](https://github.com/sqlchat/sqlchat) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: weak (19) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.9k · MIT · Oct 2026</sub>
@@ -561,8 +561,25 @@ Bedrock Chat is a React and FastAPI chat application deployed to your AWS accoun
 
 <sub>no GPU · Needs AWS account, Amazon Bedrock, Amazon Cognito, DynamoDB, Lambda and API Gateway, CloudFront and S3, OpenSearch Serverless, Bedrock Knowledge Bases · Models: Claude, Amazon Nova, Mistral, DeepSeek R1, Meta Llama · [Repo](https://github.com/aws-samples/bedrock-chat) · [📖 Docs ↗](https://github.com/aws-samples/bedrock-chat/blob/v3/docs/ADMINISTRATOR.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/bedrock-chat/)</sub>
 
+<a name="better-chatbot"></a>
+### #&#8288;32 [better-chatbot](https://github.com/keinsaasforever/better-chatbot) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: niche (7) · Freshness: active (100) · Maintenance: fair (56) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Nov 2026</sub>
+
+**Self-hosted chat UI with agents, MCP tools, workflows and pgvector document search.**
+
+keinsaas Navigator Community Edition (formerly better-chatbot) is a Next.js chat and agent app backed by Postgres with pgvector. It supports @-mentioned agents, skills, a visual workflow builder, MCP servers over HTTP or stdio, scheduled tasks and project document retrieval. Models go through the Vercel AI Gateway by default, or through Ollama, LM Studio and other OpenAI-compatible endpoints.
+
+- **+** Project documents are chunked, embedded and searched in Postgres with pgvector, no external service
+- **+** Connects Ollama, LM Studio or any OpenAI-compatible server per account
+- **+** Visual workflow editor publishes workflows as tools callable from chat
+- **+** MIT licensed with no usage caps or telemetry stated for this edition
+- **−** Default model access needs a Vercel AI Gateway key; per-provider keys were removed in 2.0
+- **−** Team workspaces, per-member budgets, billing and Slack bot are only in the hosted edition
+- **−** Upgrade from 1.x is a one-way migration; backup is required
+
+<sub>no GPU · Docker + Compose · Needs Postgres with pgvector, Vercel AI Gateway (AI_GATEWAY_API_KEY), Supabase (file uploads, optional), Redis (optional), Inngest (optional), E2B (optional), Exa (optional), AssemblyAI (optional), Composio (optional) · Models: Vercel AI Gateway (Anthropic, OpenAI, Google, Mistral, xAI, DeepSeek, Moonshot), Ollama, LM Studio, OpenAI-compatible endpoints, TensorX · port 3000 · [Repo](https://github.com/keinsaasforever/better-chatbot) · [📖 Docs ↗](https://github.com/keinsaasforever/better-chatbot/blob/main/docs/self-hosting.md) · [🌐 Site ↗](https://keinsaas.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/better-chatbot/)</sub>
+
 <a name="chuanhuchatgpt"></a>
-### #&#8288;32 [chuanhuchatgpt](https://github.com/gaizhenbiao/chuanhuchatgpt) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: widely used (80) · Freshness: recent (76) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · GPL-3.0 · Sep 2026</sub>
+### #&#8288;33 [chuanhuchatgpt](https://github.com/gaizhenbiao/chuanhuchatgpt) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: widely used (80) · Freshness: recent (76) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · GPL-3.0 · Sep 2026</sub>
 
 **Gradio web chat UI for OpenAI, Claude, Gemini, DeepSeek and local LLMs.**
 
@@ -578,23 +595,6 @@ Chuanhu Chat is a Python and Gradio web interface for hosted APIs (OpenAI, Azure
 - **−** GPL-3.0 license restricts use in closed-source derivative products
 
 <sub>GPU optional · Docker · Needs Python, Gradio, API keys for hosted providers · Models: OpenAI, Azure OpenAI, Google Gemini, Claude, DeepSeek · [Repo](https://github.com/gaizhenbiao/chuanhuchatgpt) · [▶️ Demo ↗](https://huggingface.co/spaces/JohnSmith9982/ChuanhuChatGPT) · [📖 Docs ↗](https://github.com/GaiZhenbiao/ChuanhuChatGPT/wiki) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/chuanhuchatgpt/)</sub>
-
-<a name="better-chatbot"></a>
-### #&#8288;33 [better-chatbot](https://github.com/keinsaasforever/better-chatbot) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: niche (7) · Freshness: active (100) · Maintenance: fair (56) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Nov 2026</sub>
-
-**Self-hosted chat UI with agents, MCP tools, workflows and pgvector document search.**
-
-keinsaas Navigator Community Edition (formerly better-chatbot) is a Next.js chat and agent app backed by Postgres with pgvector. It supports @-mentioned agents, skills, a visual workflow builder, MCP servers over HTTP or stdio, scheduled tasks and project document retrieval. Models go through the Vercel AI Gateway by default, or through Ollama, LM Studio and other OpenAI-compatible endpoints.
-
-- **+** Project documents are chunked, embedded and searched in Postgres with pgvector, no external service
-- **+** Connects Ollama, LM Studio or any OpenAI-compatible server per account
-- **+** Visual workflow editor publishes workflows as tools callable from chat
-- **+** MIT licensed with no usage caps or telemetry stated for this edition
-- **−** Default model access needs a Vercel AI Gateway key; per-provider keys were removed in 2.0
-- **−** Team workspaces, per-member budgets, billing and Slack bot are only in the hosted edition
-- **−** Upgrade from 1.x is a one-way migration; backup is required
-
-<sub>no GPU · Docker + Compose · Needs Postgres with pgvector, Vercel AI Gateway (AI_GATEWAY_API_KEY), Supabase (file uploads, optional), Redis (optional), Inngest (optional), E2B (optional), Exa (optional), AssemblyAI (optional), Composio (optional) · Models: Vercel AI Gateway (Anthropic, OpenAI, Google, Mistral, xAI, DeepSeek, Moonshot), Ollama, LM Studio, OpenAI-compatible endpoints, TensorX · port 3000 · [Repo](https://github.com/keinsaasforever/better-chatbot) · [📖 Docs ↗](https://github.com/keinsaasforever/better-chatbot/blob/main/docs/self-hosting.md) · [🌐 Site ↗](https://keinsaas.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/better-chatbot/)</sub>
 
 <a name="lollms-webui"></a>
 ### #&#8288;34 [LoLLMs WebUI](https://github.com/parisneo/lollms-webui) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: popular (53) · Freshness: recent (70) · Maintenance: patchy (48) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.8k · Apache-2.0 · Oct 2026</sub>
@@ -651,7 +651,7 @@ G0DM0D3 is a single-file HTML chat interface that sends one prompt to many model
 <sub>GPU optional · Docker + Compose · Needs OpenRouter, Venice, Ollama, Cloudflare Pages (telemetry), Hugging Face (telemetry) · Models: OpenRouter models, Venice models, OpenAI-compatible local servers, Ollama, LM Studio · port 8000 · [Repo](https://github.com/elder-plinius/g0dm0d3) · [▶️ Demo ↗](https://godmod3.ai) · [📖 Docs ↗](https://github.com/elder-plinius/G0DM0D3/blob/main/API.md) · [🌐 Site ↗](https://godmod3.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/g0dm0d3/)</sub>
 
 <a name="claraverse"></a>
-### #&#8288;37 [ClaraVerse](https://github.com/claraverse-space/claraverse) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: known (45) · Freshness: active (92) · Maintenance: weak (8) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · custom license · Aug 2026</sub>
+### #&#8288;37 [ClaraVerse](https://github.com/claraverse-space/claraverse) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: known (45) · Freshness: active (92) · Maintenance: weak (8) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · custom license · Aug 2026</sub>
 
 **Private AI workspace with chat, agent crews, workflows and Telegram.**
 
@@ -777,7 +777,7 @@ ChatAny is a web chat client forked from ChatGPT-Next-Web that adds an image gen
 <sub>no GPU · Docker + Compose · Needs midjourney-proxy (for Midjourney), OpenAI-compatible API · Models: OpenAI API, Midjourney (via proxy), Stable Image Ultra, Stable Image Core, Stable Diffusion 3 · port 3000 · [Repo](https://github.com/chatanyteam/chatany) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/chatany/)</sub>
 
 <a name="aidea"></a>
-### #&#8288;44 [aidea](https://github.com/mylxsw/aidea) <sub>score [26](../README.md#-how-we-rank "Score 26/100. Adoption: popular (62) · Freshness: quiet (24) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.9k · MIT · Mar 2026</sub>
+### #&#8288;44 [aidea](https://github.com/mylxsw/aidea) <sub>score [26](../README.md#-how-we-rank "Score 26/100. Adoption: popular (62) · Freshness: quiet (23) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.9k · MIT · Mar 2026</sub>
 
 **Flutter client for chatting with LLMs and generating images.**
 
@@ -794,7 +794,7 @@ AIdea is a Flutter app for mobile, macOS and Windows that gives one interface to
 <sub>Docker · Needs aidea-server (Go backend) · [Repo](https://github.com/mylxsw/aidea) · [📖 Docs ↗](https://github.com/mylxsw/aidea-server/blob/main/docs/deploy.md) · [🌐 Site ↗](https://aidea.aicode.cc) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/aidea/)</sub>
 
 <a name="tavernai-v1"></a>
-### #&#8288;45 [tavernai-v1](https://github.com/tavernai/tavernai-v1) <sub>score [26](../README.md#-how-we-rank "Score 26/100. Adoption: known (36) · Freshness: recent (50) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · MIT · Jun 2026</sub>
+### #&#8288;45 [tavernai-v1](https://github.com/tavernai/tavernai-v1) <sub>score [26](../README.md#-how-we-rank "Score 26/100. Adoption: known (36) · Freshness: slowing (50) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · MIT · Jun 2026</sub>
 
 **Legacy Node.js chat and story frontend for Kobold, OpenAI, Claude.**
 
