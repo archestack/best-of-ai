@@ -400,7 +400,7 @@ Presenton generates slide decks from a prompt, an uploaded document or your own 
 <sub>GPU optional · Docker + Compose · Needs Docker, Node.js, Python 3.11, uv · Models: Ollama, LM Studio, OpenAI, Google Gemini, Vertex AI · port 5001 · [Repo](https://github.com/presenton/presenton) · [📖 Docs ↗](https://docs.presenton.ai/) · [🌐 Site ↗](https://presenton.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/presenton/)</sub>
 
 <a name="koharu"></a>
-### #&#8288;23 [koharu](https://github.com/koharu-rs/koharu) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.9k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;23 [koharu](https://github.com/koharu-rs/koharu) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.9k · Apache-2.0 · Dec 2026</sub>
 
 **Desktop manga translator with local detection, OCR, inpainting and LLM translation.**
 
@@ -526,7 +526,7 @@ AIPOCH Open-Science is a desktop app (macOS, Windows, Linux) with a standalone C
 <sub>Needs Node.js 22.13.0+ (npm install only), Python or R (optional, for notebooks) · Models: Codex subscriptions, Claude, DeepSeek, Gemini, configurable provider via API key and endpoint · [Repo](https://github.com/aipoch/open-science) · [▶️ Demo ↗](https://www.youtube.com/watch?v=to_BhE5DDMw) · [📖 Docs ↗](https://aipoch.com/docs/guides/research-packages/) · [🌐 Site ↗](https://aipoch.com/open-science) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/open-science/)</sub>
 
 <a name="openworker"></a>
-### #&#8288;30 [openworker](https://github.com/andrewyng/openworker) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: widely used (86) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 20k · MIT · Dec 2026</sub>
+### #&#8288;30 [openworker](https://github.com/andrewyng/openworker) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 20k · MIT · Dec 2026</sub>
 
 **Desktop AI coworker with approval gates, plus an SDK for agent apps.**
 
@@ -760,7 +760,7 @@ Agentero is a desktop app for managing research papers, with a PDF reader, annot
 <sub>no GPU · Needs ACP-compatible agent (e.g. Claude Code, OpenCode, Codex), webkit2gtk 4.1 on Linux (Ubuntu 22.04+), S3-compatible storage (optional sync) · Models: Any agent via ACP, Local models via ACP agents · [Repo](https://github.com/poco-ai/agentero) · [📖 Docs ↗](https://agentero-docs.poco-ai.com) · [🌐 Site ↗](https://agentero.app/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agentero/)</sub>
 
 <a name="pagekin"></a>
-### #&#8288;43 [pagekin](https://github.com/ethanyoq/pagekin) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: known (42) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · GPL-3.0 · Dec 2026</sub>
+### #&#8288;43 [pagekin](https://github.com/ethanyoq/pagekin) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: known (42) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · GPL-3.0 · Dec 2026</sub>
 
 **Desktop app for writing novels chapter by chapter with your own LLM.**
 
@@ -1227,26 +1227,8 @@ Open Cowork is an Electron app for Windows and macOS that runs an agent over a c
 
 <sub>no GPU · Needs Node.js 18+ (build from source), WSL2 (Windows, optional), Lima (macOS, optional), LLM API key · Models: Claude, OpenAI-compatible APIs, OpenRouter, GLM, MiniMax · [Repo](https://github.com/opencoworkai/open-cowork) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/open-cowork/)</sub>
 
-<a name="openfic"></a>
-### #&#8288;69 [openfic](https://github.com/syrizelink/openfic) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · Apache-2.0 · Dec 2026</sub>
-
-**AI-assisted editor for writing novels, with configurable agents and retrieval.**
-
-OpenFic is a novel-writing app that pairs an editor with configurable AI agents. It keeps worldbuilding, character and chapter data in local project storage and uses vector-based agentic RAG to retrieve earlier material in long projects. It runs as a Docker container, a pip package (Python 3.12+) or a desktop build, and connects to OpenAI-compatible providers.
-
-- **+** Prompts, agents and workflows are editable, so the writing process can be customized
-- **+** Vector retrieval aimed at projects of a million characters or more
-- **+** Project data stays local, with no cloud storage dependency
-- **+** Three install paths: Docker, pip, and desktop releases
-- **−** Aimed at fiction writing only; not suited to short copy or general text generation
-- **−** Main README is in Chinese; English is in a separate file
-- **−** Needs an external model provider or API key; no bundled local runtime is described
-- **−** No live demo or dedicated docs site is linked
-
-<sub>no GPU · Docker + Compose · Needs OpenAI-compatible LLM provider API · Models: OpenAI-compatible APIs, ChatGPT, Claude, Gemini, Kimi · port 8000 · [Repo](https://github.com/syrizelink/openfic) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openfic/)</sub>
-
 <a name="5ire"></a>
-### #&#8288;70 [5ire](https://github.com/nanbingxyz/5ire) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: popular (59) · Freshness: active (93) · Maintenance: patchy (37) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.4k · custom license · Nov 2026</sub>
+### #&#8288;69 [5ire](https://github.com/nanbingxyz/5ire) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: popular (59) · Freshness: active (93) · Maintenance: patchy (37) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.4k · custom license · Nov 2026</sub>
 
 **Desktop chat app and MCP client with local knowledge base.**
 
@@ -1264,7 +1246,7 @@ OpenFic is a novel-writing app that pairs an editor with configurable AI agents.
 <sub>Needs Python, Node.js, uv · Models: OpenAI, Azure, Anthropic, Google, Mistral · [Repo](https://github.com/nanbingxyz/5ire) · [🌐 Site ↗](https://5ire.app) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/5ire/)</sub>
 
 <a name="overlay-translator"></a>
-### #&#8288;71 [overlay-translator](https://github.com/ciddwd/overlay-translator) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: fair (77) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · Apache-2.0 · Oct 2026</sub>
+### #&#8288;70 [overlay-translator](https://github.com/ciddwd/overlay-translator) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: fair (77) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · Apache-2.0 · Oct 2026</sub>
 
 **Android app that OCRs on-screen text and overlays translations in a floating window.**
 
@@ -1280,6 +1262,24 @@ OpenFic is a novel-writing app that pairs an editor with configurable AI agents.
 - **−** Offline Sakura and Hy-MT2 take roughly 5 to 70 seconds per screen in the README's measurements
 
 <sub>no GPU · Needs Android 8.0+ (API 26), Shizuku (optional), Umi-OCR or LunaTranslator (optional), LLM or MT API keys (optional) · Models: GGUF, Sakura, Hy-MT2, Qwen, Gemma · [Repo](https://github.com/ciddwd/overlay-translator) · [🌐 Site ↗](https://overlaytranslator.top/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/overlay-translator/)</sub>
+
+<a name="openfic"></a>
+### #&#8288;71 [openfic](https://github.com/syrizelink/openfic) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · Apache-2.0 · Dec 2026</sub>
+
+**AI-assisted editor for writing novels, with configurable agents and retrieval.**
+
+OpenFic is a novel-writing app that pairs an editor with configurable AI agents. It keeps worldbuilding, character and chapter data in local project storage and uses vector-based agentic RAG to retrieve earlier material in long projects. It runs as a Docker container, a pip package (Python 3.12+) or a desktop build, and connects to OpenAI-compatible providers.
+
+- **+** Prompts, agents and workflows are editable, so the writing process can be customized
+- **+** Vector retrieval aimed at projects of a million characters or more
+- **+** Project data stays local, with no cloud storage dependency
+- **+** Three install paths: Docker, pip, and desktop releases
+- **−** Aimed at fiction writing only; not suited to short copy or general text generation
+- **−** Main README is in Chinese; English is in a separate file
+- **−** Needs an external model provider or API key; no bundled local runtime is described
+- **−** No live demo or dedicated docs site is linked
+
+<sub>no GPU · Docker + Compose · Needs OpenAI-compatible LLM provider API · Models: OpenAI-compatible APIs, ChatGPT, Claude, Gemini, Kimi · port 8000 · [Repo](https://github.com/syrizelink/openfic) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openfic/)</sub>
 
 <a name="sidekick"></a>
 ### #&#8288;72 [sidekick](https://github.com/johnbean393/sidekick) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: known (46) · Freshness: active (100) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · MIT · Sep 2026</sub>

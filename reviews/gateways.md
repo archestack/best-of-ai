@@ -77,7 +77,7 @@ New API is a Go gateway that sits in front of upstream providers such as OpenAI,
 <sub>no GPU · Docker + Compose · Needs SQLite, MySQL >=5.7.8 or PostgreSQL >=9.6, Redis (optional), ClickHouse (optional, log database) · Models: OpenAI, Anthropic, Google Gemini, Azure OpenAI, AWS Bedrock · port 3000 · [Repo](https://github.com/quantumnous/new-api) · [📖 Docs ↗](https://docs.newapi.ai/en/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/new-api/)</sub>
 
 <a name="freellmapi"></a>
-### #&#8288;5 [freellmapi](https://github.com/tashfeenahmed/freellmapi) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (97) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 62k · MIT · Dec 2026</sub>
+### #&#8288;5 [freellmapi](https://github.com/tashfeenahmed/freellmapi) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (97) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 62k · MIT · Dec 2026</sub>
 
 **OpenAI-compatible gateway pooling free-tier LLM providers with automatic failover.**
 
@@ -862,8 +862,26 @@ Agent Router, formerly Envoy AI Gateway, exposes one OpenAI-compatible API in fr
 
 <sub>no GPU · Docker · Needs Envoy Gateway, Kubernetes · Models: OpenAI, Azure OpenAI, Google Gemini, Vertex AI, AWS Bedrock · port 1975 · [Repo](https://github.com/theagentrouter/agent-router) · [📖 Docs ↗](https://theagentrouter.ai/docs) · [🌐 Site ↗](https://theagentrouter.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agent-router/)</sub>
 
+<a name="future-agi"></a>
+### #&#8288;49 [Future AGI](https://github.com/future-agi/future-agi) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (30) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · Apache-2.0 · Dec 2026</sub>
+
+**Evaluation, tracing, simulation and gateway platform for LLM agents.**
+
+Future AGI is a self-hostable platform that traces agents over OpenTelemetry, scores outputs with 50+ evaluation metrics, simulates multi-turn text and voice conversations, and applies guardrails. It includes a Go OpenAI-compatible gateway (Agent Command Center) and six prompt-optimization algorithms. The backend is Django with PostgreSQL, ClickHouse, Redis and Temporal.
+
+- **+** Covers tracing, evals, simulation, guardrails and gateway in one deployment
+- **+** OTLP tracing with instrumentors for 50+ frameworks, Python and TypeScript SDKs
+- **+** Gateway lists 100+ providers, 15 routing strategies, semantic caching and a benchmark harness
+- **+** Standalone install runs from published images with one command on 2 vCPUs and 4 GB
+- **−** Standalone data cannot be moved to Distributed or Helm later
+- **−** Distributed setup needs 4+ vCPUs, 12-16 GB, plus Kafka and PeerDB
+- **−** Many moving parts to operate: Postgres, ClickHouse, Redis, Temporal, Django and Go services
+- **−** Some features and support, such as air-gapped help, go through sales or the Enterprise edition
+
+<sub>RAM ≥ 4 GB · no GPU · Docker + Compose · Needs Docker Compose v2.24+, PostgreSQL, ClickHouse, Redis, Temporal · Models: OpenAI-compatible HTTP, 100+ providers via gateway · port 3000 · [Repo](https://github.com/future-agi/future-agi) · [▶️ Demo ↗](https://www.youtube.com/watch?v=6keOTAOUUWI) · [📖 Docs ↗](https://docs.futureagi.com) · [🌐 Site ↗](https://futureagi.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/future-agi/)</sub>
+
 <a name="openinference"></a>
-### #&#8288;49 [openinference](https://github.com/arize-ai/openinference) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;50 [openinference](https://github.com/arize-ai/openinference) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Dec 2026</sub>
 
 **OpenTelemetry tracing spec and instrumentation libraries for LLM apps and agents.**
 
@@ -880,7 +898,7 @@ OpenInference defines a specification for recording LLM calls, agents, tools, re
 <sub>no GPU · Needs OpenTelemetry-compatible backend (e.g. Arize Phoenix) · Models: OpenAI, Anthropic, AWS Bedrock, VertexAI, Google GenAI · [Repo](https://github.com/arize-ai/openinference) · [🌐 Site ↗](https://openinf.dev/spec/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openinference/)</sub>
 
 <a name="otari"></a>
-### #&#8288;50 [otari](https://github.com/mozilla-ai/otari) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (3) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;51 [otari](https://github.com/mozilla-ai/otari) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (3) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · Apache-2.0 · Dec 2026</sub>
 
 **Self-hosted LLM gateway with virtual keys, budgets and routing across 40+ providers.**
 
@@ -898,7 +916,7 @@ Otari is a Python gateway that exposes OpenAI- and Anthropic-compatible endpoint
 <sub>no GPU · Docker + Compose · Needs Docker, PostgreSQL (Compose setup), any-llm · Models: OpenAI-compatible API, Anthropic-compatible API, 40+ providers via any-llm · port 8000 · [Repo](https://github.com/mozilla-ai/otari) · [📖 Docs ↗](https://github.com/mozilla-ai/otari/blob/main/docs/index.md) · [🌐 Site ↗](https://otari.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/otari/)</sub>
 
 <a name="cost-xray"></a>
-### #&#8288;51 [cost-xray](https://github.com/tigerless-labs/cost-xray) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (61) · Freshness: active (100) · Maintenance: fair (59) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.4k · MIT · Nov 2026</sub>
+### #&#8288;52 [cost-xray](https://github.com/tigerless-labs/cost-xray) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (61) · Freshness: active (100) · Maintenance: fair (59) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.4k · MIT · Nov 2026</sub>
 
 **Per-source token and cost breakdown of Claude Code and Codex API requests.**
 
@@ -914,24 +932,6 @@ cost-xray captures the real API traffic from Claude Code and Codex through a loc
 - **−** Codex capture needs a scoped local CA; installer runs via curl-pipe-bash, macOS/Linux only
 
 <sub>no GPU · Needs mitmproxy, Claude Code or Codex, systemd (optional, Linux) · Models: Claude Code (Anthropic wire), Codex (OpenAI Responses wire) · [Repo](https://github.com/tigerless-labs/cost-xray) · [🌐 Site ↗](https://tigerless.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/cost-xray/)</sub>
-
-<a name="future-agi"></a>
-### #&#8288;52 [Future AGI](https://github.com/future-agi/future-agi) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (30) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · Apache-2.0 · Dec 2026</sub>
-
-**Evaluation, tracing, simulation and gateway platform for LLM agents.**
-
-Future AGI is a self-hostable platform that traces agents over OpenTelemetry, scores outputs with 50+ evaluation metrics, simulates multi-turn text and voice conversations, and applies guardrails. It includes a Go OpenAI-compatible gateway (Agent Command Center) and six prompt-optimization algorithms. The backend is Django with PostgreSQL, ClickHouse, Redis and Temporal.
-
-- **+** Covers tracing, evals, simulation, guardrails and gateway in one deployment
-- **+** OTLP tracing with instrumentors for 50+ frameworks, Python and TypeScript SDKs
-- **+** Gateway lists 100+ providers, 15 routing strategies, semantic caching and a benchmark harness
-- **+** Standalone install runs from published images with one command on 2 vCPUs and 4 GB
-- **−** Standalone data cannot be moved to Distributed or Helm later
-- **−** Distributed setup needs 4+ vCPUs, 12-16 GB, plus Kafka and PeerDB
-- **−** Many moving parts to operate: Postgres, ClickHouse, Redis, Temporal, Django and Go services
-- **−** Some features and support, such as air-gapped help, go through sales or the Enterprise edition
-
-<sub>RAM ≥ 4 GB · no GPU · Docker + Compose · Needs Docker Compose v2.24+, PostgreSQL, ClickHouse, Redis, Temporal · Models: OpenAI-compatible HTTP, 100+ providers via gateway · port 3000 · [Repo](https://github.com/future-agi/future-agi) · [▶️ Demo ↗](https://www.youtube.com/watch?v=6keOTAOUUWI) · [📖 Docs ↗](https://docs.futureagi.com) · [🌐 Site ↗](https://futureagi.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/future-agi/)</sub>
 
 <a name="clawmetry"></a>
 ### #&#8288;53 [clawmetry](https://github.com/vivekchand/clawmetry) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 440 · MIT · Dec 2026</sub>

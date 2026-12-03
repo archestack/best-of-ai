@@ -58,26 +58,8 @@ Four-volume open textbook on how ML systems are built, from single-machine execu
 
 <sub>[Repo](https://github.com/harvard-edge/cs249r_book) · [📖 Docs ↗](https://mlsysbook.ai/vol1/) · [🌐 Site ↗](https://mlsysbook.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/cs249r-book/)</sub>
 
-<a name="generative-ai-for-beginners"></a>
-### #&#8288;4 [generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 125k · MIT · Dec 2026</sub>
-
-**21-lesson course on building generative AI apps in Python and TypeScript.**
-
-A Microsoft Cloud Advocates course of 21 lessons, split into "Learn" concept lessons and "Build" lessons with Python and TypeScript code samples. Topics include prompt engineering, text and chat apps, embeddings search, image generation, function calling, RAG, agents, fine-tuning, and small, Mistral and Meta models. Code runs against Azure OpenAI, Microsoft Foundry Models, the OpenAI API, or Foundry Local.
-
-- **+** Covers 21 lessons from LLM basics to RAG, agents and fine-tuning
-- **+** Build lessons include code in both Python and TypeScript
-- **+** Foundry Local option runs models offline without a cloud subscription
-- **+** Translated into 50+ languages; MIT licensed
-- **−** Most samples target Azure OpenAI or OpenAI API, which need accounts and keys
-- **−** Several lessons still list video as coming soon
-- **−** Translations make a full clone large; sparse checkout is needed to avoid it
-- **−** Samples are lesson-sized, not production-ready applications
-
-<sub>no GPU · Needs Azure OpenAI Service, Microsoft Foundry Models or OpenAI API (or Foundry Local), GitHub account · Models: Azure OpenAI, OpenAI API, Microsoft Foundry Models, Foundry Local, Hugging Face open models · [Repo](https://github.com/microsoft/generative-ai-for-beginners) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/generative-ai-for-beginners/)</sub>
-
 <a name="ai-for-beginners"></a>
-### #&#8288;5 [ai-for-beginners](https://github.com/microsoft/ai-for-beginners) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 72k · MIT · Nov 2026</sub>
+### #&#8288;4 [ai-for-beginners](https://github.com/microsoft/ai-for-beginners) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 72k · MIT · Nov 2026</sub>
 
 **24-lesson AI curriculum with notebooks in PyTorch and TensorFlow.**
 
@@ -95,7 +77,7 @@ A Microsoft course covering symbolic AI, neural networks, computer vision, NLP, 
 <sub>Needs Jupyter, PyTorch, TensorFlow, Keras, OpenCV · [Repo](https://github.com/microsoft/ai-for-beginners) · [▶️ Demo ↗](https://mybinder.org/v2/gh/microsoft/ai-for-beginners/HEAD) · [📖 Docs ↗](https://learn.microsoft.com/en-us/collections/7w28iy2xrqzdj0) · [🌐 Site ↗](http://soshnikov.com/courses/ai-for-beginners/mindmap.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ai-for-beginners/)</sub>
 
 <a name="agents-towards-production"></a>
-### #&#8288;6 [agents-towards-production](https://github.com/nirdiamant/agents-towards-production) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 22k · custom license · Nov 2026</sub>
+### #&#8288;5 [agents-towards-production](https://github.com/nirdiamant/agents-towards-production) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 22k · custom license · Nov 2026</sub>
 
 **Runnable tutorials for taking LLM agents from prototype to production.**
 
@@ -110,6 +92,24 @@ A collection of 28 tutorials, each in its own folder, covering parts of a produc
 - **−** License is detected as NOASSERTION, so reuse terms are unclear
 
 <sub>GPU optional · Needs LangGraph, Redis, Mem0, Tavily, Bright Data, RunPod, Inngest, Contextual AI · [Repo](https://github.com/nirdiamant/agents-towards-production) · [🌐 Site ↗](https://www.diamant-ai.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agents-towards-production/)</sub>
+
+<a name="generative-ai-for-beginners"></a>
+### #&#8288;6 [generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 125k · MIT · Dec 2026</sub>
+
+**21-lesson course on building generative AI apps in Python and TypeScript.**
+
+A Microsoft Cloud Advocates course of 21 lessons, split into "Learn" concept lessons and "Build" lessons with Python and TypeScript code samples. Topics include prompt engineering, text and chat apps, embeddings search, image generation, function calling, RAG, agents, fine-tuning, and small, Mistral and Meta models. Code runs against Azure OpenAI, Microsoft Foundry Models, the OpenAI API, or Foundry Local.
+
+- **+** Covers 21 lessons from LLM basics to RAG, agents and fine-tuning
+- **+** Build lessons include code in both Python and TypeScript
+- **+** Foundry Local option runs models offline without a cloud subscription
+- **+** Translated into 50+ languages; MIT licensed
+- **−** Most samples target Azure OpenAI or OpenAI API, which need accounts and keys
+- **−** Several lessons still list video as coming soon
+- **−** Translations make a full clone large; sparse checkout is needed to avoid it
+- **−** Samples are lesson-sized, not production-ready applications
+
+<sub>no GPU · Needs Azure OpenAI Service, Microsoft Foundry Models or OpenAI API (or Foundry Local), GitHub account · Models: Azure OpenAI, OpenAI API, Microsoft Foundry Models, Foundry Local, Hugging Face open models · [Repo](https://github.com/microsoft/generative-ai-for-beginners) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/generative-ai-for-beginners/)</sub>
 
 <a name="ai-agents-for-beginners"></a>
 ### #&#8288;7 [ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: widely used (97) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 82k · MIT · Dec 2026</sub>
@@ -218,7 +218,7 @@ A repository of 141 self-contained example projects for building LLM apps: start
 <sub>Needs Nebius Token Factory, OpenAI API, Exa, Firecrawl, LiveKit, Pipecat, Memori · Models: Nebius Token Factory, OpenAI, Google Gemini · [Repo](https://github.com/arindam200/awesome-ai-apps) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/awesome-ai-apps/)</sub>
 
 <a name="llms-from-scratch"></a>
-### #&#8288;13 [llms-from-scratch](https://github.com/rasbt/llms-from-scratch) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: fair (53) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 109k · custom license · Nov 2026</sub>
+### #&#8288;13 [llms-from-scratch](https://github.com/rasbt/llms-from-scratch) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: fair (53) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 110k · custom license · Nov 2026</sub>
 
 **Book code for building, pretraining and finetuning a GPT-style LLM in PyTorch.**
 
@@ -1885,7 +1885,7 @@ A study curriculum laid out as a path: prep, AI engineering toolkit, ML and MLOp
 <sub>[Repo](https://github.com/hemansnation/ai-engineer-headquarters) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ai-engineer-headquarters/)</sub>
 
 <a name="ai-agents-projects-tutorials"></a>
-### #&#8288;107 [ai-agents-projects-tutorials](https://github.com/marktechpost-ai-media-inc/ai-agents-projects-tutorials) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: known (37) · Freshness: active (100) · Maintenance: patchy (41) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 3.0k · no license · Nov 2026</sub>
+### #&#8288;107 [ai-agents-projects-tutorials](https://github.com/marktechpost-ai-media-inc/ai-agents-projects-tutorials) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: known (37) · Freshness: active (100) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 3.0k · no license · Nov 2026</sub>
 
 **Jupyter notebooks and scripts for building agents, memory, and agent tooling.**
 
@@ -3057,8 +3057,24 @@ A six-lesson course (written posts, videos, and a 2+ hour full walkthrough) that
 
 <sub>no GPU · Docker + Compose · Needs Groq, ElevenLabs, Qdrant Cloud, Together AI, WhatsApp API, Google Cloud Run (optional) · Models: Llama 3.3, Llama 3.2 Vision, Whisper, FLUX · [Repo](https://github.com/neural-maze/ava-whatsapp-agent-course) · [🌐 Site ↗](https://theneuralmaze.substack.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ava-whatsapp-agent-course/)</sub>
 
+<a name="pytorch-fundamentals"></a>
+### #&#8288;173 [pytorch_fundamentals](https://github.com/analyticalrohit/pytorch_fundamentals) <sub>score [5](../README.md#-how-we-rank "Score 5/100. Adoption: niche (3) · Freshness: quiet (12) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Jan 2026</sub>
+
+**Jupyter notebook tutorial covering PyTorch tensor basics.**
+
+A single Jupyter notebook with a short README that walks through PyTorch tensors: initialization, type conversion, NumPy interop, math, matrix multiplication, broadcasting, indexing and reshaping. A companion blog post on Substack covers the same material. Dependencies install from requirements.txt.
+
+- **+** Runnable notebook covers tensor creation, indexing, reshaping and broadcasting in one file
+- **+** Includes NumPy-to-tensor conversion and batch matrix multiplication examples
+- **+** MIT licensed, with a requirements.txt for installing dependencies
+- **−** Scope stops at tensor basics; no autograd, nn modules or training loops listed
+- **−** One notebook only; no exercises or solutions listed
+- **−** No tagged release, and the README is partly newsletter promotion
+
+<sub>GPU optional · Needs PyTorch, NumPy, Jupyter · [Repo](https://github.com/analyticalrohit/pytorch_fundamentals) · [📖 Docs ↗](https://awesomeneuron.substack.com/p/pytorch-fundamentals-your-first-steps) · [🌐 Site ↗](https://awesomeneuron.substack.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pytorch-fundamentals/)</sub>
+
 <a name="philoagents-course"></a>
-### #&#8288;173 [philoagents-course](https://github.com/neural-maze/philoagents-course) <sub>score [5](../README.md#-how-we-rank "Score 5/100. Adoption: niche (15) · Freshness: quiet (0) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Oct 2025</sub>
+### #&#8288;174 [philoagents-course](https://github.com/neural-maze/philoagents-course) <sub>score [4](../README.md#-how-we-rank "Score 4/100. Adoption: niche (15) · Freshness: quiet (0) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Oct 2025</sub>
 
 **Six-module course building LLM-driven philosopher NPCs with LangGraph agentic RAG.**
 
@@ -3074,21 +3090,5 @@ A free course with code that walks through building a game simulation where NPCs
 - **−** Last commit October 2025 and no releases, so dependencies may drift
 
 <sub>no GPU · Compose · Needs Groq API, MongoDB, Opik, OpenAI API (optional, evaluation), Docker · Models: Groq-hosted LLMs, OpenAI (LLM-as-a-judge) · [Repo](https://github.com/neural-maze/philoagents-course) · [📖 Docs ↗](https://decodingml.substack.com/p/from-0-to-pro-ai-agents-roadmap) · [🌐 Site ↗](https://decodingml.substack.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/philoagents-course/)</sub>
-
-<a name="pytorch-fundamentals"></a>
-### #&#8288;174 [pytorch_fundamentals](https://github.com/analyticalrohit/pytorch_fundamentals) <sub>score [5](../README.md#-how-we-rank "Score 5/100. Adoption: niche (3) · Freshness: quiet (12) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Jan 2026</sub>
-
-**Jupyter notebook tutorial covering PyTorch tensor basics.**
-
-A single Jupyter notebook with a short README that walks through PyTorch tensors: initialization, type conversion, NumPy interop, math, matrix multiplication, broadcasting, indexing and reshaping. A companion blog post on Substack covers the same material. Dependencies install from requirements.txt.
-
-- **+** Runnable notebook covers tensor creation, indexing, reshaping and broadcasting in one file
-- **+** Includes NumPy-to-tensor conversion and batch matrix multiplication examples
-- **+** MIT licensed, with a requirements.txt for installing dependencies
-- **−** Scope stops at tensor basics; no autograd, nn modules or training loops listed
-- **−** One notebook only; no exercises or solutions listed
-- **−** No tagged release, and the README is partly newsletter promotion
-
-<sub>GPU optional · Needs PyTorch, NumPy, Jupyter · [Repo](https://github.com/analyticalrohit/pytorch_fundamentals) · [📖 Docs ↗](https://awesomeneuron.substack.com/p/pytorch-fundamentals-your-first-steps) · [🌐 Site ↗](https://awesomeneuron.substack.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pytorch-fundamentals/)</sub>
 
 <sub>Written from each project README and checked facts; see [how this works](../README.md#-how-this-works). Wrong? [Tell us](https://github.com/archestack/best-of-ai/issues/new/choose).</sub>
