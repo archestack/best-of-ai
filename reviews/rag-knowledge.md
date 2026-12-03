@@ -1153,7 +1153,7 @@ Nuxt app that has an LLM plan web searches, reads source pages, and writes a cit
 <sub>no GPU · Docker · Needs LLM provider API, Web search API (Tavily, Firecrawl, fastCRW, Google PSE, You.com, Serply or Parallel) · Models: OpenAI-compatible, SiliconFlow, DeepSeek, OpenRouter, Requesty · port 3000 · [Repo](https://github.com/anotiawang/deep-research-web-ui) · [▶️ Demo ↗](https://deep-research.ataw.top) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deep-research-web-ui/)</sub>
 
 <a name="ragent"></a>
-### #&#8288;65 [ragent](https://github.com/nageoffer/ragent) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (58) · Freshness: active (100) · Maintenance: patchy (35) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.5k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;65 [ragent](https://github.com/nageoffer/ragent) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (58) · Freshness: active (100) · Maintenance: patchy (35) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.5k · Apache-2.0 · Dec 2026</sub>
 
 **Java Agentic RAG platform with hybrid retrieval, MCP tools and admin console.**
 
@@ -1870,7 +1870,7 @@ ApeRAG is a self-hosted RAG platform with a FastAPI backend and React frontend. 
 <sub>RAM ≥ 4 GB · GPU optional · Docker + Compose · Needs PostgreSQL, Redis, Qdrant, Elasticsearch, Neo4j (optional), Docker Compose or Kubernetes with Helm · Models: unknown · port 3000 · [Repo](https://github.com/apecloud/aperag) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/aperag/)</sub>
 
 <a name="memfree"></a>
-### #&#8288;105 [memfree](https://github.com/memfreeme/memfree) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: niche (19) · Freshness: recent (78) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Jul 2026</sub>
+### #&#8288;105 [memfree](https://github.com/memfreeme/memfree) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: niche (18) · Freshness: recent (78) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Jul 2026</sub>
 
 **AI search engine over your bookmarks, files and the web, plus a UI page generator.**
 
