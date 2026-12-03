@@ -59,7 +59,7 @@ Meilisearch is a search engine written in Rust that serves full-text, semantic a
 <sub>Docker · Models: embedding models for semantic search (providers unknown) · port 7700 · [Repo](https://github.com/meilisearch/meilisearch) · [▶️ Demo ↗](https://where2watch.meilisearch.com/) · [📖 Docs ↗](https://www.meilisearch.com/docs) · [🌐 Site ↗](https://www.meilisearch.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/meilisearch/)</sub>
 
 <a name="leann"></a>
-### #&#8288;4 [leann](https://github.com/startrail-org/leann) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · MIT · Dec 2026</sub>
+### #&#8288;4 [leann](https://github.com/startrail-org/leann) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · MIT · Dec 2026</sub>
 
 **Vector index that recomputes embeddings on demand instead of storing them.**
 
@@ -79,20 +79,20 @@ LEANN is a Python vector database that uses graph-based selective recomputation 
 <a name="helix-db"></a>
 ### #&#8288;5 [HelixDB](https://github.com/helixdb/helix-db) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (61) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.3k · Apache-2.0 · Dec 2026</sub>
 
-**Graph database with built-in vector and BM25 search, written in Rust.**
+**Graph database with native vector and BM25 search, built in Rust.**
 
-HelixDB is a transactional labeled-property graph database that also does approximate nearest-neighbor vector search, prefiltered by graph traversal, and BM25 full-text search over node and edge properties. Queries are written with Rust, TypeScript, Python or Go SDKs and sent as JSON to POST /v2/query on port 6969. It runs locally via the helix CLI, embedded in-process, or on the managed Helix Cloud.
+HelixDB is a transactional graph database written in Rust that stores nodes, edges, embeddings and text in one engine. A single query can combine graph traversal, vector similarity (prefiltered by traversal) and BM25 keyword search. Queries are written with Rust, TypeScript, Python or Go SDKs and sent to POST /v2/query. It runs embedded, as a local or self-hosted server, or on the managed Helix Cloud.
 
-- **+** Graph, vector and BM25 queries in one transactional engine
+- **+** Vector search can be prefiltered by graph traversal, limiting similarity to related nodes
+- **+** Graph and vector writes commit or roll back together in one transactional engine
+- **+** Embedded mode runs in-process; server mode uses memory, disk or S3-compatible storage
 - **+** SDKs for Rust, TypeScript, Python and Go emit the same JSON request
-- **+** No build or deploy step for queries; embedded mode runs in-process
-- **+** Apache-2.0 licensed; durable storage on object storage
-- **−** Local dev needs Docker or Podman; data is in memory unless started with --disk
-- **−** Cypher support is only in source builds
-- **−** Python SDK is at 0.3.4 and Go at v0.3.1, so pre-1.0
-- **−** HA, auto-scaling readers are in the managed Helix Cloud, not the local server
+- **−** Local server needs Docker or Podman via the helix CLI
+- **−** Cypher support covers only a profile of reads and CRUD, in source builds
+- **−** High-availability and auto-scaling readers are described for Helix Cloud, not self-hosting
+- **−** Custom query DSL means existing queries need rewriting, apart from the Cypher subset
 
-<sub>no GPU · Docker · Needs Docker or Podman (local server) · port 6969 · [Repo](https://github.com/helixdb/helix-db) · [📖 Docs ↗](https://docs.helix-db.com) · [🌐 Site ↗](https://helix-db.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/helix-db/)</sub>
+<sub>no GPU · Docker · Needs Docker or Podman (local server), S3-compatible object storage (optional) · port 6969 · [Repo](https://github.com/helixdb/helix-db) · [▶️ Demo ↗](https://foundry.helix-db.com/login?return_to=%2Fontology%2Fsample) · [📖 Docs ↗](https://docs.helix-db.com) · [🌐 Site ↗](https://helix-db.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/helix-db/)</sub>
 
 <a name="lancedb"></a>
 ### #&#8288;6 [lancedb](https://github.com/lancedb/lancedb) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · Apache-2.0 · Dec 2026</sub>
@@ -112,7 +112,7 @@ LanceDB is a Rust vector database that runs inside your application's process, s
 <sub>GPU optional · Docker + Compose · [Repo](https://github.com/lancedb/lancedb) · [📖 Docs ↗](https://docs.lancedb.com) · [🌐 Site ↗](https://lancedb.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/lancedb/)</sub>
 
 <a name="faiss"></a>
-### #&#8288;7 [faiss](https://github.com/facebookresearch/faiss) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (94) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 42k · MIT · Dec 2026</sub>
+### #&#8288;7 [faiss](https://github.com/facebookresearch/faiss) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (94) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 42k · MIT · Dec 2026</sub>
 
 **C++ library for similarity search and clustering of dense vectors.**
 
@@ -166,7 +166,7 @@ Lance is a file format, table format and catalog spec written in Rust, with Pyth
 <sub>Compose · [Repo](https://github.com/lance-format/lance) · [📖 Docs ↗](https://lance.org) · [🌐 Site ↗](https://lance.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/lance/)</sub>
 
 <a name="zvec"></a>
-### #&#8288;10 [zvec](https://github.com/alibaba/zvec) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: widely used (80) · Freshness: active (100) · Maintenance: healthy (80) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;10 [zvec](https://github.com/alibaba/zvec) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: widely used (80) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · Apache-2.0 · Dec 2026</sub>
 
 **In-process vector database with dense, sparse, full-text and hybrid search.**
 
@@ -184,7 +184,7 @@ Zvec is a C++ vector database that embeds into the application process as a libr
 <sub>no GPU · Models: dense embeddings, sparse embeddings · [Repo](https://github.com/alibaba/zvec) · [📖 Docs ↗](https://zvec.org/en/docs/db/) · [🌐 Site ↗](https://zvec.org/en/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/zvec/)</sub>
 
 <a name="infinity"></a>
-### #&#8288;11 [infiniflow/infinity](https://github.com/infiniflow/infinity) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: known (49) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.8k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;11 [infiniflow/infinity](https://github.com/infiniflow/infinity) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: known (50) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.8k · Apache-2.0 · Dec 2026</sub>
 
 **Database for hybrid dense, sparse, tensor and full-text search.**
 
@@ -201,26 +201,8 @@ Infinity is a C++ database that runs hybrid search over dense vectors, sparse ve
 
 <sub>no GPU · Models: dense embeddings, sparse embeddings, tensors, ColBERT reranking · [Repo](https://github.com/infiniflow/infinity) · [📖 Docs ↗](https://infiniflow.org/docs/dev/category/get-started) · [🌐 Site ↗](https://infiniflow.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/infinity/)</sub>
 
-<a name="chroma"></a>
-### #&#8288;12 [Chroma](https://github.com/chroma-core/chroma) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: widely used (90) · Freshness: active (97) · Maintenance: patchy (35) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 30k · Apache-2.0 · Nov 2026</sub>
-
-**Embedding database with a four-function API for Python and JavaScript.**
-
-Chroma is an embedding database with a four-function API (create collection, add, query, get) that tokenizes, embeds and indexes documents itself or accepts your own vectors, with metadata and document filters. It runs in-memory or persisted from the Python or JavaScript client, or as a server via chroma run; the repo ships a Dockerfile and compose file. Chroma Cloud is the hosted serverless version.
-
-- **+** Four-function API: create collection, add, query, get
-- **+** Handles tokenization, embedding and indexing; own vectors optional
-- **+** Python and JavaScript clients; chroma run for client-server mode
-- **+** Weekly tagged releases on Mondays with hotfixes in between
-- **−** README is thin: no port, resource or auth guidance
-- **−** Hosted Chroma Cloud is the headline; self-hosting detail lives in docs
-- **−** Row-based API marked coming soon
-- **−** No multi-user auth described in the README
-
-<sub>no GPU · Docker + Compose · Models: built-in embedding or user-supplied vectors · [Repo](https://github.com/chroma-core/chroma) · [📖 Docs ↗](https://docs.trychroma.com/) · [🌐 Site ↗](https://www.trychroma.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/chroma/)</sub>
-
 <a name="pgvector"></a>
-### #&#8288;13 [pgvector](https://github.com/pgvector/pgvector) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 24k · custom license · Dec 2026</sub>
+### #&#8288;12 [pgvector](https://github.com/pgvector/pgvector) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: fair (62) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 24k · custom license · Dec 2026</sub>
 
 **Postgres extension for exact and approximate vector similarity search.**
 
@@ -237,8 +219,26 @@ pgvector adds vector, halfvec, bit and sparsevec column types to Postgres 13+, w
 
 <sub>no GPU · Docker · Needs PostgreSQL 13+ · [Repo](https://github.com/pgvector/pgvector) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pgvector/)</sub>
 
+<a name="chroma"></a>
+### #&#8288;13 [Chroma](https://github.com/chroma-core/chroma) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: widely used (90) · Freshness: active (97) · Maintenance: patchy (35) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 30k · Apache-2.0 · Nov 2026</sub>
+
+**Embedding database with a four-function API for Python and JavaScript.**
+
+Chroma is an embedding database with a four-function API (create collection, add, query, get) that tokenizes, embeds and indexes documents itself or accepts your own vectors, with metadata and document filters. It runs in-memory or persisted from the Python or JavaScript client, or as a server via chroma run; the repo ships a Dockerfile and compose file. Chroma Cloud is the hosted serverless version.
+
+- **+** Four-function API: create collection, add, query, get
+- **+** Handles tokenization, embedding and indexing; own vectors optional
+- **+** Python and JavaScript clients; chroma run for client-server mode
+- **+** Weekly tagged releases on Mondays with hotfixes in between
+- **−** README is thin: no port, resource or auth guidance
+- **−** Hosted Chroma Cloud is the headline; self-hosting detail lives in docs
+- **−** Row-based API marked coming soon
+- **−** No multi-user auth described in the README
+
+<sub>no GPU · Docker + Compose · Models: built-in embedding or user-supplied vectors · [Repo](https://github.com/chroma-core/chroma) · [📖 Docs ↗](https://docs.trychroma.com/) · [🌐 Site ↗](https://www.trychroma.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/chroma/)</sub>
+
 <a name="vespa"></a>
-### #&#8288;14 [Vespa](https://github.com/vespa-engine/vespa) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.2k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;14 [Vespa](https://github.com/vespa-engine/vespa) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.2k · Apache-2.0 · Dec 2026</sub>
 
 **Serving engine for vectors, tensors, text and ML ranking at scale.**
 
@@ -453,26 +453,8 @@ PyMilvus is the Python SDK for talking to a Milvus server, installed with pip on
 
 <sub>no GPU · Docker · Needs Milvus server · [Repo](https://github.com/milvus-io/pymilvus) · [📖 Docs ↗](https://milvus.io/api-reference/pymilvus/v2.6.x/About.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pymilvus/)</sub>
 
-<a name="pgvectorscale"></a>
-### #&#8288;26 [pgvectorscale](https://github.com/timescale/pgvectorscale) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: known (36) · Freshness: active (100) · Maintenance: patchy (49) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · PostgreSQL · Oct 2026</sub>
-
-**PostgreSQL extension adding a StreamingDiskANN vector index on top of pgvector.**
-
-pgvectorscale is a Rust extension (built with PGRX) that adds a StreamingDiskANN index type to PostgreSQL, alongside pgvector. It compresses vectors with Statistical Binary Quantization and supports label-based filtered search via the `&&` overlap operator on `smallint[]` columns. The authors report 28x lower p95 latency and 16x higher throughput than Pinecone s1 on 50M 768-dimension embeddings at 99% recall.
-
-- **+** Runs inside PostgreSQL, so vectors sit next to relational data and use SQL
-- **+** Label-filtered search is handled inside the diskann index, not by post-filtering
-- **+** SBQ compression is the default storage layout, with a `plain` uncompressed option
-- **+** Supports parallel index builds and query-time `diskann.query_rescore` tuning
-- **−** Index builds can be memory-heavy; default maintenance_work_mem of 64MB is too low for large sets
-- **−** Parallel builds do not work with label-based filtering yet
-- **−** Results are relaxed-ordered; strict ordering needs a materialized CTE workaround
-- **−** Cannot be built on Intel macOS; inner product indexes are incompatible with plain storage
-
-<sub>no GPU · Needs PostgreSQL, pgvector, Rust toolchain (source build) · [Repo](https://github.com/timescale/pgvectorscale) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pgvectorscale/)</sub>
-
 <a name="vectordbbench"></a>
-### #&#8288;27 [vectordbbench](https://github.com/zilliztech/vectordbbench) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: niche (6) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Dec 2026</sub>
+### #&#8288;26 [vectordbbench](https://github.com/zilliztech/vectordbbench) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: niche (6) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Dec 2026</sub>
 
 **Benchmark tool for comparing vector databases on insert, search and full-text workloads.**
 
@@ -490,7 +472,7 @@ VectorDBBench (VDBBench) runs repeatable insertion, vector search, filtered sear
 <sub>no GPU · Docker · Needs Python >= 3.11, Target vector database to benchmark · [Repo](https://github.com/zilliztech/vectordbbench) · [🌐 Site ↗](https://zilliz.com/vdbbench-leaderboard) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/vectordbbench/)</sub>
 
 <a name="vald"></a>
-### #&#8288;28 [vald](https://github.com/vdaas/vald) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: patchy (42) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;27 [vald](https://github.com/vdaas/vald) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: patchy (42) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Dec 2026</sub>
 
 **Distributed approximate nearest neighbor vector search engine for Kubernetes.**
 
@@ -508,7 +490,7 @@ Vald is a distributed dense-vector search engine written in Go that uses the NGT
 <sub>no GPU · Needs Kubernetes 1.19+, Helm, AVX2-capable CPUs · [Repo](https://github.com/vdaas/vald) · [📖 Docs ↗](https://vald.vdaas.org/docs/tutorial/get-started) · [🌐 Site ↗](https://vald.vdaas.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/vald/)</sub>
 
 <a name="deeplake"></a>
-### #&#8288;29 [deeplake](https://github.com/activeloopai/deeplake) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: popular (71) · Freshness: recent (63) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.3k · Apache-2.0 · May 2026</sub>
+### #&#8288;28 [deeplake](https://github.com/activeloopai/deeplake) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: popular (71) · Freshness: recent (63) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.3k · Apache-2.0 · May 2026</sub>
 
 **Serverless database for vectors and raw AI data, with versioning and ML dataloaders.**
 
@@ -524,6 +506,24 @@ Deep Lake is a Python-installed database that stores embeddings alongside raw da
 - **−** README links mix old and new docs sites, and comparisons look dated
 
 <sub>no GPU · Needs Python (pip install deeplake), Deep Lake App account for full features, Optional S3/GCP/Azure storage · Models: PyTorch, TensorFlow, LangChain, LlamaIndex · [Repo](https://github.com/activeloopai/deeplake) · [📖 Docs ↗](https://docs.deeplake.ai/) · [🌐 Site ↗](https://www.deeplake.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deeplake/)</sub>
+
+<a name="pgvectorscale"></a>
+### #&#8288;29 [pgvectorscale](https://github.com/timescale/pgvectorscale) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: known (36) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · PostgreSQL · Oct 2026</sub>
+
+**PostgreSQL extension adding a StreamingDiskANN vector index on top of pgvector.**
+
+pgvectorscale is a Rust extension (built with PGRX) that adds a StreamingDiskANN index type to PostgreSQL, alongside pgvector. It compresses vectors with Statistical Binary Quantization and supports label-based filtered search via the `&&` overlap operator on `smallint[]` columns. The authors report 28x lower p95 latency and 16x higher throughput than Pinecone s1 on 50M 768-dimension embeddings at 99% recall.
+
+- **+** Runs inside PostgreSQL, so vectors sit next to relational data and use SQL
+- **+** Label-filtered search is handled inside the diskann index, not by post-filtering
+- **+** SBQ compression is the default storage layout, with a `plain` uncompressed option
+- **+** Supports parallel index builds and query-time `diskann.query_rescore` tuning
+- **−** Index builds can be memory-heavy; default maintenance_work_mem of 64MB is too low for large sets
+- **−** Parallel builds do not work with label-based filtering yet
+- **−** Results are relaxed-ordered; strict ordering needs a materialized CTE workaround
+- **−** Cannot be built on Intel macOS; inner product indexes are incompatible with plain storage
+
+<sub>no GPU · Needs PostgreSQL, pgvector, Rust toolchain (source build) · [Repo](https://github.com/timescale/pgvectorscale) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pgvectorscale/)</sub>
 
 <a name="sqlite-vec"></a>
 ### #&#8288;30 [sqlite-vec](https://github.com/asg017/sqlite-vec) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: popular (68) · Freshness: recent (67) · Maintenance: weak (2) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.3k · Apache-2.0 · May 2026</sub>
