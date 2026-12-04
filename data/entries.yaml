@@ -1,5 +1,5 @@
 # Generated. CC BY 4.0 (see LICENSE-DATA). Do not edit by hand; use the issue forms.
-updated_at: 2026-12-03
+updated_at: 2026-12-04
 entries:
   - id: exo
     repo: exo-explore/exo
@@ -1490,7 +1490,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 40
+    score: 39
   - id: crewai
     repo: crewaiinc/crewai
     name: crewai
@@ -3121,7 +3121,7 @@ entries:
       has_compose: false
       is_template: false
       language: Jupyter Notebook
-    score: 68
+    score: 69
   - id: meetily
     repo: zackriya-solutions/meetily
     name: meetily
@@ -3460,7 +3460,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 71
+    score: 72
   - id: rag-techniques
     repo: nirdiamant/rag_techniques
     name: rag_techniques
@@ -5074,7 +5074,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 87
+    score: 88
   - id: openmaic
     repo: thu-maic/openmaic
     name: openmaic
@@ -5319,7 +5319,7 @@ entries:
       has_compose: false
       is_template: false
       language: Jupyter Notebook
-    score: 62
+    score: 63
   - id: copilotkit
     repo: copilotkit/copilotkit
     name: copilotkit
@@ -5846,7 +5846,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 80
+    score: 81
   - id: nanoclaw
     repo: nanocoai/nanoclaw
     name: nanoclaw
@@ -5989,7 +5989,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 56
+    score: 57
   - id: genesis-world
     repo: genesis-embodied-ai/genesis-world
     name: genesis-world
@@ -7053,7 +7053,7 @@ entries:
       has_compose: false
       is_template: false
       language: Jupyter Notebook
-    score: 50
+    score: 51
   - id: pentagi
     repo: vxcontrol/pentagi
     name: pentagi
@@ -8275,7 +8275,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 41
+    score: 40
   - id: datasets
     repo: huggingface/datasets
     name: huggingface/datasets
@@ -9381,7 +9381,7 @@ entries:
       has_compose: false
       is_template: false
       language: C#
-    score: 65
+    score: 66
   - id: evals
     repo: openai/evals
     name: evals
@@ -9612,7 +9612,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 80
+    score: 81
   - id: sentence-transformers
     repo: huggingface/sentence-transformers
     name: sentence-transformers
@@ -10104,7 +10104,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 80
+    score: 81
   - id: docsgpt
     repo: arc53/docsgpt
     name: docsgpt
@@ -10820,7 +10820,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 78
+    score: 79
   - id: lingbot-map
     repo: robbyant/lingbot-map
     name: lingbot-map
@@ -12006,7 +12006,7 @@ entries:
       has_compose: false
       is_template: false
       language: HTML
-    score: 80
+    score: 81
   - id: eigent
     repo: eigent-ai/eigent
     name: eigent
@@ -12395,7 +12395,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 66
+    score: 67
   - id: llmware
     repo: llmware-ai/llmware
     name: llmware
@@ -12448,7 +12448,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 66
+    score: 67
   - id: tensorrt-llm
     repo: nvidia/tensorrt-llm
     name: tensorrt-llm
@@ -13297,7 +13297,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 71
+    score: 72
   - id: browseros
     repo: browseros-ai/browseros
     name: browseros
@@ -13340,7 +13340,7 @@ entries:
       has_compose: false
       is_template: false
       language: Rust
-    score: 82
+    score: 83
   - id: semantica
     repo: semantica-agi/semantica
     name: semantica
@@ -13430,7 +13430,7 @@ entries:
       has_compose: false
       is_template: false
       language: Rust
-    score: 85
+    score: 86
   - id: tvm
     repo: apache/tvm
     name: tvm
@@ -14701,7 +14701,7 @@ entries:
       has_compose: false
       is_template: false
       language: C++
-    score: 49
+    score: 50
   - id: kittentts
     repo: kittenml/kittentts
     name: kittentts
@@ -18656,7 +18656,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 43
+    score: 42
   - id: magentic-ui
     repo: microsoft/magentic-ui
     name: magentic-ui
@@ -19475,7 +19475,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 79
+    score: 80
   - id: ltx-2
     repo: lightricks/ltx-2
     name: ltx-2
@@ -19575,7 +19575,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 80
+    score: 81
   - id: openbrowser
     repo: ntegrals/openbrowser
     name: openbrowser
@@ -21166,7 +21166,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 88
+    score: 89
   - id: pocketpal-ai
     repo: a-ghorbani/pocketpal-ai
     name: pocketpal-ai
@@ -22158,7 +22158,7 @@ entries:
       has_compose: false
       is_template: false
       language: Go
-    score: 73
+    score: 74
   - id: nullclaw
     repo: nullclaw/nullclaw
     name: nullclaw
@@ -22211,7 +22211,7 @@ entries:
       has_compose: true
       is_template: false
       language: Zig
-    score: 73
+    score: 74
   - id: osaurus
     repo: osaurus-ai/osaurus
     name: osaurus
@@ -22811,7 +22811,7 @@ entries:
       has_compose: false
       is_template: false
       language: Kotlin
-    score: 75
+    score: 76
   - id: reef
     repo: human-agent-society/reef
     name: reef
@@ -23287,7 +23287,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 61
+    score: 62
   - id: h2o-3
     repo: h2oai/h2o-3
     name: h2o-3
@@ -23395,7 +23395,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 74
+    score: 75
   - id: openllmetry
     repo: traceloop/openllmetry
     name: openllmetry
@@ -24328,7 +24328,7 @@ entries:
       has_compose: false
       is_template: false
       language: Jupyter Notebook
-    score: 18
+    score: 19
   - id: alphafold
     repo: google-deepmind/alphafold
     name: alphafold
@@ -24484,7 +24484,7 @@ entries:
       has_compose: false
       is_template: false
       language: Jupyter Notebook
-    score: 40
+    score: 41
   - id: qwen3-tts
     repo: qwenlm/qwen3-tts
     name: qwen3-tts
@@ -24580,7 +24580,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 51
+    score: 52
   - id: agentguide
     repo: adongwanai/agentguide
     name: agentguide
@@ -25412,7 +25412,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 75
+    score: 76
   - id: swarms
     repo: kyegomez/swarms
     name: swarms
@@ -25501,7 +25501,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 65
+    score: 66
   - id: deepspec
     repo: deepseek-ai/deepspec
     name: deepspec
@@ -25848,7 +25848,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 75
+    score: 76
   - id: chinese-llama-alpaca-2
     repo: ymcui/chinese-llama-alpaca-2
     name: chinese-llama-alpaca-2
@@ -26040,7 +26040,7 @@ entries:
       has_compose: false
       is_template: false
       language: C++
-    score: 21
+    score: 22
   - id: deepchem
     repo: deepchem/deepchem
     name: deepchem
@@ -26395,7 +26395,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 75
+    score: 76
   - id: yolov3
     repo: ultralytics/yolov3
     name: yolov3
@@ -26587,7 +26587,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 40
+    score: 41
   - id: turbo-fieldfare
     repo: drumih/turbo-fieldfare
     name: turbo-fieldfare
@@ -27330,7 +27330,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 78
+    score: 79
   - id: openbot
     repo: copilotkit/openbot
     name: copilotkit/openbot
@@ -27427,7 +27427,7 @@ entries:
       has_compose: false
       is_template: false
       language: Cuda
-    score: 81
+    score: 82
   - id: clawrouter
     repo: blockrunai/clawrouter
     name: clawrouter
@@ -28448,7 +28448,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 76
+    score: 77
   - id: pinns
     repo: maziarraissi/pinns
     name: pinns
@@ -28738,7 +28738,7 @@ entries:
       has_compose: true
       is_template: false
       language: C
-    score: 41
+    score: 40
   - id: babeldoc
     repo: funstory-ai/babeldoc
     name: babeldoc
@@ -29631,7 +29631,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 84
+    score: 85
   - id: river
     repo: online-ml/river
     name: river
@@ -30693,7 +30693,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 45
+    score: 46
   - id: mimiclaw
     repo: memovai/mimiclaw
     name: mimiclaw
@@ -32228,7 +32228,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 86
+    score: 87
   - id: nofx
     repo: nofxaios/nofx
     name: nofx
@@ -32509,7 +32509,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 84
+    score: 85
   - id: pwnagotchi
     repo: evilsocket/pwnagotchi
     name: pwnagotchi
@@ -33435,7 +33435,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 38
+    score: 39
   - id: bert-vits2
     repo: fishaudio/bert-vits2
     name: bert-vits2
@@ -35814,7 +35814,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 48
+    score: 49
   - id: brag-langchain
     repo: bragai/brag-langchain
     name: brag-langchain
@@ -36058,7 +36058,7 @@ entries:
       has_compose: true
       is_template: false
       language: C#
-    score: 71
+    score: 72
   - id: transformerengine
     repo: nvidia/transformerengine
     name: transformerengine
@@ -37644,7 +37644,7 @@ entries:
       has_compose: false
       is_template: false
       language: Rust
-    score: 68
+    score: 69
   - id: machine-learning-for-trading
     repo: stefan-jansen/machine-learning-for-trading
     name: machine-learning-for-trading
@@ -37692,7 +37692,7 @@ entries:
       has_compose: true
       is_template: false
       language: Jupyter Notebook
-    score: 80
+    score: 81
   - id: ego-lite
     repo: citrolabs/ego-lite
     name: ego-lite
@@ -38656,7 +38656,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 83
+    score: 84
   - id: pyaudioanalysis
     repo: tyiannak/pyaudioanalysis
     name: pyaudioanalysis
@@ -41278,7 +41278,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 42
+    score: 43
   - id: zenml
     repo: zenml-io/zenml
     name: zenml
@@ -41867,7 +41867,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 78
+    score: 79
   - id: pysyft
     repo: openmined/pysyft
     name: pysyft
@@ -42050,7 +42050,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 57
+    score: 58
   - id: tsfresh
     repo: blue-yonder/tsfresh
     name: tsfresh
@@ -42706,7 +42706,7 @@ entries:
       has_compose: false
       is_template: false
       language: C++
-    score: 40
+    score: 39
   - id: coreml-models
     repo: john-rocky/coreml-models
     name: coreml-models
@@ -43151,7 +43151,7 @@ entries:
       has_compose: false
       is_template: false
       language: Jupyter Notebook
-    score: 25
+    score: 24
   - id: deim
     repo: intellindust-ai-lab/deim
     name: deim
@@ -43636,7 +43636,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 81
+    score: 82
   - id: mini-sglang
     repo: sgl-project/mini-sglang
     name: mini-sglang
@@ -44678,7 +44678,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 79
+    score: 80
   - id: trafilatura
     repo: adbar/trafilatura
     name: trafilatura
@@ -44763,7 +44763,7 @@ entries:
       has_compose: false
       is_template: false
       language: Rust
-    score: 79
+    score: 80
   - id: t3mp3st
     repo: elder-plinius/t3mp3st
     name: t3mp3st
@@ -45211,7 +45211,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 56
+    score: 55
   - id: indra
     repo: datalab-to/indra
     name: indra
@@ -45257,7 +45257,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 65
+    score: 64
   - id: digital-human-koubo
     repo: andyhuo520/digital-human-koubo
     name: digital-human-koubo
@@ -45452,7 +45452,7 @@ entries:
       has_compose: false
       is_template: false
       language: Jupyter Notebook
-    score: 29
+    score: 28
   - id: joycaption
     repo: fpgaminer/joycaption
     name: joycaption
@@ -45589,7 +45589,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 36
+    score: 35
   - id: dr-claw
     repo: openlair/dr-claw
     name: dr-claw
@@ -46092,7 +46092,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 70
+    score: 71
   - id: oasis
     repo: camel-ai/oasis
     name: oasis
@@ -46230,7 +46230,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 73
+    score: 74
   - id: opendots
     repo: copilotkit/opendots
     name: opendots
@@ -46320,7 +46320,7 @@ entries:
       has_compose: false
       is_template: false
       language: Jupyter Notebook
-    score: 50
+    score: 51
   - id: skills
     repo: browser-act/skills
     name: browser-act/skills
@@ -46364,7 +46364,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 52
+    score: 53
   - id: kun
     repo: kunagent/kun
     name: kun
@@ -46413,7 +46413,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 82
+    score: 83
   - id: remove-ai-watermarks
     repo: wiltodelta/remove-ai-watermarks
     name: remove-ai-watermarks
@@ -46739,7 +46739,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 58
+    score: 59
   - id: how-to-build-a-coding-agent
     repo: ghuntley/how-to-build-a-coding-agent
     name: how-to-build-a-coding-agent
@@ -47017,7 +47017,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 81
+    score: 82
   - id: ann-benchmarks
     repo: erikbern/ann-benchmarks
     name: ann-benchmarks
@@ -49764,7 +49764,7 @@ entries:
       has_compose: false
       is_template: false
       language: Java
-    score: 63
+    score: 64
   - id: aibrix
     repo: vllm-project/aibrix
     name: aibrix
@@ -50344,7 +50344,7 @@ entries:
       has_compose: false
       is_template: false
       language: C++
-    score: 57
+    score: 58
   - id: porcupine
     repo: picovoice/porcupine
     name: porcupine
@@ -51216,7 +51216,7 @@ entries:
       has_compose: false
       is_template: false
       language: Go
-    score: 77
+    score: 78
   - id: excel-mcp-server
     repo: haris-musa/excel-mcp-server
     name: excel-mcp-server
@@ -51432,7 +51432,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 82
+    score: 83
   - id: openclaw-control-center
     repo: tianyidatascience/openclaw-control-center
     name: openclaw-control-center
@@ -51660,7 +51660,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 43
+    score: 42
   - id: codex-desktop-linux
     repo: ilysenko/codex-desktop-linux
     name: codex-desktop-linux
@@ -52079,7 +52079,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 66
+    score: 67
   - id: fastvideo
     repo: hao-ai-lab/fastvideo
     name: fastvideo
@@ -52184,7 +52184,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 56
+    score: 57
   - id: seldon-core
     repo: seldonio/seldon-core
     name: seldon-core
@@ -53226,7 +53226,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 64
+    score: 65
   - id: finrl-trading
     repo: ai4finance-foundation/finrl-trading
     name: finrl-trading
@@ -53634,7 +53634,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 75
+    score: 76
   - id: youtube-agent-skill
     repo: jakeschincariol/youtube-agent-skill
     name: youtube-agent-skill
@@ -55837,7 +55837,7 @@ entries:
       has_compose: false
       is_template: false
       language: JavaScript
-    score: 23
+    score: 22
   - id: dsha
     repo: dsh-app/dsha
     name: dsha
@@ -56025,7 +56025,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 76
+    score: 77
   - id: mxc
     repo: microsoft/mxc
     name: mxc
@@ -56636,7 +56636,7 @@ entries:
       has_compose: false
       is_template: false
       language: C++
-    score: 71
+    score: 72
   - id: lightllm
     repo: modeltc/lightllm
     name: lightllm
@@ -56876,7 +56876,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 31
+    score: 30
   - id: moss-tts
     repo: openmoss/moss-tts
     name: moss-tts
@@ -57175,7 +57175,7 @@ entries:
       has_compose: false
       is_template: false
       language: Jupyter Notebook
-    score: 42
+    score: 41
   - id: open-higgsfield
     repo: wide-trace/open-higgsfield
     name: open-higgsfield
@@ -57851,7 +57851,7 @@ entries:
       has_compose: false
       is_template: false
       language: null
-    score: 11
+    score: 10
   - id: audiomuse-ai
     repo: neptunehub/audiomuse-ai
     name: audiomuse-ai
@@ -58680,7 +58680,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 61
+    score: 62
   - id: segment-geospatial
     repo: opengeos/segment-geospatial
     name: segment-geospatial
@@ -58778,7 +58778,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 67
+    score: 68
   - id: hyper-extract
     repo: yifanfeng97/hyper-extract
     name: hyper-extract
@@ -59027,7 +59027,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 27
+    score: 26
   - id: gigatoken
     repo: marcelroed/gigatoken
     name: gigatoken
@@ -60171,7 +60171,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 82
+    score: 81
   - id: comfyui-to-python-extension
     repo: pydn/comfyui-to-python-extension
     name: comfyui-to-python-extension
@@ -60531,7 +60531,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 81
+    score: 80
   - id: opensplat
     repo: webodm/opensplat
     name: opensplat
@@ -62013,7 +62013,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 39
+    score: 38
   - id: promptenhancer
     repo: hunyuan-promptenhancer/promptenhancer
     name: promptenhancer
@@ -62574,7 +62574,7 @@ entries:
   - id: evaluation-guidebook
     repo: huggingface/evaluation-guidebook
     name: evaluation-guidebook
-    status: listed
+    status: stale
     tagline: Written guide to evaluating LLMs, from benchmarks to LLM-as-a-judge
     summary: A Markdown guidebook from Hugging Face on evaluating LLMs for a specific task. It has chapters on automatic benchmarks, human evaluation, LLM-as-a-judge, and troubleshooting inference and reproducibility, plus beginner notes on inference and tokenization. The repository is marked as no longer maintained; the current version lives in the OpenEvals Hugging Face Space.
     categories:
@@ -65312,7 +65312,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 59
+    score: 60
   - id: openmotion
     repo: nexu-io/openmotion
     name: openmotion
@@ -65362,7 +65362,7 @@ entries:
       has_compose: true
       is_template: false
       language: TypeScript
-    score: 84
+    score: 85
   - id: learnharness
     repo: amosblomqvist/learnharness
     name: learnharness
@@ -65509,7 +65509,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 74
+    score: 75
   - id: cyberstrike
     repo: cyberstrikeus/cyberstrike
     name: cyberstrike
@@ -65810,7 +65810,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 55
+    score: 56
   - id: go-sdk
     repo: modelcontextprotocol/go-sdk
     name: go-sdk
@@ -66044,7 +66044,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 47
+    score: 46
   - id: tavily-python
     repo: tavily-ai/tavily-python
     name: tavily-python
@@ -66539,7 +66539,7 @@ entries:
       has_compose: false
       is_template: false
       language: Shell
-    score: 31
+    score: 30
   - id: easy-stock
     repo: jundizhou/easy-stock
     name: easy-stock
@@ -66681,7 +66681,7 @@ entries:
       has_compose: false
       is_template: false
       language: HTML
-    score: 49
+    score: 48
   - id: py-xiaozhi
     repo: huangjunsen0406/py-xiaozhi
     name: py-xiaozhi
@@ -67360,7 +67360,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 64
+    score: 65
   - id: deepscientist
     repo: researai/deepscientist
     name: deepscientist
@@ -67455,7 +67455,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 43
+    score: 44
   - id: ii-agent
     repo: intelligent-internet/ii-agent
     name: ii-agent
@@ -67716,7 +67716,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 53
+    score: 54
   - id: comfyui-impact-pack
     repo: ltdrdata/comfyui-impact-pack
     name: comfyui-impact-pack
@@ -68246,7 +68246,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 70
+    score: 71
   - id: mljar-supervised
     repo: mljar/mljar-supervised
     name: mljar-supervised
@@ -68300,7 +68300,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 73
+    score: 74
   - id: dm-haiku
     repo: google-deepmind/dm-haiku
     name: dm-haiku
@@ -68868,7 +68868,7 @@ entries:
       has_compose: false
       is_template: false
       language: Zig
-    score: 52
+    score: 51
   - id: buttercup
     repo: trailofbits/buttercup
     name: buttercup
@@ -69322,7 +69322,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 29
+    score: 28
   - id: fastembed
     repo: qdrant/fastembed
     name: fastembed
@@ -69915,7 +69915,7 @@ entries:
       has_compose: false
       is_template: false
       language: Jupyter Notebook
-    score: 48
+    score: 49
   - id: osworld
     repo: xlang-ai/osworld
     name: osworld
@@ -71555,7 +71555,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 19
+    score: 18
   - id: totalsegmentator
     repo: wasserth/totalsegmentator
     name: totalsegmentator
@@ -72657,7 +72657,7 @@ entries:
       has_compose: false
       is_template: false
       language: Jupyter Notebook
-    score: 51
+    score: 50
   - id: swirl-search
     repo: swirlai/swirl-search
     name: swirl-search
@@ -72856,7 +72856,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 52
+    score: 53
   - id: tensorflow-agents
     repo: tensorflow/agents
     name: tensorflow/agents
@@ -73171,7 +73171,7 @@ entries:
       has_compose: false
       is_template: false
       language: null
-    score: 43
+    score: 42
   - id: cog-second-brain
     repo: huytieu/cog-second-brain
     name: cog-second-brain
@@ -73358,7 +73358,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 53
+    score: 52
   - id: kitops
     repo: kitops-ml/kitops
     name: kitops
@@ -73504,7 +73504,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 67
+    score: 66
   - id: claw-empire
     repo: greensheep01201/claw-empire
     name: claw-empire
@@ -74749,7 +74749,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 38
+    score: 37
   - id: easyedit
     repo: zjunlp/easyedit
     name: easyedit
@@ -75788,7 +75788,7 @@ entries:
       has_compose: false
       is_template: false
       language: Jupyter Notebook
-    score: 36
+    score: 35
   - id: chubbyskills
     repo: chubbyguan/chubbyskills
     name: chubbyskills
@@ -76262,7 +76262,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 62
+    score: 63
   - id: aif360
     repo: trusted-ai/aif360
     name: aif360
@@ -77955,7 +77955,7 @@ entries:
       has_compose: false
       is_template: false
       language: C++
-    score: 62
+    score: 61
   - id: clawbio
     repo: clawbio/clawbio
     name: clawbio
@@ -78983,7 +78983,7 @@ entries:
       has_compose: false
       is_template: false
       language: JavaScript
-    score: 64
+    score: 63
   - id: agentfield
     repo: agent-field/agentfield
     name: agentfield
@@ -80480,7 +80480,7 @@ entries:
       has_compose: false
       is_template: false
       language: Jupyter Notebook
-    score: 53
+    score: 52
   - id: reelmimic
     repo: edenfunf/reelmimic
     name: reelmimic
@@ -80911,7 +80911,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 53
+    score: 54
   - id: explainerdashboard
     repo: oegedijk/explainerdashboard
     name: explainerdashboard
@@ -81007,7 +81007,7 @@ entries:
       has_compose: false
       is_template: false
       language: Java
-    score: 10
+    score: 9
   - id: clm
     repo: contrastive-lm/clm
     name: clm
@@ -82099,7 +82099,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 40
+    score: 39
   - id: the-little-book-of-ml-metrics
     repo: nannyml/the-little-book-of-ml-metrics
     name: the-little-book-of-ml-metrics
@@ -82763,7 +82763,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 21
+    score: 20
   - id: bionic-gpt
     repo: bionic-gpt/bionic-gpt
     name: bionic-gpt
@@ -82858,7 +82858,7 @@ entries:
       has_compose: true
       is_template: false
       language: TypeScript
-    score: 34
+    score: 33
   - id: code2video
     repo: showlab/code2video
     name: code2video
@@ -83256,7 +83256,7 @@ entries:
       has_compose: true
       is_template: false
       language: Go
-    score: 57
+    score: 58
   - id: agency-orchestrator
     repo: jnmetacode/agency-orchestrator
     name: agency-orchestrator
@@ -84392,7 +84392,7 @@ entries:
       has_compose: true
       is_template: false
       language: Jupyter Notebook
-    score: 34
+    score: 33
   - id: veomni
     repo: bytedance-seed/veomni
     name: veomni
@@ -84684,7 +84684,7 @@ entries:
       has_compose: true
       is_template: false
       language: TypeScript
-    score: 60
+    score: 59
   - id: flyto-core
     repo: flytohub/flyto-core
     name: flyto-core
@@ -85431,7 +85431,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 50
+    score: 49
   - id: aix-db
     repo: apconw/aix-db
     name: aix-db
@@ -86229,7 +86229,7 @@ entries:
       has_compose: false
       is_template: false
       language: C
-    score: 18
+    score: 17
   - id: hls4ml
     repo: fastmachinelearning/hls4ml
     name: hls4ml
@@ -88113,7 +88113,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 66
+    score: 65
   - id: tensorflow-recommenders
     repo: tensorflow/recommenders
     name: tensorflow/recommenders
@@ -88451,7 +88451,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 19
+    score: 18
   - id: chai-lab
     repo: chaidiscovery/chai-lab
     name: chai-lab
@@ -88741,7 +88741,7 @@ entries:
       has_compose: false
       is_template: false
       language: C#
-    score: 40
+    score: 39
   - id: titans-pytorch
     repo: lucidrains/titans-pytorch
     name: titans-pytorch
@@ -89583,7 +89583,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 60
+    score: 59
   - id: bullshit-benchmark
     repo: petergpt/bullshit-benchmark
     name: bullshit-benchmark
@@ -90432,7 +90432,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 37
+    score: 36
   - id: mattergen
     repo: microsoft/mattergen
     name: mattergen
@@ -91773,7 +91773,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 43
+    score: 44
   - id: sglang-omni
     repo: sgl-project/sglang-omni
     name: sglang-omni
@@ -91880,7 +91880,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 28
+    score: 27
   - id: dossier
     repo: aientech/dossier
     name: dossier
@@ -92487,7 +92487,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 36
+    score: 35
   - id: behavior-1k
     repo: stanfordvl/behavior-1k
     name: behavior-1k
@@ -95338,7 +95338,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 61
+    score: 60
   - id: soprano
     repo: ekwek1/soprano
     name: soprano
@@ -95383,7 +95383,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 12
+    score: 11
   - id: row-bot
     repo: siddsachar/row-bot
     name: row-bot
@@ -95435,7 +95435,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 72
+    score: 71
   - id: controllable-rag-agent
     repo: nirdiamant/controllable-rag-agent
     name: controllable-rag-agent
@@ -95738,7 +95738,7 @@ entries:
       has_compose: false
       is_template: false
       language: Jupyter Notebook
-    score: 67
+    score: 66
   - id: damo-convai
     repo: alibabaresearch/damo-convai
     name: damo-convai
@@ -95818,7 +95818,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 43
+    score: 42
   - id: pyhealth
     repo: sunlabuiuc/pyhealth
     name: pyhealth
@@ -96076,7 +96076,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 55
+    score: 54
   - id: viewcrafter
     repo: drexubery/viewcrafter
     name: viewcrafter
@@ -98352,7 +98352,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 54
+    score: 53
   - id: llamachat
     repo: alexrozanski/llamachat
     name: llamachat
@@ -98450,7 +98450,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 63
+    score: 62
   - id: ptero
     repo: ptero-ai/ptero
     name: ptero
@@ -98547,7 +98547,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 54
+    score: 53
   - id: luan1aoagent
     repo: sanmuzzzzz/luan1aoagent
     name: luan1aoagent
@@ -98982,7 +98982,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 6
+    score: 5
   - id: k-dense-byok
     repo: k-dense-ai/k-dense-byok
     name: k-dense-byok
@@ -99085,7 +99085,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 37
+    score: 36
   - id: adk-js
     repo: google/adk-js
     name: adk-js
@@ -99275,7 +99275,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 38
+    score: 37
   - id: internagent
     repo: internscience/internagent
     name: internagent
@@ -99606,7 +99606,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 30
+    score: 29
   - id: crisperwhisper
     repo: nyrahealth/crisperwhisper
     name: crisperwhisper
@@ -99698,7 +99698,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 42
+    score: 41
   - id: wespeaker
     repo: wenet-e2e/wespeaker
     name: wespeaker
@@ -99798,7 +99798,7 @@ entries:
       has_compose: false
       is_template: false
       language: Jupyter Notebook
-    score: 32
+    score: 31
   - id: halogen-flash-server
     repo: peonist-ai/halogen-flash-server
     name: halogen-flash-server
@@ -99892,7 +99892,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 14
+    score: 13
   - id: zero-to-sglang
     repo: datawhalechina/zero-to-sglang
     name: zero-to-sglang
@@ -100076,7 +100076,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 22
+    score: 21
   - id: autots
     repo: winedarksea/autots
     name: autots
@@ -100430,7 +100430,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 24
+    score: 23
   - id: sonitranslate
     repo: r3gm/sonitranslate
     name: sonitranslate
@@ -100487,7 +100487,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 26
+    score: 25
   - id: ollaya
     repo: ollaya-dev/ollaya
     name: ollaya
@@ -100807,7 +100807,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 47
+    score: 46
   - id: spacy-transformers
     repo: explosion/spacy-transformers
     name: spacy-transformers
@@ -101043,7 +101043,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 38
+    score: 37
   - id: transcribe-anything
     repo: zackees/transcribe-anything
     name: transcribe-anything
@@ -101397,7 +101397,7 @@ entries:
       has_compose: true
       is_template: false
       language: TypeScript
-    score: 67
+    score: 66
   - id: clippy
     repo: felixrieseberg/clippy
     name: clippy
@@ -101631,7 +101631,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 6
+    score: 5
   - id: memory-os
     repo: claudiodrews/memory-os
     name: memory-os
@@ -101682,7 +101682,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 25
+    score: 24
   - id: whisper-ctranslate2
     repo: softcatala/whisper-ctranslate2
     name: whisper-ctranslate2
@@ -101875,7 +101875,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 29
+    score: 28
   - id: slm-lab
     repo: kengz/slm-lab
     name: slm-lab
@@ -102322,7 +102322,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 23
+    score: 22
   - id: langchain-rust
     repo: abraxas-365/langchain-rust
     name: langchain-rust
@@ -102568,7 +102568,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 35
+    score: 34
   - id: braindecode
     repo: braindecode/braindecode
     name: braindecode
@@ -102615,7 +102615,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 69
+    score: 68
   - id: nanoresearch
     repo: openraiser/nanoresearch
     name: nanoresearch
@@ -102715,7 +102715,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 21
+    score: 20
   - id: comfyui-ultimatesdupscale
     repo: ssitu/comfyui_ultimatesdupscale
     name: comfyui_ultimatesdupscale
@@ -102757,7 +102757,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 28
+    score: 27
   - id: hackingbuddygpt
     repo: ipa-lab/hackingbuddygpt
     name: hackingbuddygpt
@@ -102854,7 +102854,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 14
+    score: 13
   - id: metascreener
     repo: chaokunhong/metascreener
     name: metascreener
@@ -103001,7 +103001,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 57
+    score: 56
   - id: scikit-survival
     repo: sebp/scikit-survival
     name: scikit-survival
@@ -104076,7 +104076,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 56
+    score: 55
   - id: sre
     repo: smythos/sre
     name: sre
@@ -104554,7 +104554,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 22
+    score: 21
   - id: specforge
     repo: sgl-project/specforge
     name: specforge
@@ -105084,7 +105084,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 66
+    score: 65
   - id: smac3
     repo: automl/smac3
     name: smac3
@@ -105366,7 +105366,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 15
+    score: 14
   - id: mirrai
     repo: ch1rpys/mirrai
     name: mirrai
@@ -107552,7 +107552,7 @@ entries:
   - id: asi-arch
     repo: gair-nlp/asi-arch
     name: asi-arch
-    status: listed
+    status: stale
     tagline: Multi-agent pipeline that proposes and tests new linear attention architectures
     summary: Research code for the ASI-Arch paper. An LLM-driven loop samples a parent architecture from MongoDB, evolves it into a new design, trains and benchmarks it, then analyzes the results. A RAG service over paper summaries guides the agents, and the authors report 106 discovered linear attention architectures.
     categories:
@@ -107831,7 +107831,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 53
+    score: 52
   - id: searchcli
     repo: volcengine/searchcli
     name: searchcli
@@ -108538,7 +108538,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 23
+    score: 22
   - id: nnsight
     repo: ndif-team/nnsight
     name: nnsight
@@ -109570,7 +109570,7 @@ entries:
       has_compose: false
       is_template: false
       language: HTML
-    score: 48
+    score: 47
   - id: web-llm-chat
     repo: mlc-ai/web-llm-chat
     name: web-llm-chat
@@ -109615,7 +109615,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 34
+    score: 33
   - id: techspar
     repo: annasusu/techspar
     name: techspar
@@ -109858,7 +109858,7 @@ entries:
       has_compose: false
       is_template: false
       language: Jupyter Notebook
-    score: 15
+    score: 14
   - id: open-audio-opd
     repo: autoark/open-audio-opd
     name: open-audio-opd
@@ -109907,7 +109907,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 22
+    score: 21
   - id: gabber
     repo: gabber-dev/gabber
     name: gabber
@@ -110206,7 +110206,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 55
+    score: 54
   - id: agent-memory-techniques
     repo: nirdiamant/agent_memory_techniques
     name: agent_memory_techniques
@@ -111080,7 +111080,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 16
+    score: 15
   - id: clawvault
     repo: tophant-ai/clawvault
     name: clawvault
@@ -111126,7 +111126,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 31
+    score: 30
   - id: agentic-radar
     repo: splx-ai/agentic-radar
     name: agentic-radar
@@ -111375,7 +111375,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 68
+    score: 67
   - id: anygrasp-sdk
     repo: graspnet/anygrasp_sdk
     name: anygrasp_sdk
@@ -112363,7 +112363,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 31
+    score: 30
   - id: aihelms
     repo: beizhu-1209/aihelms
     name: aihelms
@@ -113161,7 +113161,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 13
+    score: 12
   - id: onnx2tf
     repo: pinto0309/onnx2tf
     name: onnx2tf
@@ -114216,7 +114216,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 25
+    score: 24
   - id: fastagency
     repo: ag2ai/fastagency
     name: fastagency
@@ -116309,7 +116309,7 @@ entries:
       has_compose: false
       is_template: false
       language: Swift
-    score: 80
+    score: 81
   - id: anr
     repo: apex-compute/anr
     name: anr
@@ -116354,7 +116354,7 @@ entries:
       has_compose: false
       is_template: false
       language: C++
-    score: 58
+    score: 57
   - id: neonclipping
     repo: iamajmeena/neonclipping
     name: neonclipping
@@ -117096,7 +117096,7 @@ entries:
       has_compose: false
       is_template: false
       language: Jupyter Notebook
-    score: 60
+    score: 61
   - id: ace-step-ui
     repo: fspecii/ace-step-ui
     name: ace-step-ui
@@ -117503,7 +117503,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 19
+    score: 18
   - id: fastsdcpu
     repo: rupeshs/fastsdcpu
     name: fastsdcpu
@@ -118995,7 +118995,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 67
+    score: 66
   - id: cloudflare-mcp
     repo: cloudflare/mcp
     name: cloudflare/mcp
@@ -119330,6 +119330,2585 @@ entries:
       is_template: false
       language: Python
     score: 49
+  - id: tfjs
+    repo: tensorflow/tfjs
+    name: tfjs
+    status: listed
+    tagline: JavaScript library for training and running ML models in browsers and Node.js
+    summary: TensorFlow.js is a JavaScript machine learning library with a low-level tensor API and a Keras-like layers API. It trains and runs models in the browser on CPU, WebGL, WASM or WebGPU backends, and in Node.js through the TensorFlow C++ adapter. A converter imports TensorFlow SavedModel and Keras models.
+    categories:
+      - ml-frameworks
+    strengths:
+      - "Multiple backends: CPU, WebGL, WASM, WebGPU in browser, plus Node and React Native"
+      - Converter imports TensorFlow SavedModel and Keras models for client-side inference
+      - Packages can be imported individually to reduce bundle size
+      - Same API for training and inference, in browser or Node.js
+    weaknesses:
+      - Last release was 2024-10-21, while commits continue
+      - Op coverage differs between backends; a separate ops matrix must be checked
+      - Model import limited to SavedModel and Keras formats per README
+      - Pre-trained models live in a separate repository, tfjs-models
+    specs:
+      ram_min_gb: null
+      gpu: optional
+      external_deps:
+        - Node.js or a modern browser
+        - npm or yarn
+      model_support:
+        - TensorFlow SavedModel
+        - Keras
+      web_port: null
+    links:
+      demo: https://tfjs-benchmarks.web.app/
+      website: https://js.tensorflow.org
+      docs: https://js.tensorflow.org/api/latest/
+    audience: JavaScript developers running ML models client-side or in Node.js
+    confidence: 0.85
+    facts:
+      stars: 19157
+      license: Apache-2.0
+      last_commit: 2026-04-06
+      last_release: 2024-10-21
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: TypeScript
+    score: 51
+  - id: instant-ngp
+    repo: nvlabs/instant-ngp
+    name: instant-ngp
+    status: listed
+    tagline: Interactive training and rendering for NeRFs and other neural graphics
+    summary: Instant-NGP trains and renders neural radiance fields (NeRFs), signed distance functions, neural images, and neural volumes. It uses tiny-cuda-nn to train a neural network with multiresolution hash encoding. The GUI lets users explore scenes in OpenXR and render keyframed camera paths to MP4.
+    categories:
+      - image-video
+      - training
+    strengths:
+      - Converts trained NeRFs and signed distance functions to meshes.
+      - Saves and reloads trained models as snapshots from the GUI or Python.
+      - Runs headlessly through the command line or Python.
+      - Optimizes camera poses and lens parameters during NeRF training.
+    weaknesses:
+      - Requires an NVIDIA GPU.
+      - Linux users and anyone using the Python bindings must build from source.
+      - Only VR rendering can use multiple GPUs, with one GPU per eye.
+    specs:
+      ram_min_gb: null
+      gpu: required
+      external_deps:
+        - CUDA 11.5+ on Windows or 10.2+ on Linux (recommended for source builds)
+        - CMake 3.21+ (source builds)
+        - C++14 compiler (source builds)
+        - Python 3.8+ (optional bindings)
+        - OptiX 7.6+ (optional for faster mesh SDF training)
+        - Vulkan SDK (optional for DLSS)
+        - OpenXR-compatible runtime (for VR)
+      model_support:
+        - Neural radiance fields (NeRF)
+        - Signed distance functions (SDF)
+        - Neural images
+        - Neural volumes
+      web_port: null
+    links:
+      demo: null
+      website: https://nvlabs.github.io/instant-ngp
+      docs: https://github.com/NVlabs/instant-ngp/blob/master/docs/nerf_dataset_tips.md
+    audience: Graphics engineers and researchers training NeRFs from photos
+    confidence: 0.97
+    facts:
+      stars: 17612
+      license: NOASSERTION
+      last_commit: 2026-02-02
+      last_release: 2025-07-08
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Cuda
+    score: 45
+  - id: ddddocr
+    repo: sml2h3/ddddocr
+    name: ddddocr
+    status: listed
+    tagline: Python library for offline CAPTCHA recognition
+    summary: DdddOcr reads single-line CAPTCHAs containing Chinese characters, English letters, digits, and some symbols. It also locates slider gaps and returns object bounding boxes. It runs locally through ONNX Runtime and offers an optional REST API on port 8000.
+    categories:
+      - data-tools
+    strengths:
+      - Built-in OCR models can return per-character probabilities
+      - Loads custom ONNX models with a JSON character set
+      - Accepts JPEG, PNG, BMP, and GIF images
+    weaknesses:
+      - OCR and object detection require separate instances
+      - GIF processing uses only the first frame
+      - Documented Python support tops out at 3.12
+    specs:
+      ram_min_gb: null
+      gpu: optional
+      external_deps:
+        - ONNX Runtime
+        - CUDA and onnxruntime-gpu for GPU acceleration
+      model_support:
+        - ONNX
+      web_port: 8000
+    links:
+      demo: null
+      website: null
+      docs: null
+    audience: Python developers testing their own image-based CAPTCHAs
+    confidence: 0.97
+    facts:
+      stars: 14996
+      license: MIT
+      last_commit: 2026-03-06
+      last_release: null
+      has_docker: true
+      has_compose: true
+      is_template: false
+      language: Python
+    score: 49
+  - id: chineseocr-lite
+    repo: daybreak-u/chineseocr_lite
+    name: chineseocr_lite
+    status: listed
+    tagline: Chinese OCR for extracting text from images
+    summary: ChineseOCR Lite uses ONNX Runtime on CPU to detect Chinese text in images, classify its orientation, and recognize it. The CLI returns JSON with recognized text, bounding boxes, and confidence scores, and the Tornado web interface listens on port 8089 by default.
+    categories:
+      - data-tools
+    strengths:
+      - The Python CLI ships with ONNX models for detection, recognition, and orientation.
+      - The CLI can save an annotated image alongside the JSON results.
+      - Reference demos cover C++, JVM, Android, and .NET.
+    weaknesses:
+      - The recommended Python version is 3.6.
+      - The documented CLI accepts one image per invocation.
+    specs:
+      ram_min_gb: null
+      gpu: optional
+      external_deps:
+        - Python (3.6 recommended)
+        - ONNX Runtime
+        - Tornado (web service)
+      model_support:
+        - ONNX (DBNet, CRNN Lite LSTM, AngleNet)
+        - NCNN (.bin and .param, demos)
+      web_port: 8089
+    links:
+      demo: null
+      website: null
+      docs: null
+    audience: Engineers extracting Chinese text from images on their own machines
+    confidence: 0.97
+    facts:
+      stars: 12364
+      license: GPL-2.0
+      last_commit: 2026-05-18
+      last_release: null
+      has_docker: true
+      has_compose: false
+      is_template: false
+      language: C++
+    score: 59
+  - id: mlalgorithms
+    repo: rushter/mlalgorithms
+    name: mlalgorithms
+    status: listed
+    tagline: Python implementations for learning how machine learning algorithms work
+    summary: MLAlgorithms implements models from scratch in Python using NumPy, SciPy and Autograd. The collection covers regression, random forests, SVMs, CNNs, LSTMs and deep Q-learning. You can run the linear regression and logistic regression example directly from the checkout.
+    categories:
+      - learning
+    strengths:
+      - SVM implementations include linear, polynomial and RBF kernels.
+      - Includes source for both PCA and t-SNE dimensionality reduction.
+      - The linear models example runs without installing the project.
+    weaknesses:
+      - The implementations prioritize readability over runtime performance.
+      - The documented installation uses an editable checkout.
+      - The documented Docker workflow requires building the image locally.
+    specs:
+      ram_min_gb: null
+      gpu: unknown
+      external_deps:
+        - NumPy
+        - SciPy
+        - Autograd
+      model_support: []
+      web_port: null
+    links:
+      demo: null
+      website: null
+      docs: null
+    audience: Python developers learning to implement machine learning algorithms from scratch
+    confidence: 0.97
+    facts:
+      stars: 11185
+      license: MIT
+      last_commit: 2026-11-16
+      last_release: null
+      has_docker: true
+      has_compose: false
+      is_template: false
+      language: Python
+    score: 75
+  - id: silero-vad
+    repo: snakers4/silero-vad
+    name: silero-vad
+    status: listed
+    tagline: Pretrained model that finds speech segments in audio
+    summary: Silero VAD detects speech in 8 kHz and 16 kHz audio and returns segment timestamps in samples or seconds. It runs locally with PyTorch or ONNX Runtime, and the Python examples on x86-64 list Python 3.8+ and 1 GB of RAM.
+    categories:
+      - voice
+      - models
+    strengths:
+      - Processes a 30+ ms audio chunk in under 1 ms on one CPU thread.
+      - The TorchScript model is about 2 MB.
+      - Accepts a one-dimensional float32 PyTorch tensor directly.
+    weaknesses:
+      - Audio at other sample rates needs resampling to 8 or 16 kHz.
+      - ONNX Runtime-only integrations must implement audio I/O and adapt post-processing.
+      - Using TorchCodec for audio I/O requires FFmpeg 4–9.
+    specs:
+      ram_min_gb: 1
+      gpu: optional
+      external_deps:
+        - Python 3.8+
+        - PyTorch 1.12.0+
+        - Optional ONNX inference needs ONNX Runtime or ONNX Runtime GPU 1.16.1+ and NumPy
+        - Optional audio I/O uses TorchAudio 0.12.0 to below 2.10 or TorchCodec with FFmpeg 4–9
+      model_support:
+        - TorchScript (JIT)
+        - ONNX
+        - SafeTensors weights for the 16 kHz tinygrad model
+      web_port: null
+    links:
+      demo: https://colab.research.google.com/github/snakers4/silero-vad/blob/master/silero-vad.ipynb
+      website: null
+      docs: https://github.com/snakers4/silero-vad/wiki/Examples-and-Dependencies#dependencies
+    audience: Engineers building voice bots, telephony systems, or audio pipelines
+    confidence: 0.99
+    facts:
+      stars: 10827
+      license: MIT
+      last_commit: 2026-11-26
+      last_release: 2026-11-23
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Python
+    score: 76
+  - id: manga-image-translator
+    repo: zyddnys/manga-image-translator
+    name: manga-image-translator
+    status: listed
+    tagline: In-place text translation for manga and other images
+    summary: Manga/Image Translator detects and reads text, removes it with inpainting, and typesets the translation in the original image. It focuses on Japanese and also supports Simplified and Traditional Chinese, English, and 20 other languages. Process files or folders through the batch CLI, web UI, or API.
+    categories:
+      - image-video
+    strengths:
+      - Runs on CPU with optional CUDA or Apple Metal acceleration.
+      - Supports offline translation with Sugoi for Japanese to English.
+      - Exports inpainted images and original references for manual typesetting.
+    weaknesses:
+      - The Docker image is about 15 GB.
+      - Command-line machine translation post-editing is Linux-only.
+      - Pip installation requires Python 3.12 or later, Git, and a C++ compiler.
+    specs:
+      ram_min_gb: null
+      gpu: optional
+      external_deps:
+        - Python 3.12+ (pip install)
+        - Git (pip install)
+        - C++ compiler (pip install)
+        - PyTorch
+      model_support:
+        - Sugoi
+        - Sakura
+        - lama_large
+        - mc2
+      web_port: 8000
+    links:
+      demo: https://touhou.ai/imgtrans/
+      website: null
+      docs: https://cfbed.1314883.xyz/file/1741386061808_FastAPI%20-%20Swagger%20UI.html
+    audience: Manga readers and teams translating comic pages in batches
+    confidence: 0.96
+    facts:
+      stars: 10712
+      license: GPL-3.0
+      last_commit: 2026-11-18
+      last_release: 2022-04-23
+      has_docker: true
+      has_compose: true
+      is_template: false
+      language: Python
+    score: 64
+  - id: dolphin
+    repo: bytedance/dolphin
+    name: dolphin
+    status: listed
+    tagline: Document parser for PDFs and photographed pages
+    summary: Dolphin-v2 is a 3B-parameter model that turns PDFs and document images into structured JSON and Markdown. It detects 21 element types and predicts reading order, then parses photographed pages as a whole and digital pages element by element in parallel.
+    categories:
+      - data-tools
+      - models
+    strengths:
+      - Processes multi-page PDFs and batches input files from a directory.
+      - Parses cropped tables, formulas, text, and code independently of the full page.
+    weaknesses:
+      - The v2 model has 3B parameters, up from 0.3B in Dolphin-1.5.
+      - The element-level CLI requires callers to specify the element type.
+    specs:
+      ram_min_gb: null
+      gpu: unknown
+      external_deps:
+        - Python
+        - Hugging Face Transformers
+      model_support:
+        - Dolphin-v2 (3B)
+      web_port: null
+    links:
+      demo: http://115.190.42.15:8888/dolphin/
+      website: null
+      docs: https://github.com/bytedance/Dolphin/blob/master/deployment/vllm/ReadMe.md
+    audience: Engineers extracting structured content from PDFs and document photos
+    confidence: 0.97
+    facts:
+      stars: 9065
+      license: NOASSERTION
+      last_commit: 2026-03-25
+      last_release: null
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Python
+    score: 48
+  - id: rapidocr
+    repo: rapidai/rapidocr
+    name: rapidocr
+    status: listed
+    tagline: Offline OCR for extracting text from images
+    summary: RapidOCR runs PaddleOCR models converted to ONNX to extract text from images offline, with Chinese and English recognition by default. The Python API accepts image URLs and can save a visualization of the recognized text. It supports Python 3.8 or later on Linux, Windows, and macOS.
+    categories:
+      - data-tools
+    strengths:
+      - ONNX Runtime supports CPU inference.
+      - Supports TensorRT, OpenVINO, PyTorch, Paddle, and MNN inference backends.
+      - The Python API can save an annotated image of OCR results.
+    weaknesses:
+      - Full documentation is in Chinese.
+      - C++, Java, and C# components live in separate repositories.
+      - Custom fine-tuning uses a separate PaddleOCR workflow.
+    specs:
+      ram_min_gb: null
+      gpu: optional
+      external_deps:
+        - Python >=3.8
+        - ONNX Runtime (quickstart backend)
+      model_support:
+        - PaddleOCR-derived ONNX models
+        - PyTorch-format OCR models
+      web_port: null
+    links:
+      demo: https://huggingface.co/spaces/RapidAI/RapidOCRv3
+      website: null
+      docs: https://rapidai.github.io/RapidOCRDocs/
+    audience: Developers integrating offline image OCR into Python pipelines
+    confidence: 0.98
+    facts:
+      stars: 8701
+      license: Apache-2.0
+      last_commit: 2026-11-29
+      last_release: 2026-10-08
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Python
+    score: 73
+  - id: pdf-craft
+    repo: oomol-lab/pdf-craft
+    name: pdf-craft
+    status: listed
+    tagline: Converts scanned PDFs to Markdown and EPUB
+    summary: PDF Craft is a Python library that uses OCR to extract text, tables, formulas, and images from scanned books and papers. It produces editable Markdown and EPUBs with a table of contents. A separate text LLM can translate PDFs and EPUBs, create bilingual EPUBs, or write translations onto the original PDF pages.
+    categories:
+      - data-tools
+    strengths:
+      - Saves OCR results in .pcex files for reuse without rerunning OCR.
+      - Supports remote OCR without local CUDA.
+      - Streams source-mapped paragraphs through callbacks before conversion finishes.
+    weaknesses:
+      - Local OCR requires an NVIDIA GPU, CUDA-enabled PyTorch, and model files.
+      - Remote OCR sends rendered pages to the configured service.
+      - Writing translations onto PDF pages requires Ghostscript and suitable local fonts.
+    specs:
+      ram_min_gb: null
+      gpu: optional
+      external_deps:
+        - Python 3.11–3.13
+        - Poppler
+        - Compatible OCR service URL and credentials for remote OCR
+        - CUDA-enabled PyTorch and model files for local OCR
+        - Separate text LLM for translation
+        - Ghostscript and suitable local fonts for translated PDF output
+      model_support:
+        - DeepSeek OCR
+        - DeepSeek OCR 2
+        - Unlimited OCR
+        - MiniCPM-OCR (remote only)
+      web_port: null
+    links:
+      demo: https://pdfcraft.ai/pdf-craft/
+      website: https://pdfcraft.ai/
+      docs: https://pdfcraft.ai/docs/getting-started/mcp/
+    audience: Developers digitizing scanned books and papers with Python
+    confidence: 0.99
+    facts:
+      stars: 6842
+      license: MIT
+      last_commit: 2026-12-01
+      last_release: 2026-12-01
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Python
+    score: 75
+  - id: engine
+    repo: cactus-compute/engine
+    name: engine
+    status: listed
+    tagline: On-device inference engine for phones and wearables
+    summary: Cactus runs text generation, speech transcription, and vision models locally and serves them through an OpenAI-compatible HTTP API. It can hand queries off to the cloud when local model confidence falls below a configurable threshold. In the README benchmark, Gemma-4-E2B-CQ4 decoded at 26 tokens per second on an iPhone 15 Pro and peaked at 633 MB of RAM with a 1K-token context.
+    categories:
+      - model-serving
+    strengths:
+      - Supports CPU and Metal backends for local inference.
+      - Provides Swift, Kotlin, Flutter, React Native, Python, and Rust bindings.
+      - Transcribes live microphone input and WAV files.
+    weaknesses:
+      - Hugging Face model conversion is experimental.
+      - Gemma-4-E2B-it drops from 71.20 on GSM8K at CQ4 to 0.40 at CQ2.
+    specs:
+      ram_min_gb: null
+      gpu: optional
+      external_deps:
+        - Python 3.12 (Ubuntu/Debian setup)
+        - python3.12-venv (Ubuntu/Debian setup)
+        - python3-pip (Ubuntu/Debian setup)
+        - CMake (Ubuntu/Debian setup)
+        - build-essential (Ubuntu/Debian setup)
+        - libcurl4-openssl-dev (Ubuntu/Debian setup)
+        - Cloud API key (cloud handoff)
+      model_support:
+        - Cactus CQ weights
+        - Liquid
+        - Gemma
+        - Whisper
+        - Parakeet
+        - Qwen
+        - Needle
+        - Hugging Face models via experimental conversion
+      web_port: 8080
+    links:
+      demo: null
+      website: https://cactuscompute.com/
+      docs: https://cactus-compute.github.io/cactus/
+    audience: Mobile and wearable app developers who need on-device inference
+    confidence: 0.98
+    facts:
+      stars: 6200
+      license: NOASSERTION
+      last_commit: 2026-11-05
+      last_release: 2026-09-26
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: C++
+    score: 69
+  - id: deep-learning-v2-pytorch
+    repo: udacity/deep-learning-v2-pytorch
+    name: deep-learning-v2-pytorch
+    status: listed
+    tagline: Jupyter notebooks for learning deep learning with PyTorch
+    summary: Udacity's Deep Learning v7 Nanodegree notebooks guide learners through implementing convolutional networks, recurrent networks, and GANs. The repository also provides starter code for four projects covering bike rental prediction, dog breed classification, TV script generation, and face generation.
+    categories:
+      - learning
+    strengths:
+      - CNN exercises train classifiers on MNIST and CIFAR10.
+      - Transfer learning uses a pretrained VGG network to classify flowers.
+      - CycleGAN exercises translate between summer and winter images using unpaired data.
+    weaknesses:
+      - The documented Conda setup pins Python 3.6.
+      - Human project reviews are part of the Nanodegree program.
+      - AWS SageMaker deployment notebooks live in a separate repository.
+    specs:
+      ram_min_gb: null
+      gpu: unknown
+      external_deps:
+        - Conda
+        - Git
+        - Python 3.6
+        - Jupyter Notebook
+        - PyTorch
+        - torchvision
+        - NumPy
+        - OpenCV
+      model_support:
+        - CNN
+        - VGG
+        - Autoencoder
+        - RNN
+        - Word2Vec
+        - GAN
+        - DCGAN
+        - CycleGAN
+      web_port: null
+    links:
+      demo: null
+      website: https://www.udacity.com/course/deep-learning-nanodegree--nd101
+      docs: null
+    audience: Python learners who want hands-on practice implementing neural networks
+    confidence: 0.98
+    facts:
+      stars: 5527
+      license: MIT
+      last_commit: 2026-11-04
+      last_release: null
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Jupyter Notebook
+    score: 68
+  - id: tch-rs
+    repo: laurentmazare/tch-rs
+    name: tch-rs
+    status: listed
+    tagline: Rust bindings for the PyTorch C++ API
+    summary: The tch crate wraps libtorch 2.15.0 for tensor operations, automatic differentiation, and neural network training with SGD or Adam. It loads PyTorch weights from SafeTensors files and runs Python-trained TorchScript models on CPU or CUDA.
+    categories:
+      - ml-frameworks
+    strengths:
+      - Can link against libtorch from an existing Python PyTorch installation
+      - Loads SafeTensors weights into Rust models through VarStore
+      - Provides automatic differentiation and SGD and Adam optimizers
+    weaknesses:
+      - Requires libtorch 2.15.0 at build time
+      - Mismatched Windows debug and release builds can cause segmentation faults
+      - Static linking may require building libtorch from source
+    specs:
+      ram_min_gb: null
+      gpu: optional
+      external_deps:
+        - libtorch 2.15.0
+      model_support:
+        - TorchScript
+        - SafeTensors weights
+        - PyTorch weights in .ot files
+      web_port: null
+    links:
+      demo: null
+      website: https://crates.io/crates/tch
+      docs: https://docs.rs/tch/
+    audience: Rust developers training models or running PyTorch models in Rust
+    confidence: 0.99
+    facts:
+      stars: 5523
+      license: Apache-2.0
+      last_commit: 2026-11-10
+      last_release: null
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Rust
+    score: 70
+  - id: machine-learning-book
+    repo: rasbt/machine-learning-book
+    name: machine-learning-book
+    status: listed
+    tagline: Jupyter notebooks for learning PyTorch and scikit-learn
+    summary: These Jupyter notebooks accompany the 770-page book Machine Learning with PyTorch and Scikit-Learn. Across 19 chapters, readers train scikit-learn classifiers, build a neural network from scratch, and work through examples on transformers, graph neural networks, and reinforcement learning.
+    categories:
+      - learning
+    strengths:
+      - Covers preprocessing, dimensionality reduction, model evaluation, and hyperparameter tuning.
+      - Includes a from-scratch multilayer neural network and examples of parallel training in PyTorch.
+      - Includes a guide to running the examples in Google Colab.
+    weaknesses:
+      - The notebooks rely on the book for formulas and explanations.
+      - Readers starting with a later chapter need to look in Chapter 1 for setup.
+    specs:
+      ram_min_gb: null
+      gpu: unknown
+      external_deps:
+        - PyTorch
+        - scikit-learn
+      model_support: []
+      web_port: null
+    links:
+      demo: null
+      website: https://www.packtpub.com/product/machine-learning-with-pytorch-and-scikit-learn/9781801819312
+      docs: https://github.com/rasbt/machine-learning-book/blob/6971f9f476b868aae4c4479466b6e7f88b67c68b/ch01/README.md
+    audience: Readers learning classical machine learning and deep learning in Python
+    confidence: 0.98
+    facts:
+      stars: 5500
+      license: MIT
+      last_commit: 2026-06-15
+      last_release: 2022-02-25
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Jupyter Notebook
+    score: 46
+  - id: flashlight
+    repo: flashlight/flashlight
+    name: flashlight
+    status: listed
+    tagline: C++ library for building and training neural networks
+    summary: Flashlight provides a C++ tensor API, composable neural network modules, and tape-based automatic differentiation. It uses ArrayFire for just-in-time kernel compilation by default and includes research applications for speech recognition, image classification, object detection, and language modeling.
+    categories:
+      - ml-frameworks
+    strengths:
+      - The core is under 10 MB and 20,000 lines of C++.
+      - vcpkg packages both CPU and CUDA backends with selectable application features.
+      - CMake can build individual components and produce shared libraries.
+    weaknesses:
+      - All bundled applications require a build with distributed training enabled.
+      - vcpkg installation requires Intel MKL for both CPU and CUDA.
+      - The CUDA vcpkg install requires CUDA 9.2 or later, cuDNN, and NCCL.
+    specs:
+      ram_min_gb: null
+      gpu: optional
+      external_deps:
+        - C++17 compiler
+        - CMake 3.10+
+        - make
+        - ArrayFire 3.7.3+
+        - cereal 1.3.0+
+        - stb
+        - BLAS for CPU
+        - oneDNN 2.5.2+ for the standard CPU build
+        - CUDA 9.2+ and cuDNN for CUDA
+        - MPI for distributed builds
+        - NCCL for distributed CUDA builds
+        - Gloo with MPI for distributed CPU builds
+      model_support: []
+      web_port: null
+    links:
+      demo: null
+      website: null
+      docs: https://fl.readthedocs.io/en/latest/
+    audience: C++ engineers and researchers building custom neural networks
+    confidence: 0.98
+    facts:
+      stars: 5478
+      license: MIT
+      last_commit: 2026-10-27
+      last_release: 2022-03-19
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: C++
+    score: 58
+  - id: ballonstranslator
+    repo: dmmaze/ballonstranslator
+    name: ballonstranslator
+    status: listed
+    tagline: Desktop app for translating and lettering comics
+    summary: BallonsTranslator detects text in manga and American comics, reads it with OCR, removes the original lettering, and fits the translation into the page using the original layout as a guide. It runs on Windows, macOS, and Linux and supports offline translators such as Sugoi and OpenAI-compatible APIs.
+    categories:
+      - desktop-apps
+    strengths:
+      - Includes mask editing, a repair brush, and rich-text editing with font presets.
+      - Processes multiple image folders in headless mode using settings from config/config.json.
+      - LLMTranslator reuses translations from earlier pages and accepts JSON, TXT, and TSV glossaries.
+      - Enables GPU acceleration by default on NVIDIA GPUs and Apple silicon.
+    weaknesses:
+      - Japanese-to-Chinese vertical typesetting still needs improvement.
+      - Changing pages clears the undo and redo history.
+      - The offline Sugoi model requires a manual download and only translates Japanese to English.
+    specs:
+      ram_min_gb: null
+      gpu: optional
+      external_deps:
+        - PowerShell (Windows script installer)
+      model_support:
+        - Koharu Layout HighRes
+        - manga_ocr
+        - PaddleOCRVLManga
+        - Hayai OCR v2.7 Supernova
+        - AOT
+        - LaMa
+        - Sugoi
+        - Sakura-13B-Galgame
+        - m2m100-1.2B-ctranslate2
+        - OpenAI-compatible APIs
+      web_port: null
+    links:
+      demo: null
+      website: null
+      docs: https://github.com/dmMaze/BallonsTranslator/blob/5f64ff850edc5f6bd267da513fc3dd2594ea31ca/README_EN.md
+    audience: Manga, webtoon, and comics translators who also handle lettering
+    confidence: 0.98
+    facts:
+      stars: 5338
+      license: GPL-3.0
+      last_commit: 2026-11-26
+      last_release: 2026-11-26
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Python
+    score: 73
+  - id: deepfilternet
+    repo: rikorose/deepfilternet
+    name: deepfilternet
+    status: listed
+    tagline: Noise suppression for live microphones and recorded speech
+    summary: DeepFilterNet uses deep filtering to suppress background noise in full-band 48 kHz speech. The deep-filter command processes WAV files, and a LADSPA plugin turns a PipeWire microphone into a noise-suppressed input. Python applications can call the pretrained models directly and run them on CPU or CUDA through PyTorch.
+    categories:
+      - voice
+      - ml-frameworks
+    strengths:
+      - The precompiled deep-filter binary runs without Python dependencies.
+      - The LADSPA plugin suppresses microphone noise in real time through PipeWire.
+      - The Python API exposes pretrained models for use in other applications.
+    weaknesses:
+      - The standalone command only accepts 48 kHz WAV input.
+      - Training has only been tested on Linux and requires HDF5 datasets.
+      - The local graphical demo runs only on Linux and requires nightly Rust.
+    specs:
+      ram_min_gb: null
+      gpu: optional
+      external_deps:
+        - PyTorch >=1.9 and torchaudio for the PyPI package
+        - LADSPA and PipeWire for the virtual microphone
+        - HDF5 development headers for building the training data loader
+      model_support:
+        - DeepFilterNet
+        - DeepFilterNet2
+        - DeepFilterNet3
+      web_port: null
+    links:
+      demo: https://huggingface.co/spaces/hshr/DeepFilterNet2
+      website: null
+      docs: https://github.com/Rikorose/DeepFilterNet/blob/main/ladspa/README.md
+    audience: Audio developers and users who need local speech noise suppression
+    confidence: 0.98
+    facts:
+      stars: 5165
+      license: NOASSERTION
+      last_commit: 2026-11-06
+      last_release: 2023-08-31
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Python
+    score: 55
+  - id: have-fun-with-machine-learning
+    repo: humphd/have-fun-with-machine-learning
+    name: have-fun-with-machine-learning
+    status: listed
+    tagline: Beginner’s guide to training an image classifier
+    summary: This guide uses Caffe and NVIDIA DIGITS to train a convolutional neural network that distinguishes dolphins from seahorses. It walks through training AlexNet from scratch, fine-tuning pretrained AlexNet and GoogLeNet, and testing predictions on images the model has never seen.
+    categories:
+      - learning
+    strengths:
+      - Includes sample images and shows a split of 92 training and 30 validation images.
+      - Compares training from scratch with fine-tuning on the same dataset.
+      - Shows a confidently wrong prediction on an unseen seahorse image.
+    weaknesses:
+      - The walkthrough uses unreleased commits of Caffe and DIGITS.
+      - The native DIGITS setup encountered a Python 2 executable naming issue on macOS.
+      - The guide skips network design and covers little theory.
+    specs:
+      ram_min_gb: null
+      gpu: optional
+      external_deps:
+        - Caffe
+        - NVIDIA DIGITS
+      model_support:
+        - AlexNet
+        - GoogLeNet
+      web_port: 5000
+    links:
+      demo: null
+      website: null
+      docs: null
+    audience: Programmers new to machine learning who want to train an image classifier
+    confidence: 0.98
+    facts:
+      stars: 5117
+      license: NOASSERTION
+      last_commit: 2026-09-04
+      last_release: null
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Python
+    score: 67
+  - id: dm-control
+    repo: google-deepmind/dm_control
+    name: dm_control
+    status: listed
+    tagline: MuJoCo simulation environments for reinforcement learning
+    summary: dm_control provides Python bindings for MuJoCo and a suite of reinforcement learning environments for continuous control. It lets researchers compose MJCF models and build custom tasks from reusable components, including locomotion and multi-agent soccer.
+    categories:
+      - ml-frameworks
+    strengths:
+      - Compose and modify MuJoCo MJCF models in Python.
+      - Build custom environments from reusable Composer components.
+      - Render with windowed GLFW, headless EGL, or software OSMesa.
+    weaknesses:
+      - Editable pip installs fail with import errors.
+      - The interactive viewer requires GLFW and cannot run on headless machines.
+      - Headless GPU rendering requires GLEW and an EGL driver with EXT_platform_device support.
+    specs:
+      ram_min_gb: null
+      gpu: optional
+      external_deps:
+        - MuJoCo
+        - GLFW, EGL, or OSMesa for rendering
+      model_support:
+        - MuJoCo MJCF
+      web_port: null
+    links:
+      demo: null
+      website: null
+      docs: https://colab.research.google.com/github/google-deepmind/dm_control/blob/main/tutorial.ipynb
+    audience: Reinforcement learning researchers building physics-based control tasks
+    confidence: 0.96
+    facts:
+      stars: 4739
+      license: Apache-2.0
+      last_commit: 2026-12-01
+      last_release: 2026-12-01
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Python
+    score: 69
+  - id: ultravox
+    repo: fixie-ai/ultravox
+    name: ultravox
+    status: listed
+    tagline: Speech and text model that streams text replies
+    summary: Ultravox 0.7 accepts speech and text and streams text replies without a separate speech recognition stage. The default model uses Llama 3.3 70B, and an 8B variant is available on Hugging Face. Training freezes the audio encoder and language model and updates only the adapter that connects them.
+    categories:
+      - models
+      - voice
+    strengths:
+      - Processes speech directly without a separate transcription stage.
+      - Offers downloadable 8B weights alongside the default Llama 3.3 70B model.
+      - Provides training and evaluation configs for custom backbones and audio datasets.
+    weaknesses:
+      - Spoken replies require a separate speech synthesis component.
+      - Changing the language model or audio encoder backbone requires retraining the adapter.
+    specs:
+      ram_min_gb: null
+      gpu: unknown
+      external_deps:
+        - Python 3.11
+        - Poetry
+        - Just
+      model_support:
+        - Llama 3 (including Llama 3.3 70B)
+        - Mistral
+        - Gemma
+      web_port: null
+    links:
+      demo: https://demo.ultravox.ai
+      website: https://ultravox.ai
+      docs: https://docs.ultravox.ai
+    audience: Engineers building speech interfaces or training speech adapters.
+    confidence: 0.98
+    facts:
+      stars: 4589
+      license: MIT
+      last_commit: 2025-12-12
+      last_release: 2025-08-18
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Python
+    score: 30
+  - id: monodepth2
+    repo: nianticlabs/monodepth2
+    name: monodepth2
+    status: listed
+    tagline: Self-supervised training for single-image depth estimation
+    summary: Monodepth2 is the PyTorch reference implementation for training and evaluating depth models with monocular video, stereo pairs, or both. Pretrained checkpoints predict disparity from a single image, and stereo-trained checkpoints can estimate metric depth. The reported training runs used 6–11 GB of VRAM and took 8–15 hours on one NVIDIA Titan Xp.
+    categories:
+      - training
+      - models
+    strengths:
+      - Pretrained checkpoints at 640 × 192 and 1024 × 320 cover three training modes.
+      - Evaluates external disparity predictions from NumPy .npy files.
+      - Exports KITTI benchmark predictions as PNGs for submission.
+    weaknesses:
+      - Training supports only one GPU.
+      - The raw KITTI dataset is about 175 GB.
+      - Training on a custom dataset requires writing a MonoDataset subclass.
+      - The code is restricted to non-commercial use.
+    specs:
+      ram_min_gb: null
+      gpu: required
+      external_deps:
+        - Python 3.6.6
+        - PyTorch 0.4.1
+        - torchvision 0.2.1
+        - tensorboardX 1.4
+        - CUDA 9.1 used in experiments
+        - OpenCV 3.3.1 for evaluation
+      model_support:
+        - Monocular, stereo, and combined Monodepth2 checkpoints
+        - ResNet-50 depth checkpoints
+        - Monocular and combined KITTI odometry checkpoints
+      web_port: null
+    links:
+      demo: null
+      website: null
+      docs: null
+    audience: Computer vision researchers benchmarking single-image depth on KITTI
+    confidence: 0.98
+    facts:
+      stars: 4513
+      license: NOASSERTION
+      last_commit: 2026-11-02
+      last_release: null
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Jupyter Notebook
+    score: 68
+  - id: hands-on-ai-engineering
+    repo: sumanth077/hands-on-ai-engineering
+    name: hands-on-ai-engineering
+    status: listed
+    tagline: Runnable Python examples for building AI applications
+    summary: Hands-On AI Engineering collects Python projects with source code, setup instructions, and project-level documentation. Examples include cited PDF answers with Ollama and BGE, offline receipt extraction with Gemma 4 E2B and SQLite, and multimodal retrieval with Gemini Embedding 2 and ChromaDB.
+    categories:
+      - learning
+    strengths:
+      - Each project includes source code, setup instructions, and documentation.
+      - Local examples cover persistent research memory, receipt OCR, and document extraction.
+      - Retrieval examples cover BM25, knowledge graphs, and routing across three Qdrant databases.
+    weaknesses:
+      - Each example has its own setup and dependency manifest.
+      - Several examples depend on hosted services such as Apify, LlamaParse, or Telnyx.
+    specs:
+      ram_min_gb: null
+      gpu: unknown
+      external_deps:
+        - Ollama
+        - Actian VectorAI DB
+        - ChromaDB
+        - SQLite
+        - Qdrant
+        - Apify
+        - LlamaParse
+        - Telnyx
+      model_support:
+        - OpenAI
+        - Anthropic
+        - Gemini 3 Flash
+        - Gemini Embedding 2
+        - Gemma 4 E2B
+        - BGE
+        - Mistral Small 4
+        - Qwen3.5-2B
+      web_port: null
+    links:
+      demo: null
+      website: https://aiengineering.beehiiv.com/
+      docs: null
+    audience: Python developers learning to build AI agents, RAG pipelines, and OCR apps
+    confidence: 0.97
+    facts:
+      stars: 4144
+      license: null
+      last_commit: 2026-11-28
+      last_release: null
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Python
+    score: 53
+  - id: jinaclip
+    repo: ahmadhassan-bted/jinaclip
+    name: jinaclip
+    status: listed
+    tagline: Browser extension that copies webpages as Markdown
+    summary: Jina Reader Local Edition v7 scores page elements by text and link density to extract the main content in the browser without calling r.jina.ai. It copies the result as Markdown, JSON, HTML, or plain text and can stitch full-page screenshots.
+    categories:
+      - data-tools
+    strengths:
+      - Extracts content from Shadow DOM and dynamic iframes.
+      - Copies Markdown with one click or the Alt+Shift+J shortcut.
+      - Runs extraction and conversion entirely in the browser.
+    weaknesses:
+      - The documented Chrome setup requires a local npm build and unpacked loading.
+      - Full-page screenshots scroll through the tab and wait for each segment to render.
+    specs:
+      ram_min_gb: null
+      gpu: unknown
+      external_deps:
+        - Chrome
+        - npm (setup and build)
+      model_support: []
+      web_port: null
+    links:
+      demo: null
+      website: null
+      docs: null
+    audience: Engineers preparing webpage content for LLM prompts
+    confidence: 0.98
+    facts:
+      stars: 4142
+      license: MIT
+      last_commit: 2026-11-09
+      last_release: null
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: JavaScript
+    score: 65
+  - id: openbiliclaw
+    repo: whiteguo233/openbiliclaw
+    name: openbiliclaw
+    status: listed
+    tagline: Personal agent that recommends content across websites and feeds
+    summary: OpenBiliClaw builds an editable interest profile from browsing activity, feedback, and chat. It ranks content from 14 built-in platforms, including Bilibili, YouTube, and Reddit, plus custom websites and feeds, and explains each recommendation. The profile and history stay in local SQLite by default.
+    categories:
+      - assistants
+    strengths:
+      - Accepts RSS, Atom, JSON Feed, and website URLs as subscriptions through chat
+      - Offers hosted SiliconFlow Qwen models without requiring a personal API key
+      - Supports local BGE-M3 embeddings through Ollama on CPU
+    weaknesses:
+      - Only Bilibili is enabled by default
+      - Importing YouTube watch history requires the browser extension and a signed-in session
+      - Managed collection from dynamic websites runs on macOS or Windows Beta
+    specs:
+      ram_min_gb: null
+      gpu: unknown
+      external_deps:
+        - Browser extension for signed-in sources
+        - Python 3.11+ and Git for scripted installation
+      model_support:
+        - SiliconFlow Qwen3-8B and Qwen3.5-4B
+        - OpenAI
+        - Anthropic Claude
+        - Google Gemini
+        - DeepSeek
+        - Ollama
+        - BGE-M3 embeddings via SiliconFlow or Ollama
+      web_port: 8420
+    links:
+      demo: null
+      website: https://whiteguo233.github.io/OpenBiliClaw/
+      docs: https://github.com/whiteguo233/OpenBiliClaw/blob/9286f33d79432e188e7e01c2a13d68ac9b155390/docs/docker-deployment.md
+    audience: Self-hosters who want one personalized feed across platforms and RSS
+    confidence: 0.97
+    facts:
+      stars: 3870
+      license: MIT
+      last_commit: 2026-12-03
+      last_release: 2026-11-25
+      has_docker: true
+      has_compose: true
+      is_template: false
+      language: Python
+    score: 75
+  - id: beginner-data-science-projects
+    repo: tkarim45/beginner-data-science-projects
+    name: beginner-data-science-projects
+    status: listed
+    tagline: Jupyter notebooks for learning data science
+    summary: The README lists 115 standalone Jupyter projects that use real datasets to teach skills from data cleaning to object detection. An 18-project learning path starts with pandas and scikit-learn, moves through text classification, and ends with projects such as YOLOv8 pose estimation and MobileNetV2 transfer learning.
+    categories:
+      - learning
+    strengths:
+      - Projects run independently and each has a requirements.txt file.
+      - The Titanic notebook covers feature engineering, seven classifiers, and GridSearchCV.
+      - The spam filtering project pairs TF-IDF features with an SVM classifier.
+    weaknesses:
+      - Setup uses project-specific dependency installs.
+      - Datasets larger than 10 MB are hosted externally.
+    specs:
+      ram_min_gb: null
+      gpu: unknown
+      external_deps:
+        - Python 3.9+
+        - Jupyter Notebook or JupyterLab
+        - pandas
+        - NumPy
+        - Matplotlib
+        - Seaborn
+        - scikit-learn
+      model_support: []
+      web_port: null
+    links:
+      demo: null
+      website: null
+      docs: null
+    audience: Students, career switchers, and self-learners starting data science
+    confidence: 0.98
+    facts:
+      stars: 3415
+      license: MIT
+      last_commit: 2026-07-29
+      last_release: null
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Jupyter Notebook
+    score: 54
+  - id: manga-translator-ui
+    repo: hgmzhn/manga-translator-ui
+    name: manga-translator-ui
+    status: listed
+    tagline: Manga image translator with a visual typesetting editor
+    summary: Manga Translator UI detects and reads text in manga images, translates it with engines including OpenAI, Gemini, Vertex, and Sakura, then erases the original lettering and fits the translation into speech bubbles. The Qt editor lets users adjust masks, text boxes, and rich text, and the CLI can translate entire folders.
+    categories:
+      - image-video
+    strengths:
+      - Exports layered PSDs with the original image, cleaned image, and editable text.
+      - Supports horizontal and vertical text, including ruby annotations.
+      - Previews batch text and style edits and supports backup and restore.
+    weaknesses:
+      - Online translation engines require API keys.
+      - MangaJaNai and IllustrationJaNai upscaling weights are licensed for noncommercial use only.
+      - Windows GPU release packages require CUDA 12.6 for GeForce 10 or CUDA 13.0 for RTX 50.
+    specs:
+      ram_min_gb: null
+      gpu: optional
+      external_deps:
+        - Microsoft Visual C++ Runtime on Windows
+        - API keys for online translators
+      model_support:
+        - GPT-4o
+        - Gemini
+        - PaddleOCR
+        - MangaOCR
+        - PaddleOCR-VL-1.5
+        - HanLP
+        - MangaLens Bubble Segmentation
+        - Koharu Layout HighRes
+        - Real-CUGAN
+        - MangaJaNai
+        - IllustrationJaNai
+      web_port: 8000
+    links:
+      demo: null
+      website: null
+      docs: https://hgmzhn.github.io/manga-translator-ui/zh/
+    audience: Manga translators and typesetters who batch-process and edit pages
+    confidence: 0.97
+    facts:
+      stars: 3357
+      license: GPL-3.0
+      last_commit: 2026-12-03
+      last_release: 2026-09-06
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Python
+    score: 63
+  - id: pix2text
+    repo: breezedeus/pix2text
+    name: pix2text
+    status: listed
+    tagline: OCR that turns PDFs and images into Markdown
+    summary: Pix2Text converts images and entire PDFs, including scanned pages, into Markdown with text, tables, images, and mathematical formulas. Its OCR covers 80+ languages, using CnOCR for English and Simplified Chinese and EasyOCR for the others.
+    categories:
+      - data-tools
+    strengths:
+      - Includes a Python API, a command-line tool, and an HTTP service.
+      - Detects and recognizes equations with dedicated mfd-1.5 and mfr-1.5 models.
+      - Supports vision-language models for table, text, and formula OCR through LiteLLM.
+    weaknesses:
+      - OCR beyond English and Simplified Chinese requires the multilingual extra.
+      - The hosted service supports only English and Simplified Chinese.
+      - The free hosted service caps usage at 10,000 characters per account per day.
+    specs:
+      ram_min_gb: null
+      gpu: unknown
+      external_deps:
+        - Python 3
+        - CnOCR
+        - EasyOCR (multilingual extra)
+        - LiteLLM (VLM extra)
+      model_support:
+        - DocLayout-YOLO
+        - pix2text-table-rec
+        - mfd-1.5
+        - mfr-1.5
+        - VlmTableOCR
+        - VlmTextFormulaOCR
+      web_port: null
+    links:
+      demo: https://huggingface.co/spaces/breezedeus/Pix2Text-Demo
+      website: https://www.breezedeus.com/article/pix2text
+      docs: https://pix2text.readthedocs.io
+    audience: Engineers extracting text, tables, and equations from scanned documents
+    confidence: 0.97
+    facts:
+      stars: 3295
+      license: MIT
+      last_commit: 2026-08-23
+      last_release: 2026-08-23
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Jupyter Notebook
+    score: 66
+  - id: computelibrary
+    repo: arm-software/computelibrary
+    name: computelibrary
+    status: listed
+    tagline: C++ library of machine learning kernels for Arm
+    summary: Arm Compute Library provides over 100 low-level machine learning functions, with kernels optimized for Cortex-A and Neoverse CPUs and Mali GPUs. It also supports x86 and offers GeMM, Winograd, FFT, direct, and indirect GeMM convolution algorithms.
+    categories:
+      - ml-frameworks
+    strengths:
+      - Supports FP32, FP16, INT8, UINT8, and BFLOAT16.
+      - Tunes kernels for specific devices and workloads with an OpenCL tuner and GeMM heuristics.
+      - Configurable build options let developers produce smaller binaries.
+    weaknesses:
+      - Bazel and CMake builds are experimental and CPU-only.
+      - OpenBSD, FreeBSD, and QNX support is experimental.
+    specs:
+      ram_min_gb: null
+      gpu: optional
+      external_deps: []
+      model_support: []
+      web_port: null
+    links:
+      demo: null
+      website: null
+      docs: https://artificial-intelligence.sites.arm.com/computelibrary/latest/index.xhtml
+    audience: C++ developers optimizing inference on Arm CPUs and Mali GPUs
+    confidence: 0.98
+    facts:
+      stars: 3214
+      license: null
+      last_commit: 2026-11-30
+      last_release: 2026-12-03
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: C++
+    score: 53
+  - id: text-extract-api
+    repo: catchthetornado/text-extract-api
+    name: text-extract-api
+    status: listed
+    tagline: OCR API that converts documents to Markdown or JSON
+    summary: This Python FastAPI service converts images, PDFs, and Office documents to Markdown, including tables and math formulas. It supports EasyOCR, Llama 3.2 Vision, and MiniCPM-V, and can use Ollama prompts to produce structured JSON, correct OCR errors, or remove personal information. Celery queues jobs and Redis caches OCR results.
+    categories:
+      - data-tools
+    strengths:
+      - EasyOCR supports more than 30 languages.
+      - Redis caches OCR results for reuse across different prompts.
+      - Stores results on the local filesystem or in Google Drive.
+      - Provides a Python CLI and a TypeScript API client.
+    weaknesses:
+      - Ollama models must be downloaded before use.
+      - Marker PDF requires a separately installed OCR server.
+      - Apple GPU acceleration requires a native setup.
+      - Disabling bundled Ollama requires editing the Docker Compose file.
+    specs:
+      ram_min_gb: null
+      gpu: optional
+      external_deps:
+        - Redis
+        - Ollama
+      model_support:
+        - EasyOCR
+        - Llama 3.2 Vision
+        - MiniCPM-V
+        - Llama 3.1
+      web_port: 8000
+    links:
+      demo: null
+      website: null
+      docs: null
+    audience: Engineers building self-hosted OCR and document extraction pipelines
+    confidence: 0.97
+    facts:
+      stars: 3194
+      license: MIT
+      last_commit: 2025-12-08
+      last_release: 2025-04-29
+      has_docker: true
+      has_compose: true
+      is_template: false
+      language: Python
+    score: 19
+  - id: pinvou-agent
+    repo: pinvou/pinvou-agent
+    name: pinvou-agent
+    status: listed
+    tagline: Desktop AI agent for working with files, creating visuals, and coding
+    summary: Pinvou Agent runs on Windows, macOS, and Linux and connects to local vLLM or an OpenAI-compatible API. It searches local document collections and turns prompts into editable posters and charts. Its Code mode runs Codex, Claude Code, or Kimi through ACP and resumes project sessions after a restart.
+    categories:
+      - desktop-apps
+    strengths:
+      - Local knowledge search combines full-text and vector retrieval and cites source files.
+      - Sessions retain messages, tool calls, and generated files.
+      - Design mode lets users directly edit text, fonts, colors, dimensions, and layout.
+      - Supports local and remote MCP servers, CLI tools, and API connectors.
+    weaknesses:
+      - Users check GitHub Releases manually for updates.
+      - PDF, Office, OCR, and archive parsing rely on optional external tools.
+      - Linux x86_64 and arm64 release packages require glibc 2.35 or later.
+    specs:
+      ram_min_gb: null
+      gpu: unknown
+      external_deps:
+        - Accessible OpenAI-compatible model endpoint
+        - Git with submodule support, Node.js, npm, Rust, and Tauri 2 system dependencies for source builds
+        - Optional external tools for PDF, Office, OCR, and archive parsing
+        - WebKitGTK 2.40 or later for the Linux deb package
+      model_support:
+        - Local vLLM
+        - Custom OpenAI-compatible endpoints
+        - Built-in templates for DeepSeek, Kimi, Qwen, Doubao, MiniMax, Zhipu (GLM), MiMo, OpenAI, Anthropic, Gemini, and xAI
+      web_port: null
+    links:
+      demo: https://pinvou.com/assets/videos/pinvou-agent-feature-update-2026-07.mp4
+      website: https://pinvou.com/
+      docs: https://github.com/Pinvou/pinvou-agent/blob/main/pinvou3-app/INSTALL.md
+    audience: Desktop users who need local document search, visual editing, and coding agents
+    confidence: 0.97
+    facts:
+      stars: 3048
+      license: MIT
+      last_commit: 2026-12-03
+      last_release: 2026-12-01
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Rust
+    score: 65
+  - id: comic-translate
+    repo: ogkalu2/comic-translate
+    name: comic-translate
+    status: listed
+    tagline: Desktop app that translates and reletters comics
+    summary: Comic Translate detects speech bubbles, reads their text with OCR, and sends the full page text to GPT-4.1, Claude-4.5, or Gemini 2.5 for translation. It removes the original lettering with inpainting and wraps the translation inside the detected boxes. The desktop app runs on Windows and macOS, and a Chromium extension lets readers translate comics on websites.
+    categories:
+      - desktop-apps
+    strengths:
+      - Supports 11 source languages, including Japanese, Korean, and both Simplified and Traditional Chinese.
+      - Manual Mode lets users correct missed text, OCR errors, and incomplete text removal.
+      - Processed pages become available to read while the remaining pages translate.
+    weaknesses:
+      - GPU acceleration is only available when running from source.
+      - CBR and RAR extraction requires a helper such as UnRAR, Unar, or 7-Zip.
+      - The selected font must cover the target language's characters.
+    specs:
+      ram_min_gb: null
+      gpu: optional
+      external_deps:
+        - Python 3.12, Git, and uv for source installs
+        - UnRAR, Unar, or 7-Zip for CBR and RAR extraction
+      model_support:
+        - RT-DETR-v2 for speech bubble and text detection
+        - manga-ocr, Pororo, and PPOCRv5 for default OCR
+        - Gemini 2.0 Flash and Microsoft Azure Vision for optional OCR
+        - LaMa and AOT-GAN for inpainting
+        - GPT-4.1, Claude-4.5, and Gemini 2.5 for translation
+      web_port: null
+    links:
+      demo: null
+      website: https://www.comic-translate.com
+      docs: null
+    audience: Readers translating manga, webtoons, or Western comics
+    confidence: 0.98
+    facts:
+      stars: 3029
+      license: Apache-2.0
+      last_commit: 2026-09-10
+      last_release: 2026-11-09
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Python
+    score: 61
+  - id: llm-aided-ocr
+    repo: dicklesworthstone/llm_aided_ocr
+    name: llm_aided_ocr
+    status: listed
+    tagline: Command-line OCR for scanned PDFs with LLM correction
+    summary: This Python 3.12+ CLI renders scanned PDFs at 300 DPI by default and extracts text with Tesseract. It corrects OCR errors with OpenAI, Anthropic, or a local GGUF model, then saves the raw text and a corrected Markdown or plain-text file. An offline mode cleans up page numbers, footnotes, and line breaks without an LLM.
+    categories:
+      - data-tools
+    strengths:
+      - Accepts existing OCR text, skipping PDF rendering and Tesseract.
+      - Checks number and footnote retention and can export the audit as JSON.
+      - Processes selected PDF pages and keeps raw OCR output alongside the corrected file.
+    weaknesses:
+      - PDF input requires a separate Tesseract installation.
+      - Very large PDFs can take substantial time and compute.
+      - LLM correction quality depends on the model used.
+    specs:
+      ram_min_gb: null
+      gpu: optional
+      external_deps:
+        - Python 3.12+
+        - Tesseract
+        - pdf2image
+        - PyTesseract
+      model_support:
+        - GGUF via llama-cpp-python
+        - OpenAI
+        - Anthropic
+      web_port: null
+    links:
+      demo: null
+      website: null
+      docs: null
+    audience: Engineers and archivists converting scanned PDFs into editable text
+    confidence: 0.98
+    facts:
+      stars: 3014
+      license: NOASSERTION
+      last_commit: 2026-11-23
+      last_release: null
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Python
+    score: 64
+  - id: ultralyticspro
+    repo: iscyy/ultralyticspro
+    name: ultralyticspro
+    status: listed
+    tagline: Module modifications for YOLO and RT-DETR detectors
+    summary: ultralyticsPro is a Python project for modifying YOLO11, YOLOv8, YOLOv10, RT-DETR, YOLOv7, and YOLOv5. It covers changes to network architecture, training losses, and detection post-processing.
+    categories:
+      - ml-frameworks
+    strengths:
+      - Covers five YOLO versions and RT-DETR.
+      - Supports changes to the backbone, neck, head, loss, IoU, and NMS.
+    weaknesses:
+      - The repository has no detected license.
+      - The repository provides neither a Dockerfile nor a Compose file.
+    specs:
+      ram_min_gb: null
+      gpu: unknown
+      external_deps: []
+      model_support:
+        - YOLO11
+        - YOLOv8
+        - YOLOv10
+        - RT-DETR
+        - YOLOv7
+        - YOLOv5
+      web_port: null
+    links:
+      demo: null
+      website: null
+      docs: null
+    audience: Computer vision engineers modifying YOLO or RT-DETR detectors
+    confidence: 0.84
+    facts:
+      stars: 2956
+      license: null
+      last_commit: 2025-12-11
+      last_release: 2022-08-26
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Python
+    score: 9
+  - id: muzero-general
+    repo: werner-duvaud/muzero-general
+    name: muzero-general
+    status: listed
+    tagline: Train game-playing agents with MuZero
+    summary: MuZero General uses Python 3.12+, PyTorch and Ray to train agents that learn environment dynamics from experience and plan with Monte Carlo tree search. It supports parallel self-play, prioritized replay and reanalysis for single-player and two-player turn-based games. Bundled checkpoints let you evaluate trained policies on CPU in environments such as CartPole, Lunar Lander and Breakout.
+    categories:
+      - training
+      - learning
+    strengths:
+      - Supports fully connected and residual networks.
+      - Bundled checkpoints can be evaluated on CPU without retraining.
+      - Both tic-tac-toe checkpoints drew all 200 evaluation games against an optimal opponent.
+    weaknesses:
+      - The main branch supports only discrete actions.
+      - Replay snapshots can occupy many gigabytes for image-based environments.
+      - The OpenSpiel adapter excludes chance-based and simultaneous-action games.
+    specs:
+      ram_min_gb: null
+      gpu: optional
+      external_deps:
+        - Python 3.12+
+        - PyTorch
+        - Ray
+        - Gymnasium Box2D (Lunar Lander)
+        - Graphviz executable (search tree visualization)
+      model_support:
+        - Fully connected MuZero networks
+        - Residual MuZero networks
+        - MuZero model.checkpoint files
+      web_port: null
+    links:
+      demo: null
+      website: null
+      docs: https://github.com/werner-duvaud/muzero-general/wiki/MuZero-Documentation
+    audience: RL students and engineers training MuZero on game environments
+    confidence: 0.98
+    facts:
+      stars: 2884
+      license: MIT
+      last_commit: 2026-11-16
+      last_release: null
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Python
+    score: 62
+  - id: manga-ocr
+    repo: kha-white/manga-ocr
+    name: manga-ocr
+    status: listed
+    tagline: OCR for Japanese manga and other printed Japanese text
+    summary: Manga OCR extracts Japanese text from images using a custom Transformers Vision Encoder Decoder model. It reads vertical and horizontal text with furigana, including multiline speech bubbles in one pass. The Python API accepts image paths or Pillow images, and the CLI watches the clipboard or a screenshot folder.
+    categories:
+      - data-tools
+    strengths:
+      - Reads whole multiline speech bubbles without splitting them into lines.
+      - Recognizes furigana and text printed over artwork.
+      - Watches the clipboard or a screenshot folder and copies recognized text to the clipboard.
+    weaknesses:
+      - Can generate plausible Japanese text from images containing no text.
+      - Recognition errors become more likely as passages get longer.
+      - Clipboard scanning replaces copied images with recognized text.
+      - First run downloads about 400 MB of model weights.
+    specs:
+      ram_min_gb: null
+      gpu: optional
+      external_deps:
+        - Python 3.9+
+        - PyTorch
+        - wl-copy on Wayland or xclip on X11 for Linux clipboard mode
+      model_support:
+        - Custom Transformers Vision Encoder Decoder model for Japanese OCR
+      web_port: null
+    links:
+      demo: https://user-images.githubusercontent.com/22717958/150238361-052b95d1-0152-485f-a441-48a957536239.mp4
+      website: null
+      docs: null
+    audience: Japanese manga readers and developers extracting printed Japanese text
+    confidence: 0.99
+    facts:
+      stars: 2842
+      license: Apache-2.0
+      last_commit: 2026-07-19
+      last_release: 2026-07-19
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Python
+    score: 54
+  - id: retain-pdf
+    repo: wxyhgk/retain-pdf
+    name: retain-pdf
+    status: listed
+    tagline: Desktop app that translates PDFs while preserving page layout
+    summary: RetainPDF translates scanned and text-based PDFs, preserving multi-column layouts and inline equations. Its reader displays corresponding pages of the original and translated PDFs side by side and can display a PDF alongside Markdown.
+    categories:
+      - desktop-apps
+    strengths:
+      - Preserves inline equations and leaves code untranslated.
+      - Lets users toggle table translation.
+      - Supports rule-based translation settings and API automation.
+    weaknesses:
+      - Desktop setup requires API keys for OCR and translation.
+      - The documented macOS installer targets Apple silicon.
+    specs:
+      ram_min_gb: null
+      gpu: unknown
+      external_deps:
+        - OCR API
+        - Translation API
+      model_support: []
+      web_port: 40001
+    links:
+      demo: null
+      website: null
+      docs: https://github.com/wxyhgk/retain-pdf/blob/416aa918225a8f982a4a6e48ed86971eced27501/docs/README.md
+    audience: Researchers and translators working with scanned or equation-heavy PDFs
+    confidence: 0.94
+    facts:
+      stars: 2773
+      license: MIT
+      last_commit: 2026-12-03
+      last_release: 2026-11-23
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Python
+    score: 65
+  - id: speechgpt
+    repo: hahahumble/speechgpt
+    name: speechgpt
+    status: listed
+    tagline: Browser app for voice conversations with ChatGPT
+    summary: SpeechGPT transcribes your speech, sends the text to ChatGPT, and reads the reply aloud. It supports over 100 languages and offers built-in speech recognition and synthesis alongside optional Azure Speech Services and Amazon Polly integrations.
+    categories:
+      - voice
+      - chat-ui
+    strengths:
+      - Supports speech interactions in over 100 languages.
+      - Stores application data locally.
+      - Built-in speech recognition and synthesis work without Azure or AWS credentials.
+    weaknesses:
+      - Chat requires an OpenAI API key.
+      - The documented prebuilt Docker image targets ARM64.
+      - Amazon Polly setup calls for an AWS access key with AmazonPollyFullAccess.
+    specs:
+      ram_min_gb: null
+      gpu: unknown
+      external_deps:
+        - OpenAI API
+        - Azure Speech Services (optional)
+        - Amazon Polly (optional)
+      model_support:
+        - ChatGPT
+      web_port: 8080
+    links:
+      demo: null
+      website: https://speechgpt.app/
+      docs: https://github.com/hahahumble/speechgpt/blob/main/docs/developer-guide.md
+    audience: Language learners and self-hosters who want spoken ChatGPT conversations
+    confidence: 0.96
+    facts:
+      stars: 2739
+      license: MIT
+      last_commit: 2026-07-11
+      last_release: 2023-05-15
+      has_docker: true
+      has_compose: false
+      is_template: false
+      language: TypeScript
+    score: 41
+  - id: xnnpack
+    repo: google/xnnpack
+    name: xnnpack
+    status: listed
+    tagline: Neural network inference kernels for machine learning frameworks
+    summary: XNNPACK provides low-level inference operators such as grouped and depthwise 2D convolution, pooling, and softmax. TensorFlow Lite, TensorFlow.js, PyTorch, and ONNX Runtime use it to accelerate inference on platforms including ARM, x86, WebAssembly, and RISC-V.
+    categories:
+      - ml-frameworks
+    strengths:
+      - Custom NHWC channel strides let operators split or concatenate channels without copying.
+      - Supports x86-64 up to AVX512, plus ARMv6 with VFPv2 on Linux.
+      - Benchmarked FP32 MobileNet v3 Small at 13 ms on Raspberry Pi 4 with multiple threads.
+    weaknesses:
+      - The Add operator accepts only two inputs.
+      - WebAssembly Relaxed SIMD support is experimental.
+      - The API is incompatible with QNNPACK.
+    specs:
+      ram_min_gb: null
+      gpu: unknown
+      external_deps:
+        - C11
+        - C++17
+        - Python 3
+      model_support:
+        - FP32 MobileNet v1, v2, and v3
+        - INT8 MobileNet v1 and v2
+      web_port: null
+    links:
+      demo: null
+      website: null
+      docs: https://onnxruntime.ai/docs/execution-providers/Xnnpack-ExecutionProvider.html
+    audience: Engineers integrating inference kernels into machine learning runtimes
+    confidence: 0.98
+    facts:
+      stars: 2515
+      license: NOASSERTION
+      last_commit: 2026-12-03
+      last_release: null
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: C
+    score: 69
+  - id: ade-cli
+    repo: landing-ai/ade-cli
+    name: ade-cli
+    status: listed
+    tagline: Command-line tool that turns documents into Markdown and structured fields
+    summary: LandingAI’s ADE CLI parses documents with tables, figures, and charts into Markdown and document elements. It extracts fields against a JSON schema and traces each value to a page and bounding box. Results are stored in ~/.ade, so repeating an identical command uses no additional credits.
+    categories:
+      - data-tools
+    strengths:
+      - Self-contained arm64 and x86_64 binaries for macOS, Linux, and Windows.
+      - Every command can emit one stable JSON object on stdout.
+      - Search stored elements locally, crop evidence to PNG, and view results in self-contained HTML.
+    weaknesses:
+      - Parsing and extraction require authentication with LandingAI’s ADE service.
+      - Field extraction requires a prior parse job ID and a JSON schema.
+    specs:
+      ram_min_gb: null
+      gpu: unknown
+      external_deps:
+        - LandingAI ADE API
+      model_support: []
+      web_port: null
+    links:
+      demo: https://ade.landing.ai
+      website: null
+      docs: https://docs.landing.ai/cli/quickstart
+    audience: Engineers scripting document parsing and field extraction
+    confidence: 0.98
+    facts:
+      stars: 2431
+      license: Apache-2.0
+      last_commit: 2026-08-11
+      last_release: 2026-08-07
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Python
+    score: 61
+  - id: waku-agent
+    repo: shenseanchen/waku-agent
+    name: waku-agent
+    status: listed
+    tagline: Personal AI assistant with persistent memory and chat integrations
+    summary: Waku runs a Python assistant in the terminal or a browser dashboard on port 7777, with gateways for Telegram, Discord and WhatsApp. It stores semantic, episodic and procedural memory in one SQLite file and can wake on messages or timers, pausing actions for approval.
+    categories:
+      - assistants
+    strengths:
+      - Keeps memory in one SQLite file across restarts.
+      - Shows a trace for every turn in the local dashboard.
+      - Runs offline evaluations without an API key.
+      - Persists incoming events to disk before processing.
+    weaknesses:
+      - Free OpenRouter models are rate-limited.
+      - The hosted Slack preview is invite-only.
+      - Elastic License 2.0 bars offering the hosted platform as a service to others.
+    specs:
+      ram_min_gb: null
+      gpu: unknown
+      external_deps:
+        - Python
+        - SQLite
+        - Model provider API key
+      model_support:
+        - Anthropic
+        - OpenAI
+        - Gemini
+        - DeepSeek
+        - MiniMax
+        - Kimi
+        - GLM
+        - OpenRouter
+        - OpenCode Zen
+        - OpenCode Go
+      web_port: 7777
+    links:
+      demo: https://agent.waku.one
+      website: https://www.waku.one
+      docs: https://github.com/ShenSeanChen/waku-agent/blob/e016974cb6843c97a447bbadfb575b45827d3d3d/docs/getting-started.md
+    audience: Python developers and self-hosters building personal assistants
+    confidence: 0.97
+    facts:
+      stars: 2379
+      license: MIT
+      last_commit: 2026-12-03
+      last_release: 2026-11-30
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Python
+    score: 68
+  - id: ten-vad
+    repo: ten-framework/ten-vad
+    name: ten-vad
+    status: listed
+    tagline: Real-time speech detection library for streaming audio
+    summary: TEN VAD scores each frame of a 16 kHz audio stream for speech and produces a binary flag using a configurable threshold. Its optimized hop sizes are 160 and 256 samples (10 and 16 ms), and it provides native libraries, WebAssembly, and an ONNX model.
+    categories:
+      - voice
+    strengths:
+      - The Linux library is 306 KB, and the WebAssembly build is 277 KB.
+      - Interfaces are available for C, Python, JavaScript, Java, and Go.
+      - Includes a labeled test set and a script for comparing precision and recall.
+    weaknesses:
+      - Audio at other sample rates must be resampled to 16 kHz.
+      - The default 0.5 speech threshold needs tuning for each use case.
+      - The iOS build excludes iPads and the simulator.
+    specs:
+      ram_min_gb: null
+      gpu: none
+      external_deps:
+        - NumPy (Python bindings)
+        - libc++1 (Linux prebuilt library)
+        - ONNX Runtime >= 1.17.1 (ONNX example)
+      model_support:
+        - TEN VAD (ONNX)
+      web_port: 8000
+    links:
+      demo: https://huggingface.co/spaces/TEN-framework/ten-agent-demo
+      website: null
+      docs: https://k2-fsa.github.io/sherpa/onnx/vad/ten-vad.html#
+    audience: Developers building voice agents or segmenting audio for speech recognition
+    confidence: 0.98
+    facts:
+      stars: 2326
+      license: NOASSERTION
+      last_commit: 2026-12-01
+      last_release: 2025-07-11
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: C
+    score: 46
+  - id: genann
+    repo: codeplea/genann
+    name: genann
+    status: listed
+    tagline: C library for training and running feedforward neural networks
+    summary: Genann is a C99 library for training feedforward neural networks with backpropagation and running predictions. It saves and loads networks in a text format and exposes their weights as a contiguous array for direct-search methods such as hill climbing.
+    categories:
+      - ml-frameworks
+    strengths:
+      - Embeds as one C source file and one header with no external dependencies.
+      - Supports separate activation functions for hidden and output layers.
+      - Includes four examples covering XOR, Iris, and loading a saved network.
+    weaknesses:
+      - All hidden layers must have the same number of neurons.
+      - Each backpropagation call updates on one example, so callers manage the training loop.
+      - Backpropagation assumes the sigmoid derivative for custom activation functions.
+    specs:
+      ram_min_gb: null
+      gpu: unknown
+      external_deps: []
+      model_support:
+        - Feedforward neural networks
+        - Genann text format
+      web_port: null
+    links:
+      demo: null
+      website: null
+      docs: null
+    audience: C developers embedding feedforward neural networks
+    confidence: 0.99
+    facts:
+      stars: 2304
+      license: Zlib
+      last_commit: 2026-08-08
+      last_release: 2026-08-06
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: C
+    score: 55
+  - id: deepseek-ocr-rs
+    repo: timmyovo/deepseek-ocr.rs
+    name: deepseek-ocr.rs
+    status: listed
+    tagline: Local OCR models with a CLI and OpenAI-compatible API
+    summary: deepseek-ocr.rs runs DeepSeek-OCR, PaddleOCR-VL, and DotsOCR locally through a Rust CLI and an OpenAI-compatible HTTP server. Inference runs on CPU, Apple Metal, or NVIDIA CUDA in alpha. The README reports about 9 GB of RAM or VRAM for PaddleOCR-VL, 13 GB for DeepSeek-OCR at 512 tokens, and 30–50 GB for high-resolution DotsOCR inputs.
+    categories:
+      - model-serving
+      - data-tools
+    strengths:
+      - Streams OCR results through /v1/responses and /v1/chat/completions.
+      - Offers DSQ variants in Q4_K, Q6_K, and Q8_0 for all three models.
+      - Downloads and verifies model assets from Hugging Face or ModelScope.
+    weaknesses:
+      - CUDA support is alpha and requires CUDA 12.2 or newer.
+      - The HTTP server rejects local image paths.
+      - The server keeps only the latest user message from multi-turn requests.
+    specs:
+      ram_min_gb: null
+      gpu: optional
+      external_deps:
+        - Rust 1.78+ and Git for source builds
+        - CUDA 12.2+ toolkit and driver for NVIDIA acceleration
+        - Intel oneMKL for optional x86 acceleration
+      model_support:
+        - DeepSeek-OCR
+        - PaddleOCR-VL
+        - DotsOCR
+        - Safetensors
+        - DSQ (Q4_K, Q6_K, Q8_0)
+      web_port: 8000
+    links:
+      demo: null
+      website: null
+      docs: https://github.com/TimmyOVO/deepseek-ocr.rs/blob/5fedd13ffd2a6e72ae30e5f046d3d197d4345565/crates/server/README.md
+    audience: Engineers and self-hosters running local OCR for document pipelines
+    confidence: 0.98
+    facts:
+      stars: 2184
+      license: Apache-2.0
+      last_commit: 2026-02-12
+      last_release: 2026-02-21
+      has_docker: true
+      has_compose: false
+      is_template: false
+      language: Rust
+    score: 29
+  - id: docext
+    repo: nanonets/docext
+    name: docext
+    status: listed
+    tagline: Document toolkit that converts PDFs to Markdown and extracts structured data
+    summary: docext uses vision-language models to convert PDFs and images to Markdown, preserving equations as LaTeX and marking signatures and watermarks. Its REST API extracts fields and tables from multi-page documents with confidence scores. The accompanying leaderboard benchmarks models across seven document processing tasks.
+    categories:
+      - data-tools
+    strengths:
+      - Converts form checkboxes and radio buttons to Unicode symbols.
+      - Supports custom fields and table columns in extraction templates.
+      - Benchmarks confidence calibration alongside OCR and table extraction.
+    weaknesses:
+      - On-premises deployment supports Linux and macOS only.
+      - Built-in extraction templates cover invoices and passports only.
+      - Complex tables are emitted as HTML inside Markdown output.
+    specs:
+      ram_min_gb: null
+      gpu: unknown
+      external_deps: []
+      model_support:
+        - Nanonets-OCR-s (3B)
+      web_port: null
+    links:
+      demo: https://colab.research.google.com/drive/1r1asxGeezfWnJvw8jimfFAB2sGjk1HdM?usp=sharing
+      website: https://nanonets.com/document-parsing-and-extraction
+      docs: https://github.com/NanoNets/docext/blob/main/EXT_README.md
+    audience: Engineers building on-premises document extraction pipelines
+    confidence: 0.95
+    facts:
+      stars: 2088
+      license: Apache-2.0
+      last_commit: 2026-03-17
+      last_release: 2025-06-30
+      has_docker: true
+      has_compose: false
+      is_template: false
+      language: Python
+    score: 24
+  - id: ocrs
+    repo: robertknight/ocrs
+    name: ocrs
+    status: listed
+    tagline: Rust library and CLI for extracting text from images
+    summary: Ocrs extracts text from scans, screenshots, and photos. The CLI can write plain text or JSON with layout information and produce annotated PNGs showing detected words and lines. RTen runs the OCR models, which are trained in PyTorch and exported to ONNX.
+    categories:
+      - data-tools
+    strengths:
+      - Exports recognized text and layout information as JSON.
+      - Produces annotated PNGs showing detected word and line positions.
+      - Reads images from the system clipboard when built with the clipboard feature.
+    weaknesses:
+      - Recognizes only the Latin alphabet.
+      - The CLI downloads its models on first run.
+      - The README warns of more recognition errors than commercial OCR engines.
+    specs:
+      ram_min_gb: null
+      gpu: unknown
+      external_deps:
+        - Rust and Cargo for CLI installation
+      model_support:
+        - ONNX OCR models executed by RTen
+      web_port: null
+    links:
+      demo: null
+      website: null
+      docs: https://github.com/robertknight/ocrs/tree/23d8997ec1a63855172701a5f6287a59c5494e6f/ocrs/
+    audience: Rust developers and CLI users extracting Latin-script text from images
+    confidence: 0.98
+    facts:
+      stars: 1927
+      license: Apache-2.0
+      last_commit: 2026-12-01
+      last_release: null
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Rust
+    score: 54
+  - id: onnxocr
+    repo: jingsongliujing/onnxocr
+    name: onnxocr
+    status: listed
+    tagline: Multilingual OCR with table recognition and Markdown export
+    summary: OnnxOCR uses PP-OCRv5 on ONNX Runtime to extract text and bounding boxes from images. Its JSON API listens on port 5005 by default and can export images and PDFs to Markdown. An optional local Qwen3.5-2B model extracts structured JSON fields from OCR text.
+    categories:
+      - data-tools
+    strengths:
+      - Runs on ARM and x86 with CPU inference.
+      - One PP-OCRv5 model handles Simplified Chinese, Traditional Chinese, Chinese Pinyin, English, and Japanese.
+      - RapidTable returns HTML, cell boxes, and row and column coordinates.
+      - The HTTP API accepts multipart uploads and base64 images in JSON.
+    weaknesses:
+      - Plate, table, layout, and Markdown features require separate model downloads.
+      - The browser UI requires a separate service process.
+      - Custom Qwen extraction workflows require application-defined field templates.
+    specs:
+      ram_min_gb: null
+      gpu: optional
+      external_deps:
+        - Python >=3.8
+        - ONNX Runtime
+      model_support:
+        - PP-OCRv5 ONNX
+        - PP-OCRv5 Server ONNX
+        - RapidTable ONNX
+        - RapidLayout ONNX
+        - RapidDoc ONNX
+        - Qwen3.5-2B ONNX
+      web_port: 5005
+    links:
+      demo: null
+      website: null
+      docs: null
+    audience: Engineers building self-hosted OCR and document extraction pipelines
+    confidence: 0.98
+    facts:
+      stars: 1884
+      license: Apache-2.0
+      last_commit: 2026-05-27
+      last_release: 2026-05-27
+      has_docker: true
+      has_compose: false
+      is_template: false
+      language: Python
+    score: 42
+  - id: rave
+    repo: acids-ircam/rave
+    name: rave
+    status: listed
+    tagline: Variational autoencoder for real-time audio synthesis and timbre transfer
+    summary: RAVE trains and fine-tunes audio autoencoders on custom recordings, then exports TorchScript models for real-time synthesis and timbre transfer in Max/MSP, Pure Data, or the RAVE VST. The v2.4 beta can train from raw audio folders or preprocessed datasets and supports encoder-only, decoder-only, and full fine-tuning.
+    categories:
+      - training
+      - models
+    strengths:
+      - Pretrained streaming models are available for download.
+      - The lightweight raspberry configuration runs real-time inference on Raspberry Pi 4.
+      - Training supports stereo, mid/side, and ambisonic recordings.
+      - TorchScript exports can be converted back into trainable checkpoints.
+    weaknesses:
+      - GPU training needs at least 16 GB of VRAM for default v2 and 32 GB for v3.
+      - Models exported without streaming mode produce clicks in Max.
+      - RAVE v2.4 and the VST are in beta.
+    specs:
+      ram_min_gb: null
+      gpu: optional
+      external_deps:
+        - Python >= 3.11
+        - PyTorch >= 2.6
+        - torchaudio >= 2.6
+        - torchcodec
+        - ffmpeg (may be needed)
+        - SoX (may be needed)
+      model_support:
+        - TorchScript (.ts)
+        - ONNX (noiseless v1 configuration)
+      web_port: null
+    links:
+      demo: null
+      website: null
+      docs: https://acids-rave.readthedocs.io/en/latest/
+    audience: Sound designers and audio ML engineers training models for live performance
+    confidence: 0.96
+    facts:
+      stars: 1842
+      license: NOASSERTION
+      last_commit: 2026-11-29
+      last_release: 2023-12-18
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Python
+    score: 41
+  - id: fann
+    repo: libfann/fann
+    name: fann
+    status: listed
+    tagline: C library for training and running multilayer neural networks
+    summary: FANN trains and runs fully connected or sparsely connected multilayer neural networks. It offers RPROP, Quickprop, batch and incremental backpropagation, plus Cascade2 training that grows the network during training. It supports float, double and fixed-point arithmetic and includes a C++ wrapper.
+    categories:
+      - ml-frameworks
+    strengths:
+      - Saves and loads complete networks.
+      - Has bindings for more than 15 programming languages.
+      - Prebuilt packages are available for Debian-derived distributions.
+    weaknesses:
+      - Model support is limited to multilayer artificial neural networks.
+      - Tests are disabled by default and require cmocka.
+    specs:
+      ram_min_gb: null
+      gpu: unknown
+      external_deps:
+        - CMake for source builds
+        - cmocka for tests
+      model_support:
+        - Fully connected multilayer neural networks
+        - Sparsely connected multilayer neural networks
+      web_port: null
+    links:
+      demo: null
+      website: null
+      docs: null
+    audience: C and C++ developers embedding multilayer neural networks in applications
+    confidence: 0.98
+    facts:
+      stars: 1747
+      license: LGPL-2.1
+      last_commit: 2026-12-03
+      last_release: null
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: C++
+    score: 54
+  - id: yomitoku
+    repo: kotaro-kinoshita/yomitoku
+    name: yomitoku
+    status: listed
+    tagline: OCR and layout analysis for Japanese documents
+    summary: YomiToku reads Japanese and English document images and PDFs through a CLI or Python API. It estimates reading order, reconstructs table cells, and exports JSON, CSV, HTML, Markdown, or searchable PDF. Optional dewarping detects separate pages in a photo and corrects each page's curl, tilt, and perspective.
+    categories:
+      - data-tools
+    strengths:
+      - Recognizes over 7,000 Japanese characters and handles vertical text and handwriting.
+      - Extracts fields from forms using a YAML schema, with rule-based and LLM-backed modes.
+      - Lightweight OCR runs on CPU, and GPU inference fits within 8 GB of VRAM.
+      - The browser demo runs inference locally with WebAssembly or WebGPU.
+    weaknesses:
+      - Table Semantic Parser requires forms with ruled cell boundaries.
+      - The lightweight model can reduce recognition accuracy.
+      - Recognition accuracy drops on low-resolution images. The recommended short edge is at least 720 px.
+      - Commercial use requires a separate license.
+    specs:
+      ram_min_gb: null
+      gpu: optional
+      external_deps:
+        - Python 3.10–3.13
+        - PyTorch 2.5+
+        - CUDA 11.8+ for NVIDIA GPU inference
+      model_support:
+        - YomiToku document analysis models
+        - parseq-tiny-dynw-v4
+        - ONNX text detection
+        - Qwen/Qwen3-8B-Instruct via vLLM for extraction
+      web_port: null
+    links:
+      demo: https://yomitoku-studio.mlism.com
+      website: https://www.mlism.com/
+      docs: https://kotaro-kinoshita.github.io/yomitoku/
+    audience: Engineers digitizing Japanese scans, forms, and photographed documents
+    confidence: 0.98
+    facts:
+      stars: 1717
+      license: null
+      last_commit: 2026-11-19
+      last_release: 2026-11-19
+      has_docker: true
+      has_compose: false
+      is_template: false
+      language: Python
+    score: 48
+  - id: gomlx
+    repo: gomlx/gomlx
+    name: gomlx
+    status: listed
+    tagline: Go framework for training, fine-tuning and running ML models
+    summary: GoMLX provides differentiable tensor operations and layers for training models in Go. It loads supported Hugging Face models and can export models to ONNX. A common API runs computations through backends including pure Go, OpenXLA and ONNX Runtime.
+    categories:
+      - ml-frameworks
+      - training
+    strengths:
+      - Pure Go backend runs in browsers via WebAssembly without C or C++ dependencies.
+      - LoRA automatically freezes base weights and supports multiple named adapters per checkpoint.
+      - Direct CUDA backend handles variable-length batches without JIT recompilation.
+    weaknesses:
+      - OpenXLA backend supports static shapes only.
+      - Pure Go backend is slower than OpenXLA for large training workloads.
+      - Direct CUDA backend is experimental and requires NVIDIA drivers and cuBLAS.
+      - SAM2 support covers image segmentation only.
+    specs:
+      ram_min_gb: null
+      gpu: optional
+      external_deps:
+        - ONNX Runtime (ONNX backend)
+        - NVIDIA driver and cuBLAS (direct CUDA backend)
+        - MLX (Apple MLX backend)
+      model_support:
+        - ONNX
+        - GGUF
+        - safetensors
+        - Gemma 3 270M
+        - GPT-2
+        - SAM2 (image segmentation)
+      web_port: null
+    links:
+      demo: https://janpfeifer.github.io/hiveGo/www/hive/
+      website: https://gomlx.github.io/
+      docs: https://pkg.go.dev/github.com/gomlx/gomlx?tab=doc
+    audience: Go developers building, fine-tuning or running ML models
+    confidence: 0.97
+    facts:
+      stars: 1700
+      license: Apache-2.0
+      last_commit: 2026-12-03
+      last_release: 2026-09-08
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Go
+    score: 53
+  - id: axon
+    repo: elixir-nx/axon
+    name: axon
+    status: listed
+    tagline: Neural network library for Elixir
+    summary: Axon builds, runs, and trains neural networks on Nx tensors in Elixir. It provides numerical functions for layers and losses, builds models into initialization and prediction functions, and runs training loops with Polaris optimizers, metrics, and event handlers.
+    categories:
+      - ml-frameworks
+    strengths:
+      - Layers and losses compose with custom Nx numerical definitions.
+      - Models support JIT and ahead-of-time compilation with Nx compilers.
+      - Training loops support custom event handlers and metrics such as accuracy.
+    weaknesses:
+      - Distributed training loops are still planned.
+      - Running ONNX models requires Ortex or conversion with AxonONNX.
+    specs:
+      ram_min_gb: null
+      gpu: unknown
+      external_deps:
+        - Elixir
+        - Nx
+        - Polaris
+      model_support:
+        - ONNX via Ortex or AxonONNX
+      web_port: null
+    links:
+      demo: null
+      website: null
+      docs: https://hexdocs.pm/axon
+    audience: Elixir developers building and training neural networks on Nx
+    confidence: 0.98
+    facts:
+      stars: 1697
+      license: Apache-2.0
+      last_commit: 2026-10-08
+      last_release: 2026-09-21
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Elixir
+    score: 53
+  - id: bumblebee
+    repo: elixir-nx/bumblebee
+    name: bumblebee
+    status: listed
+    tagline: Elixir library for running pretrained Hugging Face models
+    summary: Bumblebee loads Hugging Face checkpoints into Axon and runs inference through Nx.Serving. The README uses Bumblebee ~> 0.6.0 to run BERT masked-word prediction and shows how optional EXLA compiles models at runtime for CPU or GPU.
+    categories:
+      - ml-frameworks
+    strengths:
+      - Loads both Safetensors and PyTorch checkpoints from Hugging Face Hub.
+      - Provides Livebook Smart Cells and single-file Phoenix LiveView examples.
+    weaknesses:
+      - Each model architecture needs a Bumblebee implementation.
+      - Tokenizers require tokenizer.json, so Python-only tokenizers need conversion or a compatible source.
+      - Flax and TensorFlow checkpoints are unsupported.
+    specs:
+      ram_min_gb: null
+      gpu: optional
+      external_deps:
+        - Axon
+        - Nx
+        - Hugging Face Tokenizers
+        - EXLA (optional)
+      model_support:
+        - BERT
+        - Stable Diffusion 2
+        - SmolLM3
+        - Swin
+        - PyTorch (.bin)
+        - Safetensors
+      web_port: null
+    links:
+      demo: https://jonatanklosko-bumblebee-tools.hf.space/apps/repository-inspector
+      website: null
+      docs: https://hexdocs.pm/bumblebee
+    audience: Elixir developers adding pretrained model inference to their apps
+    confidence: 0.97
+    facts:
+      stars: 1676
+      license: Apache-2.0
+      last_commit: 2026-11-24
+      last_release: 2026-09-22
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Elixir
+    score: 57
+  - id: uncertainty-baselines
+    repo: google/uncertainty-baselines
+    name: uncertainty-baselines
+    status: listed
+    tagline: Benchmarks for deep learning uncertainty and robustness
+    summary: Uncertainty Baselines provides Python training scripts organized by dataset, including BatchEnsemble and a Wide ResNet 28-10 that the README reports at 96.0% test accuracy on CIFAR-10. Benchmarks report accuracy, expected calibration error, negative log-likelihood, and runtime, with results averaged over 10 runs.
+    categories:
+      - ml-frameworks
+    strengths:
+      - Baseline scripts have minimal dependencies on one another, so they can be forked individually.
+      - TensorFlow Datasets loaders can feed JAX and PyTorch training loops.
+      - TensorBoard summaries support analysis of hyperparameter sweeps.
+    weaknesses:
+      - Reproducing baseline results often requires TPUs.
+      - Changing accelerator core counts can change the training batch size and affect results.
+      - The package has no stable release, so APIs can change.
+      - The TensorFlow backend and its dependencies require separate installation.
+    specs:
+      ram_min_gb: null
+      gpu: optional
+      external_deps:
+        - TensorFlow
+        - TensorFlow Addons
+        - TensorBoard
+      model_support:
+        - Wide ResNet 28-10
+      web_port: null
+    links:
+      demo: null
+      website: null
+      docs: null
+    audience: ML researchers benchmarking predictive uncertainty and robustness
+    confidence: 0.98
+    facts:
+      stars: 1605
+      license: Apache-2.0
+      last_commit: 2026-11-12
+      last_release: null
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Python
+    score: 52
+  - id: vibethinker
+    repo: weiboai/vibethinker
+    name: vibethinker
+    status: listed
+    tagline: Open-weight reasoning models for math and competitive programming
+    summary: VibeThinker offers 1.5B- and 3B-parameter dense models for competitive math and coding. The 3B model builds on Qwen2.5-Coder-3B and also targets STEM reasoning and instruction-following with explicit constraints. The Python quick start runs inference with Transformers.
+    categories:
+      - models
+    strengths:
+      - Both checkpoints are available on Hugging Face and ModelScope.
+      - The 3B model reports 94.3 on AIME26 and 80.2 Pass@1 on LiveCodeBench v6.
+      - The 1.5B model includes math and coding evaluation scripts.
+    weaknesses:
+      - The 3B model is specialized for verifiable tasks and less suited to broad open-domain knowledge.
+      - The 1.5B evaluation scripts lack LLM-based equivalent-answer grading for benchmarks such as IMO-AnswerBench.
+    specs:
+      ram_min_gb: null
+      gpu: unknown
+      external_deps:
+        - transformers>=4.54.0
+        - vLLM==0.10.1 or SGLang>=0.4.9.post6 (recommended)
+      model_support:
+        - VibeThinker-3B
+        - VibeThinker-1.5B
+      web_port: null
+    links:
+      demo: null
+      website: null
+      docs: https://github.com/WeiboAI/VibeThinker/blob/a22d515cbb633af2bda74d1b49cb7c8a865ed638/eval/math/README.md
+    audience: Engineers running small reasoning models for verifiable math and code
+    confidence: 0.97
+    facts:
+      stars: 1591
+      license: MIT
+      last_commit: 2026-08-14
+      last_release: null
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Python
+    score: 49
+  - id: vrt
+    repo: jingyunliang/vrt
+    name: vrt
+    status: listed
+    tagline: PyTorch transformer for video restoration and frame interpolation
+    summary: VRT uses neighboring frames to upscale video, remove blur and noise, and interpolate missing frames. Its Python script runs pretrained models on frame folders, with configurable tiling to reduce memory use.
+    categories:
+      - image-video
+      - models
+    strengths:
+      - Automatically downloads pretrained checkpoints and most benchmark test sets.
+      - Provides deblurring checkpoints trained on DVD, GoPro, and REDS.
+      - Combines Vimeo-trained checkpoints to increase resolution and frame rate together.
+    weaknesses:
+      - The documented workflow takes folders of extracted frames as input.
+      - Reducing tile size to avoid out-of-memory errors can slightly reduce restoration quality.
+      - The Vimeo90K test set must be prepared separately.
+    specs:
+      ram_min_gb: null
+      gpu: required
+      external_deps:
+        - Python 3.8
+        - PyTorch >= 1.9.1
+        - CUDA 11.1
+      model_support:
+        - VRT super-resolution checkpoints for REDS and Vimeo90K
+        - VRT deblurring checkpoints for DVD, GoPro, and REDS
+        - VRT denoising checkpoint for DAVIS
+        - VRT frame interpolation checkpoint for Vimeo90K
+      web_port: null
+    links:
+      demo: https://colab.research.google.com/gist/JingyunLiang/deb335792768ad9eb73854a8efca4fe0#file-vrt-demo-on-video-restoration-ipynb
+      website: null
+      docs: null
+    audience: Engineers and researchers restoring video from frame sequences
+    confidence: 0.97
+    facts:
+      stars: 1562
+      license: NOASSERTION
+      last_commit: 2026-09-08
+      last_release: 2022-01-18
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Python
+    score: 37
+  - id: openocr
+    repo: topdu/openocr
+    name: openocr
+    status: listed
+    tagline: OCR toolkit that extracts text, formulas and tables from documents
+    summary: OpenOCR uses SVTRv2 to detect and recognize Chinese and English text. Its 0.1B-parameter OpenDoc pipeline analyzes page layout with PP-DocLayoutV2, then recognizes text, formulas and tables with UniRec, scoring 90.57% on OmniDocBench v1.5.
+    categories:
+      - data-tools
+      - ml-frameworks
+    strengths:
+      - Provides server and mobile OCR models with ONNX export.
+      - Supports fine-tuning text detection and recognition on custom datasets.
+      - Benchmarks 24 scene text recognition methods trained from scratch on Union14M-L-Filter.
+    weaknesses:
+      - OpenDoc document parsing supports only Chinese and English.
+      - Standalone UniRec handles text and formulas only.
+      - The repository provides no Docker or Compose setup.
+    specs:
+      ram_min_gb: null
+      gpu: unknown
+      external_deps:
+        - PP-DocLayoutV2
+      model_support:
+        - SVTRv2
+        - OpenDoc-0.1B
+        - UniRec-0.1B
+      web_port: null
+    links:
+      demo: https://huggingface.co/spaces/topdu/OpenOCR-Demo
+      website: null
+      docs: https://github.com/Topdu/OpenOCR/blob/main/QUICKSTART.md
+    audience: Engineers building document extraction pipelines and OCR researchers
+    confidence: 0.95
+    facts:
+      stars: 1503
+      license: Apache-2.0
+      last_commit: 2026-12-01
+      last_release: 2024-11-23
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: Python
+    score: 37
+  - id: mind
+    repo: stevenmiller888/mind
+    name: mind
+    status: listed
+    tagline: Neural network library for Node.js and browsers
+    summary: Mind trains neural networks on labeled numeric examples and makes predictions from input vectors. It uses matrix operations for training and lets developers configure hidden layers, units, learning rate, and iteration count. Trained networks can be exported and loaded for prediction.
+    categories:
+      - ml-frameworks
+    strengths:
+      - Runs in Node.js and browsers.
+      - Exports and reloads trained networks for prediction.
+      - Emits errors and results after each training iteration.
+    weaknesses:
+      - Activation functions are limited to sigmoid and htan.
+      - Training requires numeric input and output vectors.
+    specs:
+      ram_min_gb: null
+      gpu: unknown
+      external_deps: []
+      model_support:
+        - Mind network exports
+      web_port: null
+    links:
+      demo: http://stevenmiller888.github.io/mindjs.net/
+      website: null
+      docs: null
+    audience: JavaScript developers training neural networks in Node.js or browsers
+    confidence: 0.96
+    facts:
+      stars: 1501
+      license: null
+      last_commit: 2026-07-07
+      last_release: null
+      has_docker: false
+      has_compose: false
+      is_template: false
+      language: JavaScript
+    score: 32
+  - id: girru
+    repo: dpro-at/girru
+    name: girru
+    status: listed
+    tagline: Desktop workspace for coordinating AI agents with shared memory
+    summary: Girru runs on macOS, Windows, and Linux. A local coordinator delegates tasks to agents with scoped permissions and versioned project memory. It supports local models through Ollama and can connect to OpenAI, Anthropic, and Google.
+    categories:
+      - agent-platforms
+      - desktop-apps
+    strengths:
+      - Shares project memory with Claude Code, Codex, Cursor, and Copilot through AGENTS.md and MCP.
+      - Scopes memory access by company, department, and project.
+      - Uses existing Claude and ChatGPT subscriptions through Claude Code and Codex.
+    weaknesses:
+      - Nightly memory processing requires the computer to be idle and charging.
+      - Historical questions ranked the correct fact first in 60% of the project's tests.
+      - Mobile and smartwatch companions are still on the roadmap.
+    specs:
+      ram_min_gb: null
+      gpu: unknown
+      external_deps: []
+      model_support:
+        - Ollama
+        - OpenAI
+        - Anthropic Claude
+        - Google Gemini
+      web_port: null
+    links:
+      demo: null
+      website: https://girru.dev/
+      docs: https://github.com/dpro-at/girru/blob/9af0b94127a21faa4a5795e035b7715b7f1c5d4c/FEATURES.md
+    audience: Engineers and self-hosters coordinating AI agents across projects
+    confidence: 0.95
+    facts:
+      stars: 1492
+      license: MIT
+      last_commit: 2026-12-03
+      last_release: 2026-12-02
+      has_docker: true
+      has_compose: true
+      is_template: false
+      language: TypeScript
+    score: 51
   - id: openclaw
     repo: openclaw/openclaw
     name: OpenClaw
@@ -120214,7 +122793,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 90
+    score: 91
   - id: hermes-webui
     repo: nesquena/hermes-webui
     name: Hermes WebUI
@@ -121440,7 +124019,7 @@ entries:
       has_compose: true
       is_template: false
       language: TypeScript
-    score: 86
+    score: 87
   - id: honcho
     repo: plastic-labs/honcho
     name: Honcho
@@ -122939,7 +125518,7 @@ entries:
       has_compose: false
       is_template: false
       language: Go
-    score: 82
+    score: 83
   - id: lemonade
     repo: lemonade-sdk/lemonade
     name: Lemonade
@@ -123674,7 +126253,7 @@ entries:
       has_compose: true
       is_template: false
       language: Go
-    score: 70
+    score: 69
   - id: meilisearch
     repo: meilisearch/meilisearch
     name: Meilisearch
