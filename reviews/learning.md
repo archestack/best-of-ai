@@ -23,7 +23,7 @@ A 20-phase course covering math foundations, ML fundamentals, LLM engineering, a
 <sub>Needs Python 3.10+, Node.js 22.18+ (agent trace project, tutor skills), Rust (tool call firewall project) · [Repo](https://github.com/rohitg00/ai-engineering-from-scratch) · [🌐 Site ↗](https://aiengineeringfromscratch.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ai-engineering-from-scratch/)</sub>
 
 <a name="ai-agent-book"></a>
-### 🥈 [ai-agent-book](https://github.com/bojieli/ai-agent-book) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 61k · Apache-2.0 · Dec 2026</sub>
+### 🥈 [ai-agent-book](https://github.com/bojieli/ai-agent-book) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 61k · Apache-2.0 · Dec 2026</sub>
 
 **Open-source book on AI agent design with 109 runnable experiments.**
 
@@ -93,26 +93,8 @@ A collection of 28 tutorials, each in its own folder, covering parts of a produc
 
 <sub>GPU optional · Needs LangGraph, Redis, Mem0, Tavily, Bright Data, RunPod, Inngest, Contextual AI · [Repo](https://github.com/nirdiamant/agents-towards-production) · [🌐 Site ↗](https://www.diamant-ai.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agents-towards-production/)</sub>
 
-<a name="generative-ai-for-beginners"></a>
-### #&#8288;6 [generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 125k · MIT · Dec 2026</sub>
-
-**21-lesson course on building generative AI apps in Python and TypeScript.**
-
-A Microsoft Cloud Advocates course of 21 lessons, split into "Learn" concept lessons and "Build" lessons with Python and TypeScript code samples. Topics include prompt engineering, text and chat apps, embeddings search, image generation, function calling, RAG, agents, fine-tuning, and small, Mistral and Meta models. Code runs against Azure OpenAI, Microsoft Foundry Models, the OpenAI API, or Foundry Local.
-
-- **+** Covers 21 lessons from LLM basics to RAG, agents and fine-tuning
-- **+** Build lessons include code in both Python and TypeScript
-- **+** Foundry Local option runs models offline without a cloud subscription
-- **+** Translated into 50+ languages; MIT licensed
-- **−** Most samples target Azure OpenAI or OpenAI API, which need accounts and keys
-- **−** Several lessons still list video as coming soon
-- **−** Translations make a full clone large; sparse checkout is needed to avoid it
-- **−** Samples are lesson-sized, not production-ready applications
-
-<sub>no GPU · Needs Azure OpenAI Service, Microsoft Foundry Models or OpenAI API (or Foundry Local), GitHub account · Models: Azure OpenAI, OpenAI API, Microsoft Foundry Models, Foundry Local, Hugging Face open models · [Repo](https://github.com/microsoft/generative-ai-for-beginners) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/generative-ai-for-beginners/)</sub>
-
 <a name="ai-agents-for-beginners"></a>
-### #&#8288;7 [ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: widely used (97) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 82k · MIT · Dec 2026</sub>
+### #&#8288;6 [ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 82k · MIT · Dec 2026</sub>
 
 **18-lesson course on building AI agents with Microsoft Agent Framework.**
 
@@ -130,7 +112,7 @@ A Microsoft course of 18 lessons on building AI agents. Each lesson has a writte
 <sub>no GPU · Needs Microsoft Foundry (Azure account), Microsoft Agent Framework, Microsoft Foundry Agent Service V2 · Models: Microsoft Foundry models, OpenAI-compatible providers (MiniMax) · [Repo](https://github.com/microsoft/ai-agents-for-beginners) · [📖 Docs ↗](https://github.com/microsoft/ai-agents-for-beginners/blob/master/00-course-setup/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ai-agents-for-beginners/)</sub>
 
 <a name="machine-learning-for-trading"></a>
-### #&#8288;8 [machine-learning-for-trading](https://github.com/stefan-jansen/machine-learning-for-trading) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 22k · MIT · Dec 2026</sub>
+### #&#8288;7 [machine-learning-for-trading](https://github.com/stefan-jansen/machine-learning-for-trading) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: widely used (86) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 22k · MIT · Dec 2026</sub>
 
 **Code for the book on ML trading strategies, with nine case studies.**
 
@@ -147,8 +129,26 @@ Companion code for Stefan Jansen's Machine Learning for Trading, 3rd edition: 27
 
 <sub>Compose · Needs Docker, Interactive Brokers, Alpaca, QuantConnect · Models: XGBoost, LightGBM, CatBoost, PyTorch · [Repo](https://github.com/stefan-jansen/machine-learning-for-trading) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/machine-learning-for-trading/)</sub>
 
+<a name="generative-ai-for-beginners"></a>
+### #&#8288;8 [generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: fair (58) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 125k · MIT · Dec 2026</sub>
+
+**21-lesson course on building generative AI apps in Python and TypeScript.**
+
+A Microsoft Cloud Advocates course of 21 lessons, split into "Learn" concept lessons and "Build" lessons with Python and TypeScript code samples. Topics include prompt engineering, text and chat apps, embeddings search, image generation, function calling, RAG, agents, fine-tuning, and small, Mistral and Meta models. Code runs against Azure OpenAI, Microsoft Foundry Models, the OpenAI API, or Foundry Local.
+
+- **+** Covers 21 lessons from LLM basics to RAG, agents and fine-tuning
+- **+** Build lessons include code in both Python and TypeScript
+- **+** Foundry Local option runs models offline without a cloud subscription
+- **+** Translated into 50+ languages; MIT licensed
+- **−** Most samples target Azure OpenAI or OpenAI API, which need accounts and keys
+- **−** Several lessons still list video as coming soon
+- **−** Translations make a full clone large; sparse checkout is needed to avoid it
+- **−** Samples are lesson-sized, not production-ready applications
+
+<sub>no GPU · Needs Azure OpenAI Service, Microsoft Foundry Models or OpenAI API (or Foundry Local), GitHub account · Models: Azure OpenAI, OpenAI API, Microsoft Foundry Models, Foundry Local, Hugging Face open models · [Repo](https://github.com/microsoft/generative-ai-for-beginners) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/generative-ai-for-beginners/)</sub>
+
 <a name="ai-infra-book"></a>
-### #&#8288;9 [ai-infra-book](https://github.com/bojieli/ai-infra-book) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.6k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;9 [ai-infra-book](https://github.com/bojieli/ai-infra-book) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.6k · Apache-2.0 · Dec 2026</sub>
 
 **A quantitative book on AI infrastructure design, with calculation tools.**
 
@@ -166,7 +166,7 @@ This repository holds an open-source book (Chinese original, plus English, Tradi
 <sub>GPU optional · Needs Git LFS, Pandoc, XeLaTeX · Models: Qwen3-8B · port 8000 · [Repo](https://github.com/bojieli/ai-infra-book) · [▶️ Demo ↗](https://bojieli.github.io/ai-infra-book/) · [📖 Docs ↗](https://github.com/bojieli/ai-infra-book/blob/main/manuscripts/README.md) · [🌐 Site ↗](https://bojieli.github.io/ai-infra-book/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ai-infra-book/)</sub>
 
 <a name="awesome-llm-apps"></a>
-### #&#8288;10 [awesome-llm-apps](https://github.com/shubhamsaboo/awesome-llm-apps) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: fair (65) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 147k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;10 [awesome-llm-apps](https://github.com/shubhamsaboo/awesome-llm-apps) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: fair (64) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 147k · Apache-2.0 · Dec 2026</sub>
 
 **Collection of 100+ runnable LLM agent, RAG and voice app examples in Python.**
 
@@ -183,24 +183,8 @@ A repository of self-contained example apps, grouped into agent skills, starter 
 
 <sub>GPU optional · Needs Python, Streamlit, LLM provider API keys (varies per app), Qdrant (some RAG apps) · Models: Claude, Gemini, GPT, DeepSeek, Llama · [Repo](https://github.com/shubhamsaboo/awesome-llm-apps) · [🌐 Site ↗](https://www.theunwindai.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/awesome-llm-apps/)</sub>
 
-<a name="openai-cookbook"></a>
-### #&#8288;11 [openai-cookbook](https://github.com/openai/openai-cookbook) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: fair (52) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 78k · MIT · Nov 2026</sub>
-
-**Runnable notebooks and guides for common tasks with the OpenAI API.**
-
-A collection of example code and guides, mostly Python Jupyter notebooks, showing how to accomplish common tasks with the OpenAI API. It is published as a browsable site at cookbook.openai.com. Running the examples requires an OpenAI account and an OPENAI_API_KEY environment variable.
-
-- **+** Maintained by OpenAI, so examples track the official API
-- **+** Examples are runnable notebooks, mostly Python, with a searchable website
-- **+** MIT license permits reuse of the code
-- **−** Requires a paid-capable OpenAI account and API key to run examples
-- **−** Tied to OpenAI's API; local models are not the focus
-- **−** No installable package or app, only notebooks and guides
-
-<sub>no GPU · Needs OpenAI API key · Models: OpenAI API models · [Repo](https://github.com/openai/openai-cookbook) · [📖 Docs ↗](https://platform.openai.com/docs/introduction) · [🌐 Site ↗](https://cookbook.openai.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openai-cookbook/)</sub>
-
 <a name="awesome-ai-apps"></a>
-### #&#8288;12 [awesome-ai-apps](https://github.com/arindam200/awesome-ai-apps) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: fair (54) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · MIT · Dec 2026</sub>
+### #&#8288;11 [awesome-ai-apps](https://github.com/arindam200/awesome-ai-apps) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: fair (54) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · MIT · Dec 2026</sub>
 
 **Collection of 141 runnable LLM agent and RAG example apps.**
 
@@ -216,6 +200,22 @@ A repository of 141 self-contained example projects for building LLM apps: start
 - **−** No releases or versioning; example quality and upkeep vary by folder
 
 <sub>Needs Nebius Token Factory, OpenAI API, Exa, Firecrawl, LiveKit, Pipecat, Memori · Models: Nebius Token Factory, OpenAI, Google Gemini · [Repo](https://github.com/arindam200/awesome-ai-apps) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/awesome-ai-apps/)</sub>
+
+<a name="openai-cookbook"></a>
+### #&#8288;12 [openai-cookbook](https://github.com/openai/openai-cookbook) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: fair (51) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 78k · MIT · Nov 2026</sub>
+
+**Runnable notebooks and guides for common tasks with the OpenAI API.**
+
+A collection of example code and guides, mostly Python Jupyter notebooks, showing how to accomplish common tasks with the OpenAI API. It is published as a browsable site at cookbook.openai.com. Running the examples requires an OpenAI account and an OPENAI_API_KEY environment variable.
+
+- **+** Maintained by OpenAI, so examples track the official API
+- **+** Examples are runnable notebooks, mostly Python, with a searchable website
+- **+** MIT license permits reuse of the code
+- **−** Requires a paid-capable OpenAI account and API key to run examples
+- **−** Tied to OpenAI's API; local models are not the focus
+- **−** No installable package or app, only notebooks and guides
+
+<sub>no GPU · Needs OpenAI API key · Models: OpenAI API models · [Repo](https://github.com/openai/openai-cookbook) · [📖 Docs ↗](https://platform.openai.com/docs/introduction) · [🌐 Site ↗](https://cookbook.openai.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openai-cookbook/)</sub>
 
 <a name="llms-from-scratch"></a>
 ### #&#8288;13 [llms-from-scratch](https://github.com/rasbt/llms-from-scratch) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: fair (53) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 110k · custom license · Nov 2026</sub>
@@ -254,7 +254,7 @@ A Microsoft Cloud Advocates curriculum on classic machine learning (regression, 
 <sub>no GPU · Needs Python, Scikit-learn, Jupyter, R (optional) · [Repo](https://github.com/microsoft/ml-for-beginners) · [▶️ Demo ↗](https://ff-quizzes.netlify.app/en/ml/) · [📖 Docs ↗](https://learn.microsoft.com/en-us/collections/qrqzamz1nn2wx3) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ml-for-beginners/)</sub>
 
 <a name="rag-techniques"></a>
-### #&#8288;15 [rag_techniques](https://github.com/nirdiamant/rag_techniques) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: widely used (90) · Freshness: active (100) · Maintenance: patchy (48) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 31k · custom license · Nov 2026</sub>
+### #&#8288;15 [rag_techniques](https://github.com/nirdiamant/rag_techniques) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: widely used (90) · Freshness: active (100) · Maintenance: patchy (47) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 31k · custom license · Nov 2026</sub>
 
 **Collection of 42 runnable notebooks implementing RAG techniques.**
 
@@ -270,8 +270,26 @@ A repository of Jupyter notebooks, each implementing one RAG technique, from bas
 
 <sub>[Repo](https://github.com/nirdiamant/rag_techniques) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/rag-techniques/)</sub>
 
+<a name="mcp-for-beginners"></a>
+### #&#8288;16 [mcp-for-beginners](https://github.com/microsoft/mcp-for-beginners) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: fair (60) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · MIT · Dec 2026</sub>
+
+**Microsoft's multi-language course on building Model Context Protocol servers.**
+
+A course on the Model Context Protocol with runnable examples in C#, Java, JavaScript, Rust, Python and TypeScript. Modules run from core concepts and security through building servers and clients, stdio and HTTP streaming transports, testing, deployment, auth, and Azure and Foundry integration. It targets the MCP 2026-07-28 specification, though some examples remain pinned to 2025-11-25.
+
+- **+** Covers six languages: C#, Java, JavaScript, Rust, Python and TypeScript
+- **+** Spans basics to production: auth, RBAC, OAuth2, Entra ID, scaling, deployment
+- **+** Includes a 13-lab PostgreSQL-backed MCP server path as a capstone
+- **+** Tracks the 2026-07-28 spec with a migration guide; 50+ translations
+- **−** Some hands-on examples are pinned to spec 2025-11-25 until SDKs catch up
+- **−** Several modules lean on Azure, Microsoft Foundry and Entra ID
+- **−** Cloning with 50+ translations is large unless sparse checkout is used
+- **−** Course material only; it does not ship a reusable MCP server or library
+
+<sub>Needs Azure, Microsoft Foundry, PostgreSQL · [Repo](https://github.com/microsoft/mcp-for-beginners) · [📖 Docs ↗](https://modelcontextprotocol.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mcp-for-beginners/)</sub>
+
 <a name="train-llm-from-scratch"></a>
-### #&#8288;16 [train-llm-from-scratch](https://github.com/fareedkhan-dev/train-llm-from-scratch) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · MIT · Nov 2026</sub>
+### #&#8288;17 [train-llm-from-scratch](https://github.com/fareedkhan-dev/train-llm-from-scratch) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · MIT · Nov 2026</sub>
 
 **Hand-written PyTorch pipeline from raw text to a pretrained, aligned LLM.**
 
@@ -289,7 +307,7 @@ Tutorial repo that implements a transformer in plain PyTorch and trains it from 
 <sub>GPU optional · Docker · Needs PyTorch, tiktoken, Hugging Face datasets, Streamlit, wandb, HDF5 · Models: Custom transformer (classic and modern), PyTorch checkpoints · [Repo](https://github.com/fareedkhan-dev/train-llm-from-scratch) · [📖 Docs ↗](https://fareedkhan-dev.github.io/train-llm-from-scratch/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/train-llm-from-scratch/)</sub>
 
 <a name="genai-agents"></a>
-### #&#8288;17 [genai_agents](https://github.com/nirdiamant/genai_agents) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: patchy (48) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 25k · custom license · Nov 2026</sub>
+### #&#8288;18 [genai_agents](https://github.com/nirdiamant/genai_agents) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: patchy (48) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 25k · custom license · Nov 2026</sub>
 
 **Notebook tutorials for building GenAI agents, mostly with LangGraph.**
 
@@ -306,7 +324,7 @@ A collection of 64 tutorial notebooks covering agent patterns: the basic agent l
 <sub>no GPU · Needs Jupyter, LangChain, LangGraph, LLM provider API keys · Models: OpenAI, Gemini, Claude, Groq · [Repo](https://github.com/nirdiamant/genai_agents) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/genai-agents/)</sub>
 
 <a name="ml-engineering"></a>
-### #&#8288;18 [ml-engineering](https://github.com/stas00/ml-engineering) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 20k · CC-BY-SA-4.0 · Nov 2026</sub>
+### #&#8288;19 [ml-engineering](https://github.com/stas00/ml-engineering) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 20k · CC-BY-SA-4.0 · Nov 2026</sub>
 
 **Open book of guides and scripts for training LLMs and VLMs at scale.**
 
@@ -323,42 +341,8 @@ A written collection of notes, copy-paste commands and scripts on training, fine
 
 <sub>GPU optional · Needs PyTorch, SLURM · [Repo](https://github.com/stas00/ml-engineering) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ml-engineering/)</sub>
 
-<a name="mcp-for-beginners"></a>
-### #&#8288;19 [mcp-for-beginners](https://github.com/microsoft/mcp-for-beginners) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: fair (59) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · MIT · Dec 2026</sub>
-
-**Microsoft's multi-language course on building Model Context Protocol servers.**
-
-A course on the Model Context Protocol with runnable examples in C#, Java, JavaScript, Rust, Python and TypeScript. Modules run from core concepts and security through building servers and clients, stdio and HTTP streaming transports, testing, deployment, auth, and Azure and Foundry integration. It targets the MCP 2026-07-28 specification, though some examples remain pinned to 2025-11-25.
-
-- **+** Covers six languages: C#, Java, JavaScript, Rust, Python and TypeScript
-- **+** Spans basics to production: auth, RBAC, OAuth2, Entra ID, scaling, deployment
-- **+** Includes a 13-lab PostgreSQL-backed MCP server path as a capstone
-- **+** Tracks the 2026-07-28 spec with a migration guide; 50+ translations
-- **−** Some hands-on examples are pinned to spec 2025-11-25 until SDKs catch up
-- **−** Several modules lean on Azure, Microsoft Foundry and Entra ID
-- **−** Cloning with 50+ translations is large unless sparse checkout is used
-- **−** Course material only; it does not ship a reusable MCP server or library
-
-<sub>Needs Azure, Microsoft Foundry, PostgreSQL · [Repo](https://github.com/microsoft/mcp-for-beginners) · [📖 Docs ↗](https://modelcontextprotocol.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mcp-for-beginners/)</sub>
-
-<a name="mlalgorithms"></a>
-### #&#8288;20 [mlalgorithms](https://github.com/rushter/mlalgorithms) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (74) · Freshness: active (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Nov 2026</sub>
-
-**Python implementations for learning how machine learning algorithms work.**
-
-MLAlgorithms implements models from scratch in Python using NumPy, SciPy and Autograd. The collection covers regression, random forests, SVMs, CNNs, LSTMs and deep Q-learning. You can run the linear regression and logistic regression example directly from the checkout.
-
-- **+** SVM implementations include linear, polynomial and RBF kernels.
-- **+** Includes source for both PCA and t-SNE dimensionality reduction.
-- **+** The linear models example runs without installing the project.
-- **−** The implementations prioritize readability over runtime performance.
-- **−** The documented installation uses an editable checkout.
-- **−** The documented Docker workflow requires building the image locally.
-
-<sub>Docker · Needs NumPy, SciPy, Autograd · [Repo](https://github.com/rushter/mlalgorithms) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mlalgorithms/)</sub>
-
 <a name="learn-claude-code"></a>
-### #&#8288;21 [learn-claude-code](https://github.com/shareai-lab/learn-claude-code) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: widely used (97) · Freshness: active (100) · Maintenance: patchy (49) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 81k · MIT · Nov 2026</sub>
+### #&#8288;20 [learn-claude-code](https://github.com/shareai-lab/learn-claude-code) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: widely used (97) · Freshness: active (100) · Maintenance: patchy (49) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 81k · MIT · Nov 2026</sub>
 
 **17-chapter Python course on building a Claude Code-style agent harness.**
 
@@ -376,7 +360,7 @@ A tutorial repo that rebuilds the parts of a coding-agent harness one chapter at
 <sub>no GPU · Needs LLM API with tool use (Anthropic-style messages API) · Models: Claude · [Repo](https://github.com/shareai-lab/learn-claude-code) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/learn-claude-code/)</sub>
 
 <a name="claude-cookbooks"></a>
-### #&#8288;22 [claude-cookbooks](https://github.com/anthropics/claude-cookbooks) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: widely used (94) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 56k · MIT · Nov 2026</sub>
+### #&#8288;21 [claude-cookbooks](https://github.com/anthropics/claude-cookbooks) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 56k · MIT · Nov 2026</sub>
 
 **Jupyter notebooks and code recipes for building with the Claude API.**
 
@@ -394,7 +378,7 @@ Official Anthropic collection of copy-able Python notebooks for the Claude API. 
 <sub>no GPU · Needs Claude API key, Pinecone (RAG recipe), Voyage AI (embeddings recipe) · Models: Claude (Haiku, Opus) · [Repo](https://github.com/anthropics/claude-cookbooks) · [📖 Docs ↗](https://docs.claude.com/claude/docs/guide-to-anthropics-prompt-engineering-resources) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/claude-cookbooks/)</sub>
 
 <a name="ai-coding-guide-zh"></a>
-### #&#8288;23 [ai-coding-guide-zh](https://github.com/kimyx0207/ai-coding-guide-zh) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.6k · MIT · Nov 2026</sub>
+### #&#8288;22 [ai-coding-guide-zh](https://github.com/kimyx0207/ai-coding-guide-zh) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.6k · MIT · Nov 2026</sub>
 
 **Chinese tutorials for Claude Code, Codex, WorkBuddy and OpenClaw.**
 
@@ -412,7 +396,7 @@ A Chinese-language course of 50 Markdown tutorials plus one cheat sheet, split i
 <sub>no GPU · Needs Claude Code, Codex App, WorkBuddy, OpenClaw, Node.js · Models: Claude, OpenAI, Ollama · [Repo](https://github.com/kimyx0207/ai-coding-guide-zh) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ai-coding-guide-zh/)</sub>
 
 <a name="artificial-intelligence-deep-learning-machine-learning-tutorials"></a>
-### #&#8288;24 [artificial-intelligence-deep-learning-machine-learning-tutorials](https://github.com/tarrysingh/artificial-intelligence-deep-learning-machine-learning-tutorials) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: known (46) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · custom license · Nov 2026</sub>
+### #&#8288;23 [artificial-intelligence-deep-learning-machine-learning-tutorials](https://github.com/tarrysingh/artificial-intelligence-deep-learning-machine-learning-tutorials) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: known (47) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · custom license · Nov 2026</sub>
 
 **Self-checking Jupyter lessons that build AI components from scratch.**
 
@@ -430,7 +414,7 @@ Synapsa Commons is a set of 103 Jupyter notebook lessons that build AI component
 <sub>RAM ≥ 8 GB · no GPU · Needs Python, Jupyter, numpy · [Repo](https://github.com/tarrysingh/artificial-intelligence-deep-learning-machine-learning-tutorials) · [🌐 Site ↗](https://synapsa.realai.eu) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/artificial-intelligence-deep-learning-machine-learning-tutorials/)</sub>
 
 <a name="cookbook"></a>
-### #&#8288;25 [google-gemini/cookbook](https://github.com/google-gemini/cookbook) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: fair (60) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;24 [google-gemini/cookbook](https://github.com/google-gemini/cookbook) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: fair (62) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · Apache-2.0 · Dec 2026</sub>
 
 **Jupyter notebook tutorials for the Gemini API, from quickstarts to examples.**
 
@@ -448,7 +432,7 @@ Official Google collection of Jupyter notebooks for calling the Gemini API, spli
 <sub>no GPU · Needs Gemini API key (Google AI Studio), Google account, Jupyter or Colab · Models: Gemini 4 Hydrogen, Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Argon, Gemini 3.8 Flash · [Repo](https://github.com/google-gemini/cookbook) · [📖 Docs ↗](https://ai.google.dev/gemini-api/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/cookbook/)</sub>
 
 <a name="hello-agents"></a>
-### #&#8288;26 [hello-agents](https://github.com/datawhalechina/hello-agents) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: patchy (41) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 89k · custom license · Dec 2026</sub>
+### #&#8288;25 [hello-agents](https://github.com/datawhalechina/hello-agents) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 89k · custom license · Dec 2026</sub>
 
 **Chinese-language course on building AI-native agents from scratch, with code.**
 
@@ -465,8 +449,23 @@ Hello-Agents is a 16-chapter Chinese-language course from the Datawhale communit
 
 <sub>Needs LLM API access · Models: OpenAI-compatible APIs · [Repo](https://github.com/datawhalechina/hello-agents) · [📖 Docs ↗](https://datawhalechina.github.io/hello-agents/) · [🌐 Site ↗](https://datawhalechina.github.io/hello-agents/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/hello-agents/)</sub>
 
+<a name="intelligent-systems-compendium"></a>
+### #&#8288;26 [intelligent-systems-compendium](https://github.com/henryndubuaku/intelligent-systems-compendium) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (67) · Freshness: active (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.8k · Apache-2.0 · Nov 2026</sub>
+
+**Textbook on mathematics, computing, and AI.**
+
+This 26-chapter textbook starts with vectors, matrices, calculus, and probability before covering machine learning, transformers, computer vision, and speech. Later chapters cover GPU programming, AI inference, and ML systems design.
+
+- **+** Includes 19 hands-on CUDA tutorials covering attention, sparse operations, cuBLAS, and cuFFT.
+- **+** Covers inference techniques including quantisation, batching, and speculative decoding.
+- **+** Works through systems design examples for recommendation, search, ads, and fraud detection.
+- **−** The 26-chapter scope makes a cover-to-cover read a substantial time commitment.
+- **−** The GPU tutorial series is CUDA-specific, limiting its use on non-NVIDIA hardware.
+
+<sub>[Repo](https://github.com/henryndubuaku/intelligent-systems-compendium) · [🌐 Site ↗](https://henryndubuaku.github.io/intelligent-systems-compendium/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/intelligent-systems-compendium/)</sub>
+
 <a name="all-agentic-architectures"></a>
-### #&#8288;27 [all-agentic-architectures](https://github.com/fareedkhan-dev/all-agentic-architectures) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.8k · MIT · Nov 2026</sub>
+### #&#8288;27 [all-agentic-architectures](https://github.com/fareedkhan-dev/all-agentic-architectures) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.8k · MIT · Nov 2026</sub>
 
 **Python library of 35 agentic patterns with executed notebooks and benchmarks.**
 
@@ -484,7 +483,7 @@ A Python library built on LangGraph that implements 35 agentic patterns (Reflect
 <sub>no GPU · Docker + Compose · Needs LangGraph, FAISS (optional extra), Tavily (optional extra), Playwright (BrowserAgent), LLM provider API key · Models: Nebius, OpenAI, Anthropic, Groq, Ollama · [Repo](https://github.com/fareedkhan-dev/all-agentic-architectures) · [📖 Docs ↗](https://fareedkhan-dev.github.io/all-agentic-architectures/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/all-agentic-architectures/)</sub>
 
 <a name="agentguide"></a>
-### #&#8288;28 [agentguide](https://github.com/adongwanai/agentguide) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: fair (57) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · CC-BY-4.0 · Nov 2026</sub>
+### #&#8288;28 [agentguide](https://github.com/adongwanai/agentguide) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: fair (57) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · CC-BY-4.0 · Nov 2026</sub>
 
 **Chinese-language study guide and roadmap for AI agent engineering and job interviews.**
 
@@ -502,7 +501,7 @@ A documentation repository (MDX) that lays out learning paths for AI agent devel
 <sub>no GPU · [Repo](https://github.com/adongwanai/agentguide) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agentguide/)</sub>
 
 <a name="transformers-tutorials"></a>
-### #&#8288;29 [transformers-tutorials](https://github.com/nielsrogge/transformers-tutorials) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: patchy (49) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · MIT · Sep 2026</sub>
+### #&#8288;29 [transformers-tutorials](https://github.com/nielsrogge/transformers-tutorials) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: patchy (49) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · MIT · Sep 2026</sub>
 
 **Colab notebooks for running and fine-tuning Hugging Face Transformers models.**
 
@@ -520,7 +519,7 @@ A collection of Jupyter notebooks by Niels Rogge showing inference and fine-tuni
 <sub>GPU optional · Needs Hugging Face Transformers, PyTorch, Google Colab · Models: DETR, LayoutLM, LayoutLMv2, LayoutLMv3, Donut · [Repo](https://github.com/nielsrogge/transformers-tutorials) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/transformers-tutorials/)</sub>
 
 <a name="hands-on-modern-rl"></a>
-### #&#8288;30 [hands-on-modern-rl](https://github.com/walkinglabs/hands-on-modern-rl) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.0k · custom license · Nov 2026</sub>
+### #&#8288;30 [hands-on-modern-rl](https://github.com/walkinglabs/hands-on-modern-rl) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.0k · custom license · Nov 2026</sub>
 
 **Open course teaching RL from CartPole and DQN to RLHF, GRPO and agents.**
 
@@ -556,7 +555,7 @@ A Datawhale tutorial collection, mostly Jupyter notebooks and Markdown, covering
 <sub>Needs Linux, vLLM, Ollama, llama.cpp, LM Studio, LangChain, SwanLab · Models: Qwen, LLaMA, ChatGLM, GLM, InternLM · [Repo](https://github.com/datawhalechina/self-llm) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/self-llm/)</sub>
 
 <a name="generative-ai"></a>
-### #&#8288;32 [googlecloudplatform/generative-ai](https://github.com/googlecloudplatform/generative-ai) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: patchy (45) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;32 [googlecloudplatform/generative-ai](https://github.com/googlecloudplatform/generative-ai) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: patchy (44) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · Apache-2.0 · Dec 2026</sub>
 
 **Notebooks and sample apps for Gemini, Imagen, Veo and search on Google Cloud.**
 
@@ -572,24 +571,8 @@ A Google Cloud repository of Jupyter notebooks, code samples and sample apps for
 
 <sub>Needs Google Cloud account, Gen AI Python SDK, Google Colab or Vertex AI Workbench · Models: Gemini, Imagen, Veo, Chirp · [Repo](https://github.com/googlecloudplatform/generative-ai) · [📖 Docs ↗](https://docs.cloud.google.com/gemini-enterprise-agent-platform) · [🌐 Site ↗](https://cloud.google.com/ai/generative-ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/generative-ai/)</sub>
 
-<a name="deep-learning-v2-pytorch"></a>
-### #&#8288;33 [deep-learning-v2-pytorch](https://github.com/udacity/deep-learning-v2-pytorch) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: popular (58) · Freshness: active (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.5k · MIT · Nov 2026</sub>
-
-**Jupyter notebooks for learning deep learning with PyTorch.**
-
-Udacity's Deep Learning v7 Nanodegree notebooks guide learners through implementing convolutional networks, recurrent networks, and GANs. The repository also provides starter code for four projects covering bike rental prediction, dog breed classification, TV script generation, and face generation.
-
-- **+** CNN exercises train classifiers on MNIST and CIFAR10.
-- **+** Transfer learning uses a pretrained VGG network to classify flowers.
-- **+** CycleGAN exercises translate between summer and winter images using unpaired data.
-- **−** The documented Conda setup pins Python 3.6.
-- **−** Human project reviews are part of the Nanodegree program.
-- **−** AWS SageMaker deployment notebooks live in a separate repository.
-
-<sub>Needs Conda, Git, Python 3.6, Jupyter Notebook, PyTorch, torchvision, NumPy, OpenCV · Models: CNN, VGG, Autoencoder, RNN, Word2Vec · [Repo](https://github.com/udacity/deep-learning-v2-pytorch) · [🌐 Site ↗](https://www.udacity.com/course/deep-learning-nanodegree--nd101) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deep-learning-v2-pytorch/)</sub>
-
 <a name="ai-engineering-from-scratch-zh"></a>
-### #&#8288;34 [ai-engineering-from-scratch-zh](https://github.com/fancyboi999/ai-engineering-from-scratch-zh) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (11) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Nov 2026</sub>
+### #&#8288;33 [ai-engineering-from-scratch-zh](https://github.com/fancyboi999/ai-engineering-from-scratch-zh) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Dec 2026</sub>
 
 **Simplified Chinese course on building AI systems from scratch, 542 lessons.**
 
@@ -606,26 +589,24 @@ Simplified Chinese derivative of Rohit Ghumare's AI Engineering from Scratch. It
 
 <sub>GPU optional · Needs Python 3.10+, Node.js 22.18+ (agent trace project), Rust (tool-call firewall project), npx (tutor skills) · [Repo](https://github.com/fancyboi999/ai-engineering-from-scratch-zh) · [📖 Docs ↗](https://aieng-zh.cn/lessons/00-setup-and-tooling/01-dev-environment/) · [🌐 Site ↗](https://aieng-zh.cn) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ai-engineering-from-scratch-zh/)</sub>
 
-<a name="amazon-sagemaker-examples"></a>
-### #&#8288;35 [amazon-sagemaker-examples](https://github.com/aws/amazon-sagemaker-examples) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: patchy (34) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · Apache-2.0 · Oct 2026</sub>
+<a name="mlalgorithms"></a>
+### #&#8288;34 [mlalgorithms](https://github.com/rushter/mlalgorithms) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: patchy (49) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Nov 2026</sub>
 
-**Official notebooks for training, tuning, deploying and operating models on SageMaker.**
+**Python implementations for learning how machine learning algorithms work.**
 
-AWS-maintained collection of Jupyter notebooks covering Amazon SageMaker features: training with ModelTrainer (SDK v3), fine-tuning (SFT, DPO, RLVR, RLAIF, CPT), evaluation, inference endpoints via ModelBuilder, and MLOps with Pipelines and Model Registry. Notebooks are self-contained and load automatically into SageMaker Notebook Instances. They can run elsewhere with a changed IAM role and installed libraries.
+MLAlgorithms implements models from scratch in Python using NumPy, SciPy and Autograd. The collection covers regression, random forests, SVMs, CNNs, LSTMs and deep Q-learning. You can run the linear regression and logistic regression example directly from the checkout.
 
-- **+** Maintained by the SageMaker team, covering training, customization, evaluation, inference and MLOps
-- **+** Each notebook is self-contained with its own scripts, data and relative paths
-- **+** Covers fine-tuning methods: SFT, DPO, RLVR, RLAIF, MTRL and CPT
-- **+** Preloaded in SageMaker Notebook Instances under the SageMaker Examples tab
-- **−** Requires an AWS account, IAM role setup and an S3 bucket
-- **−** Tied to AWS services; running elsewhere needs modification
-- **−** Only accepts examples for features not already covered; others go to a community repo
-- **−** Running examples incurs AWS charges; README gives no cost or instance sizing
+- **+** SVM implementations include linear, polynomial and RBF kernels.
+- **+** Includes source for both PCA and t-SNE dimensionality reduction.
+- **+** The linear models example runs without installing the project.
+- **−** The implementations prioritize readability over runtime performance.
+- **−** The documented installation uses an editable checkout.
+- **−** The documented Docker workflow requires building the image locally.
 
-<sub>Needs AWS account, IAM role, Amazon S3, Amazon SageMaker, Jupyter · Models: JumpStart foundation models, custom containers, SageMaker Python SDK v3 · [Repo](https://github.com/aws/amazon-sagemaker-examples) · [📖 Docs ↗](https://sagemaker.readthedocs.io/en/stable/api/sagemaker_core.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/amazon-sagemaker-examples/)</sub>
+<sub>Docker · Needs NumPy, SciPy, Autograd · [Repo](https://github.com/rushter/mlalgorithms) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mlalgorithms/)</sub>
 
 <a name="prompt-engineering"></a>
-### #&#8288;36 [prompt_engineering](https://github.com/nirdiamant/prompt_engineering) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: patchy (42) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.9k · custom license · Oct 2026</sub>
+### #&#8288;35 [prompt_engineering](https://github.com/nirdiamant/prompt_engineering) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: patchy (41) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.9k · custom license · Oct 2026</sub>
 
 **Jupyter notebook tutorials on 22 prompt engineering techniques.**
 
@@ -641,8 +622,26 @@ A set of 22 Jupyter notebooks that teach prompt engineering, from basic template
 
 <sub>no GPU · Needs OpenAI API, LangChain, Jinja2, Jupyter · Models: OpenAI GPT · [Repo](https://github.com/nirdiamant/prompt_engineering) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/prompt-engineering/)</sub>
 
+<a name="ed-donner-agents"></a>
+### #&#8288;36 [ed-donner/agents](https://github.com/ed-donner/agents) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: fair (58) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.7k · MIT · Nov 2026</sub>
+
+**Six-week course with notebooks for building and deploying AI agents.**
+
+Course repository for the Agentic AI Engineering course by Ed Donner. It holds Jupyter notebooks and guides covering the OpenAI Agents SDK, CrewAI, LangGraph, Google ADK, Pydantic AI and MCP over six weeks. Setup guides exist for Windows, Mac and Linux; the README says the content was refreshed in Summer 2026.
+
+- **+** Covers six frameworks in one course: OpenAI Agents SDK, CrewAI, LangGraph, Google ADK, Pydantic AI, MCP
+- **+** Separate setup guides for Windows, Mac and Linux
+- **+** Guide on running with cheaper APIs like DeepSeek or free local Ollama
+- **+** MIT licensed
+- **−** Videos and course resources are hosted outside the repo
+- **−** Default path needs an OpenAI API key and some paid usage
+- **−** Notebooks only; no packaged app, release or Docker setup
+- **−** README gives no hardware requirements
+
+<sub>no GPU · Needs OpenAI API key (or DeepSeek, Gemini), Ollama (optional) · Models: OpenAI, DeepSeek, Gemini, Ollama · [Repo](https://github.com/ed-donner/agents) · [🌐 Site ↗](https://edwarddonner.com/2025/04/21/the-complete-agentic-ai-engineering-course/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ed-donner-agents/)</sub>
+
 <a name="ai-agents-from-zero"></a>
-### #&#8288;37 [ai-agents-from-zero](https://github.com/didilili/ai-agents-from-zero) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: popular (61) · Freshness: active (100) · Maintenance: fair (62) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.3k · MIT · Nov 2026</sub>
+### #&#8288;37 [ai-agents-from-zero](https://github.com/didilili/ai-agents-from-zero) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: fair (62) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.3k · MIT · Nov 2026</sub>
 
 **Chinese tutorial with runnable code for building LLM agents in LangChain and LangGraph.**
 
@@ -659,24 +658,26 @@ A Chinese-language course repository covering LLM basics, Coze and Dify low-code
 
 <sub>GPU optional · Needs Python 3.10-3.13, Qwen/DeepSeek API keys or Ollama, Docker, MySQL, Qdrant, Elasticsearch · Models: Qwen, DeepSeek, Ollama local models, vLLM, Xinference · [Repo](https://github.com/didilili/ai-agents-from-zero) · [📖 Docs ↗](https://didilili.github.io/ai-agents-from-zero/#/) · [🌐 Site ↗](https://didilili.github.io/ai-agents-from-zero/#/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ai-agents-from-zero/)</sub>
 
-<a name="have-fun-with-machine-learning"></a>
-### #&#8288;38 [have-fun-with-machine-learning](https://github.com/humphd/have-fun-with-machine-learning) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: popular (56) · Freshness: active (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.1k · custom license · Sep 2026</sub>
+<a name="mlops-python-package"></a>
+### #&#8288;38 [mlops-python-package](https://github.com/fmind/mlops-python-package) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Nov 2026</sub>
 
-**Beginner’s guide to training an image classifier.**
+**Python MLOps project template with MLflow, Pydantic configs and CI.**
 
-This guide uses Caffe and NVIDIA DIGITS to train a convolutional neural network that distinguishes dolphins from seahorses. It walks through training AlexNet from scratch, fine-tuning pretrained AlexNet and GoogLeNet, and testing predictions on images the model has never seen.
+A reference Python code base (package `bikes`) for MLOps projects, built around a bike-sharing regression example. Training, tuning, evaluation, promotion, inference and explanation jobs are set up in YAML, validated with Pydantic and OmegaConf, and tracked through MLflow tracking and registry. It includes mise tasks, ruff, ty, pytest with a 100% coverage gate, GitHub Actions workflows and a Docker image. It is meant to be forked and adapted.
 
-- **+** Includes sample images and shows a split of 92 training and 30 validation images.
-- **+** Compares training from scratch with fine-tuning on the same dataset.
-- **+** Shows a confidently wrong prediction on an unseen seahorse image.
-- **−** The walkthrough uses unreleased commits of Caffe and DIGITS.
-- **−** The native DIGITS setup encountered a Python 2 executable naming issue on macOS.
-- **−** The guide skips network design and covers little theory.
+- **+** Jobs are YAML-configured and selected via Pydantic discriminated unions; `--schema` prints the config schema
+- **+** Pipeline moves the `Champion` alias only after the candidate passes heldout thresholds
+- **+** CI and git hooks share the same mise tasks; pytest enforces a 100% coverage gate
+- **+** Release workflow scans the Docker image; weekly gitleaks and trivy scans cover the Git history
+- **−** Requires Python 3.14 or newer, uv 0.13 or newer, and mise
+- **−** Example is one bike-sharing regression dataset; other model types need rewriting
+- **−** Platform integration is left to you; Databricks and AWS are only mentioned as examples
+- **−** CI/CD workflows target GitHub Actions only
 
-<sub>GPU optional · Needs Caffe, NVIDIA DIGITS · Models: AlexNet, GoogLeNet · port 5000 · [Repo](https://github.com/humphd/have-fun-with-machine-learning) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/have-fun-with-machine-learning/)</sub>
+<sub>no GPU · Docker + Compose · Needs Python 3.14+, uv, mise, MLflow, Docker · Models: scikit-learn, MLflow Model · [Repo](https://github.com/fmind/mlops-python-package) · [📖 Docs ↗](https://fmind.github.io/mlops-python-package/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mlops-python-package/)</sub>
 
 <a name="annotated-deep-learning-paper-implementations"></a>
-### #&#8288;39 [annotated_deep_learning_paper_implementations](https://github.com/labmlai/annotated_deep_learning_paper_implementations) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: weak (26) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 68k · MIT · Nov 2026</sub>
+### #&#8288;39 [annotated_deep_learning_paper_implementations](https://github.com/labmlai/annotated_deep_learning_paper_implementations) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: weak (26) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 68k · MIT · Nov 2026</sub>
 
 **Annotated PyTorch implementations of deep learning papers with side-by-side notes.**
 
@@ -694,7 +695,7 @@ A collection of short PyTorch implementations of neural network architectures an
 <sub>GPU optional · Needs PyTorch · Models: PyTorch, JAX (transformer example), Triton (Flash Attention) · [Repo](https://github.com/labmlai/annotated_deep_learning_paper_implementations) · [📖 Docs ↗](https://nn.labml.ai/index.html) · [🌐 Site ↗](https://nn.labml.ai/index.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/annotated-deep-learning-paper-implementations/)</sub>
 
 <a name="learnopencv"></a>
-### #&#8288;40 [learnopencv](https://github.com/spmallick/learnopencv) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: widely used (86) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 23k · no license · Dec 2026</sub>
+### #&#8288;40 [learnopencv](https://github.com/spmallick/learnopencv) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 23k · no license · Dec 2026</sub>
 
 **Code for LearnOpenCV blog tutorials on computer vision and deep learning.**
 
@@ -710,44 +711,8 @@ Per-article code folders for the LearnOpenCV blog, mostly Jupyter notebooks and 
 
 <sub>GPU optional · Needs OpenCV · Models: YOLO26, RF-DETR, SAM 3, Qwen3-VL, MiniCPM-o 4.5 · [Repo](https://github.com/spmallick/learnopencv) · [🌐 Site ↗](https://www.LearnOpenCV.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/learnopencv/)</sub>
 
-<a name="ed-donner-agents"></a>
-### #&#8288;41 [ed-donner/agents](https://github.com/ed-donner/agents) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: fair (58) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.7k · MIT · Nov 2026</sub>
-
-**Six-week course with notebooks for building and deploying AI agents.**
-
-Course repository for the Agentic AI Engineering course by Ed Donner. It holds Jupyter notebooks and guides covering the OpenAI Agents SDK, CrewAI, LangGraph, Google ADK, Pydantic AI and MCP over six weeks. Setup guides exist for Windows, Mac and Linux; the README says the content was refreshed in Summer 2026.
-
-- **+** Covers six frameworks in one course: OpenAI Agents SDK, CrewAI, LangGraph, Google ADK, Pydantic AI, MCP
-- **+** Separate setup guides for Windows, Mac and Linux
-- **+** Guide on running with cheaper APIs like DeepSeek or free local Ollama
-- **+** MIT licensed
-- **−** Videos and course resources are hosted outside the repo
-- **−** Default path needs an OpenAI API key and some paid usage
-- **−** Notebooks only; no packaged app, release or Docker setup
-- **−** README gives no hardware requirements
-
-<sub>no GPU · Needs OpenAI API key (or DeepSeek, Gemini), Ollama (optional) · Models: OpenAI, DeepSeek, Gemini, Ollama · [Repo](https://github.com/ed-donner/agents) · [🌐 Site ↗](https://edwarddonner.com/2025/04/21/the-complete-agentic-ai-engineering-course/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ed-donner-agents/)</sub>
-
-<a name="mlops-python-package"></a>
-### #&#8288;42 [mlops-python-package](https://github.com/fmind/mlops-python-package) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (11) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Nov 2026</sub>
-
-**Python MLOps project template with MLflow, Pydantic configs and CI.**
-
-A reference Python code base (package `bikes`) for MLOps projects, built around a bike-sharing regression example. Training, tuning, evaluation, promotion, inference and explanation jobs are set up in YAML, validated with Pydantic and OmegaConf, and tracked through MLflow tracking and registry. It includes mise tasks, ruff, ty, pytest with a 100% coverage gate, GitHub Actions workflows and a Docker image. It is meant to be forked and adapted.
-
-- **+** Jobs are YAML-configured and selected via Pydantic discriminated unions; `--schema` prints the config schema
-- **+** Pipeline moves the `Champion` alias only after the candidate passes heldout thresholds
-- **+** CI and git hooks share the same mise tasks; pytest enforces a 100% coverage gate
-- **+** Release workflow scans the Docker image; weekly gitleaks and trivy scans cover the Git history
-- **−** Requires Python 3.14 or newer, uv 0.13 or newer, and mise
-- **−** Example is one bike-sharing regression dataset; other model types need rewriting
-- **−** Platform integration is left to you; Databricks and AWS are only mentioned as examples
-- **−** CI/CD workflows target GitHub Actions only
-
-<sub>no GPU · Docker + Compose · Needs Python 3.14+, uv, mise, MLflow, Docker · Models: scikit-learn, MLflow Model · [Repo](https://github.com/fmind/mlops-python-package) · [📖 Docs ↗](https://fmind.github.io/mlops-python-package/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mlops-python-package/)</sub>
-
 <a name="agents-course"></a>
-### #&#8288;43 [agents-course](https://github.com/huggingface/agents-course) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: widely used (92) · Freshness: active (100) · Maintenance: weak (26) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 36k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;41 [agents-course](https://github.com/huggingface/agents-course) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: widely used (92) · Freshness: active (100) · Maintenance: weak (25) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 36k · Apache-2.0 · Nov 2026</sub>
 
 **Free Hugging Face course on building agents with smolagents, LlamaIndex, LangGraph.**
 
@@ -764,7 +729,7 @@ Source repository for the Hugging Face Agents Course, written as MDX lessons hos
 <sub>[Repo](https://github.com/huggingface/agents-course) · [🌐 Site ↗](https://hf.co/learn/agents-course) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agents-course/)</sub>
 
 <a name="100-days-of-ml-code"></a>
-### #&#8288;44 [100-days-of-ml-code](https://github.com/mleveryday/100-days-of-ml-code) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: widely used (86) · Freshness: active (100) · Maintenance: patchy (31) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 22k · MIT · Oct 2026</sub>
+### #&#8288;42 [100-days-of-ml-code](https://github.com/mleveryday/100-days-of-ml-code) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: widely used (86) · Freshness: active (100) · Maintenance: patchy (31) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 22k · MIT · Oct 2026</sub>
 
 **Chinese-language machine learning course with daily scikit-learn and Keras exercises.**
 
@@ -781,8 +746,26 @@ Chinese adaptation of Avik-Jain's 100-Days-Of-ML-Code, with each lesson as a Pyt
 
 <sub>GPU optional · Needs Python 3.11/3.12, scikit-learn, Keras 3, Jupyter · [Repo](https://github.com/mleveryday/100-days-of-ml-code) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/100-days-of-ml-code/)</sub>
 
+<a name="amazon-sagemaker-examples"></a>
+### #&#8288;43 [amazon-sagemaker-examples](https://github.com/aws/amazon-sagemaker-examples) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: weak (27) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · Apache-2.0 · Oct 2026</sub>
+
+**Official notebooks for training, tuning, deploying and operating models on SageMaker.**
+
+AWS-maintained collection of Jupyter notebooks covering Amazon SageMaker features: training with ModelTrainer (SDK v3), fine-tuning (SFT, DPO, RLVR, RLAIF, CPT), evaluation, inference endpoints via ModelBuilder, and MLOps with Pipelines and Model Registry. Notebooks are self-contained and load automatically into SageMaker Notebook Instances. They can run elsewhere with a changed IAM role and installed libraries.
+
+- **+** Maintained by the SageMaker team, covering training, customization, evaluation, inference and MLOps
+- **+** Each notebook is self-contained with its own scripts, data and relative paths
+- **+** Covers fine-tuning methods: SFT, DPO, RLVR, RLAIF, MTRL and CPT
+- **+** Preloaded in SageMaker Notebook Instances under the SageMaker Examples tab
+- **−** Requires an AWS account, IAM role setup and an S3 bucket
+- **−** Tied to AWS services; running elsewhere needs modification
+- **−** Only accepts examples for features not already covered; others go to a community repo
+- **−** Running examples incurs AWS charges; README gives no cost or instance sizing
+
+<sub>Needs AWS account, IAM role, Amazon S3, Amazon SageMaker, Jupyter · Models: JumpStart foundation models, custom containers, SageMaker Python SDK v3 · [Repo](https://github.com/aws/amazon-sagemaker-examples) · [📖 Docs ↗](https://sagemaker.readthedocs.io/en/stable/api/sagemaker_core.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/amazon-sagemaker-examples/)</sub>
+
 <a name="tensorflow-examples"></a>
-### #&#8288;45 [tensorflow-examples](https://github.com/aymericdamien/tensorflow-examples) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 44k · custom license · Nov 2026</sub>
+### #&#8288;44 [tensorflow-examples](https://github.com/aymericdamien/tensorflow-examples) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 44k · custom license · Nov 2026</sub>
 
 **TensorFlow tutorial notebooks and scripts covering basic models to multi-GPU training.**
 
@@ -800,7 +783,7 @@ A set of Jupyter notebooks and Python scripts that teach TensorFlow through smal
 <sub>GPU optional · Needs tensorflow, Jupyter · [Repo](https://github.com/aymericdamien/tensorflow-examples) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/tensorflow-examples/)</sub>
 
 <a name="ai-engineering-hub"></a>
-### #&#8288;46 [ai-engineering-hub](https://github.com/patchy631/ai-engineering-hub) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 42k · MIT · Oct 2026</sub>
+### #&#8288;45 [ai-engineering-hub](https://github.com/patchy631/ai-engineering-hub) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 42k · MIT · Oct 2026</sub>
 
 **Collection of 93 runnable AI tutorials on RAG, agents, MCP and fine-tuning.**
 
@@ -818,7 +801,7 @@ A monorepo of about 93 example projects, mostly Jupyter notebooks and small apps
 <sub>Needs Ollama, LlamaIndex, CrewAI, Qdrant, Milvus, Firecrawl, AssemblyAI, Opik · Models: Llama 3.2, Llama 3.3, Llama 4, DeepSeek-R1, Qwen3 · [Repo](https://github.com/patchy631/ai-engineering-hub) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ai-engineering-hub/)</sub>
 
 <a name="supervisor-skills"></a>
-### #&#8288;47 [supervisor-skills](https://github.com/hkustdial/supervisor-skills) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: weak (28) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · custom license · Nov 2026</sub>
+### #&#8288;46 [supervisor-skills](https://github.com/hkustdial/supervisor-skills) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: weak (26) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · custom license · Nov 2026</sub>
 
 **Prompt-based AI skills for planning, writing and reviewing research papers.**
 
@@ -835,8 +818,25 @@ A set of 12 SKILL.md files that load into Claude Code, Cursor, Codex or other as
 
 <sub>no GPU · Needs AI assistant that accepts skills or prompts (Claude Code, Cursor, Codex) · Models: Claude, GPT-4, DeepSeek, Kimi · [Repo](https://github.com/hkustdial/supervisor-skills) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/supervisor-skills/)</sub>
 
+<a name="ailearning-theory-applying"></a>
+### #&#8288;47 [ailearning-theory-applying](https://github.com/ben1234560/ailearning-theory-applying) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: known (44) · Freshness: active (100) · Maintenance: fair (65) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · MIT · Oct 2026</sub>
+
+**Chinese course notes and notebooks on ML math, deep learning, Transformer and BERT.**
+
+A collection of Chinese-language tutorials and Jupyter notebooks covering math prerequisites, classical machine learning, deep learning (CNN, RNN, LSTM), a chapter-by-chapter Transformer walkthrough, and BERT with a Chinese sentiment analysis project. It also includes write-ups of competition solutions (Kaggle, Tianchi, a 2024 financial LLM challenge), many with datasets.
+
+- **+** Covers math basics through Transformer and BERT in one repository
+- **+** Competition solution notebooks, many bundled with datasets, so they can be rerun
+- **+** Transformer explained in eight short chapters, from embeddings to final output
+- **−** Written in Chinese only; the README has no English version
+- **−** Little on current LLM tooling beyond one 2024 competition write-up
+- **−** Some chapter links are empty or point to datasets hosted on Kaggle or Tianchi
+- **−** Author states it is non-commercial; the license is given only as a link
+
+<sub>[Repo](https://github.com/ben1234560/ailearning-theory-applying) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ailearning-theory-applying/)</sub>
+
 <a name="nlp-course"></a>
-### #&#8288;48 [nlp_course](https://github.com/yandexdataschool/nlp_course) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Nov 2026</sub>
+### #&#8288;48 [nlp_course](https://github.com/yandexdataschool/nlp_course) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Nov 2026</sub>
 
 **University NLP course with Jupyter seminars, from word embeddings to LLM agents.**
 
@@ -854,7 +854,7 @@ Course materials from the Yandex School of Data Analysis (YSDA), organized as 14
 <sub>[Repo](https://github.com/yandexdataschool/nlp_course) · [🌐 Site ↗](https://lena-voita.github.io/nlp_course.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/nlp-course/)</sub>
 
 <a name="ai-quant-trade"></a>
-### #&#8288;49 [ai_quant_trade](https://github.com/charliedream1/ai_quant_trade) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: popular (63) · Freshness: recent (70) · Maintenance: fair (63) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.8k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;49 [ai_quant_trade](https://github.com/charliedream1/ai_quant_trade) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: popular (64) · Freshness: recent (70) · Maintenance: fair (63) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.8k · Apache-2.0 · Dec 2026</sub>
 
 **Quant research workspace and example collection for strategies, backtests and LLM agents.**
 
@@ -871,8 +871,26 @@ A Python repo combining a Gradio-based quant workspace (src/, launched with star
 
 <sub>GPU optional · Docker + Compose · Needs Python 3.10-3.14, Gradio, LiteLLM, Qlib (optional), Langfuse (optional) · Models: OpenAI-compatible APIs, LiteLLM, LightGBM, XGBoost, CPU MLP · port 8000 · [Repo](https://github.com/charliedream1/ai_quant_trade) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ai-quant-trade/)</sub>
 
+<a name="agentic-rag-for-dummies"></a>
+### #&#8288;50 [agentic-rag-for-dummies](https://github.com/giovannipasq/agentic-rag-for-dummies) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: fair (53) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · MIT · Nov 2026</sub>
+
+**LangGraph agentic RAG tutorial notebook and modular app with Qdrant hybrid search.**
+
+Python reference implementation of agentic RAG built on LangGraph. It indexes PDFs (converted to Markdown) into Qdrant with parent/child chunking and hybrid dense plus BM25 search, then answers queries with parallel per-sub-query agents, query clarification with human-in-the-loop pauses, and conversation memory. Ships as an interactive Colab notebook and a modular Ollama-first project, with examples for OpenAI, Anthropic and Google.
+
+- **+** Parent/child chunking: searches 500-char child chunks, returns 2000-4000-char parent sections
+- **+** Hybrid retrieval in Qdrant with Qwen3-Embedding-0.6B dense and BM25 sparse vectors
+- **+** Map-reduce subgraphs run one agent per sub-query, with self-correction and context compression
+- **+** Includes Langfuse tracing and a RAGAS evaluation notebook
+- **−** Reference code and notebooks, not a packaged app with accounts or a deployment setup
+- **−** No Docker or compose files detected
+- **−** Runnable app is Ollama-first; cloud providers require adapting code from examples
+- **−** Models under 8B may ignore retrieval instructions or hallucinate, per README
+
+<sub>Needs Qdrant, Ollama, LangGraph, LangChain, Langfuse (optional), RAGAS (optional) · Models: Ollama (granite4.1:8b default), OpenAI, Anthropic, Google Gemini, Qwen3-Embedding-0.6B embeddings · [Repo](https://github.com/giovannipasq/agentic-rag-for-dummies) · [▶️ Demo ↗](https://colab.research.google.com/github/GiovanniPasq/agentic-rag-for-dummies/blob/main/notebooks/agentic_rag.ipynb) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agentic-rag-for-dummies/)</sub>
+
 <a name="genai-showcase"></a>
-### #&#8288;50 [genai-showcase](https://github.com/mongodb-developer/genai-showcase) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: known (48) · Freshness: active (100) · Maintenance: patchy (49) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.3k · MIT · Nov 2026</sub>
+### #&#8288;51 [genai-showcase](https://github.com/mongodb-developer/genai-showcase) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: known (49) · Freshness: active (100) · Maintenance: patchy (49) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.3k · MIT · Nov 2026</sub>
 
 **MongoDB's notebooks, apps and workshops for building RAG and agents.**
 
@@ -889,7 +907,7 @@ A collection of Jupyter notebooks, JavaScript and Python apps, self-paced worksh
 <sub>Needs MongoDB Atlas · [Repo](https://github.com/mongodb-developer/genai-showcase) · [📖 Docs ↗](https://github.com/mongodb/docs-notebooks) · [🌐 Site ↗](https://www.mongodb.com/resources/use-cases/artificial-intelligence?utm_campaign=ai_learning_hub&utm_source=github&utm_medium=referral) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/genai-showcase/)</sub>
 
 <a name="agent-academy"></a>
-### #&#8288;51 [agent-academy](https://github.com/microsoft/agent-academy) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: known (44) · Freshness: active (100) · Maintenance: fair (62) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · MIT · Nov 2026</sub>
+### #&#8288;52 [agent-academy](https://github.com/microsoft/agent-academy) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: known (45) · Freshness: active (100) · Maintenance: fair (62) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · MIT · Nov 2026</sub>
 
 **Course source for learning to build agents in Microsoft Copilot Studio.**
 
@@ -905,25 +923,26 @@ Repository hosting the Copilot Studio Agent Academy, a three-part course on buil
 
 <sub>no GPU · Needs Microsoft Copilot Studio · [Repo](https://github.com/microsoft/agent-academy) · [🌐 Site ↗](https://aka.ms/agent-academy) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agent-academy/)</sub>
 
-<a name="ailearning-theory-applying"></a>
-### #&#8288;52 [ailearning-theory-applying](https://github.com/ben1234560/ailearning-theory-applying) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: known (43) · Freshness: active (100) · Maintenance: fair (65) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · MIT · Oct 2026</sub>
+<a name="gpt-image2-skill"></a>
+### #&#8288;53 [gpt-image2-skill](https://github.com/wuyoscar/gpt-image2-skill) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: popular (61) · Freshness: active (100) · Maintenance: patchy (41) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.3k · MIT · Nov 2026</sub>
 
-**Chinese course notes and notebooks on ML math, deep learning, Transformer and BERT.**
+**Prompt gallery, agent skills and CLI for GPT Image generation and editing.**
 
-A collection of Chinese-language tutorials and Jupyter notebooks covering math prerequisites, classical machine learning, deep learning (CNN, RNN, LSTM), a chapter-by-chapter Transformer walkthrough, and BERT with a Chinese sentiment analysis project. It also includes write-ups of competition solutions (Kaggle, Tianchi, a 2024 financial LLM challenge), many with datasets.
+A gallery of 171 numbered prompts with reference images across 31 categories for GPT Image 2, 2.5 and 2.6. It ships two agent skills, `gpt-image` for generating and editing images and `get-prompt-from-image` for extracting prompts, plus a Python CLI that defaults to GPT Image 2.6 Flare and can assemble sprite sheets into GIFs.
 
-- **+** Covers math basics through Transformer and BERT in one repository
-- **+** Competition solution notebooks, many bundled with datasets, so they can be rerun
-- **+** Transformer explained in eight short chapters, from embeddings to final output
-- **−** Written in Chinese only; the README has no English version
-- **−** Little on current LLM tooling beyond one 2024 competition write-up
-- **−** Some chapter links are empty or point to datasets hosted on Kaggle or Tianchi
-- **−** Author states it is non-commercial; the license is given only as a link
+- **+** 171 prompts with exact CLI commands, sizes and quality settings for reproducing each sample
+- **+** Two agent skills usable from Claude Code, Codex, OpenClaw and Hermes Agent
+- **+** CLI can turn a sprite sheet or animation prompt into a GIF with a local preview player
+- **+** Notes list where generated samples missed the brief, so results are not oversold
+- **−** Generation depends on GPT Image models through a hosted API, not local models
+- **−** Outputs are raster PNG, JPEG or WebP; editable SVG or PowerPoint needs a separate step
+- **−** Animation player does not repair inconsistent generated frames
+- **−** Many prompts come from X and Reddit posts, so quality varies by source
 
-<sub>[Repo](https://github.com/ben1234560/ailearning-theory-applying) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ailearning-theory-applying/)</sub>
+<sub>no GPU · Needs OpenAI GPT Image API, Python 3.11+ · Models: gpt-image-2, gpt-image-2.5-sunburst, gpt-image-2.6-flare · [Repo](https://github.com/wuyoscar/gpt-image2-skill) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/gpt-image2-skill/)</sub>
 
 <a name="reasoning-from-scratch"></a>
-### #&#8288;53 [reasoning-from-scratch](https://github.com/rasbt/reasoning-from-scratch) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: popular (60) · Freshness: active (98) · Maintenance: patchy (44) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.2k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;54 [reasoning-from-scratch](https://github.com/rasbt/reasoning-from-scratch) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: popular (61) · Freshness: active (98) · Maintenance: patchy (44) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.2k · Apache-2.0 · Dec 2026</sub>
 
 **Code for the book on building a reasoning LLM on Qwen3.**
 
@@ -941,7 +960,7 @@ Companion notebooks for Sebastian Raschka's book Build a Reasoning Model (From S
 <sub>GPU optional · Needs Python, PyTorch, Jupyter, Ollama or OpenRouter (distillation data generation) · Models: Qwen3 · [Repo](https://github.com/rasbt/reasoning-from-scratch) · [🌐 Site ↗](https://mng.bz/lZ5B) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/reasoning-from-scratch/)</sub>
 
 <a name="ai-system-design-guide"></a>
-### #&#8288;54 [ai-system-design-guide](https://github.com/ombharatiya/ai-system-design-guide) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.7k · MIT · Nov 2026</sub>
+### #&#8288;55 [ai-system-design-guide](https://github.com/ombharatiya/ai-system-design-guide) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.7k · MIT · Nov 2026</sub>
 
 **Markdown guide to AI system design, RAG, agents and interview prep.**
 
@@ -958,44 +977,26 @@ A text-only reference with chapters on LLM internals, RAG, agentic systems, MCP 
 
 <sub>no GPU · [Repo](https://github.com/ombharatiya/ai-system-design-guide) · [🌐 Site ↗](https://www.aidaddy.tech) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ai-system-design-guide/)</sub>
 
-<a name="agentic-rag-for-dummies"></a>
-### #&#8288;55 [agentic-rag-for-dummies](https://github.com/giovannipasq/agentic-rag-for-dummies) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: fair (53) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · MIT · Nov 2026</sub>
+<a name="google-gemma-cookbook"></a>
+### #&#8288;56 [google-gemma/cookbook](https://github.com/google-gemma/cookbook) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: known (48) · Freshness: active (100) · Maintenance: patchy (47) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.2k · Apache-2.0 · Nov 2026</sub>
 
-**LangGraph agentic RAG tutorial notebook and modular app with Qdrant hybrid search.**
+**Jupyter notebooks and demo apps for working with Google's Gemma models.**
 
-Python reference implementation of agentic RAG built on LangGraph. It indexes PDFs (converted to Markdown) into Qdrant with parent/child chunking and hybrid dense plus BM25 search, then answers queries with parallel per-sub-query agents, query clarification with human-in-the-loop pauses, and conversation memory. Ships as an interactive Colab notebook and a modular Ollama-first project, with examples for OpenAI, Anthropic and Google.
+Official collection of tutorials, full-stack demo apps, research notebooks and responsible-AI notebooks for the Gemma model family, including Gemma 2, 3, 3n and 4 and variants such as CodeGemma, PaliGemma, MedGemma and ShieldGemma. Content is organized into tutorials, apps, experiments, responsible, and docs folders, with older notebooks kept in an archive.
 
-- **+** Parent/child chunking: searches 500-char child chunks, returns 2000-4000-char parent sections
-- **+** Hybrid retrieval in Qdrant with Qwen3-Embedding-0.6B dense and BM25 sparse vectors
-- **+** Map-reduce subgraphs run one agent per sub-query, with self-correction and context compression
-- **+** Includes Langfuse tracing and a RAGAS evaluation notebook
-- **−** Reference code and notebooks, not a packaged app with accounts or a deployment setup
-- **−** No Docker or compose files detected
-- **−** Runnable app is Ollama-first; cloud providers require adapting code from examples
-- **−** Models under 8B may ignore retrieval instructions or hallucinate, per README
+- **+** Covers many Gemma variants: text, vision, medical, safety, translation, function calling
+- **+** Maintained by Google, with tested tutorials separated from archived older notebooks
+- **+** Includes full-stack app demos beyond single-notebook examples
+- **+** Apache-2.0 licensed
+- **−** Only covers Gemma models, not other model families
+- **−** Notebook format; hard to reuse as an installable library
+- **−** No release tags, so versions are tracked only by commit
+- **−** Older examples live in an archive folder and may be outdated
 
-<sub>Needs Qdrant, Ollama, LangGraph, LangChain, Langfuse (optional), RAGAS (optional) · Models: Ollama (granite4.1:8b default), OpenAI, Anthropic, Google Gemini, Qwen3-Embedding-0.6B embeddings · [Repo](https://github.com/giovannipasq/agentic-rag-for-dummies) · [▶️ Demo ↗](https://colab.research.google.com/github/GiovanniPasq/agentic-rag-for-dummies/blob/main/notebooks/agentic_rag.ipynb) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agentic-rag-for-dummies/)</sub>
-
-<a name="gpt-image2-skill"></a>
-### #&#8288;56 [gpt-image2-skill](https://github.com/wuyoscar/gpt-image2-skill) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: patchy (41) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.3k · MIT · Nov 2026</sub>
-
-**Prompt gallery, agent skills and CLI for GPT Image generation and editing.**
-
-A gallery of 171 numbered prompts with reference images across 31 categories for GPT Image 2, 2.5 and 2.6. It ships two agent skills, `gpt-image` for generating and editing images and `get-prompt-from-image` for extracting prompts, plus a Python CLI that defaults to GPT Image 2.6 Flare and can assemble sprite sheets into GIFs.
-
-- **+** 171 prompts with exact CLI commands, sizes and quality settings for reproducing each sample
-- **+** Two agent skills usable from Claude Code, Codex, OpenClaw and Hermes Agent
-- **+** CLI can turn a sprite sheet or animation prompt into a GIF with a local preview player
-- **+** Notes list where generated samples missed the brief, so results are not oversold
-- **−** Generation depends on GPT Image models through a hosted API, not local models
-- **−** Outputs are raster PNG, JPEG or WebP; editable SVG or PowerPoint needs a separate step
-- **−** Animation player does not repair inconsistent generated frames
-- **−** Many prompts come from X and Reddit posts, so quality varies by source
-
-<sub>no GPU · Needs OpenAI GPT Image API, Python 3.11+ · Models: gpt-image-2, gpt-image-2.5-sunburst, gpt-image-2.6-flare · [Repo](https://github.com/wuyoscar/gpt-image2-skill) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/gpt-image2-skill/)</sub>
+<sub>Needs Hugging Face Hub, Kaggle · Models: Gemma, Gemma 2, Gemma 3, Gemma 3n, Gemma 4 · [Repo](https://github.com/google-gemma/cookbook) · [🌐 Site ↗](https://ai.google.dev/gemma/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/google-gemma-cookbook/)</sub>
 
 <a name="tylerprogramming-ai"></a>
-### #&#8288;57 [tylerprogramming/ai](https://github.com/tylerprogramming/ai) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (6) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Nov 2026</sub>
+### #&#8288;57 [tylerprogramming/ai](https://github.com/tylerprogramming/ai) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (7) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Nov 2026</sub>
 
 **Example projects for AutoGen, CrewAI, PydanticAI, Smolagents and OpenAI Agents.**
 
@@ -1013,7 +1014,7 @@ Companion code for the TylerReedAI YouTube channel: standalone Python examples f
 <sub>GPU optional · Needs Python 3.11-3.13, OpenAI API key, Ollama, LM Studio · Models: OpenAI gpt-5.4-mini, Ollama, LM Studio, LiteLLM · [Repo](https://github.com/tylerprogramming/ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/tylerprogramming-ai/)</sub>
 
 <a name="easy-rl"></a>
-### #&#8288;58 [easy-rl](https://github.com/datawhalechina/easy-rl) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (79) · Freshness: recent (70) · Maintenance: patchy (44) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · custom license · Nov 2026</sub>
+### #&#8288;58 [easy-rl](https://github.com/datawhalechina/easy-rl) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (80) · Freshness: recent (70) · Maintenance: patchy (44) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · custom license · Nov 2026</sub>
 
 **Chinese-language reinforcement learning textbook with Jupyter notebook implementations.**
 
@@ -1030,26 +1031,8 @@ Companion code for the TylerReedAI YouTube channel: standalone Python examples f
 
 <sub>[Repo](https://github.com/datawhalechina/easy-rl) · [📖 Docs ↗](https://datawhalechina.github.io/easy-rl/) · [🌐 Site ↗](https://datawhalechina.github.io/easy-rl/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/easy-rl/)</sub>
 
-<a name="google-gemma-cookbook"></a>
-### #&#8288;59 [google-gemma/cookbook](https://github.com/google-gemma/cookbook) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: known (47) · Freshness: active (100) · Maintenance: patchy (47) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.2k · Apache-2.0 · Nov 2026</sub>
-
-**Jupyter notebooks and demo apps for working with Google's Gemma models.**
-
-Official collection of tutorials, full-stack demo apps, research notebooks and responsible-AI notebooks for the Gemma model family, including Gemma 2, 3, 3n and 4 and variants such as CodeGemma, PaliGemma, MedGemma and ShieldGemma. Content is organized into tutorials, apps, experiments, responsible, and docs folders, with older notebooks kept in an archive.
-
-- **+** Covers many Gemma variants: text, vision, medical, safety, translation, function calling
-- **+** Maintained by Google, with tested tutorials separated from archived older notebooks
-- **+** Includes full-stack app demos beyond single-notebook examples
-- **+** Apache-2.0 licensed
-- **−** Only covers Gemma models, not other model families
-- **−** Notebook format; hard to reuse as an installable library
-- **−** No release tags, so versions are tracked only by commit
-- **−** Older examples live in an archive folder and may be outdated
-
-<sub>Needs Hugging Face Hub, Kaggle · Models: Gemma, Gemma 2, Gemma 3, Gemma 3n, Gemma 4 · [Repo](https://github.com/google-gemma/cookbook) · [🌐 Site ↗](https://ai.google.dev/gemma/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/google-gemma-cookbook/)</sub>
-
 <a name="workbuddyguide"></a>
-### #&#8288;60 [workbuddyguide](https://github.com/alephaitech/workbuddyguide) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: known (45) · Freshness: active (100) · Maintenance: patchy (47) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · MIT · Nov 2026</sub>
+### #&#8288;59 [workbuddyguide](https://github.com/alephaitech/workbuddyguide) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: known (46) · Freshness: active (100) · Maintenance: patchy (47) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · MIT · Nov 2026</sub>
 
 **Chinese-language practical handbook for using the WorkBuddy AI work assistant.**
 
@@ -1067,7 +1050,7 @@ A community-written guide, published as a VitePress site, covering WorkBuddy fro
 <sub>no GPU · Needs Node.js 20-24, WorkBuddy · [Repo](https://github.com/alephaitech/workbuddyguide) · [📖 Docs ↗](https://workbuddy.homes/bluebook/) · [🌐 Site ↗](https://workbuddy.homes/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/workbuddyguide/)</sub>
 
 <a name="huggingface-notebooks"></a>
-### #&#8288;61 [huggingface/notebooks](https://github.com/huggingface/notebooks) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.7k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;60 [huggingface/notebooks](https://github.com/huggingface/notebooks) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.7k · Apache-2.0 · Dec 2026</sub>
 
 **Jupyter notebooks demonstrating the Hugging Face libraries.**
 
@@ -1080,26 +1063,8 @@ A collection of Jupyter notebooks that use the Hugging Face libraries. The READM
 
 <sub>[Repo](https://github.com/huggingface/notebooks) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/huggingface-notebooks/)</sub>
 
-<a name="learnprompt"></a>
-### #&#8288;62 [learnprompt](https://github.com/learnprompt/learnprompt) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: known (34) · Freshness: active (100) · Maintenance: patchy (47) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · custom license · Oct 2026</sub>
-
-**Chinese-language AI tutorial site with companion agent skills and workflows.**
-
-LearnPrompt is a free Chinese-language learning path for AI, covering prompt engineering, ChatGPT, Claude Code, Codex, RAG, agents, Stable Diffusion, Midjourney and fine-tuning. The repository is also the author's GitHub profile README, linking to companion skill repos such as ai-news-radar, luban, humanize-ppt and Carl Skills. The site is written in MDX and is being reworked toward task-based tutorials.
-
-- **+** Covers a broad range of topics: prompting, RAG, agents, AI coding, image and video tools, fine-tuning
-- **+** Companion skill repos let tutorials ship with reusable workflows, not only text
-- **+** Free and open source, with a Chinese-language learning path
-- **+** Actively maintained: last commit 2026-10-13
-- **−** README says many older tutorials are outdated and are being rewritten
-- **−** Chinese-first; English README is a separate file and may not match
-- **−** License is reported as NOASSERTION, so reuse terms are unclear
-- **−** Much of the README is a profile and project index, not course content
-
-<sub>no GPU · [Repo](https://github.com/learnprompt/learnprompt) · [🌐 Site ↗](https://www.learnprompt.pro) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/learnprompt/)</sub>
-
 <a name="awesome-openclaw-tutorial"></a>
-### #&#8288;63 [awesome-openclaw-tutorial](https://github.com/xianyu110/awesome-openclaw-tutorial) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: patchy (32) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · custom license · Oct 2026</sub>
+### #&#8288;61 [awesome-openclaw-tutorial](https://github.com/xianyu110/awesome-openclaw-tutorial) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: patchy (32) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · custom license · Oct 2026</sub>
 
 **Chinese-language tutorial book for installing and using the OpenClaw AI assistant.**
 
@@ -1116,8 +1081,60 @@ A Chinese-language tutorial for OpenClaw, a self-run AI assistant. It has 15 cha
 
 <sub>Needs OpenClaw, Node 24.16+ or 26.1+ · Models: DeepSeek, Kimi, OpenAI, Anthropic, Ollama · [Repo](https://github.com/xianyu110/awesome-openclaw-tutorial) · [📖 Docs ↗](https://docs.openclaw.ai) · [🌐 Site ↗](https://openclaw.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/awesome-openclaw-tutorial/)</sub>
 
+<a name="learnprompt"></a>
+### #&#8288;62 [learnprompt](https://github.com/learnprompt/learnprompt) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: known (35) · Freshness: active (100) · Maintenance: patchy (47) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · custom license · Oct 2026</sub>
+
+**Chinese-language AI tutorial site with companion agent skills and workflows.**
+
+LearnPrompt is a free Chinese-language learning path for AI, covering prompt engineering, ChatGPT, Claude Code, Codex, RAG, agents, Stable Diffusion, Midjourney and fine-tuning. The repository is also the author's GitHub profile README, linking to companion skill repos such as ai-news-radar, luban, humanize-ppt and Carl Skills. The site is written in MDX and is being reworked toward task-based tutorials.
+
+- **+** Covers a broad range of topics: prompting, RAG, agents, AI coding, image and video tools, fine-tuning
+- **+** Companion skill repos let tutorials ship with reusable workflows, not only text
+- **+** Free and open source, with a Chinese-language learning path
+- **+** Actively maintained: last commit 2026-10-13
+- **−** README says many older tutorials are outdated and are being rewritten
+- **−** Chinese-first; English README is a separate file and may not match
+- **−** License is reported as NOASSERTION, so reuse terms are unclear
+- **−** Much of the README is a profile and project index, not course content
+
+<sub>no GPU · [Repo](https://github.com/learnprompt/learnprompt) · [🌐 Site ↗](https://www.learnprompt.pro) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/learnprompt/)</sub>
+
+<a name="smol-course"></a>
+### #&#8288;63 [smol-course](https://github.com/huggingface/smol-course) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.8k · Apache-2.0 · Oct 2026</sub>
+
+**Hands-on course on fine-tuning and aligning small language models.**
+
+A Hugging Face course on aligning small language models, built around SmolLM3 and SmolVLM2. It covers instruction tuning, evaluation, preference alignment with DPO, and vision language models, with reinforcement learning and synthetic data listed as later modules. Exercises are meant to run on most local machines, and learners submit work by pull request and to a leaderboard.
+
+- **+** Covers SFT, evaluation, DPO and vision language models in one sequence
+- **+** Uses small models (SmolLM3, SmolVLM2) so exercises run on local machines
+- **+** Open to pull requests, with a leaderboard for submitted models
+- **+** Original v1 notebooks are kept in the v1 directory
+- **−** RL and synthetic data modules were dated Oct and Nov 2025; README does not confirm release
+- **−** README says the course will be re-released on Hugging Face Learn
+- **−** Assumes prior knowledge of PyTorch and the transformers library
+- **−** No exact RAM or GPU figures are given
+
+<sub>GPU optional · Needs PyTorch, transformers, Hugging Face Hub · Models: SmolLM3, SmolVLM2 · [Repo](https://github.com/huggingface/smol-course) · [🌐 Site ↗](https://huggingface.co/smol-course) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/smol-course/)</sub>
+
+<a name="deep-learning-v2-pytorch"></a>
+### #&#8288;64 [deep-learning-v2-pytorch](https://github.com/udacity/deep-learning-v2-pytorch) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: popular (59) · Freshness: active (100) · Maintenance: weak (23) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.5k · MIT · Nov 2026</sub>
+
+**Jupyter notebooks for learning deep learning with PyTorch.**
+
+Udacity's Deep Learning v7 Nanodegree notebooks guide learners through implementing convolutional networks, recurrent networks, and GANs. The repository also provides starter code for four projects covering bike rental prediction, dog breed classification, TV script generation, and face generation.
+
+- **+** CNN exercises train classifiers on MNIST and CIFAR10.
+- **+** Transfer learning uses a pretrained VGG network to classify flowers.
+- **+** CycleGAN exercises translate between summer and winter images using unpaired data.
+- **−** The documented Conda setup pins Python 3.6.
+- **−** Human project reviews are part of the Nanodegree program.
+- **−** AWS SageMaker deployment notebooks live in a separate repository.
+
+<sub>Needs Conda, Git, Python 3.6, Jupyter Notebook, PyTorch, torchvision, NumPy, OpenCV · Models: CNN, VGG, Autoencoder, RNN, Word2Vec · [Repo](https://github.com/udacity/deep-learning-v2-pytorch) · [🌐 Site ↗](https://www.udacity.com/course/deep-learning-nanodegree--nd101) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deep-learning-v2-pytorch/)</sub>
+
 <a name="genieincodebottle-generative-ai"></a>
-### #&#8288;64 [genieincodebottle/generative-ai](https://github.com/genieincodebottle/generative-ai) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: known (33) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · MIT · Nov 2026</sub>
+### #&#8288;65 [genieincodebottle/generative-ai](https://github.com/genieincodebottle/generative-ai) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: known (34) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · MIT · Nov 2026</sub>
 
 **Notebook-based GenAI tutorials and example apps on RAG, agents and prompting.**
 
@@ -1135,7 +1152,7 @@ A learning repository of Jupyter notebooks, PDF guides and small example project
 <sub>Needs Jupyter, CrewAI, LangGraph, Neo4j, PostgreSQL, Ollama · Models: OpenAI, Gemini, Claude, Groq, Ollama · [Repo](https://github.com/genieincodebottle/generative-ai) · [📖 Docs ↗](https://github.com/genieincodebottle/generative-ai/tree/main/docs) · [🌐 Site ↗](https://aimlcompanion.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/genieincodebottle-generative-ai/)</sub>
 
 <a name="mlops-zoomcamp"></a>
-### #&#8288;65 [mlops-zoomcamp](https://github.com/datatalksclub/mlops-zoomcamp) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: popular (80) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 16k · no license · Nov 2026</sub>
+### #&#8288;66 [mlops-zoomcamp](https://github.com/datatalksclub/mlops-zoomcamp) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 16k · no license · Nov 2026</sub>
 
 **Free 9-week MLOps course covering tracking, orchestration, deployment and monitoring.**
 
@@ -1152,26 +1169,8 @@ Course materials for DataTalks.Club's MLOps Zoomcamp: six modules with pre-recor
 
 <sub>Needs Python, Docker, MLflow, Prefect, AWS Kinesis, AWS Lambda, Prometheus, Grafana, Evidently, MongoDB, Terraform, GitHub Actions · [Repo](https://github.com/datatalksclub/mlops-zoomcamp) · [📖 Docs ↗](https://datatalks.club/docs/courses/mlops-zoomcamp/) · [🌐 Site ↗](https://courses.datatalks.club/register/mlops-zoomcamp/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mlops-zoomcamp/)</sub>
 
-<a name="smol-course"></a>
-### #&#8288;66 [smol-course](https://github.com/huggingface/smol-course) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.8k · Apache-2.0 · Oct 2026</sub>
-
-**Hands-on course on fine-tuning and aligning small language models.**
-
-A Hugging Face course on aligning small language models, built around SmolLM3 and SmolVLM2. It covers instruction tuning, evaluation, preference alignment with DPO, and vision language models, with reinforcement learning and synthetic data listed as later modules. Exercises are meant to run on most local machines, and learners submit work by pull request and to a leaderboard.
-
-- **+** Covers SFT, evaluation, DPO and vision language models in one sequence
-- **+** Uses small models (SmolLM3, SmolVLM2) so exercises run on local machines
-- **+** Open to pull requests, with a leaderboard for submitted models
-- **+** Original v1 notebooks are kept in the v1 directory
-- **−** RL and synthetic data modules were dated Oct and Nov 2025; README does not confirm release
-- **−** README says the course will be re-released on Hugging Face Learn
-- **−** Assumes prior knowledge of PyTorch and the transformers library
-- **−** No exact RAM or GPU figures are given
-
-<sub>GPU optional · Needs PyTorch, transformers, Hugging Face Hub · Models: SmolLM3, SmolVLM2 · [Repo](https://github.com/huggingface/smol-course) · [🌐 Site ↗](https://huggingface.co/smol-course) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/smol-course/)</sub>
-
 <a name="how-to-train-your-gpt"></a>
-### #&#8288;67 [how-to-train-your-gpt](https://github.com/raiyanyahya/how-to-train-your-gpt) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: known (48) · Freshness: active (100) · Maintenance: patchy (32) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.2k · MIT · Oct 2026</sub>
+### #&#8288;67 [how-to-train-your-gpt](https://github.com/raiyanyahya/how-to-train-your-gpt) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: known (49) · Freshness: active (100) · Maintenance: patchy (32) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.2k · MIT · Oct 2026</sub>
 
 **Twelve-chapter PyTorch course on building a LLaMA-style GPT from scratch.**
 
@@ -1189,7 +1188,7 @@ A written course with companion Jupyter notebooks that walks through building a 
 <sub>GPU optional · Needs PyTorch, tiktoken, datasets, numpy, matplotlib, Jupyter · Models: LLaMA 3-style decoder-only transformer (17M and 151M configs) · [Repo](https://github.com/raiyanyahya/how-to-train-your-gpt) · [▶️ Demo ↗](https://colab.research.google.com/github/raiyanyahya/how-to-train-your-gpt/blob/master/notebooks/colab_train.ipynb) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/how-to-train-your-gpt/)</sub>
 
 <a name="agentcore-samples"></a>
-### #&#8288;68 [agentcore-samples](https://github.com/awslabs/agentcore-samples) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: known (42) · Freshness: active (100) · Maintenance: patchy (37) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;68 [agentcore-samples](https://github.com/awslabs/agentcore-samples) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: known (43) · Freshness: active (100) · Maintenance: patchy (37) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · Apache-2.0 · Dec 2026</sub>
 
 **Sample code and tutorials for deploying agents on Amazon Bedrock AgentCore.**
 
@@ -1206,108 +1205,8 @@ Official AWS samples repository for Amazon Bedrock AgentCore, a managed runtime 
 
 <sub>no GPU · Needs AWS account, Amazon Bedrock AgentCore, Amazon Bedrock model access, Node.js 20+, uv, @aws/agentcore CLI · Models: Anthropic Claude (Amazon Bedrock), any LLM via supported frameworks · [Repo](https://github.com/awslabs/agentcore-samples) · [📖 Docs ↗](https://docs.aws.amazon.com/bedrock-agentcore/) · [🌐 Site ↗](https://aws.amazon.com/bedrock/agentcore/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agentcore-samples/)</sub>
 
-<a name="beginner-data-science-projects"></a>
-### #&#8288;69 [beginner-data-science-projects](https://github.com/tkarim45/beginner-data-science-projects) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: known (40) · Freshness: active (86) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.4k · MIT · Jul 2026</sub>
-
-**Jupyter notebooks for learning data science.**
-
-The README lists 115 standalone Jupyter projects that use real datasets to teach skills from data cleaning to object detection. An 18-project learning path starts with pandas and scikit-learn, moves through text classification, and ends with projects such as YOLOv8 pose estimation and MobileNetV2 transfer learning.
-
-- **+** Projects run independently and each has a requirements.txt file.
-- **+** The Titanic notebook covers feature engineering, seven classifiers, and GridSearchCV.
-- **+** The spam filtering project pairs TF-IDF features with an SVM classifier.
-- **−** Setup uses project-specific dependency installs.
-- **−** Datasets larger than 10 MB are hosted externally.
-
-<sub>Needs Python 3.9+, Jupyter Notebook or JupyterLab, pandas, NumPy, Matplotlib, Seaborn, scikit-learn · [Repo](https://github.com/tkarim45/beginner-data-science-projects) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/beginner-data-science-projects/)</sub>
-
-<a name="hands-on-ai-engineering"></a>
-### #&#8288;70 [hands-on-ai-engineering](https://github.com/sumanth077/hands-on-ai-engineering) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: known (47) · Freshness: active (100) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 4.1k · no license · Nov 2026</sub>
-
-**Runnable Python examples for building AI applications.**
-
-Hands-On AI Engineering collects Python projects with source code, setup instructions, and project-level documentation. Examples include cited PDF answers with Ollama and BGE, offline receipt extraction with Gemma 4 E2B and SQLite, and multimodal retrieval with Gemini Embedding 2 and ChromaDB.
-
-- **+** Each project includes source code, setup instructions, and documentation.
-- **+** Local examples cover persistent research memory, receipt OCR, and document extraction.
-- **+** Retrieval examples cover BM25, knowledge graphs, and routing across three Qdrant databases.
-- **−** Each example has its own setup and dependency manifest.
-- **−** Several examples depend on hosted services such as Apify, LlamaParse, or Telnyx.
-
-<sub>Needs Ollama, Actian VectorAI DB, ChromaDB, SQLite, Qdrant, Apify, LlamaParse, Telnyx · Models: OpenAI, Anthropic, Gemini 3 Flash, Gemini Embedding 2, Gemma 4 E2B · [Repo](https://github.com/sumanth077/hands-on-ai-engineering) · [🌐 Site ↗](https://aiengineering.beehiiv.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/hands-on-ai-engineering/)</sub>
-
-<a name="happy-llm"></a>
-### #&#8288;71 [happy-llm](https://github.com/datawhalechina/happy-llm) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: widely used (91) · Freshness: active (82) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 35k · custom license · Aug 2026</sub>
-
-**Chinese-language course on LLM theory and building a LLaMA2-style model.**
-
-Happy-LLM is a Datawhale course in eight chapters, written in Chinese with an English README. It covers NLP basics, the Transformer and pretrained model families, then implements LLaMA2 in PyTorch, trains a tokenizer, and runs pretraining, SFT, LoRA/QLoRA, RAG, agents and GRPO-based agentic RL. Two 215M checkpoints from chapter 5 are published on ModelScope.
-
-- **+** Covers Transformer basics through pretraining, SFT, LoRA/QLoRA, RAG, agents and agentic RL
-- **+** Publishes 215M base and SFT checkpoints plus a ModelScope studio to try them
-- **+** Free PDF and companion slides available from the releases page
-- **+** Dependencies split per chapter, with an environment preparation guide
-- **−** Main content is in Chinese; only the README has an English version
-- **−** Content license is CC BY-NC-SA 4.0, which restricts commercial use
-- **−** Extra Chapter blog section is marked as in progress
-
-<sub>Needs PyTorch, Transformers · Models: LLaMA2, Happy-LLM-215M-base, Happy-LLM-215M-sft · [Repo](https://github.com/datawhalechina/happy-llm) · [▶️ Demo ↗](https://www.modelscope.cn/studios/kmno4zx/happy_llm_215M_sft) · [📖 Docs ↗](https://datawhalechina.github.io/happy-llm/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/happy-llm/)</sub>
-
-<a name="all-in-rag"></a>
-### #&#8288;72 [all-in-rag](https://github.com/datawhalechina/all-in-rag) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: weak (28) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 14k · no license · Nov 2026</sub>
-
-**Chinese-language RAG tutorial with code, from chunking to Graph RAG.**
-
-A Datawhale course on building retrieval-augmented generation systems in Python, written mainly in Chinese with an English README. It covers data loading, chunking, text and multimodal embeddings, Milvus, hybrid search, Text2SQL, query rewriting, evaluation and a knowledge-graph RAG chapter. Chapters 8 and 9 build a full project and then add Graph RAG; chapter 10 is still planned.
-
-- **+** Covers the full pipeline: loading, chunking, embedding, Milvus, hybrid search, Text2SQL, evaluation
-- **+** Includes multimodal embedding and Graph RAG chapters plus a worked end-to-end project
-- **+** Each chapter pairs written explanation with code in the repo
-- **+** Online reader site and an English README are available
-- **−** Main tutorial text is in Chinese; the English version is a separate README
-- **−** CC BY-NC-SA 4.0 terms bar commercial use; no license was detected by tooling
-- **−** Chapter 10, the second project, is listed as planned and not written
-- **−** Only Extra-chapter pull requests are accepted for documentation
-
-<sub>Needs Python 3.12.7, Milvus, Neo4j, Docker · [Repo](https://github.com/datawhalechina/all-in-rag) · [📖 Docs ↗](https://datawhalechina.github.io/all-in-rag/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/all-in-rag/)</sub>
-
-<a name="deep-rl-class"></a>
-### #&#8288;73 [deep-rl-class](https://github.com/huggingface/deep-rl-class) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.1k · Apache-2.0 · Oct 2026</sub>
-
-**Hugging Face's free course on deep reinforcement learning, with notebooks.**
-
-Source files (MDX) and Colab-style notebooks for the Hugging Face Deep Reinforcement Learning Course, v2.0. The course combines theory with hands-on exercises, including training an agent to play soccer in Unit 7. The maintainers describe it as low-maintenance: the Unit 7 AI vs AI feature and the leaderboard no longer work.
-
-- **+** Covers both RL theory and practical hands-on exercises with notebooks
-- **+** Maintainers point to community-provided bug fixes in the issues section
-- **+** Apache-2.0 licensed course content with a public syllabus
-- **−** Marked low-maintenance by the authors; notebooks may break on newer library versions
-- **−** Unit 7 AI vs AI is non-functional
-- **−** Course leaderboard is no longer operational
-- **−** Repository holds course sources; the course is read on the Hugging Face site
-
-<sub>[Repo](https://github.com/huggingface/deep-rl-class) · [📖 Docs ↗](https://simoninithomas.github.io/deep-rl-course) · [🌐 Site ↗](https://huggingface.co/deep-rl-course/unit0/introduction) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deep-rl-class/)</sub>
-
-<a name="claude-code-book"></a>
-### #&#8288;74 [claude-code-book](https://github.com/lintsinghua/claude-code-book) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: known (50) · Freshness: active (100) · Maintenance: fair (57) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 4.4k · no license · Dec 2026</sub>
-
-**Chinese-language book analyzing Claude Code's agent runtime architecture.**
-
-A 15-chapter book with 4 appendices that dissects Claude Code as an agent harness: the conversation loop, tool system, permission pipeline, memory, context compaction, hooks, subagents, coordinator mode, skills and MCP. It ends with a six-step roadmap for building your own harness. It is an independent analysis, not an official Anthropic publication, and an English version exists under en/.
-
-- **+** Dedicated chapters on loop, tools, permissions, memory, context compression, hooks and MCP
-- **+** Appendices list tools, 89 feature flags, source modules and a 100-term glossary
-- **+** Includes a six-step roadmap and exercises for building your own harness
-- **+** Chinese main text with a full English version
-- **−** Documentation only; no runnable harness implementation to install
-- **−** No repository license detected; book text is CC BY-NC-SA 4.0, non-commercial only
-- **−** Analysis of a proprietary product; README says counts and timings are not release guarantees
-- **−** Primary text is Chinese; English edition is a separate translation that may lag
-
-<sub>no GPU · [Repo](https://github.com/lintsinghua/claude-code-book) · [🌐 Site ↗](https://lintsinghua.github.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/claude-code-book/)</sub>
-
 <a name="tutorials"></a>
-### #&#8288;75 [tutorials](https://github.com/project-monai/tutorials) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: known (32) · Freshness: active (100) · Maintenance: patchy (42) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;69 [tutorials](https://github.com/project-monai/tutorials) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: known (33) · Freshness: active (100) · Maintenance: patchy (42) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · Apache-2.0 · Nov 2026</sub>
 
 **Jupyter tutorials for medical imaging with MONAI and PyTorch.**
 
@@ -1324,79 +1223,25 @@ Collection of Jupyter notebooks and PyTorch/Ignite scripts showing how to use MO
 
 <sub>GPU optional · Docker · Needs MONAI, PyTorch, Jupyter Notebook, matplotlib · Models: UNet, UNETR, DenseNet, VISTA3D, HoVerNet · [Repo](https://github.com/project-monai/tutorials) · [📖 Docs ↗](https://docs.monai.io/en/latest/installation.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/tutorials/)</sub>
 
-<a name="zero-to-sglang"></a>
-### #&#8288;76 [zero-to-sglang](https://github.com/datawhalechina/zero-to-sglang) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: known (30) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 2.4k · no license · Dec 2026</sub>
+<a name="happy-llm"></a>
+### #&#8288;70 [happy-llm](https://github.com/datawhalechina/happy-llm) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: widely used (92) · Freshness: active (82) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 35k · custom license · Aug 2026</sub>
 
-**Course on LLM inference: build a mini-sglang, then read SGLang source.**
+**Chinese-language course on LLM theory and building a LLaMA2-style model.**
 
-A written course from Datawhale and RadixArk that explains LLM inference (KV cache, prefill/decode, benchmarking) and then walks through building a mini-sglang step by step. Part II adds continuous batching, paged KV cache, RadixAttention, tensor parallelism and speculative decoding. Later parts cover the real SGLang source, including attention backends, quantization and prefill-decode disaggregation, plus the PR workflow. Available in English and Chinese.
+Happy-LLM is a Datawhale course in eight chapters, written in Chinese with an English README. It covers NLP basics, the Transformer and pretrained model families, then implements LLaMA2 in PyTorch, trains a tokenizer, and runs pretraining, SFT, LoRA/QLoRA, RAG, agents and GRPO-based agentic RL. Two 215M checkpoints from chapter 5 are published on ModelScope.
 
-- **+** Part II builds an engine incrementally: KV cache, HTTP serving, batching, paged cache, RadixAttention
-- **+** Part III covers real SGLang internals: attention backends, quantization, hierarchical cache, DP/EP/PP
-- **+** Part I needs no GPU; most of Part II can be debugged on CPU
-- **+** Co-launched with RadixArk; several chapters written by SGLang core members
-- **−** Companion video series is unfinished; links are not yet added
-- **−** CC BY-NC-SA 4.0 license bars commercial use of the material
-- **−** Reference mini-sglang code lives in a separate sgl-project repository
-- **−** Citation author field is still a TODO
+- **+** Covers Transformer basics through pretraining, SFT, LoRA/QLoRA, RAG, agents and agentic RL
+- **+** Publishes 215M base and SFT checkpoints plus a ModelScope studio to try them
+- **+** Free PDF and companion slides available from the releases page
+- **+** Dependencies split per chapter, with an environment preparation guide
+- **−** Main content is in Chinese; only the README has an English version
+- **−** Content license is CC BY-NC-SA 4.0, which restricts commercial use
+- **−** Extra Chapter blog section is marked as in progress
 
-<sub>GPU optional · Needs PyTorch, SGLang · Models: Qwen3-0.6B · [Repo](https://github.com/datawhalechina/zero-to-sglang) · [📖 Docs ↗](https://datawhalechina.github.io/zero-to-sglang/eng/) · [🌐 Site ↗](https://zero-to-sglang.datawhale.cc/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/zero-to-sglang/)</sub>
-
-<a name="microduck-build-tutorial"></a>
-### #&#8288;77 [microduck-build-tutorial](https://github.com/ai-fange/microduck-build-tutorial) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: patchy (48) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Sep 2026</sub>
-
-**Build guide and code for a Raspberry Pi biped robot walking with an ONNX policy.**
-
-Microduck is a small biped robot build with two parts: Python deployment code for a Raspberry Pi Zero 2 W, and a MuJoCo/MjLab reinforcement learning environment that exports walk.onnx. The Pi code reads a BNO08x IMU, takes keyboard or Bluetooth gamepad input, and drives 14 Dynamixel XL330 servos through an OpenRB-150. The README, in Chinese and English, covers the BOM, wiring, servo IDs, a prebuilt SD card image and first run.
-
-- **+** Prebuilt microduck.img.xz includes OS, virtualenv, walk.onnx and a headless gamepad service
-- **+** Full build path: BOM, servo ID table, wiring diagrams, flashing, Wi-Fi setup and first run
-- **+** Includes the MuJoCo/MjLab training environment, so walk.onnx can be retrained and replaced
-- **+** Makefile targets for sync, run, stop, IMU and servo voltage checks over SSH
-- **−** Requires specific hardware: 14 XL330 servos, OpenRB-150, BNO08x IMU, 3D-printed parts
-- **−** Targets only a Raspberry Pi Zero 2 W, which supports 2.4GHz Wi-Fi only
-- **−** Image ships with default user password 'password' that must be changed by hand
-- **−** Gamepad service turns off Wi-Fi while connected, so SSH drops until the pad is off
-
-<sub>Needs Raspberry Pi Zero 2 W, ROBOTIS OpenRB-150, Dynamixel XL330-M288-T servos, BNO080/BNO085/BNO086 IMU, MuJoCo/MjLab · Models: ONNX · [Repo](https://github.com/ai-fange/microduck-build-tutorial) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/microduck-build-tutorial/)</sub>
-
-<a name="langchain-course"></a>
-### #&#8288;78 [langchain-course](https://github.com/emarco177/langchain-course) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: fair (52) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · Apache-2.0 · Dec 2026</sub>
-
-**Course code for building LangChain and LangGraph agents in Python.**
-
-Companion code for a Udemy course on LangChain and LangGraph. Each project sits on a git branch or in a separate repo: hello-world chains, a Tavily search agent, ReAct-style agent internals, RAG, a code interpreter, and reflection and reflexion agents. Commits are ordered as lessons, and setup uses uv.
-
-- **+** Commit history is ordered as lessons, so you can check out earlier steps
-- **+** Covers tool calling, RAG with Pinecone and FAISS, and LangGraph reflection agents
-- **+** Works with Ollama local models or OpenAI, Anthropic and Gemini APIs
-- **−** Course videos are a paid Udemy product; the repo holds only the code
-- **−** Several projects live in other repos, so setup differs per project
-- **−** README gives inconsistent project counts and LangChain versions (v0.3+ vs 1.0+)
-- **−** Not aimed at beginners; assumes Python, git and debugging skills
-
-<sub>GPU optional · Needs Python 3.10+, uv, poetry or pipenv, Tavily, Pinecone, FAISS, Streamlit · Models: Ollama, OpenAI, Anthropic, Gemini · [Repo](https://github.com/emarco177/langchain-course) · [🌐 Site ↗](https://www.udemy.com/course/langchain/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/langchain-course/)</sub>
-
-<a name="fastbook"></a>
-### #&#8288;79 [fastbook](https://github.com/fastai/fastbook) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: widely used (88) · Freshness: recent (70) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 26k · custom license · Oct 2026</sub>
-
-**Jupyter notebooks for the fastai and PyTorch deep learning book and course.**
-
-The notebooks behind "Deep Learning for Coders with fastai and PyTorch", covering 20 chapters from a Jupyter intro through image classification, tabular, NLP and collaborative filtering to ResNets, optimizers, GradCAM and building a Learner from scratch. They also serve as the material for the fast.ai MOOC. Each chapter opens in Google Colab, so no local setup is needed.
-
-- **+** Runs in Google Colab from per-chapter links, no local Python setup required
-- **+** Covers 20 chapters, from basic classifiers to writing a Learner from scratch
-- **+** Tied to a published O'Reilly book and the fast.ai MOOC
-- **+** Code is GPL v3, and the repo still receives commits
-- **−** Prose and markdown cells are not licensed for redistribution or commercial use
-- **−** Teaches fastai and PyTorch; README mentions no LLM or agent content
-- **−** Last tagged release is from 2022-04
-- **−** Pull requests assign copyright to the authors
-
-<sub>Needs fastai, PyTorch, Jupyter, Google Colab (optional) · [Repo](https://github.com/fastai/fastbook) · [📖 Docs ↗](https://docs.fast.ai/) · [🌐 Site ↗](https://course.fast.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/fastbook/)</sub>
+<sub>Needs PyTorch, Transformers · Models: LLaMA2, Happy-LLM-215M-base, Happy-LLM-215M-sft · [Repo](https://github.com/datawhalechina/happy-llm) · [▶️ Demo ↗](https://www.modelscope.cn/studios/kmno4zx/happy_llm_215M_sft) · [📖 Docs ↗](https://datawhalechina.github.io/happy-llm/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/happy-llm/)</sub>
 
 <a name="micrograd"></a>
-### #&#8288;80 [micrograd](https://github.com/karpathy/micrograd) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: widely used (84) · Freshness: active (88) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 19k · MIT · Aug 2026</sub>
+### #&#8288;71 [micrograd](https://github.com/karpathy/micrograd) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: widely used (84) · Freshness: active (88) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 19k · MIT · Aug 2026</sub>
 
 **Scalar-valued autograd engine and tiny neural net library in about 150 lines of Python.**
 
@@ -1413,8 +1258,113 @@ micrograd implements reverse-mode autodiff over a dynamically built DAG of scala
 
 <sub>no GPU · Needs PyTorch (tests only), graphviz (tracing notebook) · [Repo](https://github.com/karpathy/micrograd) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/micrograd/)</sub>
 
+<a name="all-in-rag"></a>
+### #&#8288;72 [all-in-rag](https://github.com/datawhalechina/all-in-rag) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: weak (28) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 14k · no license · Nov 2026</sub>
+
+**Chinese-language RAG tutorial with code, from chunking to Graph RAG.**
+
+A Datawhale course on building retrieval-augmented generation systems in Python, written mainly in Chinese with an English README. It covers data loading, chunking, text and multimodal embeddings, Milvus, hybrid search, Text2SQL, query rewriting, evaluation and a knowledge-graph RAG chapter. Chapters 8 and 9 build a full project and then add Graph RAG; chapter 10 is still planned.
+
+- **+** Covers the full pipeline: loading, chunking, embedding, Milvus, hybrid search, Text2SQL, evaluation
+- **+** Includes multimodal embedding and Graph RAG chapters plus a worked end-to-end project
+- **+** Each chapter pairs written explanation with code in the repo
+- **+** Online reader site and an English README are available
+- **−** Main tutorial text is in Chinese; the English version is a separate README
+- **−** CC BY-NC-SA 4.0 terms bar commercial use; no license was detected by tooling
+- **−** Chapter 10, the second project, is listed as planned and not written
+- **−** Only Extra-chapter pull requests are accepted for documentation
+
+<sub>Needs Python 3.12.7, Milvus, Neo4j, Docker · [Repo](https://github.com/datawhalechina/all-in-rag) · [📖 Docs ↗](https://datawhalechina.github.io/all-in-rag/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/all-in-rag/)</sub>
+
+<a name="examples"></a>
+### #&#8288;73 [tensorflow/examples](https://github.com/tensorflow/examples) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: popular (69) · Freshness: recent (70) · Maintenance: patchy (34) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.3k · Apache-2.0 · Nov 2026</sub>
+
+**Official TensorFlow example notebooks, community samples and course material.**
+
+Repository of example code maintained by the TensorFlow team. It holds material referenced from tensorflow.org, community-contributed examples, Udacity Deep Learning course files, and supporting code for the TensorFlow blog and YouTube channel. The README points to the tensorflow/docs repo as the main place to learn TensorFlow.
+
+- **+** Maintained under the official TensorFlow organization, Apache-2.0 licensed
+- **+** Covers tensorflow.org, blog and YouTube material in one repo
+- **+** Includes Udacity Deep Learning course files and a community examples folder
+- **+** Recent commits (2026-10-05) despite the old release tag
+- **−** Last release was 2021-05-16, so some examples may be dated
+- **−** Issues are filed in tensorflow/tensorflow, not in this repo
+- **−** Not a single runnable app; upkeep and quality vary by folder
+
+<sub>Needs TensorFlow · [Repo](https://github.com/tensorflow/examples) · [📖 Docs ↗](http://github.com/tensorflow/docs) · [🌐 Site ↗](https://www.tensorflow.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/examples/)</sub>
+
+<a name="deep-rl-class"></a>
+### #&#8288;74 [deep-rl-class](https://github.com/huggingface/deep-rl-class) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.1k · Apache-2.0 · Oct 2026</sub>
+
+**Hugging Face's free course on deep reinforcement learning, with notebooks.**
+
+Source files (MDX) and Colab-style notebooks for the Hugging Face Deep Reinforcement Learning Course, v2.0. The course combines theory with hands-on exercises, including training an agent to play soccer in Unit 7. The maintainers describe it as low-maintenance: the Unit 7 AI vs AI feature and the leaderboard no longer work.
+
+- **+** Covers both RL theory and practical hands-on exercises with notebooks
+- **+** Maintainers point to community-provided bug fixes in the issues section
+- **+** Apache-2.0 licensed course content with a public syllabus
+- **−** Marked low-maintenance by the authors; notebooks may break on newer library versions
+- **−** Unit 7 AI vs AI is non-functional
+- **−** Course leaderboard is no longer operational
+- **−** Repository holds course sources; the course is read on the Hugging Face site
+
+<sub>[Repo](https://github.com/huggingface/deep-rl-class) · [📖 Docs ↗](https://simoninithomas.github.io/deep-rl-course) · [🌐 Site ↗](https://huggingface.co/deep-rl-course/unit0/introduction) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deep-rl-class/)</sub>
+
+<a name="zero-to-sglang"></a>
+### #&#8288;75 [zero-to-sglang](https://github.com/datawhalechina/zero-to-sglang) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: known (31) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 2.4k · no license · Dec 2026</sub>
+
+**Course on LLM inference: build a mini-sglang, then read SGLang source.**
+
+A written course from Datawhale and RadixArk that explains LLM inference (KV cache, prefill/decode, benchmarking) and then walks through building a mini-sglang step by step. Part II adds continuous batching, paged KV cache, RadixAttention, tensor parallelism and speculative decoding. Later parts cover the real SGLang source, including attention backends, quantization and prefill-decode disaggregation, plus the PR workflow. Available in English and Chinese.
+
+- **+** Part II builds an engine incrementally: KV cache, HTTP serving, batching, paged cache, RadixAttention
+- **+** Part III covers real SGLang internals: attention backends, quantization, hierarchical cache, DP/EP/PP
+- **+** Part I needs no GPU; most of Part II can be debugged on CPU
+- **+** Co-launched with RadixArk; several chapters written by SGLang core members
+- **−** Companion video series is unfinished; links are not yet added
+- **−** CC BY-NC-SA 4.0 license bars commercial use of the material
+- **−** Reference mini-sglang code lives in a separate sgl-project repository
+- **−** Citation author field is still a TODO
+
+<sub>GPU optional · Needs PyTorch, SGLang · Models: Qwen3-0.6B · [Repo](https://github.com/datawhalechina/zero-to-sglang) · [📖 Docs ↗](https://datawhalechina.github.io/zero-to-sglang/eng/) · [🌐 Site ↗](https://zero-to-sglang.datawhale.cc/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/zero-to-sglang/)</sub>
+
+<a name="langchain-course"></a>
+### #&#8288;76 [langchain-course](https://github.com/emarco177/langchain-course) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: fair (52) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · Apache-2.0 · Dec 2026</sub>
+
+**Course code for building LangChain and LangGraph agents in Python.**
+
+Companion code for a Udemy course on LangChain and LangGraph. Each project sits on a git branch or in a separate repo: hello-world chains, a Tavily search agent, ReAct-style agent internals, RAG, a code interpreter, and reflection and reflexion agents. Commits are ordered as lessons, and setup uses uv.
+
+- **+** Commit history is ordered as lessons, so you can check out earlier steps
+- **+** Covers tool calling, RAG with Pinecone and FAISS, and LangGraph reflection agents
+- **+** Works with Ollama local models or OpenAI, Anthropic and Gemini APIs
+- **−** Course videos are a paid Udemy product; the repo holds only the code
+- **−** Several projects live in other repos, so setup differs per project
+- **−** README gives inconsistent project counts and LangChain versions (v0.3+ vs 1.0+)
+- **−** Not aimed at beginners; assumes Python, git and debugging skills
+
+<sub>GPU optional · Needs Python 3.10+, uv, poetry or pipenv, Tavily, Pinecone, FAISS, Streamlit · Models: Ollama, OpenAI, Anthropic, Gemini · [Repo](https://github.com/emarco177/langchain-course) · [🌐 Site ↗](https://www.udemy.com/course/langchain/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/langchain-course/)</sub>
+
+<a name="fastbook"></a>
+### #&#8288;77 [fastbook](https://github.com/fastai/fastbook) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: widely used (88) · Freshness: recent (70) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 26k · custom license · Oct 2026</sub>
+
+**Jupyter notebooks for the fastai and PyTorch deep learning book and course.**
+
+The notebooks behind "Deep Learning for Coders with fastai and PyTorch", covering 20 chapters from a Jupyter intro through image classification, tabular, NLP and collaborative filtering to ResNets, optimizers, GradCAM and building a Learner from scratch. They also serve as the material for the fast.ai MOOC. Each chapter opens in Google Colab, so no local setup is needed.
+
+- **+** Runs in Google Colab from per-chapter links, no local Python setup required
+- **+** Covers 20 chapters, from basic classifiers to writing a Learner from scratch
+- **+** Tied to a published O'Reilly book and the fast.ai MOOC
+- **+** Code is GPL v3, and the repo still receives commits
+- **−** Prose and markdown cells are not licensed for redistribution or commercial use
+- **−** Teaches fastai and PyTorch; README mentions no LLM or agent content
+- **−** Last tagged release is from 2022-04
+- **−** Pull requests assign copyright to the authors
+
+<sub>Needs fastai, PyTorch, Jupyter, Google Colab (optional) · [Repo](https://github.com/fastai/fastbook) · [📖 Docs ↗](https://docs.fast.ai/) · [🌐 Site ↗](https://course.fast.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/fastbook/)</sub>
+
 <a name="machine-learning-zoomcamp"></a>
-### #&#8288;81 [machine-learning-zoomcamp](https://github.com/datatalksclub/machine-learning-zoomcamp) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: popular (79) · Freshness: recent (75) · Maintenance: patchy (48) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 15k · no license · Nov 2026</sub>
+### #&#8288;78 [machine-learning-zoomcamp](https://github.com/datatalksclub/machine-learning-zoomcamp) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: popular (80) · Freshness: recent (75) · Maintenance: patchy (48) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 15k · no license · Nov 2026</sub>
 
 **Free ML engineering course from regression to Kubernetes deployment.**
 
@@ -1431,25 +1381,8 @@ Course materials for DataTalks.Club's Machine Learning Zoomcamp: pre-recorded le
 
 <sub>GPU optional · Needs Python, Docker, Kubernetes, AWS Lambda · Models: scikit-learn, XGBoost, TensorFlow, PyTorch, Keras · [Repo](https://github.com/datatalksclub/machine-learning-zoomcamp) · [📖 Docs ↗](https://datatalks.club/docs/courses/ml-zoomcamp/) · [🌐 Site ↗](https://courses.datatalks.club/ml-zoomcamp-2026/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/machine-learning-zoomcamp/)</sub>
 
-<a name="examples"></a>
-### #&#8288;82 [tensorflow/examples](https://github.com/tensorflow/examples) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: popular (68) · Freshness: recent (70) · Maintenance: patchy (34) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.3k · Apache-2.0 · Nov 2026</sub>
-
-**Official TensorFlow example notebooks, community samples and course material.**
-
-Repository of example code maintained by the TensorFlow team. It holds material referenced from tensorflow.org, community-contributed examples, Udacity Deep Learning course files, and supporting code for the TensorFlow blog and YouTube channel. The README points to the tensorflow/docs repo as the main place to learn TensorFlow.
-
-- **+** Maintained under the official TensorFlow organization, Apache-2.0 licensed
-- **+** Covers tensorflow.org, blog and YouTube material in one repo
-- **+** Includes Udacity Deep Learning course files and a community examples folder
-- **+** Recent commits (2026-10-05) despite the old release tag
-- **−** Last release was 2021-05-16, so some examples may be dated
-- **−** Issues are filed in tensorflow/tensorflow, not in this repo
-- **−** Not a single runnable app; upkeep and quality vary by folder
-
-<sub>Needs TensorFlow · [Repo](https://github.com/tensorflow/examples) · [📖 Docs ↗](http://github.com/tensorflow/docs) · [🌐 Site ↗](https://www.tensorflow.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/examples/)</sub>
-
 <a name="docs"></a>
-### #&#8288;83 [docs](https://github.com/tensorflow/docs) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: popular (61) · Freshness: recent (70) · Maintenance: patchy (37) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.3k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;79 [docs](https://github.com/tensorflow/docs) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: popular (62) · Freshness: recent (70) · Maintenance: patchy (37) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.3k · Apache-2.0 · Dec 2026</sub>
 
 **Source notebooks and Markdown for the tensorflow.org guide and tutorials.**
 
@@ -1466,8 +1399,78 @@ This repository holds the source files for the guide and tutorials published on 
 
 <sub>[Repo](https://github.com/tensorflow/docs) · [📖 Docs ↗](https://www.tensorflow.org/community/contribute/docs) · [🌐 Site ↗](https://www.tensorflow.org/overview) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/docs/)</sub>
 
+<a name="pytorch-cpp"></a>
+### #&#8288;80 [pytorch-cpp](https://github.com/prabhuomkar/pytorch-cpp) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: niche (27) · Freshness: active (100) · Maintenance: patchy (44) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · MIT · Nov 2026</sub>
+
+**C++ LibTorch ports of the PyTorch tutorials, from basics to GANs.**
+
+C++17 port of the yunjey/pytorch-tutorial examples using LibTorch. It covers basics (linear and logistic regression, feedforward nets), intermediate (CNN, ResNet, RNN, RNN-LM) and advanced topics (GAN, VAE, style transfer, image captioning), plus the 60 Minute Blitz. Each tutorial builds as its own CMake target, and a CPU Docker setup and a Colab notebook are provided.
+
+- **+** Covers 14 tutorials from tensor basics to image captioning, each a separate CMake target
+- **+** CMake can download LibTorch for a chosen CUDA version (11.8 to 13.2) or CPU
+- **+** CI builds on macOS, Linux (gcc 14, 16) and Windows (msvc 2025)
+- **+** Dockerfile and docker-compose for CPU builds, plus a Colab notebook
+- **−** Tutorials must be run from their build directory, or paths to data and models break
+- **−** Tied to LibTorch 1.12.0 to 2.14.0; interactive notebooks use nightly and may break
+- **−** Some tutorials need Python with PyTorch and torchvision to generate scriptmodule weights
+- **−** Docker image is CPU only
+
+<sub>GPU optional · Docker + Compose · Needs LibTorch 1.12.0-2.14.0, CMake 3.28.6+, C++17 compiler, Conda (interactive notebooks) · Models: LibTorch scriptmodule · [Repo](https://github.com/prabhuomkar/pytorch-cpp) · [▶️ Demo ↗](https://colab.research.google.com/github/prabhuomkar/pytorch-cpp/blob/master/notebooks/pytorch_cpp_colab_notebook.ipynb) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pytorch-cpp/)</sub>
+
+<a name="ai-infra-engineer-learning"></a>
+### #&#8288;81 [ai-infra-engineer-learning](https://github.com/ai-infra-curriculum/ai-infra-engineer-learning) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: patchy (44) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Dec 2026</sub>
+
+**Ten-module course and three projects for AI infrastructure engineering.**
+
+A self-paced curriculum for AI infrastructure engineers, with 10 lesson modules of about 50 hours each. Topics run from Docker, Kubernetes and cloud platforms to MLOps, GPU training, monitoring, Terraform and LLM serving with vLLM. Three projects (FastAPI model serving, an Airflow/MLflow/DVC pipeline, and a vLLM plus RAG deployment) use code stubs with TODO comments.
+
+- **+** Covers containers, Kubernetes, MLOps, GPU training, IaC and LLM serving in one path
+- **+** Includes quizzes for modules 102-110 and 62 labs with validation and cleanup steps
+- **+** Three projects, from basic model serving to a vLLM and RAG deployment
+- **+** MIT license, with reading lists and cheat sheets in the repo
+- **−** Its own changelog says only 32 of 119 planned exercises existed at the last audit
+- **−** Reference solutions live in a separate repo, ai-infra-engineer-solutions
+- **−** Salary and demand figures are claims with no cited source
+- **−** Assumes intermediate Python, Docker and Kubernetes knowledge before starting
+
+<sub>GPU optional · Needs Python 3.9+, Docker, Kubernetes, Cloud accounts (AWS, GCP, Azure) · [Repo](https://github.com/ai-infra-curriculum/ai-infra-engineer-learning) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ai-infra-engineer-learning/)</sub>
+
+<a name="wfgy"></a>
+### #&#8288;82 [wfgy](https://github.com/onestardao/wfgy) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: niche (21) · Freshness: active (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · custom license · Nov 2026</sub>
+
+**Prompt-protocol collection and RAG/agent failure troubleshooting maps for LLM workflows.**
+
+WFGY is a repository of text-based protocols and diagnostic documents used by pasting or uploading them into an LLM. The current flagship, Polaris Protocol, is released in stages; public pieces are experiment evidence packages and Polaris Goal Compiler, a protocol for assistants and agent rule files. Problem Map 3.0 is a troubleshooting atlas for broken RAG and agent pipelines, with a router TXT and debug card.
+
+- **+** Problem Map offers a router TXT, debug card and fix map for failing RAG pipelines
+- **+** Polaris Goal Compiler can be pasted into an assistant or agent rule file directly
+- **+** Experiment packages publish raw outputs, verdicts, token records and SHA256 hashes
+- **+** Official WFGY 3.0 TXT pack has a published SHA256 for verification
+- **−** No installable code, library or service; usage is pasting text into an LLM
+- **−** Deeper engine, runtime and reproduction materials are not yet released
+- **−** README comparison table with LangChain and AutoGPT is self-asserted, not measured
+- **−** License is unclear: footer says MIT, FAQ defers to repo, detected as NOASSERTION
+
+<sub>no GPU · Models: Any LLM that accepts pasted or uploaded text · [Repo](https://github.com/onestardao/wfgy) · [📖 Docs ↗](https://github.com/onestardao/WFGY/blob/main/Polaris/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/wfgy/)</sub>
+
+<a name="arc-task-gen"></a>
+### #&#8288;83 [arc-task-gen](https://github.com/pathwaycom/arc-task-gen) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: popular (74) · Freshness: active (91) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Aug 2026</sub>
+
+**Generator of fresh ARC-AGI-1-style tasks for private model evaluation.**
+
+Generates new ARC-AGI-1-style tasks that resemble the public dataset, written to a tasks.json in standard ARC train/test format. It gives a private evaluation set for comparing public-benchmark scores with scores on unseen tasks. It accompanies the BDH-CQ paper, which reports 29.5% pass@2 for a 150M-parameter model on the public ARC-AGI-1 evaluation set.
+
+- **+** Output follows standard ARC JSON format, compatible with existing ARC evaluation harnesses
+- **+** Produces tasks unlikely to be in model training data, useful for checking benchmark familiarity
+- **+** MIT licensed, written in Python
+- **−** README gives no usage steps; setup is deferred to instructions.md
+- **−** Does not include the BDH-CQ model; the repo only generates tasks
+- **−** No releases published
+
+<sub>Models: ARC task JSON · [Repo](https://github.com/pathwaycom/arc-task-gen) · [🌐 Site ↗](https://pathway.com/blog/pathway-150m-model-breaks-arc-agi-1-cost-efficiency-frontier) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/arc-task-gen/)</sub>
+
 <a name="course"></a>
-### #&#8288;84 [course](https://github.com/huggingface/course) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: popular (50) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · Apache-2.0 · Oct 2026</sub>
+### #&#8288;84 [course](https://github.com/huggingface/course) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · Apache-2.0 · Oct 2026</sub>
 
 **Source content for the Hugging Face course on Transformers and NLP.**
 
@@ -1485,7 +1488,7 @@ MDX source for the free Hugging Face course, which teaches applying Transformers
 <sub>Needs Python, doc-builder, Jupyter · Models: Transformers · port 5173 · [Repo](https://github.com/huggingface/course) · [🌐 Site ↗](https://huggingface.co/course/chapter1/1) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/course/)</sub>
 
 <a name="pinecone-io-examples"></a>
-### #&#8288;85 [pinecone-io/examples](https://github.com/pinecone-io/examples) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: known (37) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · MIT · Oct 2026</sub>
+### #&#8288;85 [pinecone-io/examples](https://github.com/pinecone-io/examples) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: known (39) · Freshness: active (100) · Maintenance: weak (13) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · MIT · Oct 2026</sub>
 
 **Jupyter notebooks and sample apps for building with Pinecone vector databases.**
 
@@ -1503,7 +1506,7 @@ Official Pinecone repository of runnable Jupyter Notebooks and sample applicatio
 <sub>Needs Pinecone account and API key, Google Colab or Jupyter · [Repo](https://github.com/pinecone-io/examples) · [📖 Docs ↗](https://docs.pinecone.io) · [🌐 Site ↗](https://www.pinecone.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pinecone-io-examples/)</sub>
 
 <a name="deepagents-in-action"></a>
-### #&#8288;86 [deepagents-in-action](https://github.com/datawhalechina/deepagents-in-action) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: known (37) · Freshness: active (100) · Maintenance: fair (62) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 3.0k · no license · Nov 2026</sub>
+### #&#8288;86 [deepagents-in-action](https://github.com/datawhalechina/deepagents-in-action) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: known (38) · Freshness: active (100) · Maintenance: fair (62) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 3.0k · no license · Nov 2026</sub>
 
 **Chinese-language course on building agents with LangChain Deep Agents.**
 
@@ -1520,26 +1523,8 @@ A Chinese-language course with 17 chapters on building agents with LangChain's D
 
 <sub>no GPU · Needs deepagents, LangChain, LangGraph, AgentSeek, SiliconFlow API, Node.js 22.12+ (site build) · Models: tool-calling models via SiliconFlow · [Repo](https://github.com/datawhalechina/deepagents-in-action) · [📖 Docs ↗](https://docs.langchain.com/oss/python/deepagents/overview) · [🌐 Site ↗](https://datawhalechina.github.io/deepagents-in-action/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deepagents-in-action/)</sub>
 
-<a name="ai-infra-engineer-learning"></a>
-### #&#8288;87 [ai-infra-engineer-learning](https://github.com/ai-infra-curriculum/ai-infra-engineer-learning) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: patchy (44) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Dec 2026</sub>
-
-**Ten-module course and three projects for AI infrastructure engineering.**
-
-A self-paced curriculum for AI infrastructure engineers, with 10 lesson modules of about 50 hours each. Topics run from Docker, Kubernetes and cloud platforms to MLOps, GPU training, monitoring, Terraform and LLM serving with vLLM. Three projects (FastAPI model serving, an Airflow/MLflow/DVC pipeline, and a vLLM plus RAG deployment) use code stubs with TODO comments.
-
-- **+** Covers containers, Kubernetes, MLOps, GPU training, IaC and LLM serving in one path
-- **+** Includes quizzes for modules 102-110 and 62 labs with validation and cleanup steps
-- **+** Three projects, from basic model serving to a vLLM and RAG deployment
-- **+** MIT license, with reading lists and cheat sheets in the repo
-- **−** Its own changelog says only 32 of 119 planned exercises existed at the last audit
-- **−** Reference solutions live in a separate repo, ai-infra-engineer-solutions
-- **−** Salary and demand figures are claims with no cited source
-- **−** Assumes intermediate Python, Docker and Kubernetes knowledge before starting
-
-<sub>GPU optional · Needs Python 3.9+, Docker, Kubernetes, Cloud accounts (AWS, GCP, Azure) · [Repo](https://github.com/ai-infra-curriculum/ai-infra-engineer-learning) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ai-infra-engineer-learning/)</sub>
-
 <a name="bullshit-benchmark"></a>
-### #&#8288;88 [bullshit-benchmark](https://github.com/petergpt/bullshit-benchmark) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Dec 2026</sub>
+### #&#8288;87 [bullshit-benchmark](https://github.com/petergpt/bullshit-benchmark) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Dec 2026</sub>
 
 **Benchmark testing whether LLMs push back on nonsense questions.**
 
@@ -1556,26 +1541,8 @@ BullshitBench scores how models respond to questions built on invalid premises: 
 
 <sub>no GPU · Needs Python 3, Paid provider APIs (only for running new evaluations) · Models: Claude Sonnet 4.6 (judge), GPT-5.2 (judge), Gemini 3.1 Pro Preview (judge) · port 8795 · [Repo](https://github.com/petergpt/bullshit-benchmark) · [▶️ Demo ↗](https://petergpt.github.io/bullshit-benchmark/) · [📖 Docs ↗](https://github.com/petergpt/bullshit-benchmark/blob/main/docs/TECHNICAL.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/bullshit-benchmark/)</sub>
 
-<a name="wfgy"></a>
-### #&#8288;89 [wfgy](https://github.com/onestardao/wfgy) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: niche (19) · Freshness: active (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · custom license · Nov 2026</sub>
-
-**Prompt-protocol collection and RAG/agent failure troubleshooting maps for LLM workflows.**
-
-WFGY is a repository of text-based protocols and diagnostic documents used by pasting or uploading them into an LLM. The current flagship, Polaris Protocol, is released in stages; public pieces are experiment evidence packages and Polaris Goal Compiler, a protocol for assistants and agent rule files. Problem Map 3.0 is a troubleshooting atlas for broken RAG and agent pipelines, with a router TXT and debug card.
-
-- **+** Problem Map offers a router TXT, debug card and fix map for failing RAG pipelines
-- **+** Polaris Goal Compiler can be pasted into an assistant or agent rule file directly
-- **+** Experiment packages publish raw outputs, verdicts, token records and SHA256 hashes
-- **+** Official WFGY 3.0 TXT pack has a published SHA256 for verification
-- **−** No installable code, library or service; usage is pasting text into an LLM
-- **−** Deeper engine, runtime and reproduction materials are not yet released
-- **−** README comparison table with LangChain and AutoGPT is self-asserted, not measured
-- **−** License is unclear: footer says MIT, FAQ defers to repo, detected as NOASSERTION
-
-<sub>no GPU · Models: Any LLM that accepts pasted or uploaded text · [Repo](https://github.com/onestardao/wfgy) · [📖 Docs ↗](https://github.com/onestardao/WFGY/blob/main/Polaris/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/wfgy/)</sub>
-
 <a name="agentic-rl-lab"></a>
-### #&#8288;90 [agentic-rl-lab](https://github.com/datawhalechina/agentic-rl-lab) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: patchy (48) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;88 [agentic-rl-lab](https://github.com/datawhalechina/agentic-rl-lab) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: niche (18) · Freshness: active (100) · Maintenance: patchy (48) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Dec 2026</sub>
 
 **Tutorials and runnable code for reproducing LLM and agent RL algorithms.**
 
@@ -1592,24 +1559,26 @@ A Chinese-first tutorial repository (English edition available) that explains an
 
 <sub>no GPU · Needs PyTRIO, SwanLab, uv, DeepSeek Search API (Search-R1), TextWorld (ALFWorld, TEMPO, AgentOPSD) · Models: Qwen3.5-4B, Qwen3.5-9B · [Repo](https://github.com/datawhalechina/agentic-rl-lab) · [📖 Docs ↗](https://datawhalechina.github.io/agentic-rl-lab/) · [🌐 Site ↗](https://datawhalechina.github.io/agentic-rl-lab/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agentic-rl-lab/)</sub>
 
-<a name="arc-task-gen"></a>
-### #&#8288;91 [arc-task-gen](https://github.com/pathwaycom/arc-task-gen) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: popular (74) · Freshness: active (91) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Aug 2026</sub>
+<a name="leedl-tutorial"></a>
+### #&#8288;89 [leedl-tutorial](https://github.com/datawhalechina/leedl-tutorial) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: widely used (81) · Freshness: recent (70) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · custom license · Oct 2026</sub>
 
-**Generator of fresh ARC-AGI-1-style tasks for private model evaluation.**
+**Chinese-language deep learning textbook based on Hung-yi Lee's ML course.**
 
-Generates new ARC-AGI-1-style tasks that resemble the public dataset, written to a tasks.json in standard ARC train/test format. It gives a private evaluation set for comparing public-benchmark scores with scores on unseen tasks. It accompanies the BDH-CQ paper, which reports 29.5% pass@2 for a 150M-parameter model on the public ARC-AGI-1 evaluation set.
+A Chinese-language book (the "Apple Book") built from Hung-yi Lee's 2021 Spring Machine Learning course, with some 2017 material and extra topics. It works through the derivations behind optimization, CNNs, Transformers, GANs, diffusion models, reinforcement learning and ChatGPT, and links to homework code in a Homework folder. A print edition exists alongside the free PDF.
 
-- **+** Output follows standard ARC JSON format, compatible with existing ARC evaluation harnesses
-- **+** Produces tasks unlikely to be in model training data, useful for checking benchmark familiarity
-- **+** MIT licensed, written in Python
-- **−** README gives no usage steps; setup is deferred to instructions.md
-- **−** Does not include the BDH-CQ model; the repo only generates tasks
-- **−** No releases published
+- **+** Gives detailed formula derivations for the concepts it covers
+- **+** Chapters span optimization, CNNs, Transformers, GANs, diffusion, RL, meta-learning and ChatGPT
+- **+** Includes homework code in a Homework folder
+- **+** Free PDF in releases, plus a public errata page
+- **−** Written only in Chinese
+- **−** CC BY-NC-SA 4.0 license forbids commercial use
+- **−** Course-based theory text, not a runnable library or tool
+- **−** PDF is a draft that differs from the edited print edition
 
-<sub>Models: ARC task JSON · [Repo](https://github.com/pathwaycom/arc-task-gen) · [🌐 Site ↗](https://pathway.com/blog/pathway-150m-model-breaks-arc-agi-1-cost-efficiency-frontier) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/arc-task-gen/)</sub>
+<sub>[Repo](https://github.com/datawhalechina/leedl-tutorial) · [📖 Docs ↗](https://datawhalechina.github.io/leedl-tutorial/#/errata) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/leedl-tutorial/)</sub>
 
 <a name="brag-langchain"></a>
-### #&#8288;92 [brag-langchain](https://github.com/bragai/brag-langchain) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: known (48) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.2k · custom license · Oct 2026</sub>
+### #&#8288;90 [brag-langchain](https://github.com/bragai/brag-langchain) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: known (48) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.2k · custom license · Oct 2026</sub>
 
 **Jupyter notebooks teaching RAG with LangChain, from basics to reranking.**
 
@@ -1626,8 +1595,26 @@ Five sequential Jupyter notebooks that build RAG pipelines with LangChain, OpenA
 
 <sub>no GPU · Needs OpenAI API, Pinecone, Cohere API, LangSmith, ChromaDB · Models: OpenAI · [Repo](https://github.com/bragai/brag-langchain) · [🌐 Site ↗](https://bragai.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/brag-langchain/)</sub>
 
+<a name="machine-learning"></a>
+### #&#8288;91 [machine-learning](https://github.com/ethen8181/machine-learning) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: known (43) · Freshness: active (100) · Maintenance: weak (20) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · MIT · Dec 2026</sub>
+
+**Jupyter notebooks on ML and LLM topics, with from-scratch Python code.**
+
+A personal collection of Jupyter notebooks covering classical ML, deep learning, LLM topics (DPO, GRPO, LLaVA, rerankers), A/B testing, time series and model deployment. Notebooks combine math notation with from-scratch numpy/numba implementations and usage of libraries such as scikit-learn, PyTorch, Hugging Face and vLLM. Each notebook is also published as rendered HTML.
+
+- **+** From-scratch implementations (softmax, BPE, AUC, cross validation) alongside library equivalents
+- **+** LLM notebooks cover DPO, GRPO, reranking, LLaVA, FP8 quantization and Ray with vLLM
+- **+** Notebooks render in the browser via nbviewer and HTML pages, no setup to read
+- **+** Also covers A/B testing, causal inference, time series and ortools
+- **−** Personal study notes organized by folder, with no defined learning path
+- **−** Older TensorFlow notebooks may not run unchanged on current library versions
+- **−** No requirements file or pinned environment mentioned in the visible README
+- **−** No tagged releases
+
+<sub>GPU optional · Needs Jupyter, numpy, scikit-learn, PyTorch, TensorFlow, Hugging Face · [Repo](https://github.com/ethen8181/machine-learning) · [🌐 Site ↗](http://ethen8181.github.io/machine-learning/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/machine-learning/)</sub>
+
 <a name="diy-llm"></a>
-### #&#8288;93 [diy-llm](https://github.com/datawhalechina/diy-llm) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: known (38) · Freshness: active (100) · Maintenance: fair (58) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 3.1k · no license · Dec 2026</sub>
+### #&#8288;92 [diy-llm](https://github.com/datawhalechina/diy-llm) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: known (40) · Freshness: active (100) · Maintenance: fair (58) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 3.2k · no license · Dec 2026</sub>
 
 **Chinese-language course on building LLMs, adapted from Stanford CS336.**
 
@@ -1643,6 +1630,22 @@ A community-written Chinese course with 16 chapters and 6 coding assignments, re
 - **−** Chapter numbering does not match the original CS336 lectures
 
 <sub>GPU optional · Needs PyTorch, Triton, W&B, lm-evaluation-harness, evalscope · Models: Qwen, DeepSeek, Qwen-VL, LLaVA · [Repo](https://github.com/datawhalechina/diy-llm) · [📖 Docs ↗](https://datawhalechina.github.io/diy-llm/) · [🌐 Site ↗](https://datawhalechina.github.io/diy-llm/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/diy-llm/)</sub>
+
+<a name="alphatree-graphic-deep-neural-network"></a>
+### #&#8288;93 [alphatree-graphic-deep-neural-network](https://github.com/weslynn/alphatree-graphic-deep-neural-network) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: known (38) · Freshness: active (100) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 3.0k · no license · Oct 2026</sub>
+
+**Interactive timeline of AI history with neural network diagrams.**
+
+AlphaTree traces 148 milestones from early mathematics through computing and modern AI. The live site includes interactive algorithm animations and a subway-style map of research papers. The repository archives the 2019 static diagrams, including guides to image classification, object detection, and GANs.
+
+- **+** Clickable milestones open paper summaries, with arXiv links where available
+- **+** The interactive site includes a 3D diagram of ResNet
+- **+** The site works on desktop and mobile without an account
+- **−** The repository contains only the 2019 static diagrams
+- **−** The initial page load is about 2.6 MB with gzip
+- **−** Coverage of 2023–2026 milestones is still incomplete
+
+<sub>[Repo](https://github.com/weslynn/alphatree-graphic-deep-neural-network) · [▶️ Demo ↗](https://alphatree.cn) · [🌐 Site ↗](https://alphatree.cn) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/alphatree-graphic-deep-neural-network/)</sub>
 
 <a name="papers-in-100-lines-of-code"></a>
 ### #&#8288;94 [papers-in-100-lines-of-code](https://github.com/maximevandegar/papers-in-100-lines-of-code) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: known (36) · Freshness: active (100) · Maintenance: weak (26) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · MIT · Oct 2026</sub>
@@ -1662,8 +1665,26 @@ A collection of Python implementations of well-known ML papers, each written in 
 
 <sub>[Repo](https://github.com/maximevandegar/papers-in-100-lines-of-code) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/papers-in-100-lines-of-code/)</sub>
 
+<a name="ai-engineering"></a>
+### #&#8288;95 [ai-engineering](https://github.com/ramakm/ai-engineering) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: niche (14) · Freshness: active (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Oct 2026</sub>
+
+**Jupyter notebook course from math and PyTorch to transformers, RAG and OCR.**
+
+A learning repository of Jupyter notebooks that moves from math fundamentals and PyTorch tensors to neural networks, attention and a decoder-only transformer. It also includes a FAISS-based RAG project with pluggable LLM providers, an OCR service, LoRA/QLoRA fine-tuning notebooks, and FastAPI-served deep learning examples. Several folders are separate projects with their own requirements files.
+
+- **+** Ordered track from math to transformers, RAG and OCR, with a learning_path.md
+- **+** Runnable projects: FAISS RAG with tests, OCR service, FastAPI-served ANN/CNN and RNN/LSTM
+- **+** Fine-tuning notebooks cover LoRA, QLoRA and Unsloth
+- **+** MIT licensed, with sample data included
+- **−** No tagged releases; README folder names and paths do not fully match the tree
+- **−** Several folders need separate requirements installs, with no single environment
+- **−** RAG example uses a small cybersecurity corpus, not a general framework
+- **−** Much of the README is a list of external links and books
+
+<sub>Needs Python, Jupyter, PyTorch, FAISS, FastAPI, Streamlit, Pytesseract, uv (YoutubeMCP, Python 3.12+) · Models: Atlas Cloud (DeepSeek-V3-0324), MiniMax, OpenAI, OpenAI-compatible APIs · [Repo](https://github.com/ramakm/ai-engineering) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ai-engineering/)</sub>
+
 <a name="cv"></a>
-### #&#8288;95 [cv](https://github.com/accumulatemore/cv) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 24k · no license · Sep 2026</sub>
+### #&#8288;96 [cv](https://github.com/accumulatemore/cv) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 24k · no license · Sep 2026</sub>
 
 **Chinese-language Jupyter notes on deep learning, CV, NLP, LLMs and agents.**
 
@@ -1679,26 +1700,8 @@ Jupyter Notebook study notes in Chinese, numbered to follow video courses by 土
 
 <sub>Needs Jupyter Notebook (Anaconda), Baidu Netdisk (datasets) · [Repo](https://github.com/accumulatemore/cv) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/cv/)</sub>
 
-<a name="leedl-tutorial"></a>
-### #&#8288;96 [leedl-tutorial](https://github.com/datawhalechina/leedl-tutorial) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: widely used (81) · Freshness: recent (70) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · custom license · Oct 2026</sub>
-
-**Chinese-language deep learning textbook based on Hung-yi Lee's ML course.**
-
-A Chinese-language book (the "Apple Book") built from Hung-yi Lee's 2021 Spring Machine Learning course, with some 2017 material and extra topics. It works through the derivations behind optimization, CNNs, Transformers, GANs, diffusion models, reinforcement learning and ChatGPT, and links to homework code in a Homework folder. A print edition exists alongside the free PDF.
-
-- **+** Gives detailed formula derivations for the concepts it covers
-- **+** Chapters span optimization, CNNs, Transformers, GANs, diffusion, RL, meta-learning and ChatGPT
-- **+** Includes homework code in a Homework folder
-- **+** Free PDF in releases, plus a public errata page
-- **−** Written only in Chinese
-- **−** CC BY-NC-SA 4.0 license forbids commercial use
-- **−** Course-based theory text, not a runnable library or tool
-- **−** PDF is a draft that differs from the edited print edition
-
-<sub>[Repo](https://github.com/datawhalechina/leedl-tutorial) · [📖 Docs ↗](https://datawhalechina.github.io/leedl-tutorial/#/errata) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/leedl-tutorial/)</sub>
-
 <a name="llms-from-scratch-cn"></a>
-### #&#8288;97 [llms-from-scratch-cn](https://github.com/datawhalechina/llms-from-scratch-cn) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.5k · custom license · Sep 2026</sub>
+### #&#8288;97 [llms-from-scratch-cn](https://github.com/datawhalechina/llms-from-scratch-cn) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.5k · custom license · Sep 2026</sub>
 
 **Chinese notebooks for building GPT, Llama3, RWKV and ChatGLM from scratch.**
 
@@ -1716,7 +1719,7 @@ Datawhale tutorial repo that walks through implementing a GPT-style LLM in PyTor
 <sub>Needs PyTorch, Jupyter · Models: GPT, Llama3, ChatGLM3, ChatGLM4, RWKV V2-V6 · [Repo](https://github.com/datawhalechina/llms-from-scratch-cn) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/llms-from-scratch-cn/)</sub>
 
 <a name="diffusion-models-class"></a>
-### #&#8288;98 [diffusion-models-class](https://github.com/huggingface/diffusion-models-class) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: known (50) · Freshness: active (100) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · Apache-2.0 · Oct 2026</sub>
+### #&#8288;98 [diffusion-models-class](https://github.com/huggingface/diffusion-models-class) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · Apache-2.0 · Oct 2026</sub>
 
 **Free Hugging Face course on diffusion models with Diffusers notebooks.**
 
@@ -1732,26 +1735,8 @@ A course of Jupyter notebooks and written units that teach diffusion models: the
 
 <sub>Needs Hugging Face account, Diffusers, PyTorch, Jupyter · Models: Stable Diffusion, Diffusers pipelines · [Repo](https://github.com/huggingface/diffusion-models-class) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/diffusion-models-class/)</sub>
 
-<a name="machine-learning"></a>
-### #&#8288;99 [machine-learning](https://github.com/ethen8181/machine-learning) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: known (41) · Freshness: active (100) · Maintenance: weak (20) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · MIT · Dec 2026</sub>
-
-**Jupyter notebooks on ML and LLM topics, with from-scratch Python code.**
-
-A personal collection of Jupyter notebooks covering classical ML, deep learning, LLM topics (DPO, GRPO, LLaVA, rerankers), A/B testing, time series and model deployment. Notebooks combine math notation with from-scratch numpy/numba implementations and usage of libraries such as scikit-learn, PyTorch, Hugging Face and vLLM. Each notebook is also published as rendered HTML.
-
-- **+** From-scratch implementations (softmax, BPE, AUC, cross validation) alongside library equivalents
-- **+** LLM notebooks cover DPO, GRPO, reranking, LLaVA, FP8 quantization and Ray with vLLM
-- **+** Notebooks render in the browser via nbviewer and HTML pages, no setup to read
-- **+** Also covers A/B testing, causal inference, time series and ortools
-- **−** Personal study notes organized by folder, with no defined learning path
-- **−** Older TensorFlow notebooks may not run unchanged on current library versions
-- **−** No requirements file or pinned environment mentioned in the visible README
-- **−** No tagged releases
-
-<sub>GPU optional · Needs Jupyter, numpy, scikit-learn, PyTorch, TensorFlow, Hugging Face · [Repo](https://github.com/ethen8181/machine-learning) · [🌐 Site ↗](http://ethen8181.github.io/machine-learning/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/machine-learning/)</sub>
-
 <a name="bootcamp"></a>
-### #&#8288;100 [bootcamp](https://github.com/milvus-io/bootcamp) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: known (31) · Freshness: active (100) · Maintenance: weak (28) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · Apache-2.0 · Oct 2026</sub>
+### #&#8288;99 [bootcamp](https://github.com/milvus-io/bootcamp) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: known (32) · Freshness: active (100) · Maintenance: weak (28) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · Apache-2.0 · Oct 2026</sub>
 
 **Jupyter notebook tutorials and demos for building RAG and search apps on Milvus.**
 
@@ -1767,7 +1752,7 @@ Official Milvus bootcamp: Jupyter notebooks and demo apps showing how to use the
 <sub>Needs Milvus · [Repo](https://github.com/milvus-io/bootcamp) · [▶️ Demo ↗](https://milvus.io/milvus-demos) · [📖 Docs ↗](https://milvus.io/docs/tutorials-overview.md) · [🌐 Site ↗](https://milvus.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/bootcamp/)</sub>
 
 <a name="second-brain-os"></a>
-### #&#8288;101 [second-brain-os](https://github.com/undefined-ui/second-brain-os) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: patchy (42) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Nov 2026</sub>
+### #&#8288;100 [second-brain-os](https://github.com/undefined-ui/second-brain-os) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: niche (18) · Freshness: active (100) · Maintenance: patchy (42) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Nov 2026</sub>
 
 **Agents course, handbooks and starter vault for a markdown second brain.**
 
@@ -1784,8 +1769,56 @@ A markdown repository of guides for AI engineers: a seven-module agents course, 
 
 <sub>no GPU · Needs Claude Code, Obsidian, Python 3 · Models: Claude (via Claude Code) · [Repo](https://github.com/undefined-ui/second-brain-os) · [🌐 Site ↗](https://secondbrainos.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/second-brain-os/)</sub>
 
+<a name="have-fun-with-machine-learning"></a>
+### #&#8288;101 [have-fun-with-machine-learning](https://github.com/humphd/have-fun-with-machine-learning) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.1k · custom license · Sep 2026</sub>
+
+**Beginner’s guide to training an image classifier.**
+
+This guide uses Caffe and NVIDIA DIGITS to train a convolutional neural network that distinguishes dolphins from seahorses. It walks through training AlexNet from scratch, fine-tuning pretrained AlexNet and GoogLeNet, and testing predictions on images the model has never seen.
+
+- **+** Includes sample images and shows a split of 92 training and 30 validation images.
+- **+** Compares training from scratch with fine-tuning on the same dataset.
+- **+** Shows a confidently wrong prediction on an unseen seahorse image.
+- **−** The walkthrough uses unreleased commits of Caffe and DIGITS.
+- **−** The native DIGITS setup encountered a Python 2 executable naming issue on macOS.
+- **−** The guide skips network design and covers little theory.
+
+<sub>GPU optional · Needs Caffe, NVIDIA DIGITS · Models: AlexNet, GoogLeNet · port 5000 · [Repo](https://github.com/humphd/have-fun-with-machine-learning) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/have-fun-with-machine-learning/)</sub>
+
+<a name="asl-ml-immersion"></a>
+### #&#8288;102 [asl-ml-immersion](https://github.com/googlecloudplatform/asl-ml-immersion) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: known (34) · Freshness: active (88) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · Apache-2.0 · Nov 2026</sub>
+
+**Google Cloud ML course notebooks covering TensorFlow, MLOps and Gemini agents.**
+
+Lab and solution Jupyter notebooks from Google Cloud's Advanced Solutions Lab team, split into three modules: asl_core (DNN, CNN, RNN, transformers in TensorFlow/Keras), asl_mlops (training, tuning and serving on Google Cloud, Kubeflow pipelines) and asl_genai (Gemini and Google ADK agents). Each topic has a labs folder with TODOs and a solutions folder.
+
+- **+** Each topic pairs a labs notebook with TODOs and a solutions notebook
+- **+** Covers classic models, MLOps on Kubeflow, and ADK agents in one repo
+- **+** Setup script provisions APIs, IAM and buckets; make builds venvs and kernels
+- **+** Separate virtual environment and Jupyter kernel per module
+- **−** Designed for Google Cloud; usage incurs charges
+- **−** Core models are mainly TensorFlow and Keras
+- **−** Only Googlers can contribute
+- **−** Not an officially supported Google product
+
+<sub>GPU optional · Needs Google Cloud project, Agent Platform Workbench or Cloud Workstations, Cloud Shell · Models: TensorFlow, Keras, Scikit-learn, PyTorch, Gemini · [Repo](https://github.com/googlecloudplatform/asl-ml-immersion) · [🌐 Site ↗](https://cloud.google.com/asl) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/asl-ml-immersion/)</sub>
+
+<a name="tinymnist"></a>
+### #&#8288;103 [tinymnist](https://github.com/itskonrad/tinymnist) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: niche (9) · Freshness: active (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Dec 2026</sub>
+
+**Handwritten digit classifier in pure C.**
+
+tinymnist trains a 784–256–10 neural network on MNIST using a ReLU hidden layer, softmax output, cross-entropy loss, and SGD with momentum. The README reports 98.08% accuracy after 20 epochs on a 20% holdout from the included MNIST training set.
+
+- **+** Implements training and evaluation in about 250 lines using only the C standard library.
+- **+** Includes the MNIST training data for an offline run.
+- **−** Changing hyperparameters or the train/test split requires editing and recompiling main.c.
+- **−** The classifier is limited to the ten MNIST digit classes.
+
+<sub>no GPU · [Repo](https://github.com/itskonrad/tinymnist) · [📖 Docs ↗](https://itskonrad.com/blog/neural-network-in-200-lines-of-c/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/tinymnist/)</sub>
+
 <a name="agent-learning-hub"></a>
-### #&#8288;102 [agent-learning-hub](https://github.com/datawhalechina/agent-learning-hub) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: popular (71) · Freshness: active (83) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.7k · MIT · Jul 2026</sub>
+### #&#8288;104 [agent-learning-hub](https://github.com/datawhalechina/agent-learning-hub) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: popular (72) · Freshness: active (83) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.7k · MIT · Jul 2026</sub>
 
 **Staged AI agent learning roadmap with checklists and project ideas.**
 
@@ -1803,7 +1836,7 @@ A README-only curated roadmap for learning to build AI agents, written mostly in
 <sub>no GPU · [Repo](https://github.com/datawhalechina/agent-learning-hub) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agent-learning-hub/)</sub>
 
 <a name="machine-learning-examples"></a>
-### #&#8288;103 [machine_learning_examples](https://github.com/lazyprogrammer/machine_learning_examples) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 9.0k · no license · Nov 2026</sub>
+### #&#8288;105 [machine_learning_examples](https://github.com/lazyprogrammer/machine_learning_examples) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 9.0k · no license · Nov 2026</sub>
 
 **Python code for Lazy Programmer's online machine learning courses.**
 
@@ -1819,77 +1852,23 @@ A repository of Python example code for the author's paid courses on deep learni
 
 <sub>[Repo](https://github.com/lazyprogrammer/machine_learning_examples) · [🌐 Site ↗](https://lazyprogrammer.me) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/machine-learning-examples/)</sub>
 
-<a name="machine-learning-book"></a>
-### #&#8288;104 [machine-learning-book](https://github.com/rasbt/machine-learning-book) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: popular (58) · Freshness: slowing (49) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.5k · MIT · Jun 2026</sub>
+<a name="hands-on-ai-engineering"></a>
+### #&#8288;106 [hands-on-ai-engineering](https://github.com/sumanth077/hands-on-ai-engineering) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: known (48) · Freshness: active (100) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 4.1k · no license · Nov 2026</sub>
 
-**Jupyter notebooks for learning PyTorch and scikit-learn.**
+**Runnable Python examples for building AI applications.**
 
-These Jupyter notebooks accompany the 770-page book Machine Learning with PyTorch and Scikit-Learn. Across 19 chapters, readers train scikit-learn classifiers, build a neural network from scratch, and work through examples on transformers, graph neural networks, and reinforcement learning.
+Hands-On AI Engineering collects Python projects with source code, setup instructions, and project-level documentation. Examples include cited PDF answers with Ollama and BGE, offline receipt extraction with Gemma 4 E2B and SQLite, and multimodal retrieval with Gemini Embedding 2 and ChromaDB.
 
-- **+** Covers preprocessing, dimensionality reduction, model evaluation, and hyperparameter tuning.
-- **+** Includes a from-scratch multilayer neural network and examples of parallel training in PyTorch.
-- **+** Includes a guide to running the examples in Google Colab.
-- **−** The notebooks rely on the book for formulas and explanations.
-- **−** Readers starting with a later chapter need to look in Chapter 1 for setup.
+- **+** Each project includes source code, setup instructions, and documentation.
+- **+** Local examples cover persistent research memory, receipt OCR, and document extraction.
+- **+** Retrieval examples cover BM25, knowledge graphs, and routing across three Qdrant databases.
+- **−** Each example has its own setup and dependency manifest.
+- **−** Several examples depend on hosted services such as Apify, LlamaParse, or Telnyx.
 
-<sub>Needs PyTorch, scikit-learn · [Repo](https://github.com/rasbt/machine-learning-book) · [📖 Docs ↗](https://github.com/rasbt/machine-learning-book/blob/6971f9f476b868aae4c4479466b6e7f88b67c68b/ch01/README.md) · [🌐 Site ↗](https://www.packtpub.com/product/machine-learning-with-pytorch-and-scikit-learn/9781801819312) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/machine-learning-book/)</sub>
-
-<a name="asl-ml-immersion"></a>
-### #&#8288;105 [asl-ml-immersion](https://github.com/googlecloudplatform/asl-ml-immersion) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: known (33) · Freshness: active (88) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · Apache-2.0 · Nov 2026</sub>
-
-**Google Cloud ML course notebooks covering TensorFlow, MLOps and Gemini agents.**
-
-Lab and solution Jupyter notebooks from Google Cloud's Advanced Solutions Lab team, split into three modules: asl_core (DNN, CNN, RNN, transformers in TensorFlow/Keras), asl_mlops (training, tuning and serving on Google Cloud, Kubeflow pipelines) and asl_genai (Gemini and Google ADK agents). Each topic has a labs folder with TODOs and a solutions folder.
-
-- **+** Each topic pairs a labs notebook with TODOs and a solutions notebook
-- **+** Covers classic models, MLOps on Kubeflow, and ADK agents in one repo
-- **+** Setup script provisions APIs, IAM and buckets; make builds venvs and kernels
-- **+** Separate virtual environment and Jupyter kernel per module
-- **−** Designed for Google Cloud; usage incurs charges
-- **−** Core models are mainly TensorFlow and Keras
-- **−** Only Googlers can contribute
-- **−** Not an officially supported Google product
-
-<sub>GPU optional · Needs Google Cloud project, Agent Platform Workbench or Cloud Workstations, Cloud Shell · Models: TensorFlow, Keras, Scikit-learn, PyTorch, Gemini · [Repo](https://github.com/googlecloudplatform/asl-ml-immersion) · [🌐 Site ↗](https://cloud.google.com/asl) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/asl-ml-immersion/)</sub>
-
-<a name="pytorch-cpp"></a>
-### #&#8288;106 [pytorch-cpp](https://github.com/prabhuomkar/pytorch-cpp) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: weak (27) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · MIT · Nov 2026</sub>
-
-**C++ LibTorch ports of the PyTorch tutorials, from basics to GANs.**
-
-C++17 port of the yunjey/pytorch-tutorial examples using LibTorch. It covers basics (linear and logistic regression, feedforward nets), intermediate (CNN, ResNet, RNN, RNN-LM) and advanced topics (GAN, VAE, style transfer, image captioning), plus the 60 Minute Blitz. Each tutorial builds as its own CMake target, and a CPU Docker setup and a Colab notebook are provided.
-
-- **+** Covers 14 tutorials from tensor basics to image captioning, each a separate CMake target
-- **+** CMake can download LibTorch for a chosen CUDA version (11.8 to 13.2) or CPU
-- **+** CI builds on macOS, Linux (gcc 14, 16) and Windows (msvc 2025)
-- **+** Dockerfile and docker-compose for CPU builds, plus a Colab notebook
-- **−** Tutorials must be run from their build directory, or paths to data and models break
-- **−** Tied to LibTorch 1.12.0 to 2.14.0; interactive notebooks use nightly and may break
-- **−** Some tutorials need Python with PyTorch and torchvision to generate scriptmodule weights
-- **−** Docker image is CPU only
-
-<sub>GPU optional · Docker + Compose · Needs LibTorch 1.12.0-2.14.0, CMake 3.28.6+, C++17 compiler, Conda (interactive notebooks) · Models: LibTorch scriptmodule · [Repo](https://github.com/prabhuomkar/pytorch-cpp) · [▶️ Demo ↗](https://colab.research.google.com/github/prabhuomkar/pytorch-cpp/blob/master/notebooks/pytorch_cpp_colab_notebook.ipynb) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pytorch-cpp/)</sub>
-
-<a name="handson-ml"></a>
-### #&#8288;107 [handson-ml](https://github.com/ageron/handson-ml) <sub>score [45](../README.md#-how-we-rank "Score 45/100. Adoption: widely used (88) · Freshness: recent (60) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 26k · Apache-2.0 · May 2026</sub>
-
-**Jupyter notebooks for the first edition of Hands-on Machine Learning book.**
-
-Example code and exercise solutions for the 2017 first edition of Aurélien Géron's O'Reilly book on Scikit-Learn and TensorFlow, written as Jupyter notebooks. The README states the edition is outdated and points to the third edition and a PyTorch version in separate repositories. Notebooks can be run in Colab, Binder or Deepnote, or locally via a conda environment (tf1) on Python 3.7.
-
-- **+** Covers book examples and exercise solutions as runnable notebooks
-- **+** Runs in Colab, Binder or Deepnote without local install
-- **+** Provides environment.yml for conda and Docker instructions
-- **+** Apache-2.0 licensed
-- **−** First edition from 2017; README says it is outdated
-- **−** Targets TensorFlow 1 and Python 3.7, which are old
-- **−** Newer editions live in separate repositories
-- **−** Needs the book for full explanations
-
-<sub>GPU optional · Docker + Compose · Needs Anaconda or Miniconda, git, Jupyter, TensorFlow 1, Scikit-Learn · [Repo](https://github.com/ageron/handson-ml) · [▶️ Demo ↗](https://colab.research.google.com/github/ageron/handson-ml/blob/master/) · [🌐 Site ↗](https://homl.info/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/handson-ml/)</sub>
+<sub>Needs Ollama, Actian VectorAI DB, ChromaDB, SQLite, Qdrant, Apify, LlamaParse, Telnyx · Models: OpenAI, Anthropic, Gemini 3 Flash, Gemini Embedding 2, Gemma 4 E2B · [Repo](https://github.com/sumanth077/hands-on-ai-engineering) · [🌐 Site ↗](https://aiengineering.beehiiv.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/hands-on-ai-engineering/)</sub>
 
 <a name="agents-from-scratch"></a>
-### #&#8288;108 [agents-from-scratch](https://github.com/langchain-ai/agents-from-scratch) <sub>score [45](../README.md#-how-we-rank "Score 45/100. Adoption: known (31) · Freshness: active (91) · Maintenance: weak (6) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · MIT · Aug 2026</sub>
+### #&#8288;107 [agents-from-scratch](https://github.com/langchain-ai/agents-from-scratch) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: known (32) · Freshness: active (91) · Maintenance: weak (6) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · MIT · Aug 2026</sub>
 
 **LangGraph tutorial notebooks that build an email-triage and reply agent.**
 
@@ -1906,8 +1885,89 @@ A set of four Jupyter notebooks, with matching code in src/email_assistant, that
 
 <sub>no GPU · Needs OpenAI API, LangSmith, LangGraph, Gmail API, Agent Inbox, Python 3.11+ · Models: OpenAI · [Repo](https://github.com/langchain-ai/agents-from-scratch) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agents-from-scratch/)</sub>
 
+<a name="thereisnospoon"></a>
+### #&#8288;108 [thereisnospoon](https://github.com/dreddnafious/thereisnospoon) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: niche (8) · Freshness: active (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Nov 2026</sub>
+
+**Machine learning primer for software engineers.**
+
+This Markdown primer uses engineering analogies to explain how neural networks learn and how to choose among convolution, recurrence, attention, graph operations, and state-space models. A companion covers how circuits form during training, from reads and writes in the residual stream to what a single backward pass can teach.
+
+- **+** Includes 25 figures across both primers, with Python scripts to regenerate them.
+- **+** Works through architecture choices and links loss-curve symptoms to training checks.
+- **+** Explains transformer attention and residual connections before tracing induction circuits in the companion.
+- **−** Later sections assume earlier concepts, so the primer is designed for sequential reading.
+- **−** Focuses on design tradeoffs and analogies, with no step-by-step implementation tutorial.
+
+<sub>Needs Python 3 (figure and PDF builds), matplotlib (figures), numpy (figures), markdown (PDF), Chrome or Chromium (PDF), pdftotext (PDF contents page numbers) · [Repo](https://github.com/dreddnafious/thereisnospoon) · [📖 Docs ↗](https://github.com/dreddnafious/thereisnospoon/blob/e19605a186dc04393378100c3e81461b0b17657b/ml-primer.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/thereisnospoon/)</sub>
+
+<a name="deep-learning-experiments"></a>
+### #&#8288;109 [deep-learning-experiments](https://github.com/roatienza/deep-learning-experiments) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: niche (7) · Freshness: active (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Nov 2026</sub>
+
+**Deep learning lecture notes with runnable notebooks.**
+
+The 2026 edition pairs PDF lectures with Jupyter notebooks on topics from MNIST classification to Mamba and diffusion. Python scripts demonstrate training GPT-2 from scratch and fine-tuning it on TinyStories. Model packaging examples cover ONNX export, TensorRT inference and serving YOLO with PyTriton.
+
+- **+** MNIST notebooks let learners compare MLPs, CNNs, RNNs, Transformers and Mamba on the same dataset.
+- **+** Separate GPT-2 validation notebooks accompany the from-scratch training and fine-tuning scripts.
+- **+** Model packaging examples cover export, local inference and a PyTriton client-server setup.
+- **−** The optimization, regularization and detection lessons are slide-only.
+- **−** Running the experiments requires setting up Anaconda or venv and installing requirements with pip.
+
+<sub>Needs Python, Jupyter, PyTorch, Anaconda or venv · Models: GPT-2, Mamba, Mamba2, SAM2, YOLO · [Repo](https://github.com/roatienza/deep-learning-experiments) · [📖 Docs ↗](https://drive.google.com/file/d/1XfHFtaDclbCtL5roegHyHlIi1L7q6Qxc/view?usp=sharing) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deep-learning-experiments/)</sub>
+
+<a name="handson-ml"></a>
+### #&#8288;110 [handson-ml](https://github.com/ageron/handson-ml) <sub>score [45](../README.md#-how-we-rank "Score 45/100. Adoption: widely used (88) · Freshness: recent (60) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 26k · Apache-2.0 · May 2026</sub>
+
+**Jupyter notebooks for the first edition of Hands-on Machine Learning book.**
+
+Example code and exercise solutions for the 2017 first edition of Aurélien Géron's O'Reilly book on Scikit-Learn and TensorFlow, written as Jupyter notebooks. The README states the edition is outdated and points to the third edition and a PyTorch version in separate repositories. Notebooks can be run in Colab, Binder or Deepnote, or locally via a conda environment (tf1) on Python 3.7.
+
+- **+** Covers book examples and exercise solutions as runnable notebooks
+- **+** Runs in Colab, Binder or Deepnote without local install
+- **+** Provides environment.yml for conda and Docker instructions
+- **+** Apache-2.0 licensed
+- **−** First edition from 2017; README says it is outdated
+- **−** Targets TensorFlow 1 and Python 3.7, which are old
+- **−** Newer editions live in separate repositories
+- **−** Needs the book for full explanations
+
+<sub>GPU optional · Docker + Compose · Needs Anaconda or Miniconda, git, Jupyter, TensorFlow 1, Scikit-Learn · [Repo](https://github.com/ageron/handson-ml) · [▶️ Demo ↗](https://colab.research.google.com/github/ageron/handson-ml/blob/master/) · [🌐 Site ↗](https://homl.info/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/handson-ml/)</sub>
+
+<a name="beginner-data-science-projects"></a>
+### #&#8288;111 [beginner-data-science-projects](https://github.com/tkarim45/beginner-data-science-projects) <sub>score [45](../README.md#-how-we-rank "Score 45/100. Adoption: known (42) · Freshness: active (86) · Maintenance: weak (22) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.4k · MIT · Jul 2026</sub>
+
+**Jupyter notebooks for learning data science.**
+
+The README lists 115 standalone Jupyter projects that use real datasets to teach skills from data cleaning to object detection. An 18-project learning path starts with pandas and scikit-learn, moves through text classification, and ends with projects such as YOLOv8 pose estimation and MobileNetV2 transfer learning.
+
+- **+** Projects run independently and each has a requirements.txt file.
+- **+** The Titanic notebook covers feature engineering, seven classifiers, and GridSearchCV.
+- **+** The spam filtering project pairs TF-IDF features with an SVM classifier.
+- **−** Setup uses project-specific dependency installs.
+- **−** Datasets larger than 10 MB are hosted externally.
+
+<sub>Needs Python 3.9+, Jupyter Notebook or JupyterLab, pandas, NumPy, Matplotlib, Seaborn, scikit-learn · [Repo](https://github.com/tkarim45/beginner-data-science-projects) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/beginner-data-science-projects/)</sub>
+
+<a name="microduck-build-tutorial"></a>
+### #&#8288;112 [microduck-build-tutorial](https://github.com/ai-fange/microduck-build-tutorial) <sub>score [45](../README.md#-how-we-rank "Score 45/100. Adoption: niche (25) · Freshness: active (100) · Maintenance: weak (27) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Sep 2026</sub>
+
+**Build guide and code for a Raspberry Pi biped robot walking with an ONNX policy.**
+
+Microduck is a small biped robot build with two parts: Python deployment code for a Raspberry Pi Zero 2 W, and a MuJoCo/MjLab reinforcement learning environment that exports walk.onnx. The Pi code reads a BNO08x IMU, takes keyboard or Bluetooth gamepad input, and drives 14 Dynamixel XL330 servos through an OpenRB-150. The README, in Chinese and English, covers the BOM, wiring, servo IDs, a prebuilt SD card image and first run.
+
+- **+** Prebuilt microduck.img.xz includes OS, virtualenv, walk.onnx and a headless gamepad service
+- **+** Full build path: BOM, servo ID table, wiring diagrams, flashing, Wi-Fi setup and first run
+- **+** Includes the MuJoCo/MjLab training environment, so walk.onnx can be retrained and replaced
+- **+** Makefile targets for sync, run, stop, IMU and servo voltage checks over SSH
+- **−** Requires specific hardware: 14 XL330 servos, OpenRB-150, BNO08x IMU, 3D-printed parts
+- **−** Targets only a Raspberry Pi Zero 2 W, which supports 2.4GHz Wi-Fi only
+- **−** Image ships with default user password 'password' that must be changed by hand
+- **−** Gamepad service turns off Wi-Fi while connected, so SSH drops until the pad is off
+
+<sub>Needs Raspberry Pi Zero 2 W, ROBOTIS OpenRB-150, Dynamixel XL330-M288-T servos, BNO080/BNO085/BNO086 IMU, MuJoCo/MjLab · Models: ONNX · [Repo](https://github.com/ai-fange/microduck-build-tutorial) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/microduck-build-tutorial/)</sub>
+
 <a name="prompt-engineering-guide"></a>
-### #&#8288;109 [prompt-engineering-guide](https://github.com/dair-ai/prompt-engineering-guide) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: widely used (97) · Freshness: slowing (35) · Maintenance: weak (3) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 81k · MIT · Mar 2026</sub>
+### #&#8288;113 [prompt-engineering-guide](https://github.com/dair-ai/prompt-engineering-guide) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: widely used (97) · Freshness: slowing (35) · Maintenance: weak (2) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 81k · MIT · Mar 2026</sub>
 
 **Written guide to prompt engineering techniques, with papers, notebooks and example prompts.**
 
@@ -1924,8 +1984,43 @@ A documentation site and source repository covering prompting techniques (zero-s
 
 <sub>no GPU · Needs Node >=18, pnpm · port 3000 · [Repo](https://github.com/dair-ai/prompt-engineering-guide) · [🌐 Site ↗](https://www.promptingguide.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/prompt-engineering-guide/)</sub>
 
+<a name="claude-code-book"></a>
+### #&#8288;114 [claude-code-book](https://github.com/lintsinghua/claude-code-book) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: weak (28) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 4.4k · no license · Dec 2026</sub>
+
+**Chinese-language book analyzing Claude Code's agent runtime architecture.**
+
+A 15-chapter book with 4 appendices that dissects Claude Code as an agent harness: the conversation loop, tool system, permission pipeline, memory, context compaction, hooks, subagents, coordinator mode, skills and MCP. It ends with a six-step roadmap for building your own harness. It is an independent analysis, not an official Anthropic publication, and an English version exists under en/.
+
+- **+** Dedicated chapters on loop, tools, permissions, memory, context compression, hooks and MCP
+- **+** Appendices list tools, 89 feature flags, source modules and a 100-term glossary
+- **+** Includes a six-step roadmap and exercises for building your own harness
+- **+** Chinese main text with a full English version
+- **−** Documentation only; no runnable harness implementation to install
+- **−** No repository license detected; book text is CC BY-NC-SA 4.0, non-commercial only
+- **−** Analysis of a proprietary product; README says counts and timings are not release guarantees
+- **−** Primary text is Chinese; English edition is a separate translation that may lag
+
+<sub>no GPU · [Repo](https://github.com/lintsinghua/claude-code-book) · [🌐 Site ↗](https://lintsinghua.github.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/claude-code-book/)</sub>
+
+<a name="ai-engineer-headquarters"></a>
+### #&#8288;115 [ai-engineer-headquarters](https://github.com/hemansnation/ai-engineer-headquarters) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: known (45) · Freshness: active (100) · Maintenance: patchy (34) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 3.8k · no license · Oct 2026</sub>
+
+**Self-paced AI engineering curriculum from ML basics to RAG, fine-tuning and agents.**
+
+A study curriculum laid out as a path: prep, AI engineering toolkit, ML and MLOps, LLMs, production RAG, fine-tuning, autonomous agents, career, and bonus masterclasses. Content comes as video sessions or text notes, with a suggested daily routine of 4 hours deep work and 2 hours shallow work. The repository is mostly Jupyter Notebooks; the README does not list specific libraries or exercises.
+
+- **+** Covers a full path from ML basics through RAG, fine-tuning and agents
+- **+** Offers both video sessions and text notes for the same topics
+- **+** Notebook-based content can be run and edited directly
+- **−** No license file, so reuse and redistribution rights are unclear
+- **−** README gives no per-module details, tools or prerequisites
+- **−** Much of the README is motivational routine, not technical content
+- **−** Path list numbers two items as 8, so the structure is unclear
+
+<sub>[Repo](https://github.com/hemansnation/ai-engineer-headquarters) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ai-engineer-headquarters/)</sub>
+
 <a name="agent-memory-techniques"></a>
-### #&#8288;110 [agent_memory_techniques](https://github.com/nirdiamant/agent_memory_techniques) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: niche (6) · Freshness: active (99) · Maintenance: weak (26) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · Apache-2.0 · Oct 2026</sub>
+### #&#8288;116 [agent_memory_techniques](https://github.com/nirdiamant/agent_memory_techniques) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: niche (6) · Freshness: active (99) · Maintenance: weak (26) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · Apache-2.0 · Oct 2026</sub>
 
 **30 Jupyter notebooks teaching agent memory patterns, from buffers to graphs.**
 
@@ -1943,7 +2038,7 @@ A tutorial repository with 30 runnable Jupyter notebooks, one per agent memory t
 <sub>Needs Python 3.10+, Jupyter · [Repo](https://github.com/nirdiamant/agent_memory_techniques) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agent-memory-techniques/)</sub>
 
 <a name="practical-rl"></a>
-### #&#8288;111 [practical_rl](https://github.com/yandexdataschool/practical_rl) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: popular (62) · Freshness: recent (70) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.6k · Unlicense · Oct 2026</sub>
+### #&#8288;117 [practical_rl](https://github.com/yandexdataschool/practical_rl) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: popular (63) · Freshness: recent (70) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.6k · Unlicense · Oct 2026</sub>
 
 **Open reinforcement learning course with weekly lectures and Jupyter notebook labs.**
 
@@ -1960,25 +2055,26 @@ Practical_RL is the course material for a reinforcement learning class taught at
 
 <sub>GPU optional · Docker · Needs Jupyter, OpenAI Gym, PyTorch, TensorFlow · [Repo](https://github.com/yandexdataschool/practical_rl) · [📖 Docs ↗](https://github.com/yandexdataschool/Practical_RL/wiki/Practical-RL) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/practical-rl/)</sub>
 
-<a name="ai-engineer-headquarters"></a>
-### #&#8288;112 [ai-engineer-headquarters](https://github.com/hemansnation/ai-engineer-headquarters) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: known (44) · Freshness: active (100) · Maintenance: patchy (34) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 3.8k · no license · Oct 2026</sub>
+<a name="llm-engineers-handbook"></a>
+### #&#8288;118 [llm-engineers-handbook](https://github.com/packtpublishing/llm-engineers-handbook) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: popular (58) · Freshness: recent (51) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.5k · MIT · Apr 2026</sub>
 
-**Self-paced AI engineering curriculum from ML basics to RAG, fine-tuning and agents.**
+**Companion code for a book on building an end-to-end LLM Twin system.**
 
-A study curriculum laid out as a path: prep, AI engineering toolkit, ML and MLOps, LLMs, production RAG, fine-tuning, autonomous agents, career, and bonus masterclasses. Content comes as video sessions or text notes, with a suggested daily routine of 4 hours deep work and 2 hours shallow work. The repository is mostly Jupyter Notebooks; the README does not list specific libraries or exercises.
+Official code for the LLM Engineer's Handbook. It implements an "LLM Twin" pipeline: crawling data into MongoDB, building RAG with Qdrant, fine-tuning and evaluating a model on AWS SageMaker, and serving it through a REST API. Pipelines are orchestrated with ZenML, with Comet ML and Opik for experiment tracking and prompt monitoring.
 
-- **+** Covers a full path from ML basics through RAG, fine-tuning and agents
-- **+** Offers both video sessions and text notes for the same topics
-- **+** Notebook-based content can be run and edited directly
-- **−** No license file, so reuse and redistribution rights are unclear
-- **−** README gives no per-module details, tools or prerequisites
-- **−** Much of the README is motivational routine, not technical content
-- **−** Path list numbers two items as 8, so the structure is unclear
+- **+** Covers the full path: data collection, training, RAG, deployment, monitoring and CI/CD
+- **+** Local MongoDB, Qdrant and ZenML server start with one poe command
+- **+** Layered package following domain-driven design, with ZenML pipelines and YAML configs
+- **+** Final TwinLlama-3.1-8B-DPO model is published on Hugging Face
+- **−** Training, evaluation and LLM inference require AWS SageMaker; they do not run locally
+- **−** Needs OpenAI, Hugging Face and Comet accounts; AWS and OpenAI usage is paid
+- **−** Tied to a fixed stack (ZenML, Poetry, Python 3.11), not a reusable library
+- **−** Cloud deployment steps are detailed in the book's chapters 10 and 11, not the README
 
-<sub>[Repo](https://github.com/hemansnation/ai-engineer-headquarters) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ai-engineer-headquarters/)</sub>
+<sub>Docker + Compose · Needs AWS SageMaker, OpenAI API, Hugging Face, Comet ML, Opik, ZenML, MongoDB, Qdrant, Docker, Poetry · Models: Hugging Face models, OpenAI API, AWS SageMaker endpoints · port 8237 · [Repo](https://github.com/packtpublishing/llm-engineers-handbook) · [🌐 Site ↗](https://www.packtpub.com/en-us/product/llm-engineers-handbook-9781836200062) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/llm-engineers-handbook/)</sub>
 
 <a name="ai-agents-projects-tutorials"></a>
-### #&#8288;113 [ai-agents-projects-tutorials](https://github.com/marktechpost-ai-media-inc/ai-agents-projects-tutorials) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: known (36) · Freshness: active (100) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 3.0k · no license · Nov 2026</sub>
+### #&#8288;119 [ai-agents-projects-tutorials](https://github.com/marktechpost-ai-media-inc/ai-agents-projects-tutorials) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: known (37) · Freshness: active (100) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 3.0k · no license · Nov 2026</sub>
 
 **Jupyter notebooks and scripts for building agents, memory, and agent tooling.**
 
@@ -1995,8 +2091,26 @@ A collection of Jupyter notebooks and Python scripts that accompany Marktechpost
 
 <sub>GPU optional · Needs Google Colab, OpenAI API, Gemini API, Groq API · Models: OpenAI, Gemini, Groq, Claude, GLM-5 · [Repo](https://github.com/marktechpost-ai-media-inc/ai-agents-projects-tutorials) · [🌐 Site ↗](https://www.marktechpost.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ai-agents-projects-tutorials/)</sub>
 
+<a name="llm-master"></a>
+### #&#8288;120 [llm-master](https://github.com/youngyangyang04/llm-master) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: weak (22) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Nov 2026</sub>
+
+**Chinese-language study roadmap and articles for LLM application development.**
+
+About 187 Chinese-language articles arranged as a six-stage path: model API calls, RAG, agents, production deployment, Transformer internals, and interview prep. It is documentation with project briefs, not runnable software. Content comes from the Kamacoder LLM notes column, and the README also promotes a paid training camp.
+
+- **+** Staged roadmap with a deliverable project and completion criteria per stage
+- **+** Covers RAG, agents, fine-tuning, vLLM/SGLang deployment and a hand-written Transformer
+- **+** Includes interview question banks and real company interview write-ups
+- **+** MIT license; README lists last content sync as 2026-11-11
+- **−** Written in Chinese only
+- **−** Mostly prose; README shows no runnable code or setup steps
+- **−** Promotes a paid training camp and a WeChat account
+- **−** Explicitly not aimed at model research or large-scale pretraining
+
+<sub>no GPU · [Repo](https://github.com/youngyangyang04/llm-master) · [🌐 Site ↗](https://notes.kamacoder.com/llm/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/llm-master/)</sub>
+
 <a name="made-with-ml"></a>
-### #&#8288;114 [made-with-ml](https://github.com/gokumohandas/made-with-ml) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: widely used (94) · Freshness: slowing (45) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 50k · MIT · Mar 2026</sub>
+### #&#8288;121 [made-with-ml](https://github.com/gokumohandas/made-with-ml) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: widely used (94) · Freshness: slowing (45) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 50k · MIT · Mar 2026</sub>
 
 **MLOps course with code for training, tuning, and serving a text classifier.**
 
@@ -2014,7 +2128,7 @@ A course repository that walks through building a text classifier end to end: a 
 <sub>GPU optional · Needs Ray, MLflow, Anyscale, AWS S3, pytest, pre-commit · port 8000 · [Repo](https://github.com/gokumohandas/made-with-ml) · [📖 Docs ↗](https://madewithml.com/) · [🌐 Site ↗](https://madewithml.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/made-with-ml/)</sub>
 
 <a name="hands-on-large-language-models"></a>
-### #&#8288;115 [hands-on-large-language-models](https://github.com/handsonllm/hands-on-large-language-models) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: widely used (90) · Freshness: recent (51) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 31k · Apache-2.0 · Apr 2026</sub>
+### #&#8288;122 [hands-on-large-language-models](https://github.com/handsonllm/hands-on-large-language-models) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: widely used (90) · Freshness: recent (51) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 31k · Apache-2.0 · Apr 2026</sub>
 
 **Companion notebooks for the O'Reilly book Hands-On Large Language Models.**
 
@@ -2031,44 +2145,38 @@ Code for every example in the book by Jay Alammar and Maarten Grootendorst, as o
 
 <sub>GPU optional · Needs Google Colab, Jupyter, PyTorch · [Repo](https://github.com/handsonllm/hands-on-large-language-models) · [🌐 Site ↗](https://www.oreilly.com/library/view/hands-on-large-language/9781098150952/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/hands-on-large-language-models/)</sub>
 
-<a name="llm-engineers-handbook"></a>
-### #&#8288;116 [llm-engineers-handbook](https://github.com/packtpublishing/llm-engineers-handbook) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: popular (57) · Freshness: recent (51) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.5k · MIT · Apr 2026</sub>
+<a name="machine-learning-book"></a>
+### #&#8288;123 [machine-learning-book](https://github.com/rasbt/machine-learning-book) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: popular (58) · Freshness: slowing (49) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.5k · MIT · Jun 2026</sub>
 
-**Companion code for a book on building an end-to-end LLM Twin system.**
+**Jupyter notebooks for learning PyTorch and scikit-learn.**
 
-Official code for the LLM Engineer's Handbook. It implements an "LLM Twin" pipeline: crawling data into MongoDB, building RAG with Qdrant, fine-tuning and evaluating a model on AWS SageMaker, and serving it through a REST API. Pipelines are orchestrated with ZenML, with Comet ML and Opik for experiment tracking and prompt monitoring.
+These Jupyter notebooks accompany the 770-page book Machine Learning with PyTorch and Scikit-Learn. Across 19 chapters, readers train scikit-learn classifiers, build a neural network from scratch, and work through examples on transformers, graph neural networks, and reinforcement learning.
 
-- **+** Covers the full path: data collection, training, RAG, deployment, monitoring and CI/CD
-- **+** Local MongoDB, Qdrant and ZenML server start with one poe command
-- **+** Layered package following domain-driven design, with ZenML pipelines and YAML configs
-- **+** Final TwinLlama-3.1-8B-DPO model is published on Hugging Face
-- **−** Training, evaluation and LLM inference require AWS SageMaker; they do not run locally
-- **−** Needs OpenAI, Hugging Face and Comet accounts; AWS and OpenAI usage is paid
-- **−** Tied to a fixed stack (ZenML, Poetry, Python 3.11), not a reusable library
-- **−** Cloud deployment steps are detailed in the book's chapters 10 and 11, not the README
+- **+** Covers preprocessing, dimensionality reduction, model evaluation, and hyperparameter tuning.
+- **+** Includes a from-scratch multilayer neural network and examples of parallel training in PyTorch.
+- **+** Includes a guide to running the examples in Google Colab.
+- **−** The notebooks rely on the book for formulas and explanations.
+- **−** Readers starting with a later chapter need to look in Chapter 1 for setup.
 
-<sub>Docker + Compose · Needs AWS SageMaker, OpenAI API, Hugging Face, Comet ML, Opik, ZenML, MongoDB, Qdrant, Docker, Poetry · Models: Hugging Face models, OpenAI API, AWS SageMaker endpoints · port 8237 · [Repo](https://github.com/packtpublishing/llm-engineers-handbook) · [🌐 Site ↗](https://www.packtpub.com/en-us/product/llm-engineers-handbook-9781836200062) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/llm-engineers-handbook/)</sub>
+<sub>Needs PyTorch, scikit-learn · [Repo](https://github.com/rasbt/machine-learning-book) · [📖 Docs ↗](https://github.com/rasbt/machine-learning-book/blob/6971f9f476b868aae4c4479466b6e7f88b67c68b/ch01/README.md) · [🌐 Site ↗](https://www.packtpub.com/product/machine-learning-with-pytorch-and-scikit-learn/9781801819312) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/machine-learning-book/)</sub>
 
-<a name="llm-master"></a>
-### #&#8288;117 [llm-master](https://github.com/youngyangyang04/llm-master) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: weak (22) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Nov 2026</sub>
+<a name="coursera-deep-learning-specialization"></a>
+### #&#8288;124 [coursera-deep-learning-specialization](https://github.com/amanchadha/coursera-deep-learning-specialization) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: popular (52) · Freshness: recent (68) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 4.4k · no license · Jun 2026</sub>
 
-**Chinese-language study roadmap and articles for LLM application development.**
+**Jupyter notebooks for Andrew Ng’s Deep Learning Specialization.**
 
-About 187 Chinese-language articles arranged as a six-stage path: model API calls, RAG, agents, production deployment, Transformer internals, and interview prep. It is documentation with project briefs, not runnable software. Content comes from the Kamacoder LLM notes column, and the README also promotes a paid training camp.
+This repository collects programming assignment and quiz solutions from all five courses in Andrew Ng’s Coursera specialization. It follows the April 2021 update to TensorFlow 2, with notebooks that progress from NumPy implementations of neural networks to YOLO object detection and transformer-based question answering.
 
-- **+** Staged roadmap with a deliverable project and completion criteria per stage
-- **+** Covers RAG, agents, fine-tuning, vLLM/SGLang deployment and a hand-written Transformer
-- **+** Includes interview question banks and real company interview write-ups
-- **+** MIT license; README lists last content sync as 2026-11-11
-- **−** Written in Chinese only
-- **−** Mostly prose; README shows no runnable code or setup steps
-- **−** Promotes a paid training camp and a WeChat account
-- **−** Explicitly not aimed at model research or large-scale pretraining
+- **+** NBViewer links let readers inspect assignment notebooks in a browser.
+- **+** Includes quiz solutions for all five courses, including the project structure case studies.
+- **+** Covers gradient checking, MobileNet transfer learning, and attention-based machine translation.
+- **−** The course on structuring machine learning projects has quizzes only.
+- **−** Local setup requires downloading VGG-19 data and extracting model and dataset archives.
 
-<sub>no GPU · [Repo](https://github.com/youngyangyang04/llm-master) · [🌐 Site ↗](https://notes.kamacoder.com/llm/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/llm-master/)</sub>
+<sub>Needs NumPy, TensorFlow 2, Keras · [Repo](https://github.com/amanchadha/coursera-deep-learning-specialization) · [📖 Docs ↗](https://aman.ai/) · [🌐 Site ↗](https://www.coursera.org/specializations/deep-learning) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/coursera-deep-learning-specialization/)</sub>
 
 <a name="llm-universe"></a>
-### #&#8288;118 [llm-universe](https://github.com/datawhalechina/llm-universe) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: popular (78) · Freshness: recent (70) · Maintenance: weak (20) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 14k · no license · Nov 2026</sub>
+### #&#8288;125 [llm-universe](https://github.com/datawhalechina/llm-universe) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: popular (79) · Freshness: recent (70) · Maintenance: weak (20) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 14k · no license · Nov 2026</sub>
 
 **Chinese-language course on building a RAG knowledge-base assistant with LLM APIs.**
 
@@ -2086,7 +2194,7 @@ A Jupyter Notebook tutorial from Datawhale that walks beginners through building
 <sub>no GPU · Needs Python 3.8+, LangChain, Streamlit, LLM provider API keys · Models: OpenAI GPT, Baidu Wenxin, iFlytek Spark, Zhipu GLM · [Repo](https://github.com/datawhalechina/llm-universe) · [📖 Docs ↗](https://datawhalechina.github.io/llm-universe/) · [🌐 Site ↗](https://datawhalechina.github.io/llm-universe/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/llm-universe/)</sub>
 
 <a name="mlkit"></a>
-### #&#8288;119 [googlesamples/mlkit](https://github.com/googlesamples/mlkit) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: known (49) · Freshness: recent (70) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.3k · Apache-2.0 · Oct 2026</sub>
+### #&#8288;126 [googlesamples/mlkit](https://github.com/googlesamples/mlkit) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: known (50) · Freshness: recent (70) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.3k · Apache-2.0 · Oct 2026</sub>
 
 **Android and iOS quickstart apps for Google's ML Kit on-device APIs.**
 
@@ -2102,7 +2210,7 @@ Sample apps showing how to call the ML Kit APIs from Android and iOS. The README
 <sub>Needs ML Kit SDK, Android, iOS · [Repo](https://github.com/googlesamples/mlkit) · [📖 Docs ↗](https://developers.google.com/ml-kit) · [🌐 Site ↗](https://developers.google.com/ml-kit) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mlkit/)</sub>
 
 <a name="devops-ai-guidelines"></a>
-### #&#8288;120 [devops-ai-guidelines](https://github.com/versuscontrol/devops-ai-guidelines) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: weak (20) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Nov 2026</sub>
+### #&#8288;127 [devops-ai-guidelines](https://github.com/versuscontrol/devops-ai-guidelines) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: weak (20) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Nov 2026</sub>
 
 **Written guides for DevOps engineers learning to build and adopt AI agents.**
 
@@ -2120,7 +2228,7 @@ A Markdown collection of tutorials and team guidelines for DevOps engineers movi
 <sub>no GPU · [Repo](https://github.com/versuscontrol/devops-ai-guidelines) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/devops-ai-guidelines/)</sub>
 
 <a name="python-machine-learning-book"></a>
-### #&#8288;121 [python-machine-learning-book](https://github.com/rasbt/python-machine-learning-book) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: popular (76) · Freshness: recent (58) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · MIT · Jul 2026</sub>
+### #&#8288;128 [python-machine-learning-book](https://github.com/rasbt/python-machine-learning-book) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: popular (77) · Freshness: recent (58) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · MIT · Jul 2026</sub>
 
 **Jupyter notebooks for the first edition of Python Machine Learning.**
 
@@ -2137,7 +2245,7 @@ Code companion to the 1st edition (2015) of Sebastian Raschka's Python Machine L
 <sub>GPU optional · Needs Python, Jupyter Notebook, NumPy, scikit-learn, Theano, Flask · [Repo](https://github.com/rasbt/python-machine-learning-book) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/python-machine-learning-book/)</sub>
 
 <a name="how-to-build-a-coding-agent"></a>
-### #&#8288;122 [how-to-build-a-coding-agent](https://github.com/ghuntley/how-to-build-a-coding-agent) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: popular (59) · Freshness: active (100) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 5.9k · no license · Oct 2026</sub>
+### #&#8288;129 [how-to-build-a-coding-agent](https://github.com/ghuntley/how-to-build-a-coding-agent) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 5.9k · no license · Oct 2026</sub>
 
 **Go workshop that builds a Claude-based coding agent in six steps.**
 
@@ -2155,7 +2263,7 @@ A tutorial repo with six runnable Go programs, from a basic Claude chat loop to 
 <sub>no GPU · Needs Go 1.24.2+, Anthropic API key, ripgrep · Models: Anthropic Claude · [Repo](https://github.com/ghuntley/how-to-build-a-coding-agent) · [🌐 Site ↗](https://ghuntley.com/agent/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/how-to-build-a-coding-agent/)</sub>
 
 <a name="build-your-own-openclaw"></a>
-### #&#8288;123 [build-your-own-openclaw](https://github.com/czl9707/build-your-own-openclaw) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Nov 2026</sub>
+### #&#8288;130 [build-your-own-openclaw](https://github.com/czl9707/build-your-own-openclaw) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Nov 2026</sub>
 
 **Step-by-step Python tutorial building a lightweight OpenClaw-style agent.**
 
@@ -2173,7 +2281,7 @@ A tutorial repository with 18 progressive steps, each with a README on design de
 <sub>no GPU · Needs LiteLLM, LLM provider API key · Models: LiteLLM providers · [Repo](https://github.com/czl9707/build-your-own-openclaw) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/build-your-own-openclaw/)</sub>
 
 <a name="nndl-practice"></a>
-### #&#8288;124 [nndl-practice](https://github.com/nndl/nndl-practice) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: known (42) · Freshness: active (100) · Maintenance: weak (20) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 3.6k · no license · Sep 2026</sub>
+### #&#8288;131 [nndl-practice](https://github.com/nndl/nndl-practice) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: known (43) · Freshness: active (100) · Maintenance: weak (20) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 3.6k · no license · Sep 2026</sub>
 
 **PyTorch notebooks for a Chinese deep learning textbook, from tensors to LLM agents.**
 
@@ -2191,7 +2299,7 @@ Companion code for 邱锡鹏's 神经网络与深度学习：案例与实践 (2n
 <sub>GPU optional · Needs Python 3.11+, PyTorch 2.7+, torchvision, Jupyter, pytest · Models: LeNet-5, ResNet, LSTM, Transformer, GCN · [Repo](https://github.com/nndl/nndl-practice) · [📖 Docs ↗](https://github.com/nndl/nndl-practice/blob/main/pytorch/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/nndl-practice/)</sub>
 
 <a name="large-language-model-notebooks-course"></a>
-### #&#8288;125 [large-language-model-notebooks-course](https://github.com/peremartra/large-language-model-notebooks-course) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Sep 2026</sub>
+### #&#8288;132 [large-language-model-notebooks-course](https://github.com/peremartra/large-language-model-notebooks-course) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Sep 2026</sub>
 
 **Notebook course on building LLM apps with OpenAI, LangChain, Hugging Face.**
 
@@ -2208,44 +2316,8 @@ A free course of Colab and Kaggle notebooks, each paired with a Medium article. 
 
 <sub>GPU optional · Needs OpenAI API, Google Colab, Kaggle, LangChain, ChromaDB, LangSmith · Models: OpenAI GPT-3.5, Hugging Face Transformers, Llama 2, GPT-J, T5 · [Repo](https://github.com/peremartra/large-language-model-notebooks-course) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/large-language-model-notebooks-course/)</sub>
 
-<a name="llm-course"></a>
-### #&#8288;126 [llm-course](https://github.com/mlabonne/llm-course) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: widely used (98) · Freshness: quiet (23) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 85k · Apache-2.0 · Feb 2026</sub>
-
-**Free LLM course with roadmaps and Colab notebooks for fine-tuning and quantization.**
-
-A three-part course covering LLM fundamentals (math, Python, neural networks), an LLM Scientist track on building models, and an LLM Engineer track on building and deploying applications. It pairs roadmaps and curated links with Colab notebooks and articles on fine-tuning (Unsloth, ORPO, DPO, QLoRA, Axolotl), quantization (GGUF, GPTQ, EXL2) and model merging with MergeKit.
-
-- **+** Runnable Colab notebooks for fine-tuning, quantization and merging, most with a linked article
-- **+** Separate tracks for fundamentals, model building and application deployment
-- **+** Quantization notebooks cover GGUF, GPTQ, EXL2, AWQ and HQQ
-- **+** Free to use under Apache-2.0
-- **−** Mostly curated external links rather than self-contained lessons
-- **−** Several notebooks target older models such as Llama 2 and Mistral-7b
-- **−** Notebooks run on Google Colab or RunPod, not a documented local setup
-- **−** Coverage reflects one author's selection of topics and resources
-
-<sub>GPU optional · Needs Google Colab, RunPod, Hugging Face · Models: Llama 3.1, Llama 3, Llama 2, Mistral-7b, CodeLlama · [Repo](https://github.com/mlabonne/llm-course) · [📖 Docs ↗](https://deepwiki.com/mlabonne/llm-course/) · [🌐 Site ↗](https://mlabonne.github.io/blog) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/llm-course/)</sub>
-
-<a name="pyprobml"></a>
-### #&#8288;127 [pyprobml](https://github.com/probml/pyprobml) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: popular (65) · Freshness: quiet (21) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.2k · MIT · Feb 2026</sub>
-
-**Notebooks that reproduce figures from the Probabilistic Machine Learning books.**
-
-Python 3 Jupyter notebooks that regenerate the figures in "Probabilistic Machine Learning: An Introduction" (book 1) and "Advanced Topics" (book 2). Code uses numpy, scipy, matplotlib and sklearn, with JAX in much of book 2 and TensorFlow 2 or Torch in parts of book 1. The repo has been in maintenance mode since September 2022.
-
-- **+** Notebooks organized by chapter for both book 1 and book 2
-- **+** Runs in Colab with free GPU/TPU; Colab intro notebook included
-- **+** Status dashboards show which figure notebooks currently run
-- **+** Shared plotting helpers live in the separate probml-utils package
-- **−** Maintenance mode since September 2022; last release 2022-05-05
-- **−** Tied to the books; not a standalone library or course
-- **−** JAX, TensorFlow and Torch must be installed manually first
-- **−** No Docker setup; local install is a requirements.txt plus manual steps
-
-<sub>GPU optional · Needs JAX, TensorFlow 2, Torch, numpy, scipy, matplotlib, scikit-learn · [Repo](https://github.com/probml/pyprobml) · [📖 Docs ↗](https://probml.github.io/notebooks) · [🌐 Site ↗](https://probml.github.io/pml-book/book1.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pyprobml/)</sub>
-
 <a name="machine-learning-refined"></a>
-### #&#8288;128 [machine-learning-refined](https://github.com/neonwatty/machine-learning-refined) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: niche (29) · Freshness: active (85) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · custom license · Oct 2026</sub>
+### #&#8288;133 [machine-learning-refined](https://github.com/neonwatty/machine-learning-refined) <sub>score [37](../README.md#-how-we-rank "Score 37/100. Adoption: niche (30) · Freshness: active (85) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · custom license · Oct 2026</sub>
 
 **Textbook notebooks for learning machine learning by implementing it from scratch.**
 
@@ -2262,8 +2334,60 @@ Companion repository to the 2nd edition of the textbook Machine Learning Refined
 
 <sub>no GPU · Docker + Compose · Needs Jupyter, Python, Google Colab (optional) · [Repo](https://github.com/neonwatty/machine-learning-refined) · [📖 Docs ↗](https://www.mlrefined.com/resources) · [🌐 Site ↗](https://www.mlrefined.com/learn) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/machine-learning-refined/)</sub>
 
+<a name="llm-course"></a>
+### #&#8288;134 [llm-course](https://github.com/mlabonne/llm-course) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: widely used (98) · Freshness: quiet (23) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 85k · Apache-2.0 · Feb 2026</sub>
+
+**Free LLM course with roadmaps and Colab notebooks for fine-tuning and quantization.**
+
+A three-part course covering LLM fundamentals (math, Python, neural networks), an LLM Scientist track on building models, and an LLM Engineer track on building and deploying applications. It pairs roadmaps and curated links with Colab notebooks and articles on fine-tuning (Unsloth, ORPO, DPO, QLoRA, Axolotl), quantization (GGUF, GPTQ, EXL2) and model merging with MergeKit.
+
+- **+** Runnable Colab notebooks for fine-tuning, quantization and merging, most with a linked article
+- **+** Separate tracks for fundamentals, model building and application deployment
+- **+** Quantization notebooks cover GGUF, GPTQ, EXL2, AWQ and HQQ
+- **+** Free to use under Apache-2.0
+- **−** Mostly curated external links rather than self-contained lessons
+- **−** Several notebooks target older models such as Llama 2 and Mistral-7b
+- **−** Notebooks run on Google Colab or RunPod, not a documented local setup
+- **−** Coverage reflects one author's selection of topics and resources
+
+<sub>GPU optional · Needs Google Colab, RunPod, Hugging Face · Models: Llama 3.1, Llama 3, Llama 2, Mistral-7b, CodeLlama · [Repo](https://github.com/mlabonne/llm-course) · [📖 Docs ↗](https://deepwiki.com/mlabonne/llm-course/) · [🌐 Site ↗](https://mlabonne.github.io/blog) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/llm-course/)</sub>
+
+<a name="fun-rec"></a>
+### #&#8288;135 [fun-rec](https://github.com/datawhalechina/fun-rec) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: popular (66) · Freshness: recent (75) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 7.5k · no license · Jun 2026</sub>
+
+**Chinese-language textbook on recommender systems, from cascades to generative models.**
+
+An online book (小麦书) on recommender algorithms in two parts. The first covers the cascade pipeline: collaborative filtering, vector and sequence recall, feature crossing, multi-task and multi-scenario ranking, and re-ranking. The second covers generative recommendation (HSTU, OneRec, reasoning and diffusion models) and ends with a production system project. The README gives no setup or run instructions.
+
+- **+** Covers the path from collaborative filtering to generative recommenders such as HSTU and OneRec
+- **+** Final chapter walks through building a production recommender system
+- **+** Re-ranking, multi-objective and multi-scenario ranking are covered alongside recall
+- **−** Main README is in Chinese; English version is a separate file
+- **−** Under active development, and Pull Requests are not accepted
+- **−** CC BY-NC-SA 4.0 license bars commercial use
+
+<sub>[Repo](https://github.com/datawhalechina/fun-rec) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/fun-rec/)</sub>
+
+<a name="pyprobml"></a>
+### #&#8288;136 [pyprobml](https://github.com/probml/pyprobml) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: popular (65) · Freshness: quiet (21) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.2k · MIT · Feb 2026</sub>
+
+**Notebooks that reproduce figures from the Probabilistic Machine Learning books.**
+
+Python 3 Jupyter notebooks that regenerate the figures in "Probabilistic Machine Learning: An Introduction" (book 1) and "Advanced Topics" (book 2). Code uses numpy, scipy, matplotlib and sklearn, with JAX in much of book 2 and TensorFlow 2 or Torch in parts of book 1. The repo has been in maintenance mode since September 2022.
+
+- **+** Notebooks organized by chapter for both book 1 and book 2
+- **+** Runs in Colab with free GPU/TPU; Colab intro notebook included
+- **+** Status dashboards show which figure notebooks currently run
+- **+** Shared plotting helpers live in the separate probml-utils package
+- **−** Maintenance mode since September 2022; last release 2022-05-05
+- **−** Tied to the books; not a standalone library or course
+- **−** JAX, TensorFlow and Torch must be installed manually first
+- **−** No Docker setup; local install is a requirements.txt plus manual steps
+
+<sub>GPU optional · Needs JAX, TensorFlow 2, Torch, numpy, scipy, matplotlib, scikit-learn · [Repo](https://github.com/probml/pyprobml) · [📖 Docs ↗](https://probml.github.io/notebooks) · [🌐 Site ↗](https://probml.github.io/pml-book/book1.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pyprobml/)</sub>
+
 <a name="machine-learning-visualized"></a>
-### #&#8288;129 [machine-learning-visualized](https://github.com/gavinkhung/machine-learning-visualized) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: niche (26) · Freshness: active (94) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · MIT · Aug 2026</sub>
+### #&#8288;137 [machine-learning-visualized](https://github.com/gavinkhung/machine-learning-visualized) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: niche (27) · Freshness: active (94) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · MIT · Aug 2026</sub>
 
 **Jupyter Book deriving and animating classic ML algorithms from first principles.**
 
@@ -2281,7 +2405,7 @@ Build configuration for the ml-visualized.com Jupyter Book, which collects noteb
 <sub>no GPU · Docker + Compose · Needs Jupyter Book, Marimo, Docker (optional), MacTeX (EPUB build only) · [Repo](https://github.com/gavinkhung/machine-learning-visualized) · [🌐 Site ↗](https://ml-visualized.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/machine-learning-visualized/)</sub>
 
 <a name="the-little-book-of-ml-metrics"></a>
-### #&#8288;130 [the-little-book-of-ml-metrics](https://github.com/nannyml/the-little-book-of-ml-metrics) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: niche (2) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 1.0k · no license · Nov 2026</sub>
+### #&#8288;138 [the-little-book-of-ml-metrics](https://github.com/nannyml/the-little-book-of-ml-metrics) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: niche (2) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 1.0k · no license · Nov 2026</sub>
 
 **Open-source handbook explaining ML metrics, from accuracy to obscure ones.**
 
@@ -2297,8 +2421,26 @@ A reference book on machine learning metrics, kept as a Jupyter Notebook repo wi
 
 <sub>no GPU · [Repo](https://github.com/nannyml/the-little-book-of-ml-metrics) · [🌐 Site ↗](https://www.nannyml.com/metrics) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/the-little-book-of-ml-metrics/)</sub>
 
+<a name="context-engineering"></a>
+### #&#8288;139 [context-engineering](https://github.com/jasontang-ai/context-engineering) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: popular (72) · Freshness: slowing (31) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.3k · MIT · Feb 2026</sub>
+
+**Handbook and code examples for designing what goes into an LLM's context.**
+
+A course-style repository on context engineering: markdown theory, Python walkthroughs, YAML templates and example projects, ordered from single prompts to memory, multi-agent setups and field-theory ideas. It also ships command files for coding agents such as Claude Code and Gemini CLI. The README summarizes recent papers (MEM1, IBM cognitive tools) and is not an installable library.
+
+- **+** Progressive path: foundations, zero-to-hero guides, templates, examples, reference
+- **+** Runnable Python walkthrough and copy-paste YAML templates
+- **+** Links primary sources, including the 1400-paper context engineering survey
+- **+** Includes agent command files for Claude Code, Codex, Gemini CLI and others
+- **−** Course is described as under construction; some sections may be incomplete
+- **−** Not a library or tool; nothing to install or import
+- **−** Speculative framing (quantum semantics, neural fields) mixed with practical material
+- **−** No tagged releases and no stated dependencies or tested model list
+
+<sub>[Repo](https://github.com/jasontang-ai/context-engineering) · [📖 Docs ↗](https://deepwiki.com/davidkimai/Context-Engineering) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/context-engineering/)</sub>
+
 <a name="transformer-explainer"></a>
-### #&#8288;131 [transformer-explainer](https://github.com/poloclub/transformer-explainer) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: popular (70) · Freshness: slowing (47) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.3k · MIT · Jun 2026</sub>
+### #&#8288;140 [transformer-explainer](https://github.com/poloclub/transformer-explainer) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: popular (71) · Freshness: slowing (47) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.3k · MIT · Jun 2026</sub>
 
 **Interactive browser visualization of how GPT-2 predicts the next token.**
 
@@ -2315,24 +2457,8 @@ Transformer Explainer runs a live GPT-2 model in the browser and shows the inter
 
 <sub>no GPU · Needs Node.js 20+, npm 10+ · Models: GPT-2 · port 5173 · [Repo](https://github.com/poloclub/transformer-explainer) · [▶️ Demo ↗](http://poloclub.github.io/transformer-explainer) · [🌐 Site ↗](http://poloclub.github.io/transformer-explainer) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/transformer-explainer/)</sub>
 
-<a name="fun-rec"></a>
-### #&#8288;132 [fun-rec](https://github.com/datawhalechina/fun-rec) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: popular (66) · Freshness: recent (75) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 7.5k · no license · Jun 2026</sub>
-
-**Chinese-language textbook on recommender systems, from cascades to generative models.**
-
-An online book (小麦书) on recommender algorithms in two parts. The first covers the cascade pipeline: collaborative filtering, vector and sequence recall, feature crossing, multi-task and multi-scenario ranking, and re-ranking. The second covers generative recommendation (HSTU, OneRec, reasoning and diffusion models) and ends with a production system project. The README gives no setup or run instructions.
-
-- **+** Covers the path from collaborative filtering to generative recommenders such as HSTU and OneRec
-- **+** Final chapter walks through building a production recommender system
-- **+** Re-ranking, multi-objective and multi-scenario ranking are covered alongside recall
-- **−** Main README is in Chinese; English version is a separate file
-- **−** Under active development, and Pull Requests are not accepted
-- **−** CC BY-NC-SA 4.0 license bars commercial use
-
-<sub>[Repo](https://github.com/datawhalechina/fun-rec) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/fun-rec/)</sub>
-
 <a name="hello-claw"></a>
-### #&#8288;133 [hello-claw](https://github.com/datawhalechina/hello-claw) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: niche (27) · Freshness: active (100) · Maintenance: weak (21) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 2.2k · no license · Nov 2026</sub>
+### #&#8288;141 [hello-claw](https://github.com/datawhalechina/hello-claw) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: niche (28) · Freshness: active (100) · Maintenance: weak (21) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 2.2k · no license · Nov 2026</sub>
 
 **Chinese-language course on installing, using and extending OpenClaw.**
 
@@ -2350,7 +2476,7 @@ A Chinese-language course (with English and Japanese READMEs) on OpenClaw, a com
 <sub>no GPU · Needs OpenClaw, Node.js · [Repo](https://github.com/datawhalechina/hello-claw) · [📖 Docs ↗](https://datawhalechina.github.io/hello-claw/) · [🌐 Site ↗](https://datawhalechina.github.io/hello-claw/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/hello-claw/)</sub>
 
 <a name="frontier-evals"></a>
-### #&#8288;134 [frontier-evals](https://github.com/openai/frontier-evals) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Oct 2026</sub>
+### #&#8288;142 [frontier-evals](https://github.com/openai/frontier-evals) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: niche (11) · Freshness: active (100) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Oct 2026</sub>
 
 **Eval code for paper replication, freelance coding and smart contract security.**
 
@@ -2365,26 +2491,8 @@ Python repository with three separate benchmarks for frontier models: PaperBench
 
 <sub>Needs uv · [Repo](https://github.com/openai/frontier-evals) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/frontier-evals/)</sub>
 
-<a name="context-engineering"></a>
-### #&#8288;135 [context-engineering](https://github.com/jasontang-ai/context-engineering) <sub>score [34](../README.md#-how-we-rank "Score 34/100. Adoption: popular (71) · Freshness: slowing (31) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.3k · MIT · Feb 2026</sub>
-
-**Handbook and code examples for designing what goes into an LLM's context.**
-
-A course-style repository on context engineering: markdown theory, Python walkthroughs, YAML templates and example projects, ordered from single prompts to memory, multi-agent setups and field-theory ideas. It also ships command files for coding agents such as Claude Code and Gemini CLI. The README summarizes recent papers (MEM1, IBM cognitive tools) and is not an installable library.
-
-- **+** Progressive path: foundations, zero-to-hero guides, templates, examples, reference
-- **+** Runnable Python walkthrough and copy-paste YAML templates
-- **+** Links primary sources, including the 1400-paper context engineering survey
-- **+** Includes agent command files for Claude Code, Codex, Gemini CLI and others
-- **−** Course is described as under construction; some sections may be incomplete
-- **−** Not a library or tool; nothing to install or import
-- **−** Speculative framing (quantum semantics, neural fields) mixed with practical material
-- **−** No tagged releases and no stated dependencies or tested model list
-
-<sub>[Repo](https://github.com/jasontang-ai/context-engineering) · [📖 Docs ↗](https://deepwiki.com/davidkimai/Context-Engineering) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/context-engineering/)</sub>
-
 <a name="reinforcement-learning"></a>
-### #&#8288;136 [reinforcement-learning](https://github.com/rlcode/reinforcement-learning) <sub>score [34](../README.md#-how-we-rank "Score 34/100. Adoption: known (43) · Freshness: recent (69) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.7k · MIT · Jun 2026</sub>
+### #&#8288;143 [reinforcement-learning](https://github.com/rlcode/reinforcement-learning) <sub>score [34](../README.md#-how-we-rank "Score 34/100. Adoption: known (44) · Freshness: recent (69) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.7k · MIT · Jun 2026</sub>
 
 **PyTorch reference implementations of classic and deep RL algorithms, one file each.**
 
@@ -2401,8 +2509,26 @@ A set of single-file PyTorch implementations of reinforcement learning algorithm
 
 <sub>GPU optional · Needs Python 3.11, uv, PyTorch, gymnasium, pygame, Weights & Biases (optional) · [Repo](https://github.com/rlcode/reinforcement-learning) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/reinforcement-learning/)</sub>
 
+<a name="drl-zh"></a>
+### #&#8288;144 [drl-zh](https://github.com/alessiodm/drl-zh) <sub>score [34](../README.md#-how-we-rank "Score 34/100. Adoption: niche (29) · Freshness: recent (73) · Maintenance: weak (0) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · MIT · May 2026</sub>
+
+**Hands-on deep reinforcement learning course in exercise notebooks.**
+
+A course of Jupyter notebooks (00 to 18) where you implement RL algorithms yourself, from MDPs and DQN through PPO, AlphaZero-style MCTS, RLHF/DPO/GRPO, Dreamer and MAML. Root notebooks have guided TODO sections, and the solution/ folder holds complete versions. A Docker workspace bundles code-server and a VS Code extension that gives hints using your own LLM key.
+
+- **+** Exercise notebooks with TODOs plus full solutions in solution/
+- **+** Covers classic RL through RLHF, Decision Transformers, world models and meta-learning
+- **+** Docker compose workspace with CPU-only and NVIDIA GPU variants
+- **+** Companion extension gives Socratic hints via Gemini, OpenAI, Anthropic or Groq
+- **−** Assumes comfort with PyTorch, probability, linear algebra and derivatives
+- **−** Native setup requires Python >=3.13,<3.14
+- **−** AI Companion needs your own LLM API key
+- **−** Recommended browser for the workspace is Chromium-based only
+
+<sub>GPU optional · Docker + Compose · Needs Docker, Git, Python 3.13, LLM API key (optional, for AI Companion) · Models: Gemini, OpenAI, Anthropic, Groq · port 8080 · [Repo](https://github.com/alessiodm/drl-zh) · [🌐 Site ↗](https://drlzh.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/drl-zh/)</sub>
+
 <a name="e2b-cookbook"></a>
-### #&#8288;137 [e2b-cookbook](https://github.com/e2b-dev/e2b-cookbook) <sub>score [34](../README.md#-how-we-rank "Score 34/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 1.4k · no license · Nov 2026</sub>
+### #&#8288;145 [e2b-cookbook](https://github.com/e2b-dev/e2b-cookbook) <sub>score [34](../README.md#-how-we-rank "Score 34/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 1.4k · no license · Nov 2026</sub>
 
 **Runnable examples for running LLM-generated code in E2B sandboxes.**
 
@@ -2420,7 +2546,7 @@ A collection of Python and TypeScript examples for the E2B SDK. They cover code 
 <sub>no GPU · Needs E2B API key, LLM provider API keys (OpenAI, Anthropic, etc.), Node.js/npm, Python with uv or Poetry · Models: OpenAI, Anthropic Claude, Mistral Codestral, Groq Llama 3, Fireworks AI · [Repo](https://github.com/e2b-dev/e2b-cookbook) · [📖 Docs ↗](https://e2b.dev/docs) · [🌐 Site ↗](https://e2b.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/e2b-cookbook/)</sub>
 
 <a name="ai-agents-the-definitive-guide"></a>
-### #&#8288;138 [ai-agents-the-definitive-guide](https://github.com/nicolepcx/ai-agents-the-definitive-guide) <sub>score [33](../README.md#-how-we-rank "Score 33/100. Adoption: known (38) · Freshness: active (87) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 3.1k · no license · Aug 2026</sub>
+### #&#8288;146 [ai-agents-the-definitive-guide](https://github.com/nicolepcx/ai-agents-the-definitive-guide) <sub>score [33](../README.md#-how-we-rank "Score 33/100. Adoption: known (39) · Freshness: active (87) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 3.1k · no license · Aug 2026</sub>
 
 **Notebooks accompanying the O'Reilly book on building and deploying AI agents.**
 
@@ -2437,26 +2563,8 @@ Companion code for the O'Reilly book "AI Agents - The Definitive Guide", organiz
 
 <sub>Needs Google Colab, LangGraph, E2B, Composio, Langfuse, LangSmith, LlamaFirewall · [Repo](https://github.com/nicolepcx/ai-agents-the-definitive-guide) · [🌐 Site ↗](https://ai-agents-the-definitive-guide.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ai-agents-the-definitive-guide/)</sub>
 
-<a name="drl-zh"></a>
-### #&#8288;139 [drl-zh](https://github.com/alessiodm/drl-zh) <sub>score [33](../README.md#-how-we-rank "Score 33/100. Adoption: niche (28) · Freshness: recent (73) · Maintenance: weak (0) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · MIT · May 2026</sub>
-
-**Hands-on deep reinforcement learning course in exercise notebooks.**
-
-A course of Jupyter notebooks (00 to 18) where you implement RL algorithms yourself, from MDPs and DQN through PPO, AlphaZero-style MCTS, RLHF/DPO/GRPO, Dreamer and MAML. Root notebooks have guided TODO sections, and the solution/ folder holds complete versions. A Docker workspace bundles code-server and a VS Code extension that gives hints using your own LLM key.
-
-- **+** Exercise notebooks with TODOs plus full solutions in solution/
-- **+** Covers classic RL through RLHF, Decision Transformers, world models and meta-learning
-- **+** Docker compose workspace with CPU-only and NVIDIA GPU variants
-- **+** Companion extension gives Socratic hints via Gemini, OpenAI, Anthropic or Groq
-- **−** Assumes comfort with PyTorch, probability, linear algebra and derivatives
-- **−** Native setup requires Python >=3.13,<3.14
-- **−** AI Companion needs your own LLM API key
-- **−** Recommended browser for the workspace is Chromium-based only
-
-<sub>GPU optional · Docker + Compose · Needs Docker, Git, Python 3.13, LLM API key (optional, for AI Companion) · Models: Gemini, OpenAI, Anthropic, Groq · port 8080 · [Repo](https://github.com/alessiodm/drl-zh) · [🌐 Site ↗](https://drlzh.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/drl-zh/)</sub>
-
 <a name="llm-trading-lab"></a>
-### #&#8288;140 [llm-trading-lab](https://github.com/luckyone7777/llm-trading-lab) <sub>score [32](../README.md#-how-we-rank "Score 32/100. Adoption: popular (66) · Freshness: recent (73) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 7.6k · no license · Jun 2026</sub>
+### #&#8288;147 [llm-trading-lab](https://github.com/luckyone7777/llm-trading-lab) <sub>score [32](../README.md#-how-we-rank "Score 32/100. Adoption: popular (67) · Freshness: recent (73) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 7.6k · no license · Jun 2026</sub>
 
 **Logs of a live ChatGPT-managed micro-cap stock portfolio, with analysis scripts.**
 
@@ -2473,7 +2581,7 @@ A research repository recording a six-month, real-money experiment in which Chat
 <sub>no GPU · Needs Python 3.11+, pandas, yfinance, Stooq, Matplotlib · Models: ChatGPT · [Repo](https://github.com/luckyone7777/llm-trading-lab) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/llm-trading-lab/)</sub>
 
 <a name="practicalai-cn"></a>
-### #&#8288;141 [practicalai-cn](https://github.com/mleveryday/practicalai-cn) <sub>score [32](../README.md#-how-we-rank "Score 32/100. Adoption: popular (64) · Freshness: slowing (43) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.9k · MIT · Apr 2026</sub>
+### #&#8288;148 [practicalai-cn](https://github.com/mleveryday/practicalai-cn) <sub>score [32](../README.md#-how-we-rank "Score 32/100. Adoption: popular (65) · Freshness: slowing (43) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.9k · MIT · Apr 2026</sub>
 
 **Chinese translation of practicalAI machine learning notebooks using PyTorch.**
 
@@ -2490,26 +2598,8 @@ A Chinese-language fork of Goku Mohandas's practicalAI course: Jupyter notebooks
 
 <sub>Needs Google Colab, PyTorch, Jupyter · [Repo](https://github.com/mleveryday/practicalai-cn) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/practicalai-cn/)</sub>
 
-<a name="notebooks"></a>
-### #&#8288;142 [roboflow/notebooks](https://github.com/roboflow/notebooks) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: popular (72) · Freshness: recent (64) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 9.8k · no license · Aug 2026</sub>
-
-**Jupyter notebooks for computer vision models, with Colab and Kaggle links.**
-
-A collection of 61 Jupyter notebooks from Roboflow covering computer vision tasks: object detection, segmentation, tracking, OCR, keypoints and JSON data extraction. Each notebook targets a specific model such as RF-DETR, YOLO26, YOLOv12, SAM3, Qwen2.5-VL, Qwen3-VL, PaliGemma 2 or Gemini, and links to Colab, Kaggle, a paper and often a video or blog post.
-
-- **+** Each notebook opens directly in Colab or Kaggle, so no local setup is needed
-- **+** Covers fine-tuning and zero-shot use for detection, segmentation, OCR and tracking
-- **+** Many entries link to the upstream repo, arXiv paper, blog post or YouTube walkthrough
-- **+** Recent additions include RF-DETR keypoints, YOLO26, SAM3 and Qwen3-VL
-- **−** No license detected in the repository metadata
-- **−** Last tagged release is from 2022-12, so versions are not pinned by release
-- **−** Some notebooks call hosted APIs such as Gemini, which need external keys
-- **−** Centered on Roboflow's ecosystem and datasets; not a general ML course
-
-<sub>GPU optional · Needs Google Colab or Kaggle, Google Gemini API (some notebooks) · Models: RF-DETR, YOLO26, YOLOv12, YOLOE, SAM3 · [Repo](https://github.com/roboflow/notebooks) · [📖 Docs ↗](https://docs.roboflow.com) · [🌐 Site ↗](https://roboflow.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/notebooks/)</sub>
-
 <a name="generative-ai-with-langchain"></a>
-### #&#8288;143 [generative_ai_with_langchain](https://github.com/benman1/generative_ai_with_langchain) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: niche (13) · Freshness: active (92) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Aug 2026</sub>
+### #&#8288;149 [generative_ai_with_langchain](https://github.com/benman1/generative_ai_with_langchain) <sub>score [32](../README.md#-how-we-rank "Score 32/100. Adoption: niche (14) · Freshness: active (92) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Aug 2026</sub>
 
 **Companion code for the Packt book on LangChain and LangGraph apps.**
 
@@ -2526,44 +2616,26 @@ Code repository for the second edition of "Generative AI with LangChain" by Ben 
 
 <sub>Docker · Needs Python 3.12+ (v1 branch), LLM provider API keys · Models: OpenAI, Anthropic, Google Gemini, Mistral, DeepSeek · [Repo](https://github.com/benman1/generative_ai_with_langchain) · [🌐 Site ↗](https://www.packtpub.com/en-us/product/generative-ai-with-langchain-second-edition-9781837022014) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/generative-ai-with-langchain/)</sub>
 
-<a name="dl-hub"></a>
-### #&#8288;144 [dl-hub](https://github.com/skygazer42/dl-hub) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: niche (5) · Freshness: active (98) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Aug 2026</sub>
+<a name="notebooks"></a>
+### #&#8288;150 [roboflow/notebooks](https://github.com/roboflow/notebooks) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: popular (73) · Freshness: recent (64) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 9.8k · no license · Aug 2026</sub>
 
-**PyTorch course with 339 runnable deep learning lessons and a model registry.**
+**Jupyter notebooks for computer vision models, with Colab and Kaggle links.**
 
-DL-Hub is a Python/PyTorch learning repository with 339 lessons across eight tracks: foundations, vision, NLP, GNN, point cloud, generative, LLM and multimodal. Lessons share one training scaffold (seed, device, output directory) and run offline with synthetic data or `--dataset fake`. It also ships a local Model Zoo of 8611 registered build IDs, 31 NumPy ML algorithms and hand-written optimizers.
+A collection of 61 Jupyter notebooks from Roboflow covering computer vision tasks: object detection, segmentation, tracking, OCR, keypoints and JSON data extraction. Each notebook targets a specific model such as RF-DETR, YOLO26, YOLOv12, SAM3, Qwen2.5-VL, Qwen3-VL, PaliGemma 2 or Gemini, and links to Colab, Kaggle, a paper and often a video or blog post.
 
-- **+** Every lesson runs offline via synthetic data or --dataset fake, no downloads
-- **+** Shared CLI and output layout: --seed, --device, --run-name, outputs/<track>/<lesson>/<run>/
-- **+** Zoo fidelity audit labels 1,870 entries baseline-alias, not paper reproductions
-- **+** Includes 31 from-scratch NumPy ML algorithms with no framework dependency
-- **−** Most zoo registrations are compact or baseline-alias wrappers, not full paper reproductions
-- **−** Real-data MNIST execution plan is marked defined but not executed
-- **−** README and most docs are in Chinese, with mixed English headings
-- **−** No tagged release; install is a git clone plus editable pip install
+- **+** Each notebook opens directly in Colab or Kaggle, so no local setup is needed
+- **+** Covers fine-tuning and zero-shot use for detection, segmentation, OCR and tracking
+- **+** Many entries link to the upstream repo, arXiv paper, blog post or YouTube walkthrough
+- **+** Recent additions include RF-DETR keypoints, YOLO26, SAM3 and Qwen3-VL
+- **−** No license detected in the repository metadata
+- **−** Last tagged release is from 2022-12, so versions are not pinned by release
+- **−** Some notebooks call hosted APIs such as Gemini, which need external keys
+- **−** Centered on Roboflow's ecosystem and datasets; not a general ML course
 
-<sub>GPU optional · Needs Python 3.10+, PyTorch 2.0+, NumPy 1.24+ · Models: PyTorch · [Repo](https://github.com/skygazer42/dl-hub) · [📖 Docs ↗](https://skygazer42.github.io/DL-Hub) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/dl-hub/)</sub>
-
-<a name="deep-learning-for-image-processing"></a>
-### #&#8288;145 [deep-learning-for-image-processing](https://github.com/wzmiaomiao/deep-learning-for-image-processing) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: widely used (88) · Freshness: quiet (10) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 26k · GPL-3.0 · Jan 2026</sub>
-
-**Chinese video course on vision networks with PyTorch and TensorFlow code.**
-
-A Chinese-language course covering image classification, object detection, semantic and instance segmentation, and keypoint detection. Each topic links to Bilibili videos that explain the network, then build and train it in PyTorch and, for many classification models, TensorFlow 2 (Keras). Slides are in the course_ppt folder.
-
-- **+** Spans classification, detection, segmentation and keypoints, from LeNet to Swin Transformer and ConvNeXt
-- **+** Most classification models are built in both PyTorch and TensorFlow 2
-- **+** Source walkthroughs for Faster-RCNN, SSD, YOLOv3 SPP, U-Net, Mask R-CNN and HRNet
-- **+** Slides are downloadable from the course_ppt folder
-- **−** README and videos are Chinese only, no English version
-- **−** Lessons are hosted on Bilibili, outside the repository
-- **−** Detection, segmentation and keypoint lessons are PyTorch only
-- **−** No LLM or diffusion content; topics are CNN and Transformer vision models
-
-<sub>Needs PyTorch, TensorFlow 2 · [Repo](https://github.com/wzmiaomiao/deep-learning-for-image-processing) · [🌐 Site ↗](https://space.bilibili.com/18161609/channel/index) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deep-learning-for-image-processing/)</sub>
+<sub>GPU optional · Needs Google Colab or Kaggle, Google Gemini API (some notebooks) · Models: RF-DETR, YOLO26, YOLOv12, YOLOE, SAM3 · [Repo](https://github.com/roboflow/notebooks) · [📖 Docs ↗](https://docs.roboflow.com) · [🌐 Site ↗](https://roboflow.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/notebooks/)</sub>
 
 <a name="llm-twin-course"></a>
-### #&#8288;146 [llm-twin-course](https://github.com/decodingai-magazine/llm-twin-course) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: popular (51) · Freshness: slowing (50) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · MIT · Apr 2026</sub>
+### #&#8288;151 [llm-twin-course](https://github.com/decodingai-magazine/llm-twin-course) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: popular (52) · Freshness: slowing (50) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · MIT · Apr 2026</sub>
 
 **Course and code for building an end-to-end LLM and RAG system.**
 
@@ -2581,7 +2653,7 @@ A free, self-paced course with 12 lessons and matching Python code that builds a
 <sub>no GPU · Docker + Compose · Needs AWS SageMaker, MongoDB, RabbitMQ, Qdrant, Comet ML, Opik, OpenAI API, Hugging Face, Bytewax, Superlinked, Redis · Models: LoRA/QLoRA fine-tuned LLMs, Hugging Face model registry · [Repo](https://github.com/decodingai-magazine/llm-twin-course) · [📖 Docs ↗](https://github.com/decodingml/llm-twin-course/blob/main/INSTALL_AND_USAGE.md) · [🌐 Site ↗](https://decodingai.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/llm-twin-course/)</sub>
 
 <a name="local-llm"></a>
-### #&#8288;147 [local-llm](https://github.com/jamesob/local-llm) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: niche (22) · Freshness: recent (79) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 1.9k · no license · Jul 2026</sub>
+### #&#8288;152 [local-llm](https://github.com/jamesob/local-llm) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: niche (23) · Freshness: recent (79) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 1.9k · no license · Jul 2026</sub>
 
 **Hardware build guide and vLLM configs for running large LLMs on 4 GPUs.**
 
@@ -2598,26 +2670,58 @@ A personal write-up of a 4x RTX PRO 6000 (384GB VRAM) build on a used EPYC DDR4 
 
 <sub>RAM ≥ 128 GB · GPU required · Needs Docker, vLLM, NVIDIA drivers, c-payne PCIe Gen4 switch, opencode · Models: GLM-5.2-Int8Mix-NVFP4-REAP-594B, Qwen3.6-27B, cohere-transcribe, whisper-large-v3 · port 5000 · [Repo](https://github.com/jamesob/local-llm) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/local-llm/)</sub>
 
-<a name="unet"></a>
-### #&#8288;148 [unet](https://github.com/zhixuhao/unet) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: popular (55) · Freshness: slowing (41) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.9k · MIT · Mar 2026</sub>
+<a name="dl-hub"></a>
+### #&#8288;153 [dl-hub](https://github.com/skygazer42/dl-hub) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: niche (5) · Freshness: active (98) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Aug 2026</sub>
 
-**Keras U-Net for binary image segmentation on the ISBI membrane dataset.**
+**PyTorch course with 339 runnable deep learning lessons and a model registry.**
 
-A Keras functional-API implementation of the U-Net architecture for biomedical image segmentation. It includes the ISBI challenge membrane data (30 images, 512x512), augmentation via Keras ImageDataGenerator, and a main.py script and notebook that train for 5 epochs and write predicted masks. The README reports about 0.97 accuracy with binary crossentropy loss.
+DL-Hub is a Python/PyTorch learning repository with 339 lessons across eight tracks: foundations, vision, NLP, GNN, point cloud, generative, LLM and multimodal. Lessons share one training scaffold (seed, device, output directory) and run offline with synthetic data or `--dataset fake`. It also ships a local Model Zoo of 8611 registered build IDs, 31 NumPy ML algorithms and hand-written optimizers.
 
-- **+** Small, readable reference U-Net in the Keras functional API
-- **+** Ships the preprocessed ISBI membrane dataset in data/membrane
-- **+** Includes augmentation code and a training notebook (trainUnet)
-- **+** Runs end to end from a single main.py
-- **−** README targets Python 2.7-3.5 and Keras >= 1.0, which are outdated
-- **−** Trained on only 30 images for a single binary segmentation task
-- **−** Reports accuracy only, with no IoU or Dice metrics
-- **−** No pretrained weights or tagged releases
+- **+** Every lesson runs offline via synthetic data or --dataset fake, no downloads
+- **+** Shared CLI and output layout: --seed, --device, --run-name, outputs/<track>/<lesson>/<run>/
+- **+** Zoo fidelity audit labels 1,870 entries baseline-alias, not paper reproductions
+- **+** Includes 31 from-scratch NumPy ML algorithms with no framework dependency
+- **−** Most zoo registrations are compact or baseline-alias wrappers, not full paper reproductions
+- **−** Real-data MNIST execution plan is marked defined but not executed
+- **−** README and most docs are in Chinese, with mixed English headings
+- **−** No tagged release; install is a git clone plus editable pip install
 
-<sub>GPU optional · Needs TensorFlow, Keras · Models: U-Net, Keras · [Repo](https://github.com/zhixuhao/unet) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/unet/)</sub>
+<sub>GPU optional · Needs Python 3.10+, PyTorch 2.0+, NumPy 1.24+ · Models: PyTorch · [Repo](https://github.com/skygazer42/dl-hub) · [📖 Docs ↗](https://skygazer42.github.io/DL-Hub) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/dl-hub/)</sub>
+
+<a name="cognitive-speech-tts"></a>
+### #&#8288;154 [cognitive-speech-tts](https://github.com/azure-samples/cognitive-speech-tts) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: niche (2) · Freshness: recent (70) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · custom license · Nov 2026</sub>
+
+**Code samples for adding Azure text-to-speech to apps.**
+
+This repository shows how to turn text into speech in an app using Microsoft Azure. Microsoft recommends the Speech SDK and provides REST API samples as a reference for platforms the SDK does not support.
+
+- **+** REST API samples cover platforms where the Speech SDK is unavailable.
+- **+** Links Azure voice updates, including multilingual voices supporting 41 languages and accents.
+- **−** The samples depend on Azure Speech for synthesis.
+- **−** The repository provides integration samples, so developers must build the application around them.
+
+<sub>Needs Azure Speech, Speech SDK for SDK-based integration · Models: Azure Neural TTS voices, Azure Custom Neural Voice, Azure HD voices · [Repo](https://github.com/azure-samples/cognitive-speech-tts) · [📖 Docs ↗](https://docs.microsoft.com/en-us/azure/cognitive-services/speech-service/speech-sdk) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/cognitive-speech-tts/)</sub>
+
+<a name="deep-learning-for-image-processing"></a>
+### #&#8288;155 [deep-learning-for-image-processing](https://github.com/wzmiaomiao/deep-learning-for-image-processing) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: widely used (89) · Freshness: quiet (10) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 26k · GPL-3.0 · Jan 2026</sub>
+
+**Chinese video course on vision networks with PyTorch and TensorFlow code.**
+
+A Chinese-language course covering image classification, object detection, semantic and instance segmentation, and keypoint detection. Each topic links to Bilibili videos that explain the network, then build and train it in PyTorch and, for many classification models, TensorFlow 2 (Keras). Slides are in the course_ppt folder.
+
+- **+** Spans classification, detection, segmentation and keypoints, from LeNet to Swin Transformer and ConvNeXt
+- **+** Most classification models are built in both PyTorch and TensorFlow 2
+- **+** Source walkthroughs for Faster-RCNN, SSD, YOLOv3 SPP, U-Net, Mask R-CNN and HRNet
+- **+** Slides are downloadable from the course_ppt folder
+- **−** README and videos are Chinese only, no English version
+- **−** Lessons are hosted on Bilibili, outside the repository
+- **−** Detection, segmentation and keypoint lessons are PyTorch only
+- **−** No LLM or diffusion content; topics are CNN and Transformer vision models
+
+<sub>Needs PyTorch, TensorFlow 2 · [Repo](https://github.com/wzmiaomiao/deep-learning-for-image-processing) · [🌐 Site ↗](https://space.bilibili.com/18161609/channel/index) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deep-learning-for-image-processing/)</sub>
 
 <a name="pi-textbook"></a>
-### #&#8288;149 [pi-textbook](https://github.com/hahhforest/pi-textbook) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: niche (13) · Freshness: active (84) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Jul 2026</sub>
+### #&#8288;156 [pi-textbook](https://github.com/hahhforest/pi-textbook) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: niche (15) · Freshness: active (84) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Jul 2026</sub>
 
 **Chinese-language course for building a Pi-style coding agent in TypeScript.**
 
@@ -2634,8 +2738,26 @@ An HTML textbook and website that walks through 15 checkpoints (00–14) of buil
 
 <sub>no GPU · Needs Node.js, npm · [Repo](https://github.com/hahhforest/pi-textbook) · [🌐 Site ↗](https://build-your-own-pi-cn.enochzhang.chatgpt.site) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pi-textbook/)</sub>
 
+<a name="unet"></a>
+### #&#8288;157 [unet](https://github.com/zhixuhao/unet) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: popular (56) · Freshness: slowing (41) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.9k · MIT · Mar 2026</sub>
+
+**Keras U-Net for binary image segmentation on the ISBI membrane dataset.**
+
+A Keras functional-API implementation of the U-Net architecture for biomedical image segmentation. It includes the ISBI challenge membrane data (30 images, 512x512), augmentation via Keras ImageDataGenerator, and a main.py script and notebook that train for 5 epochs and write predicted masks. The README reports about 0.97 accuracy with binary crossentropy loss.
+
+- **+** Small, readable reference U-Net in the Keras functional API
+- **+** Ships the preprocessed ISBI membrane dataset in data/membrane
+- **+** Includes augmentation code and a training notebook (trainUnet)
+- **+** Runs end to end from a single main.py
+- **−** README targets Python 2.7-3.5 and Keras >= 1.0, which are outdated
+- **−** Trained on only 30 images for a single binary segmentation task
+- **−** Reports accuracy only, with no IoU or Dice metrics
+- **−** No pretrained weights or tagged releases
+
+<sub>GPU optional · Needs TensorFlow, Keras · Models: U-Net, Keras · [Repo](https://github.com/zhixuhao/unet) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/unet/)</sub>
+
 <a name="scimlbook"></a>
-### #&#8288;150 [scimlbook](https://github.com/sciml/scimlbook) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: niche (25) · Freshness: recent (70) · Maintenance: patchy (30) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 2.1k · no license · Nov 2026</sub>
+### #&#8288;158 [scimlbook](https://github.com/sciml/scimlbook) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: niche (26) · Freshness: recent (70) · Maintenance: patchy (30) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 2.1k · no license · Nov 2026</sub>
 
 **MIT lecture notes on parallel computing and scientific machine learning.**
 
@@ -2652,7 +2774,7 @@ Source for the online book built from MIT course 18.337J/6.338J, covering parall
 <sub>Needs Julia, Franklin.jl, Weave.jl · [Repo](https://github.com/sciml/scimlbook) · [🌐 Site ↗](https://book.sciml.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/scimlbook/)</sub>
 
 <a name="base-llm"></a>
-### #&#8288;151 [base-llm](https://github.com/datawhalechina/base-llm) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: niche (5) · Freshness: active (100) · Maintenance: weak (22) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 1.2k · no license · Sep 2026</sub>
+### #&#8288;159 [base-llm](https://github.com/datawhalechina/base-llm) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: niche (6) · Freshness: active (100) · Maintenance: weak (22) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 1.2k · no license · Sep 2026</sub>
 
 **Chinese-language course from NLP basics to LLM fine-tuning and deployment.**
 
@@ -2670,7 +2792,7 @@ A Chinese-language tutorial that goes from tokenization, Word2Vec and RNN/LSTM t
 <sub>Needs Python 3.10+, PyTorch, Hugging Face, peft, LLaMA-Factory, DeepSpeed, FastAPI, Docker Compose, Jenkins · Models: BERT, GPT, T5, Llama2, Qwen2.5 · [Repo](https://github.com/datawhalechina/base-llm) · [🌐 Site ↗](https://datawhalechina.github.io/base-llm/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/base-llm/)</sub>
 
 <a name="homemade-machine-learning"></a>
-### #&#8288;152 [homemade-machine-learning](https://github.com/trekhleb/homemade-machine-learning) <sub>score [26](../README.md#-how-we-rank "Score 26/100. Adoption: widely used (87) · Freshness: quiet (0) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 25k · MIT · Nov 2025</sub>
+### #&#8288;160 [homemade-machine-learning](https://github.com/trekhleb/homemade-machine-learning) <sub>score [26](../README.md#-how-we-rank "Score 26/100. Adoption: widely used (87) · Freshness: quiet (0) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 25k · MIT · Nov 2025</sub>
 
 **From-scratch Python implementations of classic ML algorithms with Jupyter demos.**
 
@@ -2687,7 +2809,7 @@ Educational repository implementing linear regression, logistic regression, k-me
 <sub>no GPU · Needs Python, Jupyter Notebook · port 8888 · [Repo](https://github.com/trekhleb/homemade-machine-learning) · [▶️ Demo ↗](https://mybinder.org/v2/gh/trekhleb/homemade-machine-learning/master?filepath=notebooks) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/homemade-machine-learning/)</sub>
 
 <a name="langchain-chinese-getting-started-guide"></a>
-### #&#8288;153 [langchain-chinese-getting-started-guide](https://github.com/liaokongvfx/langchain-chinese-getting-started-guide) <sub>score [26](../README.md#-how-we-rank "Score 26/100. Adoption: popular (70) · Freshness: recent (51) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 9.1k · no license · Apr 2026</sub>
+### #&#8288;161 [langchain-chinese-getting-started-guide](https://github.com/liaokongvfx/langchain-chinese-getting-started-guide) <sub>score [26](../README.md#-how-we-rank "Score 26/100. Adoption: popular (71) · Freshness: recent (51) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 9.1k · no license · Apr 2026</sub>
 
 **Chinese-language LangChain tutorial with runnable OpenAI examples.**
 
@@ -2705,7 +2827,7 @@ A Chinese-language tutorial that teaches LangChain through worked Python example
 <sub>no GPU · Needs OpenAI API, SerpAPI, Pinecone, Chroma, Zapier NLA · Models: text-davinci-003, gpt-3.5-turbo, text-embedding-ada-002 · [Repo](https://github.com/liaokongvfx/langchain-chinese-getting-started-guide) · [📖 Docs ↗](https://python.langchain.com/en/latest/) · [🌐 Site ↗](https://liaokong.gitbook.io/llm-kai-fa-jiao-cheng/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/langchain-chinese-getting-started-guide/)</sub>
 
 <a name="llama-cookbook"></a>
-### #&#8288;154 [llama-cookbook](https://github.com/meta-llama/llama-cookbook) <sub>score [25](../README.md#-how-we-rank "Score 25/100. Adoption: widely used (83) · Freshness: quiet (0) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 19k · MIT · Nov 2025</sub>
+### #&#8288;162 [llama-cookbook](https://github.com/meta-llama/llama-cookbook) <sub>score [25](../README.md#-how-we-rank "Score 25/100. Adoption: widely used (84) · Freshness: quiet (0) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 19k · MIT · Nov 2025</sub>
 
 **Official Meta notebooks for running, fine-tuning and building apps with Llama models.**
 
@@ -2723,7 +2845,7 @@ Meta's cookbook of Jupyter notebooks and scripts covering Llama inference, fine-
 <sub>Needs Jupyter, Llama API (some recipes), Hugging Face · Models: Llama 4, Llama 3.3, Llama 3.2, Llama 3.1, Llama 3 · [Repo](https://github.com/meta-llama/llama-cookbook) · [📖 Docs ↗](https://www.llama.com/docs/overview/) · [🌐 Site ↗](https://www.llama.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/llama-cookbook/)</sub>
 
 <a name="claw0"></a>
-### #&#8288;155 [claw0](https://github.com/shareai-lab/claw0) <sub>score [25](../README.md#-how-we-rank "Score 25/100. Adoption: known (41) · Freshness: recent (76) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 3.5k · no license · Jun 2026</sub>
+### #&#8288;163 [claw0](https://github.com/shareai-lab/claw0) <sub>score [25](../README.md#-how-we-rank "Score 25/100. Adoption: known (42) · Freshness: recent (76) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 3.5k · no license · Jun 2026</sub>
 
 **Ten-section Python tutorial for building an agent gateway from scratch.**
 
@@ -2741,7 +2863,7 @@ claw0 is a teaching repository of ten runnable Python files, about 7,000 lines i
 <sub>no GPU · Needs Python 3.11+, Anthropic API key, Telegram bot (s04), Feishu (s04) · Models: Anthropic Claude (or compatible provider) · [Repo](https://github.com/shareai-lab/claw0) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/claw0/)</sub>
 
 <a name="second-brain-ai-assistant-course"></a>
-### #&#8288;156 [second-brain-ai-assistant-course](https://github.com/decodingai-magazine/second-brain-ai-assistant-course) <sub>score [25](../README.md#-how-we-rank "Score 25/100. Adoption: known (39) · Freshness: slowing (45) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · MIT · Apr 2026</sub>
+### #&#8288;164 [second-brain-ai-assistant-course](https://github.com/decodingai-magazine/second-brain-ai-assistant-course) <sub>score [25](../README.md#-how-we-rank "Score 25/100. Adoption: known (40) · Freshness: slowing (45) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · MIT · Apr 2026</sub>
 
 **Six-module course building an agentic RAG assistant over Notion notes.**
 
@@ -2759,7 +2881,7 @@ An open-source course with code that builds a "Second Brain" assistant answering
 <sub>GPU optional · Needs OpenAI API, MongoDB, ZenML, Opik, Comet, Unsloth, Hugging Face, Notion (optional) · Models: OpenAI API, Llama 3.1 8B (fine-tuned), Hugging Face endpoints · [Repo](https://github.com/decodingai-magazine/second-brain-ai-assistant-course) · [📖 Docs ↗](https://www.decodingai.com/t/second-brain-ai-assistant) · [🌐 Site ↗](https://www.decodingai.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/second-brain-ai-assistant-course/)</sub>
 
 <a name="llm-agents-ecosystem-handbook"></a>
-### #&#8288;157 [llm-agents-ecosystem-handbook](https://github.com/oxbshw/llm-agents-ecosystem-handbook) <sub>score [24](../README.md#-how-we-rank "Score 24/100. Adoption: niche (1) · Freshness: recent (76) · Maintenance: weak (0) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 564 · MIT · Jun 2026</sub>
+### #&#8288;165 [llm-agents-ecosystem-handbook](https://github.com/oxbshw/llm-agents-ecosystem-handbook) <sub>score [24](../README.md#-how-we-rank "Score 24/100. Adoption: niche (1) · Freshness: recent (76) · Maintenance: weak (0) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 564 · MIT · Jun 2026</sub>
 
 **Handbook of agent-stack guides, templates and a multi-provider LLM adapter.**
 
@@ -2777,7 +2899,7 @@ A Markdown-first handbook covering the LLM agent stack: memory, skills, MCP, saf
 <sub>no GPU · Needs LLM provider API keys (e.g. Groq, OpenAI, Anthropic) · Models: OpenAI, Anthropic, Google Gemini, Groq, OpenRouter · [Repo](https://github.com/oxbshw/llm-agents-ecosystem-handbook) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/llm-agents-ecosystem-handbook/)</sub>
 
 <a name="introtodeeplearning"></a>
-### #&#8288;158 [introtodeeplearning](https://github.com/mitdeeplearning/introtodeeplearning) <sub>score [23](../README.md#-how-we-rank "Score 23/100. Adoption: popular (69) · Freshness: quiet (8) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.9k · MIT · Jan 2026</sub>
+### #&#8288;166 [introtodeeplearning](https://github.com/mitdeeplearning/introtodeeplearning) <sub>score [23](../README.md#-how-we-rank "Score 23/100. Adoption: popular (70) · Freshness: quiet (8) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.9k · MIT · Jan 2026</sub>
 
 **Jupyter notebook labs for MIT's Introduction to Deep Learning course.**
 
@@ -2795,7 +2917,7 @@ Code and software labs (lab1, lab2, lab3) for the MIT Introduction to Deep Learn
 <sub>GPU optional · Needs Google Colab, Google account, mitdeeplearning (pip) · [Repo](https://github.com/mitdeeplearning/introtodeeplearning) · [🌐 Site ↗](http://introtodeeplearning.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/introtodeeplearning/)</sub>
 
 <a name="machine-learning-specialization-coursera"></a>
-### #&#8288;159 [machine-learning-specialization-coursera](https://github.com/greyhatguy007/machine-learning-specialization-coursera) <sub>score [23](../README.md#-how-we-rank "Score 23/100. Adoption: popular (67) · Freshness: quiet (9) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.2k · MIT · Dec 2025</sub>
+### #&#8288;167 [machine-learning-specialization-coursera](https://github.com/greyhatguy007/machine-learning-specialization-coursera) <sub>score [23](../README.md#-how-we-rank "Score 23/100. Adoption: popular (68) · Freshness: quiet (9) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.2k · MIT · Dec 2025</sub>
 
 **Solved notebooks for Andrew Ng's Coursera Machine Learning Specialization.**
 
@@ -2812,7 +2934,7 @@ Jupyter notebooks with solutions to the practice quizzes, optional labs and prog
 <sub>no GPU · Needs Jupyter, NumPy, scikit-learn, TensorFlow · [Repo](https://github.com/greyhatguy007/machine-learning-specialization-coursera) · [🌐 Site ↗](https://www.coursera.org/specializations/machine-learning-introduction/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/machine-learning-specialization-coursera/)</sub>
 
 <a name="snake"></a>
-### #&#8288;160 [snake](https://github.com/chynl/snake) <sub>score [21](../README.md#-how-we-rank "Score 21/100. Adoption: niche (19) · Freshness: slowing (49) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Apr 2026</sub>
+### #&#8288;168 [snake](https://github.com/chynl/snake) <sub>score [21](../README.md#-how-we-rank "Score 21/100. Adoption: niche (20) · Freshness: slowing (49) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Apr 2026</sub>
 
 **Snake game player using graph search and a Double DQN agent.**
 
@@ -2830,7 +2952,7 @@ Plays Snake on a 6x6 grid with two agents: a rule-based graph search (Hamiltonia
 <sub>GPU optional · Needs Python >= 3.10, PyTorch (optional, for RL) · Models: Double DQN (PyTorch) · [Repo](https://github.com/chynl/snake) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/snake/)</sub>
 
 <a name="deep-q-learning"></a>
-### #&#8288;161 [deep-q-learning](https://github.com/keon/deep-q-learning) <sub>score [21](../README.md#-how-we-rank "Score 21/100. Adoption: niche (9) · Freshness: recent (60) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · May 2026</sub>
+### #&#8288;169 [deep-q-learning](https://github.com/keon/deep-q-learning) <sub>score [21](../README.md#-how-we-rank "Score 21/100. Adoption: niche (11) · Freshness: recent (60) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · May 2026</sub>
 
 **Minimal DQN and Double DQN agents in Keras and Gymnasium.**
 
@@ -2848,7 +2970,7 @@ Teaching implementation of Deep Q-Learning in under 100 lines, using Keras 3 and
 <sub>Needs Keras 3, Gymnasium · [Repo](https://github.com/keon/deep-q-learning) · [📖 Docs ↗](https://keon.kim/writing/deep-q-learning/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deep-q-learning/)</sub>
 
 <a name="ml-nlp"></a>
-### #&#8288;162 [ml-nlp](https://github.com/nlp-love/ml-nlp) <sub>score [19](../README.md#-how-we-rank "Score 19/100. Adoption: widely used (82) · Freshness: quiet (13) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 18k · no license · Jan 2026</sub>
+### #&#8288;170 [ml-nlp](https://github.com/nlp-love/ml-nlp) <sub>score [19](../README.md#-how-we-rank "Score 19/100. Adoption: widely used (82) · Freshness: quiet (13) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 18k · no license · Jan 2026</sub>
 
 **Chinese-language ML and NLP interview study notes with code examples.**
 
@@ -2866,7 +2988,7 @@ A set of Markdown chapters, with Jupyter notebook code, covering topics commonly
 <sub>[Repo](https://github.com/nlp-love/ml-nlp) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ml-nlp/)</sub>
 
 <a name="rainbow-is-all-you-need"></a>
-### #&#8288;163 [rainbow-is-all-you-need](https://github.com/curt-park/rainbow-is-all-you-need) <sub>score [19](../README.md#-how-we-rank "Score 19/100. Adoption: niche (24) · Freshness: slowing (38) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Mar 2026</sub>
+### #&#8288;171 [rainbow-is-all-you-need](https://github.com/curt-park/rainbow-is-all-you-need) <sub>score [19](../README.md#-how-we-rank "Score 19/100. Adoption: niche (25) · Freshness: slowing (38) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Mar 2026</sub>
 
 **Step-by-step marimo notebooks implementing DQN through Rainbow and Rainbow IQN.**
 
@@ -2883,7 +3005,7 @@ A tutorial series of nine marimo notebooks, each pairing theory with an object-o
 <sub>Needs mise, make, marimo · [Repo](https://github.com/curt-park/rainbow-is-all-you-need) · [▶️ Demo ↗](https://molab.marimo.io/github/Curt-Park/rainbow-is-all-you-need/blob/master/01_dqn.py) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/rainbow-is-all-you-need/)</sub>
 
 <a name="ai-engineering-academy"></a>
-### #&#8288;164 [ai-engineering.academy](https://github.com/adithya-s-k/ai-engineering.academy) <sub>score [18](../README.md#-how-we-rank "Score 18/100. Adoption: niche (30) · Freshness: slowing (31) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Feb 2026</sub>
+### #&#8288;172 [ai-engineering.academy](https://github.com/adithya-s-k/ai-engineering.academy) <sub>score [18](../README.md#-how-we-rank "Score 18/100. Adoption: known (31) · Freshness: slowing (31) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Feb 2026</sub>
 
 **Structured learning paths and notebooks for applied generative AI engineering.**
 
@@ -2900,8 +3022,26 @@ A curriculum repository of Jupyter notebooks and docs organized into learning pa
 
 <sub>[Repo](https://github.com/adithya-s-k/ai-engineering.academy) · [🌐 Site ↗](https://aiengineering.academy/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ai-engineering-academy/)</sub>
 
+<a name="musicinformationretrieval-com"></a>
+### #&#8288;173 [musicinformationretrieval.com](https://github.com/musicinformationretrieval/musicinformationretrieval.com) <sub>score [16](../README.md#-how-we-rank "Score 16/100. Adoption: niche (10) · Freshness: slowing (42) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · May 2026</sub>
+
+**Jupyter notebooks teaching music information retrieval with Python.**
+
+A course in Jupyter notebooks covering music information retrieval: audio representations, feature extraction, beat and tempo tracking, evaluation with mir_eval, dynamic time warping, and NMF-based decomposition. Each notebook opens on Binder, so the code runs in a hosted environment without local setup. It is a teaching resource, not a library or tool, and has no LLM component.
+
+- **+** Covers a broad MIR syllabus: features, beat tracking, evaluation, synchronization, source separation
+- **+** Every notebook launches on Binder, so no local install is needed
+- **+** Includes exercises such as genre recognition and pitch transcription
+- **+** MIT licensed, with commits as recent as 2026-05
+- **−** Classical signal processing and basic ML; no LLM or modern deep audio models
+- **−** Last release dated 2014; README describes ongoing modernisation of older content
+- **−** Structure analysis and retrieval sections have only one notebook each
+- **−** Depends on Binder availability; README gives no local setup steps
+
+<sub>no GPU · Needs Binder, Python, Jupyter, SoX, ffmpeg, NumPy, SciPy, mir_eval, ADTLib · [Repo](https://github.com/musicinformationretrieval/musicinformationretrieval.com) · [▶️ Demo ↗](https://mybinder.org/v2/gh/HuwCheston/musicinformationretrieval.com/HEAD) · [🌐 Site ↗](https://musicinformationretrieval.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/musicinformationretrieval-com/)</sub>
+
 <a name="tiny-universe"></a>
-### #&#8288;165 [tiny-universe](https://github.com/datawhalechina/tiny-universe) <sub>score [15](../README.md#-how-we-rank "Score 15/100. Adoption: popular (56) · Freshness: quiet (25) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 5.2k · no license · Feb 2026</sub>
+### #&#8288;174 [tiny-universe](https://github.com/datawhalechina/tiny-universe) <sub>score [15](../README.md#-how-we-rank "Score 15/100. Adoption: popular (57) · Freshness: quiet (25) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 5.2k · no license · Feb 2026</sub>
 
 **Chinese-language tutorials building LLM, RAG and agent parts from scratch in PyTorch.**
 
@@ -2919,7 +3059,7 @@ A Datawhale course of Jupyter notebooks and write-ups that rebuild LLM component
 <sub>GPU optional · Needs PyTorch, NumPy · Models: Qwen2, Llama3 (tiny), DDPM · [Repo](https://github.com/datawhalechina/tiny-universe) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/tiny-universe/)</sub>
 
 <a name="learn-agentic-ai"></a>
-### #&#8288;166 [learn-agentic-ai](https://github.com/panaversity/learn-agentic-ai) <sub>score [15](../README.md#-how-we-rank "Score 15/100. Adoption: popular (51) · Freshness: quiet (0) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · MIT · Oct 2025</sub>
+### #&#8288;175 [learn-agentic-ai](https://github.com/panaversity/learn-agentic-ai) <sub>score [15](../README.md#-how-we-rank "Score 15/100. Adoption: popular (51) · Freshness: quiet (0) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · MIT · Oct 2025</sub>
 
 **Course material for building agents with OpenAI Agents SDK, Dapr and Kubernetes.**
 
@@ -2936,43 +3076,8 @@ Learning material for the Panaversity agentic AI program, organized around the D
 
 <sub>Needs Dapr, Kubernetes, OpenAI Agents SDK, Postgres, Redis, RabbitMQ, CockroachDB · Models: OpenAI Agents SDK, Dapr Agents, Google ADK · [Repo](https://github.com/panaversity/learn-agentic-ai) · [🌐 Site ↗](https://panaversity.org/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/learn-agentic-ai/)</sub>
 
-<a name="musicinformationretrieval-com"></a>
-### #&#8288;167 [musicinformationretrieval.com](https://github.com/musicinformationretrieval/musicinformationretrieval.com) <sub>score [15](../README.md#-how-we-rank "Score 15/100. Adoption: niche (9) · Freshness: slowing (42) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · May 2026</sub>
-
-**Jupyter notebooks teaching music information retrieval with Python.**
-
-A course in Jupyter notebooks covering music information retrieval: audio representations, feature extraction, beat and tempo tracking, evaluation with mir_eval, dynamic time warping, and NMF-based decomposition. Each notebook opens on Binder, so the code runs in a hosted environment without local setup. It is a teaching resource, not a library or tool, and has no LLM component.
-
-- **+** Covers a broad MIR syllabus: features, beat tracking, evaluation, synchronization, source separation
-- **+** Every notebook launches on Binder, so no local install is needed
-- **+** Includes exercises such as genre recognition and pitch transcription
-- **+** MIT licensed, with commits as recent as 2026-05
-- **−** Classical signal processing and basic ML; no LLM or modern deep audio models
-- **−** Last release dated 2014; README describes ongoing modernisation of older content
-- **−** Structure analysis and retrieval sections have only one notebook each
-- **−** Depends on Binder availability; README gives no local setup steps
-
-<sub>no GPU · Needs Binder, Python, Jupyter, SoX, ffmpeg, NumPy, SciPy, mir_eval, ADTLib · [Repo](https://github.com/musicinformationretrieval/musicinformationretrieval.com) · [▶️ Demo ↗](https://mybinder.org/v2/gh/HuwCheston/musicinformationretrieval.com/HEAD) · [🌐 Site ↗](https://musicinformationretrieval.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/musicinformationretrieval-com/)</sub>
-
-<a name="tvm-cn"></a>
-### #&#8288;168 [tvm-cn](https://github.com/hyperai/tvm-cn) <sub>score [14](../README.md#-how-we-rank "Score 14/100. Adoption: known (46) · Freshness: quiet (0) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · Apache-2.0 · Nov 2025</sub>
-
-**Chinese translation of the Apache TVM deep learning compiler documentation.**
-
-A Docusaurus site holding the Chinese translation of the Apache TVM docs, localized from TVM v0.10.0. TVM is a deep learning compiler targeting CPUs, GPUs, ARM and other hardware. The repo is for reading and contributing translations, not for running models.
-
-- **+** Gives Chinese-language coverage of TVM, whose learning material is otherwise scattered
-- **+** Docusaurus setup with documented version-bump steps (docs:version)
-- **+** Open to issues and PRs for fixing translation errors
-- **−** Based on TVM v0.10.0, so newer TVM releases are not reflected
-- **−** Documentation only; ships no runnable compiler or models
-- **−** Legacy Sphinx HTML build is marked deprecated
-- **−** README and content are Chinese only
-
-<sub>no GPU · Docker · Needs Node.js, pnpm · [Repo](https://github.com/hyperai/tvm-cn) · [📖 Docs ↗](https://tvm.hyper.ai/) · [🌐 Site ↗](https://tvm.hyper.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/tvm-cn/)</sub>
-
 <a name="handy-ollama"></a>
-### #&#8288;169 [handy-ollama](https://github.com/datawhalechina/handy-ollama) <sub>score [14](../README.md#-how-we-rank "Score 14/100. Adoption: known (32) · Freshness: quiet (15) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · custom license · Jan 2026</sub>
+### #&#8288;176 [handy-ollama](https://github.com/datawhalechina/handy-ollama) <sub>score [15](../README.md#-how-we-rank "Score 15/100. Adoption: known (33) · Freshness: quiet (15) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · custom license · Jan 2026</sub>
 
 **Chinese-language Ollama tutorial for local model deployment and apps.**
 
@@ -2989,8 +3094,25 @@ A Datawhale tutorial, written as Markdown docs and Jupyter notebooks, on running
 
 <sub>GPU optional · Needs Ollama, LangChain, LlamaIndex, FastAPI · Models: GGUF, PyTorch, Safetensors · [Repo](https://github.com/datawhalechina/handy-ollama) · [📖 Docs ↗](https://datawhalechina.github.io/handy-ollama/) · [🌐 Site ↗](https://datawhalechina.github.io/handy-ollama/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/handy-ollama/)</sub>
 
+<a name="tvm-cn"></a>
+### #&#8288;177 [tvm-cn](https://github.com/hyperai/tvm-cn) <sub>score [14](../README.md#-how-we-rank "Score 14/100. Adoption: known (47) · Freshness: quiet (0) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · Apache-2.0 · Nov 2025</sub>
+
+**Chinese translation of the Apache TVM deep learning compiler documentation.**
+
+A Docusaurus site holding the Chinese translation of the Apache TVM docs, localized from TVM v0.10.0. TVM is a deep learning compiler targeting CPUs, GPUs, ARM and other hardware. The repo is for reading and contributing translations, not for running models.
+
+- **+** Gives Chinese-language coverage of TVM, whose learning material is otherwise scattered
+- **+** Docusaurus setup with documented version-bump steps (docs:version)
+- **+** Open to issues and PRs for fixing translation errors
+- **−** Based on TVM v0.10.0, so newer TVM releases are not reflected
+- **−** Documentation only; ships no runnable compiler or models
+- **−** Legacy Sphinx HTML build is marked deprecated
+- **−** README and content are Chinese only
+
+<sub>no GPU · Docker · Needs Node.js, pnpm · [Repo](https://github.com/hyperai/tvm-cn) · [📖 Docs ↗](https://tvm.hyper.ai/) · [🌐 Site ↗](https://tvm.hyper.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/tvm-cn/)</sub>
+
 <a name="clue"></a>
-### #&#8288;170 [clue](https://github.com/cluebenchmark/clue) <sub>score [12](../README.md#-how-we-rank "Score 12/100. Adoption: known (49) · Freshness: quiet (23) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 4.3k · no license · Feb 2026</sub>
+### #&#8288;178 [clue](https://github.com/cluebenchmark/clue) <sub>score [12](../README.md#-how-we-rank "Score 12/100. Adoption: known (50) · Freshness: quiet (23) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 4.3k · no license · Feb 2026</sub>
 
 **Chinese language understanding benchmark with datasets, baselines and leaderboard.**
 
@@ -3008,7 +3130,7 @@ CLUE is a benchmark for Chinese NLP. It bundles classification and reading-compr
 <sub>GPU optional · Needs TensorFlow 1.12, CUDA 9.0, cuDNN 7.0, PyTorch · Models: BERT, RoBERTa, ALBERT, ERNIE, XLNet · [Repo](https://github.com/cluebenchmark/clue) · [🌐 Site ↗](http://www.CLUEbenchmarks.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/clue/)</sub>
 
 <a name="efficient-dl-systems"></a>
-### #&#8288;171 [efficient-dl-systems](https://github.com/mryab/efficient-dl-systems) <sub>score [12](../README.md#-how-we-rank "Score 12/100. Adoption: niche (3) · Freshness: slowing (36) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Mar 2026</sub>
+### #&#8288;179 [efficient-dl-systems](https://github.com/mryab/efficient-dl-systems) <sub>score [12](../README.md#-how-we-rank "Score 12/100. Adoption: niche (3) · Freshness: slowing (36) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Mar 2026</sub>
 
 **University course materials on efficient GPU training and inference of deep learning.**
 
@@ -3026,7 +3148,7 @@ Lecture and seminar materials for the Efficient Deep Learning Systems course at 
 <sub>GPU required · Needs PyTorch, CUDA, Triton, Nsight Systems · [Repo](https://github.com/mryab/efficient-dl-systems) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/efficient-dl-systems/)</sub>
 
 <a name="deeplearing-interview-awesome-2024"></a>
-### #&#8288;172 [deeplearing-interview-awesome-2024](https://github.com/315386775/deeplearing-interview-awesome-2024) <sub>score [10](../README.md#-how-we-rank "Score 10/100. Adoption: known (35) · Freshness: slowing (33) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 2.9k · no license · Mar 2026</sub>
+### #&#8288;180 [deeplearing-interview-awesome-2024](https://github.com/315386775/deeplearing-interview-awesome-2024) <sub>score [11](../README.md#-how-we-rank "Score 11/100. Adoption: known (36) · Freshness: slowing (33) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 2.9k · no license · Mar 2026</sub>
 
 **Chinese-language deep learning and LLM interview question collection.**
 
@@ -3044,7 +3166,7 @@ A curated list of algorithm interview questions in Chinese, grouped into six top
 <sub>no GPU · [Repo](https://github.com/315386775/deeplearing-interview-awesome-2024) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deeplearing-interview-awesome-2024/)</sub>
 
 <a name="machine-learning-code-implementation"></a>
-### #&#8288;173 [machine_learning_code_implementation](https://github.com/luwill/machine_learning_code_implementation) <sub>score [10](../README.md#-how-we-rank "Score 10/100. Adoption: niche (14) · Freshness: recent (53) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 1.6k · no license · Apr 2026</sub>
+### #&#8288;181 [machine_learning_code_implementation](https://github.com/luwill/machine_learning_code_implementation) <sub>score [11](../README.md#-how-we-rank "Score 11/100. Adoption: niche (16) · Freshness: recent (53) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 1.6k · no license · Apr 2026</sub>
 
 **Companion code for a Chinese ML textbook covering 26 classic algorithms.**
 
@@ -3062,7 +3184,7 @@ Code repository for the book 机器学习 公式推导与代码实现, supplemen
 <sub>no GPU · Needs Python, NumPy, scikit-learn, matplotlib · [Repo](https://github.com/luwill/machine_learning_code_implementation) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/machine-learning-code-implementation/)</sub>
 
 <a name="deeplearning4j-examples"></a>
-### #&#8288;174 [deeplearning4j-examples](https://github.com/deeplearning4j/deeplearning4j-examples) <sub>score [9](../README.md#-how-we-rank "Score 9/100. Adoption: known (31) · Freshness: quiet (0) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · custom license · Nov 2025</sub>
+### #&#8288;182 [deeplearning4j-examples](https://github.com/deeplearning4j/deeplearning4j-examples) <sub>score [10](../README.md#-how-we-rank "Score 10/100. Adoption: known (32) · Freshness: quiet (0) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · custom license · Nov 2025</sub>
 
 **Maven example projects for the Deeplearning4J JVM deep learning stack.**
 
@@ -3080,7 +3202,7 @@ Collection of separate Maven Java projects showing how to use DL4J, ND4J, SameDi
 <sub>GPU optional · Needs Maven, Java, Apache Spark (distributed examples), CUDA (GPU examples) · Models: Keras h5, TensorFlow frozen pb · [Repo](https://github.com/deeplearning4j/deeplearning4j-examples) · [🌐 Site ↗](https://community.konduit.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deeplearning4j-examples/)</sub>
 
 <a name="evaluation-guidebook"></a>
-### #&#8288;175 [evaluation-guidebook](https://github.com/huggingface/evaluation-guidebook) <sub>score [8](../README.md#-how-we-rank "Score 8/100. Adoption: niche (27) · Freshness: quiet (0) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · custom license · Dec 2025</sub>
+### #&#8288;183 [evaluation-guidebook](https://github.com/huggingface/evaluation-guidebook) <sub>score [8](../README.md#-how-we-rank "Score 8/100. Adoption: niche (28) · Freshness: quiet (0) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · custom license · Dec 2025</sub>
 
 **Written guide to evaluating LLMs, from benchmarks to LLM-as-a-judge.**
 
@@ -3097,8 +3219,25 @@ A Markdown guidebook from Hugging Face on evaluating LLMs for a specific task. I
 
 <sub>no GPU · [Repo](https://github.com/huggingface/evaluation-guidebook) · [🌐 Site ↗](https://huggingface.co/spaces/OpenEvals/evaluation-guidebook) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/evaluation-guidebook/)</sub>
 
+<a name="machine-learning-experiments"></a>
+### #&#8288;184 [machine-learning-experiments](https://github.com/trekhleb/machine-learning-experiments) <sub>score [7](../README.md#-how-we-rank "Score 7/100. Adoption: niche (22) · Freshness: quiet (0) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Nov 2025</sub>
+
+**Jupyter notebooks and in-browser demos of small TensorFlow 2 models.**
+
+A collection of learning experiments, each pairing a Jupyter/Colab notebook that trains a model with a browser demo page that runs it. Covers MLP, CNN and RNN examples such as MNIST and QuickDraw recognition, rock-paper-scissors, MobileNetV2 image classification and object detection, and Shakespeare and Wikipedia text generation. Models are trained with TensorFlow 2 and Keras. The README states it is a sandbox, not production code.
+
+- **+** Each experiment has a Colab notebook plus a live browser demo of the trained model
+- **+** Covers MLP, CNN, RNN and transfer learning on public datasets like MNIST, COCO and ImageNet
+- **+** MIT licensed, with Binder and Colab links so nothing needs local setup
+- **−** README says models may overfit or underfit and are not production ready
+- **−** Models and notebooks are small classic examples, with no LLM or diffusion content
+- **−** Tied to TensorFlow 2 and Keras; no PyTorch examples listed
+- **−** No tagged releases, so notebook environments are not pinned to a version
+
+<sub>GPU optional · Needs TensorFlow 2, Keras, Jupyter · Models: MLP, CNN, LSTM RNN, MobileNetV2, SSDLite · [Repo](https://github.com/trekhleb/machine-learning-experiments) · [▶️ Demo ↗](http://trekhleb.github.io/machine-learning-experiments/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/machine-learning-experiments/)</sub>
+
 <a name="alfred"></a>
-### #&#8288;176 [alfred](https://github.com/askforalfred/alfred) <sub>score [7](../README.md#-how-we-rank "Score 7/100. Adoption: niche (1) · Freshness: quiet (23) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 533 · MIT · Feb 2026</sub>
+### #&#8288;185 [alfred](https://github.com/askforalfred/alfred) <sub>score [7](../README.md#-how-we-rank "Score 7/100. Adoption: niche (1) · Freshness: quiet (23) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 533 · MIT · Feb 2026</sub>
 
 **Benchmark and baseline models for following household instructions in AI2-THOR.**
 
@@ -3115,25 +3254,8 @@ ALFRED is a CVPR 2020 benchmark that maps natural language instructions and egoc
 
 <sub>RAM ≥ 16 GB · GPU required · Docker · Needs PyTorch 1.1.0, Torchvision 0.3.0, AI2-THOR 2.1.0, X server with OpenGL, NVIDIA Docker (optional) · Models: Seq2Seq baseline (seq2seq_im_mask), ResNet features · [Repo](https://github.com/askforalfred/alfred) · [🌐 Site ↗](https://askforalfred.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/alfred/)</sub>
 
-<a name="machine-learning-experiments"></a>
-### #&#8288;177 [machine-learning-experiments](https://github.com/trekhleb/machine-learning-experiments) <sub>score [6](../README.md#-how-we-rank "Score 6/100. Adoption: niche (21) · Freshness: quiet (0) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Nov 2025</sub>
-
-**Jupyter notebooks and in-browser demos of small TensorFlow 2 models.**
-
-A collection of learning experiments, each pairing a Jupyter/Colab notebook that trains a model with a browser demo page that runs it. Covers MLP, CNN and RNN examples such as MNIST and QuickDraw recognition, rock-paper-scissors, MobileNetV2 image classification and object detection, and Shakespeare and Wikipedia text generation. Models are trained with TensorFlow 2 and Keras. The README states it is a sandbox, not production code.
-
-- **+** Each experiment has a Colab notebook plus a live browser demo of the trained model
-- **+** Covers MLP, CNN, RNN and transfer learning on public datasets like MNIST, COCO and ImageNet
-- **+** MIT licensed, with Binder and Colab links so nothing needs local setup
-- **−** README says models may overfit or underfit and are not production ready
-- **−** Models and notebooks are small classic examples, with no LLM or diffusion content
-- **−** Tied to TensorFlow 2 and Keras; no PyTorch examples listed
-- **−** No tagged releases, so notebook environments are not pinned to a version
-
-<sub>GPU optional · Needs TensorFlow 2, Keras, Jupyter · Models: MLP, CNN, LSTM RNN, MobileNetV2, SSDLite · [Repo](https://github.com/trekhleb/machine-learning-experiments) · [▶️ Demo ↗](http://trekhleb.github.io/machine-learning-experiments/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/machine-learning-experiments/)</sub>
-
 <a name="ava-whatsapp-agent-course"></a>
-### #&#8288;178 [ava-whatsapp-agent-course](https://github.com/neural-maze/ava-whatsapp-agent-course) <sub>score [5](../README.md#-how-we-rank "Score 5/100. Adoption: niche (17) · Freshness: quiet (0) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Oct 2025</sub>
+### #&#8288;186 [ava-whatsapp-agent-course](https://github.com/neural-maze/ava-whatsapp-agent-course) <sub>score [6](../README.md#-how-we-rank "Score 6/100. Adoption: niche (19) · Freshness: quiet (0) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Oct 2025</sub>
 
 **Course building a WhatsApp agent with LangGraph, voice, vision and memory.**
 
@@ -3150,24 +3272,8 @@ A six-lesson course (written posts, videos, and a 2+ hour full walkthrough) that
 
 <sub>no GPU · Docker + Compose · Needs Groq, ElevenLabs, Qdrant Cloud, Together AI, WhatsApp API, Google Cloud Run (optional) · Models: Llama 3.3, Llama 3.2 Vision, Whisper, FLUX · [Repo](https://github.com/neural-maze/ava-whatsapp-agent-course) · [🌐 Site ↗](https://theneuralmaze.substack.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ava-whatsapp-agent-course/)</sub>
 
-<a name="pytorch-fundamentals"></a>
-### #&#8288;179 [pytorch_fundamentals](https://github.com/analyticalrohit/pytorch_fundamentals) <sub>score [5](../README.md#-how-we-rank "Score 5/100. Adoption: niche (3) · Freshness: quiet (12) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Jan 2026</sub>
-
-**Jupyter notebook tutorial covering PyTorch tensor basics.**
-
-A single Jupyter notebook with a short README that walks through PyTorch tensors: initialization, type conversion, NumPy interop, math, matrix multiplication, broadcasting, indexing and reshaping. A companion blog post on Substack covers the same material. Dependencies install from requirements.txt.
-
-- **+** Runnable notebook covers tensor creation, indexing, reshaping and broadcasting in one file
-- **+** Includes NumPy-to-tensor conversion and batch matrix multiplication examples
-- **+** MIT licensed, with a requirements.txt for installing dependencies
-- **−** Scope stops at tensor basics; no autograd, nn modules or training loops listed
-- **−** One notebook only; no exercises or solutions listed
-- **−** No tagged release, and the README is partly newsletter promotion
-
-<sub>GPU optional · Needs PyTorch, NumPy, Jupyter · [Repo](https://github.com/analyticalrohit/pytorch_fundamentals) · [📖 Docs ↗](https://awesomeneuron.substack.com/p/pytorch-fundamentals-your-first-steps) · [🌐 Site ↗](https://awesomeneuron.substack.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pytorch-fundamentals/)</sub>
-
 <a name="philoagents-course"></a>
-### #&#8288;180 [philoagents-course](https://github.com/neural-maze/philoagents-course) <sub>score [4](../README.md#-how-we-rank "Score 4/100. Adoption: niche (15) · Freshness: quiet (0) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Oct 2025</sub>
+### #&#8288;187 [philoagents-course](https://github.com/neural-maze/philoagents-course) <sub>score [5](../README.md#-how-we-rank "Score 5/100. Adoption: niche (16) · Freshness: quiet (0) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Oct 2025</sub>
 
 **Six-module course building LLM-driven philosopher NPCs with LangGraph agentic RAG.**
 
@@ -3183,5 +3289,21 @@ A free course with code that walks through building a game simulation where NPCs
 - **−** Last commit October 2025 and no releases, so dependencies may drift
 
 <sub>no GPU · Compose · Needs Groq API, MongoDB, Opik, OpenAI API (optional, evaluation), Docker · Models: Groq-hosted LLMs, OpenAI (LLM-as-a-judge) · [Repo](https://github.com/neural-maze/philoagents-course) · [📖 Docs ↗](https://decodingml.substack.com/p/from-0-to-pro-ai-agents-roadmap) · [🌐 Site ↗](https://decodingml.substack.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/philoagents-course/)</sub>
+
+<a name="pytorch-fundamentals"></a>
+### #&#8288;188 [pytorch_fundamentals](https://github.com/analyticalrohit/pytorch_fundamentals) <sub>score [5](../README.md#-how-we-rank "Score 5/100. Adoption: niche (4) · Freshness: quiet (12) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Jan 2026</sub>
+
+**Jupyter notebook tutorial covering PyTorch tensor basics.**
+
+A single Jupyter notebook with a short README that walks through PyTorch tensors: initialization, type conversion, NumPy interop, math, matrix multiplication, broadcasting, indexing and reshaping. A companion blog post on Substack covers the same material. Dependencies install from requirements.txt.
+
+- **+** Runnable notebook covers tensor creation, indexing, reshaping and broadcasting in one file
+- **+** Includes NumPy-to-tensor conversion and batch matrix multiplication examples
+- **+** MIT licensed, with a requirements.txt for installing dependencies
+- **−** Scope stops at tensor basics; no autograd, nn modules or training loops listed
+- **−** One notebook only; no exercises or solutions listed
+- **−** No tagged release, and the README is partly newsletter promotion
+
+<sub>GPU optional · Needs PyTorch, NumPy, Jupyter · [Repo](https://github.com/analyticalrohit/pytorch_fundamentals) · [📖 Docs ↗](https://awesomeneuron.substack.com/p/pytorch-fundamentals-your-first-steps) · [🌐 Site ↗](https://awesomeneuron.substack.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pytorch-fundamentals/)</sub>
 
 <sub>Written from each project README and checked facts; see [how this works](../README.md#-how-this-works). Wrong? [Tell us](https://github.com/archestack/best-of-ai/issues/new/choose).</sub>
