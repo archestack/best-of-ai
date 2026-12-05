@@ -95,7 +95,7 @@ LEANN is a Python vector database that uses graph-based selective recomputation 
 <sub>GPU optional · Docker · Needs uv, Python 3.10-3.14, Ollama or OpenAI-compatible API (optional) · Models: HuggingFace, Ollama, OpenAI-compatible APIs, Anthropic, sentence-transformers · [Repo](https://github.com/startrail-org/leann) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/leann/)</sub>
 
 <a name="helix-db"></a>
-### #&#8288;6 [HelixDB](https://github.com/helixdb/helix-db) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (61) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.3k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;6 [HelixDB](https://github.com/helixdb/helix-db) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (61) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.3k · Apache-2.0 · Dec 2026</sub>
 
 **Graph database with native vector and BM25 search, built in Rust.**
 
@@ -579,26 +579,8 @@ DingoDB is a distributed database written in Java that stores tables and vectors
 
 <sub>Docker + Compose · Needs Dingo-Store · [Repo](https://github.com/dingodb/dingo) · [📖 Docs ↗](https://dingodb.readthedocs.io/en/latest/) · [🌐 Site ↗](https://www.datacanvas.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/dingo/)</sub>
 
-<a name="nmslib"></a>
-### #&#8288;33 [nmslib](https://github.com/nmslib/nmslib) <sub>score [26](../README.md#-how-we-rank "Score 26/100. Adoption: known (42) · Freshness: quiet (10) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · Apache-2.0 · Jan 2026</sub>
-
-**Approximate nearest-neighbor search library for metric and non-metric spaces.**
-
-NMSLIB is a C++ similarity search library with Python bindings and an Apache Thrift query server usable from Java. It implements HNSW, VP-tree, NAPP and inverted-file methods, and supports non-metric distance functions. It also serves as a toolkit for evaluating search methods. The core library has no third-party dependencies.
-
-- **+** Core library has no third-party dependencies
-- **+** Supports non-metric spaces, not only L2 or cosine
-- **+** Prebuilt wheels for Python 3.8-3.13 on Linux, macOS, Windows, Intel and ARM
-- **+** Extendible with new search methods and distance functions
-- **−** Last release was 2021-02-03, though commits continue
-- **−** Library only: no persistence layer or database features described
-- **−** Standalone hnswlib is lighter if only HNSW is needed
-- **−** Query server requires Apache Thrift 0.12, an old version
-
-<sub>Needs Apache Thrift 0.12 (query server only) · [Repo](https://github.com/nmslib/nmslib) · [📖 Docs ↗](https://github.com/nmslib/nmslib/blob/master/manual/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/nmslib/)</sub>
-
 <a name="chromem-go"></a>
-### #&#8288;34 [chromem-go](https://github.com/philippgille/chromem-go) <sub>score [24](../README.md#-how-we-rank "Score 24/100. Adoption: niche (3) · Freshness: recent (70) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MPL-2.0 · Sep 2026</sub>
+### #&#8288;33 [chromem-go](https://github.com/philippgille/chromem-go) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: niche (3) · Freshness: recent (70) · Maintenance: weak (22) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MPL-2.0 · Dec 2026</sub>
 
 **Embeddable Go vector database with a Chroma-like API.**
 
@@ -614,5 +596,23 @@ chromem-go is a Go library that stores documents and embeddings in memory, with 
 - **−** Text documents only; last release was 2024-09-01
 
 <sub>no GPU · Models: OpenAI, Azure OpenAI, GCP Vertex AI, Cohere, Mistral · [Repo](https://github.com/philippgille/chromem-go) · [📖 Docs ↗](https://pkg.go.dev/github.com/philippgille/chromem-go) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/chromem-go/)</sub>
+
+<a name="nmslib"></a>
+### #&#8288;34 [nmslib](https://github.com/nmslib/nmslib) <sub>score [26](../README.md#-how-we-rank "Score 26/100. Adoption: known (42) · Freshness: quiet (10) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · Apache-2.0 · Jan 2026</sub>
+
+**Approximate nearest-neighbor search library for metric and non-metric spaces.**
+
+NMSLIB is a C++ similarity search library with Python bindings and an Apache Thrift query server usable from Java. It implements HNSW, VP-tree, NAPP and inverted-file methods, and supports non-metric distance functions. It also serves as a toolkit for evaluating search methods. The core library has no third-party dependencies.
+
+- **+** Core library has no third-party dependencies
+- **+** Supports non-metric spaces, not only L2 or cosine
+- **+** Prebuilt wheels for Python 3.8-3.13 on Linux, macOS, Windows, Intel and ARM
+- **+** Extendible with new search methods and distance functions
+- **−** Last release was 2021-02-03, though commits continue
+- **−** Library only: no persistence layer or database features described
+- **−** Standalone hnswlib is lighter if only HNSW is needed
+- **−** Query server requires Apache Thrift 0.12, an old version
+
+<sub>Needs Apache Thrift 0.12 (query server only) · [Repo](https://github.com/nmslib/nmslib) · [📖 Docs ↗](https://github.com/nmslib/nmslib/blob/master/manual/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/nmslib/)</sub>
 
 <sub>Written from each project README and checked facts; see [how this works](../README.md#-how-this-works). Wrong? [Tell us](https://github.com/archestack/best-of-ai/issues/new/choose).</sub>

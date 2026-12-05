@@ -129,26 +129,8 @@ Microsandbox boots OCI images inside hardware-isolated microVMs, with a stated a
 
 <sub>no GPU · Docker · Needs KVM (Linux), WHP (Windows), OCI registry access · [Repo](https://github.com/superradcompany/microsandbox) · [📖 Docs ↗](https://docs.microsandbox.dev) · [🌐 Site ↗](https://microsandbox.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/microsandbox/)</sub>
 
-<a name="monty"></a>
-### #&#8288;8 [monty](https://github.com/pydantic/monty) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: healthy (80) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.3k · MIT · Dec 2026</sub>
-
-**Rust-based Python interpreter for safely running LLM-generated code.**
-
-Monty is a Python 3.14 subset interpreter written in Rust, embedded as a package for Python, JavaScript/TypeScript and Rust. Code from a model runs with no filesystem, environment variables or network, and reaches the host only through functions and mounts you pass in. The README reports under 1ms to start a sandbox from a running pool, versus about 1500ms for a sandbox service.
-
-- **+** Sandbox starts in under 1ms from a pool, per the README
-- **+** No filesystem, env or network access unless the host passes functions or mounts
-- **+** Installs as a library via uv, npm or cargo; no container needed
-- **+** Documents resource limits and snapshots; used for Code Mode in Pydantic AI
-- **−** Runs only a subset of Python, so arbitrary libraries and code may not work
-- **−** Server mode over gRPC is a separate Commercial Support product
-- **−** Go and Dart bindings are community-maintained, not official
-- **−** Isolation is by interpreter design rather than OS-level containment
-
-<sub>no GPU · [Repo](https://github.com/pydantic/monty) · [📖 Docs ↗](https://pydantic.dev/docs/monty/) · [🌐 Site ↗](https://pydantic.dev/docs/monty/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/monty/)</sub>
-
 <a name="smolvm"></a>
-### #&#8288;9 [smolvm](https://github.com/smol-machines/smolvm) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.3k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;8 [smolvm](https://github.com/smol-machines/smolvm) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.3k · Apache-2.0 · Dec 2026</sub>
 
 **MicroVM runtime with live checkpoints and branching for agent sandboxes.**
 
@@ -164,6 +146,24 @@ smolvm runs each workload in its own libkrun microVM with a separate guest kerne
 - **−** SDK source and user docs live in separate repositories
 
 <sub>GPU optional · Needs KVM (Linux), Hypervisor.framework (macOS), Windows Hypervisor Platform (Windows), libkrun · [Repo](https://github.com/smol-machines/smolvm) · [📖 Docs ↗](https://smolmachines.com/docs/) · [🌐 Site ↗](https://smolmachines.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/smolvm/)</sub>
+
+<a name="monty"></a>
+### #&#8288;9 [monty](https://github.com/pydantic/monty) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.3k · MIT · Dec 2026</sub>
+
+**Rust-based Python interpreter for safely running LLM-generated code.**
+
+Monty is a Python 3.14 subset interpreter written in Rust, embedded as a package for Python, JavaScript/TypeScript and Rust. Code from a model runs with no filesystem, environment variables or network, and reaches the host only through functions and mounts you pass in. The README reports under 1ms to start a sandbox from a running pool, versus about 1500ms for a sandbox service.
+
+- **+** Sandbox starts in under 1ms from a pool, per the README
+- **+** No filesystem, env or network access unless the host passes functions or mounts
+- **+** Installs as a library via uv, npm or cargo; no container needed
+- **+** Documents resource limits and snapshots; used for Code Mode in Pydantic AI
+- **−** Runs only a subset of Python, so arbitrary libraries and code may not work
+- **−** Server mode over gRPC is a separate Commercial Support product
+- **−** Go and Dart bindings are community-maintained, not official
+- **−** Isolation is by interpreter design rather than OS-level containment
+
+<sub>no GPU · [Repo](https://github.com/pydantic/monty) · [📖 Docs ↗](https://pydantic.dev/docs/monty/) · [🌐 Site ↗](https://pydantic.dev/docs/monty/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/monty/)</sub>
 
 <a name="substrate"></a>
 ### #&#8288;10 [substrate](https://github.com/agent-substrate/substrate) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.8k · Apache-2.0 · Dec 2026</sub>
@@ -346,7 +346,7 @@ Sandstorm is a Rust sandbox manager that runs gVisor containers or Firecracker m
 <sub>no GPU · Docker · Needs runsc (gVisor), Firecracker (optional backend), Linux cgroup v2, Rust, Node 22.12+, SQLite · port 8080 · [Repo](https://github.com/deeplethe/sandstorm) · [📖 Docs ↗](https://github.com/deeplethe/sandstorm/blob/main/docs/API.md) · [🌐 Site ↗](https://deeplethe.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/sandstorm/)</sub>
 
 <a name="open-terminal"></a>
-### #&#8288;20 [Open Terminal](https://github.com/open-webui/open-terminal) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: known (42) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.7k · MIT · Nov 2026</sub>
+### #&#8288;20 [Open Terminal](https://github.com/open-webui/open-terminal) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: known (42) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.7k · MIT · Nov 2026</sub>
 
 **REST API shell and file server for AI agents to run commands and code.**
 
