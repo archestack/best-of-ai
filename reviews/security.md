@@ -184,8 +184,26 @@ RedAmon runs a parallel recon pipeline, stores the attack surface in a Neo4j gra
 
 <sub>RAM ≥ 7 GB · no GPU · Compose · Needs Docker Engine 28+, Docker Compose v2, Neo4j, PostgreSQL, Kali sandbox, Metasploit, OpenVAS (optional) · Models: OpenAI, Anthropic, OpenRouter, AWS Bedrock, OpenAI-compatible (Ollama, vLLM, Groq) · port 3000 · [Repo](https://github.com/samugit83/redamon) · [📖 Docs ↗](https://github.com/samugit83/redamon/wiki) · [🌐 Site ↗](https://www.redamon.org/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/redamon/)</sub>
 
+<a name="pentagi"></a>
+### #&#8288;11 [pentagi](https://github.com/vxcontrol/pentagi) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: fair (68) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 36k · MIT · Dec 2026</sub>
+
+**Multi-agent system that runs autonomous pentests with nmap, Metasploit and sqlmap.**
+
+PentAGI takes a target and goal in plain language. A team of specialized agents (researcher, developer, executor) then plans the work and runs 20+ security tools in an isolated Docker sandbox. Findings are stored in PostgreSQL with pgvector, with an optional Neo4j/Graphiti knowledge graph, and it produces a vulnerability report. It works with 10+ LLM providers, any OpenAI-compatible endpoint, or local models via Ollama or vLLM.
+
+- **+** Runs 20+ tools such as nmap, Metasploit and sqlmap in an isolated Docker sandbox
+- **+** Supports 10+ LLM providers, custom OpenAI-compatible endpoints, and local Ollama or vLLM
+- **+** Persistent memory in PostgreSQL with pgvector, plus optional Neo4j knowledge graph
+- **+** REST and GraphQL APIs with Bearer tokens; Langfuse and Grafana integrations
+- **−** Full stack spans many containers (Postgres, Neo4j, Langfuse, ClickHouse, Grafana), a heavy footprint
+- **−** Not a breach-and-attack-simulation tool; no predefined campaigns or attack plans
+- **−** Report export is Markdown and PDF only; JSON export is not documented
+- **−** Agent profiles, plugins, MCP servers and attack-chain view are Enterprise-only
+
+<sub>GPU optional · Docker + Compose · Needs Docker, Docker Compose, PostgreSQL with pgvector, Neo4j and Graphiti (optional), Langfuse (optional) · Models: OpenAI, Anthropic, Google Gemini, AWS Bedrock, Ollama · [Repo](https://github.com/vxcontrol/pentagi) · [🌐 Site ↗](https://vxcontrol.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pentagi/)</sub>
+
 <a name="nvidia-nemo-guardrails"></a>
-### #&#8288;11 [nvidia-nemo/guardrails](https://github.com/nvidia-nemo/guardrails) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.6k · custom license · Dec 2026</sub>
+### #&#8288;12 [nvidia-nemo/guardrails](https://github.com/nvidia-nemo/guardrails) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.6k · custom license · Dec 2026</sub>
 
 **Programmable input, output and dialog guardrails for LLM applications.**
 
@@ -203,7 +221,7 @@ Python library that sits between application code and the LLM and applies input,
 <sub>Docker · Needs Python 3.10-3.13, LLM provider such as OpenAI or NIM · Models: OpenAI GPT-3.5/GPT-4, LLaMa-2, Falcon, Vicuna, Mosaic · [Repo](https://github.com/nvidia-nemo/guardrails) · [📖 Docs ↗](https://docs.nvidia.com/nemo/guardrails) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/nvidia-nemo-guardrails/)</sub>
 
 <a name="garak"></a>
-### #&#8288;12 [garak](https://github.com/nvidia/garak) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;13 [garak](https://github.com/nvidia/garak) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · Apache-2.0 · Dec 2026</sub>
 
 **Command-line scanner that probes LLMs for jailbreaks, leakage and toxicity.**
 
@@ -219,24 +237,6 @@ garak is a Python CLI that runs probes against an LLM or dialog system and score
 - **−** PyPI release is updated periodically and lags the main branch
 
 <sub>GPU optional · Needs Python 3.11-3.14, API keys for hosted targets (OpenAI, Replicate, Cohere, Groq, NIM, Bedrock) · Models: Hugging Face, OpenAI, AWS Bedrock, Replicate, Cohere · [Repo](https://github.com/nvidia/garak) · [📖 Docs ↗](https://docs.garak.ai/) · [🌐 Site ↗](https://garak.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/garak/)</sub>
-
-<a name="pentagi"></a>
-### #&#8288;13 [pentagi](https://github.com/vxcontrol/pentagi) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: fair (58) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 36k · MIT · Oct 2026</sub>
-
-**Multi-agent system that runs autonomous pentests with nmap, Metasploit and sqlmap.**
-
-PentAGI takes a target and goal in plain language. A team of specialized agents (researcher, developer, executor) then plans the work and runs 20+ security tools in an isolated Docker sandbox. Findings are stored in PostgreSQL with pgvector, with an optional Neo4j/Graphiti knowledge graph, and it produces a vulnerability report. It works with 10+ LLM providers, any OpenAI-compatible endpoint, or local models via Ollama or vLLM.
-
-- **+** Runs 20+ tools such as nmap, Metasploit and sqlmap in an isolated Docker sandbox
-- **+** Supports 10+ LLM providers, custom OpenAI-compatible endpoints, and local Ollama or vLLM
-- **+** Persistent memory in PostgreSQL with pgvector, plus optional Neo4j knowledge graph
-- **+** REST and GraphQL APIs with Bearer tokens; Langfuse and Grafana integrations
-- **−** Full stack spans many containers (Postgres, Neo4j, Langfuse, ClickHouse, Grafana), a heavy footprint
-- **−** Not a breach-and-attack-simulation tool; no predefined campaigns or attack plans
-- **−** Report export is Markdown and PDF only; JSON export is not documented
-- **−** Agent profiles, plugins, MCP servers and attack-chain view are Enterprise-only
-
-<sub>GPU optional · Docker + Compose · Needs Docker, Docker Compose, PostgreSQL with pgvector, Neo4j and Graphiti (optional), Langfuse (optional) · Models: OpenAI, Anthropic, Google Gemini, AWS Bedrock, Ollama · [Repo](https://github.com/vxcontrol/pentagi) · [🌐 Site ↗](https://vxcontrol.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pentagi/)</sub>
 
 <a name="artex-global"></a>
 ### #&#8288;14 [artex-global](https://github.com/jiwoochris/artex-global) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.0k · AGPL-3.0 · Nov 2026</sub>
@@ -669,8 +669,26 @@ open·kritt splits vulnerability research into small prompt steps, runs them acr
 
 <sub>no GPU · Compose · Needs Docker with Docker Compose, Node.js 20+, Git, Model provider login or API key, GitHub token (optional, private repos) · Models: Codex, Claude Code, Grok Build, OpenAI, Anthropic · port 5173 · [Repo](https://github.com/kritt-ai/open-kritt) · [📖 Docs ↗](https://docs.kritt.ai) · [🌐 Site ↗](https://kritt.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/open-kritt/)</sub>
 
+<a name="dark-moon"></a>
+### #&#8288;38 [dark-moon](https://github.com/ascit31/dark-moon) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · AGPL-3.0 · Nov 2026</sub>
+
+**Autonomous AI pentesting agents that exploit and document findings on your infrastructure.**
+
+DarkMoon is a CLI that takes a target, dispatches around 50 specialist agents across web, API, Active Directory, Kubernetes, cloud and other surfaces, and records each finding with the exact command and raw output. Tools run through a logged MCP interface (140+ offensive tools), and a Privacy Gateway tokenizes real IPs, hosts and credentials before the model sees them. It works with cloud providers or local models such as Ollama and llama.cpp. The web dashboard and automated remediation are in the paid Pro edition.
+
+- **+** Privacy Gateway swaps real IPs, hosts and credentials for placeholders before the model sees them
+- **+** Every finding includes the exact command and raw output
+- **+** Works with local models (Ollama, llama.cpp), cloud providers or any OpenAI-compatible URL
+- **+** GitHub Actions, GitLab, Jenkins, VS Code, JetBrains and Splunk integrations work with OSS
+- **−** Web dashboard, remediation pull requests and retest are paid Pro only
+- **−** Community attack paths are only Possible, never Evidence-Backed
+- **−** Exploitation results are agent-asserted rather than machine-verified in the OSS edition
+- **−** AGPL-3.0 since v1.7.0; v1.6.0 and earlier are GPL-3.0, which complicates reuse
+
+<sub>GPU optional · Docker + Compose · Needs Docker, Docker Compose, LLM API key or local model · Models: Anthropic, OpenAI, OpenRouter, Azure OpenAI, Ollama · [Repo](https://github.com/ascit31/dark-moon) · [📖 Docs ↗](https://docs.dark-moon.org) · [🌐 Site ↗](https://dark-moon.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/dark-moon/)</sub>
+
 <a name="stride-gpt"></a>
-### #&#8288;38 [stride-gpt](https://github.com/mrwadams/stride-gpt) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Nov 2026</sub>
+### #&#8288;39 [stride-gpt](https://github.com/mrwadams/stride-gpt) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Nov 2026</sub>
 
 **STRIDE threat model and attack tree generator driven by LLMs.**
 
@@ -688,7 +706,7 @@ STRIDE GPT generates STRIDE threat models, attack trees, DREAD scores, mitigatio
 <sub>no GPU · Docker + Compose · Needs LLM provider API key or LM Studio server, LiteLLM, Streamlit · Models: OpenAI, Anthropic, Google Gemini, Mistral, Groq · [Repo](https://github.com/mrwadams/stride-gpt) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/stride-gpt/)</sub>
 
 <a name="sapper-v2"></a>
-### #&#8288;39 [sapper-v2](https://github.com/n1neman/sapper-v2) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: known (49) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · MIT · Nov 2026</sub>
+### #&#8288;40 [sapper-v2](https://github.com/n1neman/sapper-v2) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: known (49) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · MIT · Nov 2026</sub>
 
 **Multi-agent harness for autonomous CTF-style penetration testing.**
 
@@ -704,24 +722,6 @@ sapper-v2 runs a commander agent that dispatches generals, soldiers and scouts a
 - **−** Agents are driven by typing into tmux panes, which depends on each CLI's interactive UI
 
 <sub>Docker · Needs tmux, Agent CLI such as Claude Code or Codex, Model gateway and API keys, Competition platform API (BENCHMARK_BASE_URL), Docker (optional, Kali image) · Models: GLM-5.3, DeepSeek V4.1 Flash, Claude Sonnet, any model via agent CLI · [Repo](https://github.com/n1neman/sapper-v2) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/sapper-v2/)</sub>
-
-<a name="dark-moon"></a>
-### #&#8288;40 [dark-moon](https://github.com/ascit31/dark-moon) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · AGPL-3.0 · Nov 2026</sub>
-
-**Autonomous AI pentesting agents that exploit and document findings on your infrastructure.**
-
-DarkMoon is a CLI that takes a target, dispatches around 50 specialist agents across web, API, Active Directory, Kubernetes, cloud and other surfaces, and records each finding with the exact command and raw output. Tools run through a logged MCP interface (140+ offensive tools), and a Privacy Gateway tokenizes real IPs, hosts and credentials before the model sees them. It works with cloud providers or local models such as Ollama and llama.cpp. The web dashboard and automated remediation are in the paid Pro edition.
-
-- **+** Privacy Gateway swaps real IPs, hosts and credentials for placeholders before the model sees them
-- **+** Every finding includes the exact command and raw output
-- **+** Works with local models (Ollama, llama.cpp), cloud providers or any OpenAI-compatible URL
-- **+** GitHub Actions, GitLab, Jenkins, VS Code, JetBrains and Splunk integrations work with OSS
-- **−** Web dashboard, remediation pull requests and retest are paid Pro only
-- **−** Community attack paths are only Possible, never Evidence-Backed
-- **−** Exploitation results are agent-asserted rather than machine-verified in the OSS edition
-- **−** AGPL-3.0 since v1.7.0; v1.6.0 and earlier are GPL-3.0, which complicates reuse
-
-<sub>GPU optional · Docker + Compose · Needs Docker, Docker Compose, LLM API key or local model · Models: Anthropic, OpenAI, OpenRouter, Azure OpenAI, Ollama · [Repo](https://github.com/ascit31/dark-moon) · [📖 Docs ↗](https://docs.dark-moon.org) · [🌐 Site ↗](https://dark-moon.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/dark-moon/)</sub>
 
 <a name="t3mp3st"></a>
 ### #&#8288;41 [t3mp3st](https://github.com/elder-plinius/t3mp3st) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: weak (27) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.2k · AGPL-3.0 · Sep 2026</sub>
@@ -796,7 +796,7 @@ Akto is a security platform for AI agents with two products. Atlas inventories a
 <sub>Compose · Needs EDR/MDM or proxy (Atlas), Cloud environments (Argus) · Models: Ollama, vLLM, AWS Bedrock, Databricks · [Repo](https://github.com/akto-api-security/akto) · [📖 Docs ↗](https://ai-security-docs.akto.io) · [🌐 Site ↗](https://www.akto.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/akto/)</sub>
 
 <a name="secfoo"></a>
-### #&#8288;45 [secfoo](https://github.com/secfoo-com/secfoo) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (7) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Dec 2026</sub>
+### #&#8288;45 [secfoo](https://github.com/secfoo-com/secfoo) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (7) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Dec 2026</sub>
 
 **CLI that runs security reviews through your existing coding agent.**
 
@@ -850,7 +850,7 @@ PentestAgent is a Python TUI that drives an LLM through terminal, browser, notes
 <sub>no GPU · Docker + Compose · Needs Python 3.10+, LLM API key (OpenAI, Anthropic or other LiteLLM provider), Playwright Chromium, Docker (optional), Tavily API key (optional, web_search) · Models: OpenAI, Anthropic, LiteLLM-supported providers, OpenAI-compatible endpoints · port 8080 · [Repo](https://github.com/gh05tcrew/pentestagent) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pentestagent/)</sub>
 
 <a name="clawsec"></a>
-### #&#8288;48 [clawsec](https://github.com/prompt-security/clawsec) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (11) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;48 [clawsec](https://github.com/prompt-security/clawsec) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · AGPL-3.0 · Dec 2026</sub>
 
 **Security skills and signed advisory feed for OpenClaw-family agent runtimes.**
 
