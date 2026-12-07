@@ -41,7 +41,7 @@ OpenHuman is a single-process Rust agent harness shipped as a desktop app, termi
 <sub>GPU optional · Docker + Compose · Needs Composio (OAuth integrations), Ollama, LM Studio or MLX (optional, local models) · Models: Ollama, LM Studio, MLX, OpenAI-compatible APIs, 26 BYOK providers · [Repo](https://github.com/tinyhumansai/openhuman) · [📖 Docs ↗](https://tinyhumans.gitbook.io/openhuman/) · [🌐 Site ↗](https://tinyhumans.ai/openhuman) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openhuman/)</sub>
 
 <a name="career-ops"></a>
-### 🥉 [career-ops](https://github.com/career-ops-hq/career-ops) <sub>score [95](../README.md#-how-we-rank "Score 95/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 87k · MIT · Dec 2026</sub>
+### 🥉 [career-ops](https://github.com/career-ops-hq/career-ops) <sub>score [95](../README.md#-how-we-rank "Score 95/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 87k · MIT · Dec 2026</sub>
 
 **Job-search agent that scores listings, tailors CVs and drafts applications.**
 
@@ -450,7 +450,7 @@ DS Bot is a desktop app and a plugin for DeepSeek Harness (DSH) for creating mul
 <sub>no GPU · Docker + Compose · Needs DeepSeek Harness (bundled in desktop app), DeepSeek account or API key, Node.js 22.19+ (source run or DSH Web only) · Models: DeepSeek, Claude Code, Codex CLI, OpenCode and other ACP agents via Local agents · [Repo](https://github.com/fei2411/ds-bot) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ds-bot/)</sub>
 
 <a name="sellbird"></a>
-### #&#8288;26 [sellbird](https://github.com/ethanplusai/sellbird) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.8k · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;26 [sellbird](https://github.com/ethanplusai/sellbird) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.8k · AGPL-3.0 · Dec 2026</sub>
 
 **Cold outreach pipeline that finds prospects, verifies emails, drafts and sends.**
 
@@ -504,7 +504,7 @@ Nod is a desktop and self-hostable agent that runs errands across Gmail, Calenda
 <sub>no GPU · Docker + Compose · Needs Docker, PostgreSQL, Node.js 24.21+ (from source), Chromium container, Composio · Models: OpenAI, Anthropic, Gemini, OpenRouter, Bedrock · [Repo](https://github.com/n8n-io/nod) · [📖 Docs ↗](https://nod.n8n.io/docs/) · [🌐 Site ↗](https://nod.n8n.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/nod/)</sub>
 
 <a name="linger"></a>
-### #&#8288;29 [linger](https://github.com/simplexai-labs/linger) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.3k · custom license · Dec 2026</sub>
+### #&#8288;29 [linger](https://github.com/simplexai-labs/linger) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.3k · custom license · Dec 2026</sub>
 
 **Personal agent with wiki memory that runs local MoE models on consumer GPUs.**
 
@@ -701,7 +701,7 @@ Reads a conversation on screen, works out the other person's intent and the risk
 <sub>Needs Model provider API key (user-configured), Android accessibility service and overlay permission · Models: User-configured model provider via own API key, Local model on macOS · [Repo](https://github.com/jev-chat/jev-chat-jarvis) · [🌐 Site ↗](https://chatjevs.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/jev-chat-jarvis/)</sub>
 
 <a name="ods"></a>
-### #&#8288;40 [ods](https://github.com/osmantic/ods) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.1k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;40 [ods](https://github.com/osmantic/ods) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.1k · Apache-2.0 · Dec 2026</sub>
 
 **Installer that sets up a local AI server stack on Linux, macOS and Windows.**
 
@@ -719,7 +719,7 @@ ODS installs and wires together llama-server inference, Open WebUI, a control da
 <sub>GPU optional · Needs Docker, Docker Desktop (macOS, Windows), WSL2 (Windows) · Models: GGUF, OpenAI API, Anthropic API, Together API · port 3000 · [Repo](https://github.com/osmantic/ods) · [▶️ Demo ↗](https://youtu.be/nO8xFNHX-HA) · [🌐 Site ↗](https://osmantic.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ods/)</sub>
 
 <a name="operit"></a>
-### #&#8288;41 [operit](https://github.com/aaswordman/operit) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: fair (60) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · LGPL-3.0 · Nov 2026</sub>
+### #&#8288;41 [operit](https://github.com/aaswordman/operit) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: fair (60) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · LGPL-3.0 · Dec 2026</sub>
 
 **Android app that runs tool-calling AI agents on the phone itself.**
 
@@ -826,7 +826,7 @@ Waku runs a Python assistant in the terminal or a browser dashboard on port 7777
 <sub>Needs Python, SQLite, Model provider API key · Models: Anthropic, OpenAI, Gemini, DeepSeek, MiniMax · port 7777 · [Repo](https://github.com/shenseanchen/waku-agent) · [▶️ Demo ↗](https://agent.waku.one) · [📖 Docs ↗](https://github.com/ShenSeanChen/waku-agent/blob/e016974cb6843c97a447bbadfb575b45827d3d3d/docs/getting-started.md) · [🌐 Site ↗](https://www.waku.one) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/waku-agent/)</sub>
 
 <a name="nullclaw"></a>
-### #&#8288;47 [nullclaw](https://github.com/nullclaw/nullclaw) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (69) · Freshness: active (99) · Maintenance: fair (52) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.3k · MIT · Oct 2026</sub>
+### #&#8288;47 [nullclaw](https://github.com/nullclaw/nullclaw) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (69) · Freshness: active (99) · Maintenance: fair (52) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.2k · MIT · Oct 2026</sub>
 
 **Personal AI assistant runtime in a single 678 KB static Zig binary.**
 
@@ -952,7 +952,7 @@ Bitterbot is a personal agent that runs on your machine and keeps memory, identi
 <sub>GPU optional · Docker + Compose · Needs Node 22.12+ and pnpm (source install only), Playwright Chromium (browser automation), Web search provider (curiosity research), Rust toolchain (only to build P2P orchestrator) · Models: Anthropic, OpenAI, Google Gemini, OpenRouter, Bedrock · port 19001 · [Repo](https://github.com/bitterbot-ai/bitterbot-desktop) · [📖 Docs ↗](https://github.com/Bitterbot-AI/bitterbot-desktop/tree/main/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/bitterbot-desktop/)</sub>
 
 <a name="openclaw-windows-node"></a>
-### #&#8288;54 [openclaw-windows-node](https://github.com/openclaw/openclaw-windows-node) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (34) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · MIT · Dec 2026</sub>
+### #&#8288;54 [openclaw-windows-node](https://github.com/openclaw/openclaw-windows-node) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (34) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · MIT · Dec 2026</sub>
 
 **Windows tray app that connects a PC to an OpenClaw gateway as an agent node.**
 
@@ -969,26 +969,8 @@ Native WinUI 3 companion for the OpenClaw gateway. It provides a tray flyout, wo
 
 <sub>GPU optional · Needs OpenClaw gateway, WSL (for local gateway), WebView2, Microsoft.Mxc.Sdk · Models: Ollama (shared from Windows), Managed Local AI profiles · port 18789 · [Repo](https://github.com/openclaw/openclaw-windows-node) · [📖 Docs ↗](https://docs.openclaw.ai/platforms/windows) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openclaw-windows-node/)</sub>
 
-<a name="kirara-ai"></a>
-### #&#8288;55 [kirara-ai](https://github.com/lss233/kirara-ai) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: widely used (86) · Freshness: active (100) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 19k · AGPL-3.0 · Oct 2026</sub>
-
-**Chatbot connecting LLMs to QQ, Telegram and WeChat with a web admin UI.**
-
-Kirara AI is a Python chatbot framework that relays messages between chat platforms (QQ, Telegram, WeChat Official Account, WeCom) and LLM providers such as OpenAI, DeepSeek, Claude, Gemini, Qwen and Kimi. It has a web admin UI for model management, custom workflows and a plugin marketplace, and can also expose an HTTP chat API. Features include persona presets, image generation via Stable Diffusion, Flux or Midjourney, and voice replies.
-
-- **+** Supports many LLM providers, including OpenAI, DeepSeek, Claude, Gemini, Qwen, Kimi and Doubao
-- **+** Web admin UI with workflow editor, model management and plugin marketplace
-- **+** Covers Chinese chat platforms: QQ, WeCom, WeChat Official Account, plus Telegram
-- **+** Optional HTTP API (/v1/chat, /v2/chat) for connecting other platforms
-- **−** Discord and Feishu adapters are marked as being refactored
-- **−** README and docs are in Chinese only
-- **−** Voice replies unsupported on QQ; admin commands unsupported on WeCom and WeChat Official Account
-- **−** AGPL-3.0 license restricts closed-source network deployments
-
-<sub>Docker · Needs LLM provider API keys, Chat platform accounts (QQ, Telegram, WeChat) · Models: OpenAI, DeepSeek, Claude, Gemini, Qwen · [Repo](https://github.com/lss233/kirara-ai) · [📖 Docs ↗](https://kirara-docs.app.lss233.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/kirara-ai/)</sub>
-
 <a name="jarvis"></a>
-### #&#8288;56 [isair/jarvis](https://github.com/isair/jarvis) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: known (38) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · custom license · Nov 2026</sub>
+### #&#8288;55 [isair/jarvis](https://github.com/isair/jarvis) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (39) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · custom license · Nov 2026</sub>
 
 **Voice-first desktop assistant that listens to room conversation and answers by name.**
 
@@ -1005,8 +987,26 @@ Jarvis is a desktop app for macOS, Windows and Linux that listens through the mi
 
 <sub>GPU optional · Needs Ollama or OpenAI-compatible server (LM Studio, llama.cpp, oMLX), faster-whisper, Piper · Models: Ollama, OpenAI-compatible endpoints, gemma4, qwen3.5, Whisper · [Repo](https://github.com/isair/jarvis) · [📖 Docs ↗](https://github.com/isair/jarvis/blob/main/docs/CONFIGURATION.md) · [🌐 Site ↗](https://barissencan.com/jarvis/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/jarvis/)</sub>
 
+<a name="kirara-ai"></a>
+### #&#8288;56 [kirara-ai](https://github.com/lss233/kirara-ai) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: widely used (86) · Freshness: active (100) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 19k · AGPL-3.0 · Oct 2026</sub>
+
+**Chatbot connecting LLMs to QQ, Telegram and WeChat with a web admin UI.**
+
+Kirara AI is a Python chatbot framework that relays messages between chat platforms (QQ, Telegram, WeChat Official Account, WeCom) and LLM providers such as OpenAI, DeepSeek, Claude, Gemini, Qwen and Kimi. It has a web admin UI for model management, custom workflows and a plugin marketplace, and can also expose an HTTP chat API. Features include persona presets, image generation via Stable Diffusion, Flux or Midjourney, and voice replies.
+
+- **+** Supports many LLM providers, including OpenAI, DeepSeek, Claude, Gemini, Qwen, Kimi and Doubao
+- **+** Web admin UI with workflow editor, model management and plugin marketplace
+- **+** Covers Chinese chat platforms: QQ, WeCom, WeChat Official Account, plus Telegram
+- **+** Optional HTTP API (/v1/chat, /v2/chat) for connecting other platforms
+- **−** Discord and Feishu adapters are marked as being refactored
+- **−** README and docs are in Chinese only
+- **−** Voice replies unsupported on QQ; admin commands unsupported on WeCom and WeChat Official Account
+- **−** AGPL-3.0 license restricts closed-source network deployments
+
+<sub>Docker · Needs LLM provider API keys, Chat platform accounts (QQ, Telegram, WeChat) · Models: OpenAI, DeepSeek, Claude, Gemini, Qwen · [Repo](https://github.com/lss233/kirara-ai) · [📖 Docs ↗](https://kirara-docs.app.lss233.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/kirara-ai/)</sub>
+
 <a name="musebot"></a>
-### #&#8288;57 [musebot](https://github.com/yincongcyincong/musebot) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (25) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Dec 2026</sub>
+### #&#8288;57 [musebot](https://github.com/yincongcyincong/musebot) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Dec 2026</sub>
 
 **Go chat bot that connects Telegram, Slack, Discord and Chinese messengers to LLM APIs.**
 
@@ -1111,26 +1111,8 @@ Ouroboros is a general-purpose agent that keeps identity, memory and history acr
 
 <sub>GPU optional · Docker · Needs Git (AppImage only), Remote model API key, Codex account, or local GGUF model, Claudexor (bundled) · Models: OpenRouter, Codex account, Local GGUF, Remote provider APIs · [Repo](https://github.com/razzant/ouroboros) · [🌐 Site ↗](https://ouroboros-agent.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ouroboros/)</sub>
 
-<a name="vellum-assistant"></a>
-### #&#8288;63 [vellum-assistant](https://github.com/vellum-ai/vellum-assistant) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Nov 2026</sub>
-
-**Personal AI assistant with eight memory types, on desktop, Telegram and Slack.**
-
-Vellum Assistant is a personal assistant that is mainly a macOS and Windows desktop app, with a bundled CLI (`vellum hatch`). It keeps eight kinds of memory with local embeddings by default, and is reachable through desktop, Telegram, Slack, email, voice and Twilio. Tool calls run in a sandbox with permission gating, and credentials are held in a separate process. It runs managed on Vellum Cloud or locally.
-
-- **+** Eight memory types with hybrid dense and sparse retrieval and per-user, per-channel isolation
-- **+** Credentials kept in a separate process; every tool call sandboxed, default deny
-- **+** Works with Anthropic, OpenAI, Gemini, OpenRouter, any OpenAI-compatible endpoint, and Ollama
-- **+** Hourly proactive check of its notes, with messages sent to the right channel
-- **−** Desktop app is the focus; CLI is described as secondary, for advanced users
-- **−** Windows download is currently a dev build tied to the development environment
-- **−** Managed Vellum Platform is the company's commercial product alongside the MIT code
-- **−** No Docker or compose setup detected; self-hosting uses Bun or a setup script
-
-<sub>Needs Bun (CLI install), Ollama (optional, local models) · Models: Anthropic, OpenAI, Google Gemini, Fireworks, OpenRouter · [Repo](https://github.com/vellum-ai/vellum-assistant) · [📖 Docs ↗](https://vellum.ai/docs) · [🌐 Site ↗](https://vellum.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/vellum-assistant/)</sub>
-
 <a name="picoclaw"></a>
-### #&#8288;64 [PicoClaw](https://github.com/sipeed/picoclaw) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: widely used (90) · Freshness: active (95) · Maintenance: weak (28) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 30k · MIT · Aug 2026</sub>
+### #&#8288;63 [PicoClaw](https://github.com/sipeed/picoclaw) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: widely used (90) · Freshness: active (95) · Maintenance: weak (28) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 30k · MIT · Aug 2026</sub>
 
 **Go assistant agent that runs in under 20 MB on $10 boards.**
 
@@ -1148,7 +1130,7 @@ PicoClaw is a single Go binary for x86_64, ARM64, MIPS, RISC-V and LoongArch tha
 <sub>RAM ≥ 0.02 GB · no GPU · Docker + Compose · Models: OpenAI, Anthropic, Google Gemini, OpenRouter, DeepSeek · port 18800 · [Repo](https://github.com/sipeed/picoclaw) · [📖 Docs ↗](https://docs.picoclaw.io/) · [🌐 Site ↗](https://picoclaw.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/picoclaw/)</sub>
 
 <a name="openmuse"></a>
-### #&#8288;65 [openmuse](https://github.com/copilotkit/openmuse) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: patchy (48) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.7k · MIT · Nov 2026</sub>
+### #&#8288;64 [openmuse](https://github.com/copilotkit/openmuse) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: patchy (48) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.7k · MIT · Nov 2026</sub>
 
 **Personal agent with browser, terminal and durable tasks for mobile and web.**
 
@@ -1166,7 +1148,7 @@ OpenMuse is a personal-agent app built on CopilotKit React Native (Expo) with a 
 <sub>no GPU · Needs CopilotKit Intelligence API key, Node 24, pnpm 11.19.0, Playwright Chromium, Docker (optional, Linux computer), Google OAuth client (optional), Parallel Search MCP (web search) · Models: OpenAI, Anthropic, Google · port 8081 · [Repo](https://github.com/copilotkit/openmuse) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openmuse/)</sub>
 
 <a name="starnet"></a>
-### #&#8288;66 [starnet](https://github.com/androoagi/starnet) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Nov 2026</sub>
+### #&#8288;65 [starnet](https://github.com/androoagi/starnet) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (30) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Nov 2026</sub>
 
 **Desktop app running concurrent AI agents laid out as a pixel-art station.**
 
@@ -1182,6 +1164,24 @@ StarNet is a local-first desktop harness where you create agents, each with its 
 - **−** Hosted providers receive requests whenever an agent runs, so data leaves the machine
 
 <sub>GPU optional · Needs Node.js 18+ (run from source), Rust and Tauri prerequisites (desktop build), Ollama (optional, local models) · Models: OpenRouter, Anthropic, OpenAI, Google, Ollama · port 8787 · [Repo](https://github.com/androoagi/starnet) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/starnet/)</sub>
+
+<a name="vellum-assistant"></a>
+### #&#8288;66 [vellum-assistant](https://github.com/vellum-ai/vellum-assistant) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Nov 2026</sub>
+
+**Personal AI assistant with eight memory types, on desktop, Telegram and Slack.**
+
+Vellum Assistant is a personal assistant that is mainly a macOS and Windows desktop app, with a bundled CLI (`vellum hatch`). It keeps eight kinds of memory with local embeddings by default, and is reachable through desktop, Telegram, Slack, email, voice and Twilio. Tool calls run in a sandbox with permission gating, and credentials are held in a separate process. It runs managed on Vellum Cloud or locally.
+
+- **+** Eight memory types with hybrid dense and sparse retrieval and per-user, per-channel isolation
+- **+** Credentials kept in a separate process; every tool call sandboxed, default deny
+- **+** Works with Anthropic, OpenAI, Gemini, OpenRouter, any OpenAI-compatible endpoint, and Ollama
+- **+** Hourly proactive check of its notes, with messages sent to the right channel
+- **−** Desktop app is the focus; CLI is described as secondary, for advanced users
+- **−** Windows download is currently a dev build tied to the development environment
+- **−** Managed Vellum Platform is the company's commercial product alongside the MIT code
+- **−** No Docker or compose setup detected; self-hosting uses Bun or a setup script
+
+<sub>Needs Bun (CLI install), Ollama (optional, local models) · Models: Anthropic, OpenAI, Google Gemini, Fireworks, OpenRouter · [Repo](https://github.com/vellum-ai/vellum-assistant) · [📖 Docs ↗](https://vellum.ai/docs) · [🌐 Site ↗](https://vellum.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/vellum-assistant/)</sub>
 
 <a name="dodaios"></a>
 ### #&#8288;67 [dodaios](https://github.com/dodaios/dodaios) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 483 · Apache-2.0 · Dec 2026</sub>
@@ -1256,7 +1256,7 @@ OneBox is a Kotlin Android app bundling 107 feature modules: PDF and image tools
 <sub>GPU optional · Needs Android device, OpenAI-compatible API key (for cloud models) · Models: OpenAI-compatible APIs, Gemma 3 1B (LiteRT-LM), Qwen3 0.6B (LiteRT-LM), custom .litertlm files, Hy-MT3 1.8B · [Repo](https://github.com/wangzhishou/onebox) · [🌐 Site ↗](https://www.oneboxable.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/onebox/)</sub>
 
 <a name="piclaw"></a>
-### #&#8288;71 [piclaw](https://github.com/rcarmo/piclaw) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (3) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 931 · MIT · Dec 2026</sub>
+### #&#8288;71 [piclaw](https://github.com/rcarmo/piclaw) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (3) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 931 · MIT · Dec 2026</sub>
 
 **Single-user browser workspace for a coding agent with files and terminal.**
 
@@ -1291,8 +1291,26 @@ Browser Kitten is a Chrome MV3 extension that runs an agent in the side panel us
 
 <sub>no GPU · Needs Desktop Chrome 135+, Model provider API key with a tool-capable model, OpenAI-compatible /chat/completions endpoint for System1 · Models: OpenAI-compatible chat/completions endpoints · [Repo](https://github.com/player-yn/browserkitten) · [📖 Docs ↗](https://github.com/Player-YN/BrowserKitten/blob/main/docs/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/browserkitten/)</sub>
 
+<a name="techspar"></a>
+### #&#8288;73 [techspar](https://github.com/annasusu/techspar) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (7) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · AGPL-3.0 · Dec 2026</sub>
+
+**Technical interview prep app with mock interviews, live Copilot and recording review.**
+
+TechSpar is a TypeScript app (Bun, Hono, Vite, Electron) for technical interview preparation. It runs topic drills, resume-based mock interviews, JD-targeted prep, a real-time Copilot using ASR, and recording review. All modes share one long-term profile, knowledge base and SM-2 review schedule. It can be self-hosted with Docker Compose or built as a desktop app.
+
+- **+** Results from every mode feed one profile and SM-2 review schedule
+- **+** Local embeddings via Transformers.js and ONNX, no Python needed
+- **+** Accepts any OpenAI-compatible LLM and embeddings API
+- **+** Account export/import and offline system restore with integrity checks
+- **−** Speech features depend on DashScope; long recordings also need Aliyun OSS
+- **−** Voiceprint role detection requires Tencent Cloud VPR
+- **−** README is in Chinese; English version is in a separate file
+- **−** AGPL-3.0 license restricts closed-source network use
+
+<sub>no GPU · Compose · Needs Bun 1.3.x, SQLite, DashScope, Tavily, Aliyun OSS, Tencent Cloud VPR · Models: OpenAI-compatible LLM API, OpenAI-compatible embeddings API, Xenova/bge-m3 (ONNX, local) · port 80 · [Repo](https://github.com/annasusu/techspar) · [▶️ Demo ↗](https://techspar.cn/) · [🌐 Site ↗](https://techspar.cn/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/techspar/)</sub>
+
 <a name="cloddsbot"></a>
-### #&#8288;73 [cloddsbot](https://github.com/alsk1992/cloddsbot) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: known (46) · Freshness: active (100) · Maintenance: fair (58) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · MIT · Sep 2026</sub>
+### #&#8288;74 [cloddsbot](https://github.com/alsk1992/cloddsbot) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: known (46) · Freshness: active (100) · Maintenance: fair (58) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · MIT · Sep 2026</sub>
 
 **Chat-driven trading assistant for prediction markets, crypto and perp futures.**
 
@@ -1310,7 +1328,7 @@ Clodds is a Node.js/TypeScript gateway that lets you place and monitor trades by
 <sub>no GPU · Docker + Compose · Needs Node.js 22+, Anthropic API key, SQLite, LanceDB, PostgreSQL (optional, analytics) · Models: Claude, GPT-4, Gemini, Groq, Together · port 18789 · [Repo](https://github.com/alsk1992/cloddsbot) · [▶️ Demo ↗](https://cloddsbot.com/onboard.mp4) · [🌐 Site ↗](https://cloddsbot.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/cloddsbot/)</sub>
 
 <a name="openakita"></a>
-### #&#8288;74 [openakita](https://github.com/openakita/openakita) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (30) · Freshness: active (100) · Maintenance: fair (60) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · AGPL-3.0 · Sep 2026</sub>
+### #&#8288;75 [openakita](https://github.com/openakita/openakita) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: fair (60) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · AGPL-3.0 · Sep 2026</sub>
 
 **Multi-agent assistant with desktop app and Telegram, Feishu, WeCom, DingTalk, QQ bots.**
 
@@ -1328,7 +1346,7 @@ OpenAkita is a Python assistant that runs multiple cooperating agents and can us
 <sub>no GPU · Docker + Compose · Needs Python 3.11+, LLM provider API key · Models: Anthropic, OpenAI, DeepSeek, Qwen, Kimi · [Repo](https://github.com/openakita/openakita) · [📖 Docs ↗](https://openakita.ai/docs) · [🌐 Site ↗](https://openakita.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openakita/)</sub>
 
 <a name="k-dense-byok"></a>
-### #&#8288;75 [k-dense-byok](https://github.com/k-dense-ai/k-dense-byok) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: fair (74) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Oct 2026</sub>
+### #&#8288;76 [k-dense-byok](https://github.com/k-dense-ai/k-dense-byok) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: fair (74) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Oct 2026</sub>
 
 **Local AI research assistant with lab notebook, provenance tracking and 177 science skills.**
 
@@ -1344,24 +1362,6 @@ K-Dense BYOK is a locally run app whose agent, Kady, analyzes datasets, searches
 - **−** Platform comparison benchmark was run internally by the vendor
 
 <sub>GPU optional · Needs OpenRouter or other model provider key, Ollama (optional, local models), Modal (optional, robustness runs) · Models: OpenRouter, Anthropic, OpenAI, Google Gemini, xAI · [Repo](https://github.com/k-dense-ai/k-dense-byok) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/k-dense-byok/)</sub>
-
-<a name="techspar"></a>
-### #&#8288;76 [techspar](https://github.com/annasusu/techspar) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (7) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · AGPL-3.0 · Dec 2026</sub>
-
-**Technical interview prep app with mock interviews, live Copilot and recording review.**
-
-TechSpar is a TypeScript app (Bun, Hono, Vite, Electron) for technical interview preparation. It runs topic drills, resume-based mock interviews, JD-targeted prep, a real-time Copilot using ASR, and recording review. All modes share one long-term profile, knowledge base and SM-2 review schedule. It can be self-hosted with Docker Compose or built as a desktop app.
-
-- **+** Results from every mode feed one profile and SM-2 review schedule
-- **+** Local embeddings via Transformers.js and ONNX, no Python needed
-- **+** Accepts any OpenAI-compatible LLM and embeddings API
-- **+** Account export/import and offline system restore with integrity checks
-- **−** Speech features depend on DashScope; long recordings also need Aliyun OSS
-- **−** Voiceprint role detection requires Tencent Cloud VPR
-- **−** README is in Chinese; English version is in a separate file
-- **−** AGPL-3.0 license restricts closed-source network use
-
-<sub>no GPU · Compose · Needs Bun 1.3.x, SQLite, DashScope, Tavily, Aliyun OSS, Tencent Cloud VPR · Models: OpenAI-compatible LLM API, OpenAI-compatible embeddings API, Xenova/bge-m3 (ONNX, local) · port 80 · [Repo](https://github.com/annasusu/techspar) · [▶️ Demo ↗](https://techspar.cn/) · [🌐 Site ↗](https://techspar.cn/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/techspar/)</sub>
 
 <a name="invisible-dots"></a>
 ### #&#8288;77 [invisible_dots](https://github.com/feder-cr/invisible_dots) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (0) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 67 · MIT · Nov 2026</sub>
@@ -1436,7 +1436,7 @@ GPTDiscord is a Python Discord bot that exposes OpenAI chat (including vision an
 <sub>no GPU · Docker + Compose · Needs Discord bot token, OpenAI API key, FFmpeg, Qdrant (optional), Pinecone (optional), E2B (optional), Replicate (optional), DeepL (optional) · Models: OpenAI Chat Completions models, GPT Image, OpenAI-compatible endpoints via OPENAI_BASE_URL · [Repo](https://github.com/kav-k/gptdiscord) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/gptdiscord/)</sub>
 
 <a name="openclaw-android"></a>
-### #&#8288;81 [openclaw-android](https://github.com/aidanpark/openclaw-android) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: fair (64) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Oct 2026</sub>
+### #&#8288;81 [openclaw-android](https://github.com/aidanpark/openclaw-android) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: niche (25) · Freshness: active (100) · Maintenance: fair (64) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Oct 2026</sub>
 
 **Installer and Android app for running the OpenClaw assistant on a phone.**
 
@@ -1454,7 +1454,7 @@ Runs the OpenClaw gateway on Android by installing only the glibc dynamic linker
 <sub>no GPU · Needs Termux (F-Droid) or Claw APK, Node.js 24 (glibc, installed by script), ~2GB free storage · port 18789 · [Repo](https://github.com/aidanpark/openclaw-android) · [🌐 Site ↗](https://myopenclawhub.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openclaw-android/)</sub>
 
 <a name="talorys"></a>
-### #&#8288;82 [talorys](https://github.com/rociiu/talorys) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: fair (74) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Dec 2026</sub>
+### #&#8288;82 [talorys](https://github.com/rociiu/talorys) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: fair (74) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Dec 2026</sub>
 
 **Single-user personal AI assistant that runs in your own Cloudflare account.**
 
@@ -1508,7 +1508,7 @@ Tel-Agent registers as a SIP extension on a PBX such as 3CX, Asterisk or FreePBX
 <sub>no GPU · Docker + Compose · Needs Redis, SIP PBX or SIP provider, Deepgram, ElevenLabs, cloud LLM API, LiveKit, Twilio (SMS) · Models: OpenAI, Claude, Gemini, Mistral, Ollama · port 38471 · [Repo](https://github.com/dpro-at/tel-agent) · [🌐 Site ↗](https://tel-agent.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/tel-agent/)</sub>
 
 <a name="khoj"></a>
-### #&#8288;85 [Khoj](https://github.com/khoj-ai/khoj) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: widely used (92) · Freshness: active (85) · Maintenance: weak (5) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 38k · AGPL-3.0 · Aug 2026</sub>
+### #&#8288;85 [Khoj](https://github.com/khoj-ai/khoj) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: widely used (92) · Freshness: active (84) · Maintenance: weak (5) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 38k · AGPL-3.0 · Aug 2026</sub>
 
 **Personal assistant that chats with your documents and the web.**
 
@@ -1598,7 +1598,7 @@ Spacebot is a Rust agent server built for many concurrent users: channel process
 <sub>no GPU · Docker · Models: OpenAI-compatible, Anthropic-compatible, Ollama, Azure OpenAI, Gemini · [Repo](https://github.com/spacedriveapp/spacebot) · [📖 Docs ↗](https://docs.spacebot.sh) · [🌐 Site ↗](https://spacebot.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/spacebot/)</sub>
 
 <a name="shell-gpt"></a>
-### #&#8288;90 [shell_gpt](https://github.com/ther1d/shell_gpt) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: popular (79) · Freshness: active (80) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · MIT · Jul 2026</sub>
+### #&#8288;90 [shell_gpt](https://github.com/ther1d/shell_gpt) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: popular (79) · Freshness: recent (80) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · MIT · Jul 2026</sub>
 
 **Command-line tool that generates shell commands and code from LLM prompts.**
 
@@ -1652,7 +1652,7 @@ NullHub is a single Zig binary with an embedded Svelte web UI that installs, con
 <sub>no GPU · Docker · Needs curl, tar, npm (build only), Zig 0.16.0 (build only) · port 19800 · [Repo](https://github.com/nullclaw/nullhub) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/nullhub/)</sub>
 
 <a name="dicio-android"></a>
-### #&#8288;93 [dicio-android](https://github.com/dicioteam/dicio-android) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: niche (18) · Freshness: active (100) · Maintenance: patchy (49) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · GPL-3.0 · Oct 2026</sub>
+### #&#8288;93 [dicio-android](https://github.com/dicioteam/dicio-android) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: patchy (49) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · GPL-3.0 · Oct 2026</sub>
 
 **On-device Android voice assistant with wake word and skill-based commands.**
 
@@ -1742,7 +1742,7 @@ Node.js server that runs an AI streamer. Headless Chrome renders a 16:9 scene an
 <sub>RAM ≥ 8 GB · no GPU · Needs Node.js 22+, ffmpeg, headless Chrome, OpenRouter or DeepSeek API, Vidu realtime avatar, Volcengine RTC, Volcengine Doubao voice, Anthropic API (optional), X API (optional), Caddy (optional) · Models: DeepSeek via OpenRouter, DeepSeek API, Claude via Claude Code CLI (optional) · port 4370 · [Repo](https://github.com/jacke-pp/open-yoki) · [🌐 Site ↗](https://twinoasis.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/open-yoki/)</sub>
 
 <a name="open-llm-vtuber"></a>
-### #&#8288;98 [open-llm-vtuber](https://github.com/open-llm-vtuber/open-llm-vtuber) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: widely used (83) · Freshness: slowing (47) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · custom license · May 2026</sub>
+### #&#8288;98 [open-llm-vtuber](https://github.com/open-llm-vtuber/open-llm-vtuber) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: widely used (83) · Freshness: slowing (46) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · custom license · May 2026</sub>
 
 **Voice-chat AI companion with a Live2D avatar and desktop pet mode.**
 
@@ -1778,7 +1778,7 @@ Packages the OpenClaw personal assistant (formerly Moltbot/Clawdbot) to run in a
 <sub>RAM ≥ 4 GB · no GPU · Docker · Needs Cloudflare Workers Paid plan, Cloudflare Sandbox/Containers, Cloudflare Access, Anthropic API key or Cloudflare AI Gateway, R2 (optional) · Models: Anthropic Claude, OpenAI, Groq, Workers AI · [Repo](https://github.com/cloudflare/moltworker) · [📖 Docs ↗](https://developers.cloudflare.com/sandbox/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/moltworker/)</sub>
 
 <a name="metaclaw"></a>
-### #&#8288;100 [metaclaw](https://github.com/aiming-lab/metaclaw) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: known (49) · Freshness: recent (72) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · MIT · Jun 2026</sub>
+### #&#8288;100 [metaclaw](https://github.com/aiming-lab/metaclaw) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: known (49) · Freshness: recent (71) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · MIT · Jun 2026</sub>
 
 **Proxy that injects skills and runs RL on live agent conversations.**
 
@@ -1938,7 +1938,7 @@ A Docker image and compose setup that bundles OpenClaw with IM channel plugins f
 <sub>no GPU · Docker + Compose · Needs Docker, Docker Compose, LLM API (OpenAI or Claude protocol) · Models: OpenAI-compatible API, Claude API · [Repo](https://github.com/justlovemaki/openclaw-china-docker) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openclaw-china-docker/)</sub>
 
 <a name="chatgpt-siri"></a>
-### #&#8288;109 [chatgpt-siri](https://github.com/yue-yang/chatgpt-siri) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: popular (50) · Freshness: slowing (43) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.7k · MIT · Feb 2026</sub>
+### #&#8288;109 [chatgpt-siri](https://github.com/yue-yang/chatgpt-siri) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: popular (50) · Freshness: slowing (42) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.7k · MIT · Feb 2026</sub>
 
 **Apple Shortcuts that let Siri chat with OpenAI-compatible APIs.**
 
@@ -1974,7 +1974,7 @@ PaperDebugger is a Chrome extension that adds a chat panel to Overleaf projects.
 <sub>no GPU · Docker · Needs Chrome, Overleaf, MongoDB, OpenAI API · Models: OpenAI API · [Repo](https://github.com/paperdebugger/paperdebugger) · [🌐 Site ↗](https://chromewebstore.google.com/detail/paperdebugger/dfkedikhakpapbfcnbpmfhpklndgiaog) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/paperdebugger/)</sub>
 
 <a name="freetodo"></a>
-### #&#8288;111 [freetodo](https://github.com/freeu-group/freetodo) <sub>score [26](../README.md#-how-we-rank "Score 26/100. Adoption: known (40) · Freshness: slowing (36) · Maintenance: weak (0) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · custom license · Feb 2026</sub>
+### #&#8288;111 [freetodo](https://github.com/freeu-group/freetodo) <sub>score [26](../README.md#-how-we-rank "Score 26/100. Adoption: known (40) · Freshness: slowing (35) · Maintenance: weak (0) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · custom license · Feb 2026</sub>
 
 **AI todo manager with task breakdown, calendar views, and chat panel.**
 
@@ -2045,7 +2045,7 @@ OpenHealth is a Next.js app that takes health inputs such as blood tests, checku
 <sub>GPU optional · Docker + Compose · Needs Docker or Podman Compose, Ollama (for local LLMs), docling (for local parsing), Python parsing server · Models: LLaMA, DeepSeek-V3, GPT, Claude, Gemini · port 3000 · [Repo](https://github.com/openhealthforall/open-health) · [▶️ Demo ↗](https://qna.open-health.me/) · [🌐 Site ↗](https://www.open-health.me/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/open-health/)</sub>
 
 <a name="openclawinstaller"></a>
-### #&#8288;115 [openclawinstaller](https://github.com/miaoxworld/openclawinstaller) <sub>score [16](../README.md#-how-we-rank "Score 16/100. Adoption: known (48) · Freshness: slowing (39) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 3.4k · no license · Mar 2026</sub>
+### #&#8288;115 [openclawinstaller](https://github.com/miaoxworld/openclawinstaller) <sub>score [16](../README.md#-how-we-rank "Score 16/100. Adoption: known (48) · Freshness: slowing (38) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 3.4k · no license · Mar 2026</sub>
 
 **Shell installer and config menu for the OpenClaw personal AI assistant.**
 
