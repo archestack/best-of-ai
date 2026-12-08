@@ -112,7 +112,7 @@ ByteChef is a Java workflow automation platform where an AI Agent component runs
 <sub>no GPU · Docker + Compose · Needs Docker, PostgreSQL (pgvector for knowledge base) · Models: OpenAI, Anthropic, Azure OpenAI, Amazon Bedrock, Google Gemini · port 8080 · [Repo](https://github.com/bytechefhq/bytechef) · [📖 Docs ↗](https://docs.bytechef.io) · [🌐 Site ↗](https://www.bytechef.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/bytechef/)</sub>
 
 <a name="openoutreach"></a>
-### #&#8288;7 [openoutreach](https://github.com/eracle/openoutreach) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: known (48) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · GPL-3.0 · Dec 2026</sub>
+### #&#8288;7 [openoutreach](https://github.com/eracle/openoutreach) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: known (48) · Freshness: active (100) · Maintenance: fair (58) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · GPL-3.0 · Dec 2026</sub>
 
 **CLI that finds B2B leads from a product description and emails them.**
 
