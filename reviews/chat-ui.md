@@ -5,7 +5,7 @@ Web front-ends for local or API models, usually with user accounts, chat history
 <sub>🌐 Also on the web: [Chat UIs on archestack.com](https://archestack.com/best-of-ai/chat-ui/), each project on its own page.</sub>
 
 <a name="onyx"></a>
-### 🥇 [Onyx](https://github.com/onyx-dot-app/onyx) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 34k · custom license · Dec 2026</sub>
+### 🥇 [Onyx](https://github.com/onyx-dot-app/onyx) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 34k · custom license · Dec 2026</sub>
 
 **Team knowledge search and chat that indexes 50+ connected apps with permissions.**
 
@@ -23,7 +23,7 @@ Onyx indexes content from 50+ applications along with metadata and permissions, 
 <sub>GPU optional · Docker + Compose · Needs Redis, MinIO, vector and keyword index, Docker or Kubernetes · Models: Ollama, vLLM, LiteLLM, OpenAI, Anthropic · [Repo](https://github.com/onyx-dot-app/onyx) · [▶️ Demo ↗](https://cloud.onyx.app/auth/signup) · [📖 Docs ↗](https://docs.onyx.app/welcome) · [🌐 Site ↗](https://www.onyx.app/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/onyx/)</sub>
 
 <a name="open-webui"></a>
-### 🥈 [Open WebUI](https://github.com/open-webui/open-webui) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 160k · custom license · Dec 2026</sub>
+### 🥈 [Open WebUI](https://github.com/open-webui/open-webui) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 161k · custom license · Dec 2026</sub>
 
 **Self-hosted web UI for Ollama and OpenAI-compatible models with users and RAG.**
 
@@ -41,7 +41,7 @@ Open WebUI is a self-hosted chat front-end for Ollama and any OpenAI-compatible 
 <sub>GPU optional · Docker + Compose · Needs Ollama or OpenAI-compatible API, Docker (optional), PostgreSQL (optional), Redis (optional) · Models: Ollama, OpenAI-compatible APIs, vLLM, LMStudio, GroqCloud · port 8080 · [Repo](https://github.com/open-webui/open-webui) · [📖 Docs ↗](https://docs.openwebui.com/) · [🌐 Site ↗](https://openwebui.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/open-webui/)</sub>
 
 <a name="lobehub"></a>
-### 🥉 [LobeHub](https://github.com/lobehub/lobehub) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 87k · custom license · Dec 2026</sub>
+### 🥉 [LobeHub](https://github.com/lobehub/lobehub) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 87k · custom license · Dec 2026</sub>
 
 **Multi-agent chat workspace connected to team IM apps and 40+ model providers.**
 
@@ -113,7 +113,7 @@ LibreChat is a ChatGPT-style web interface that connects to Anthropic, OpenAI, A
 <sub>no GPU · Docker + Compose · Needs Docker Compose (optional), Redis (for scaled deployments), ClickHouse/code-interpreter (for code execution), LibreChat RAG API (for file chat) · Models: Anthropic, OpenAI, Azure OpenAI, Google, Vertex AI · [Repo](https://github.com/librechat-ai/librechat) · [📖 Docs ↗](https://www.librechat.ai/docs) · [🌐 Site ↗](https://librechat.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/librechat/)</sub>
 
 <a name="hermes-webui"></a>
-### #&#8288;7 [Hermes WebUI](https://github.com/nesquena/hermes-webui) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 20k · MIT · Dec 2026</sub>
+### #&#8288;7 [Hermes WebUI](https://github.com/nesquena/hermes-webui) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 20k · MIT · Dec 2026</sub>
 
 **Browser UI for Hermes Agent with sessions, workspace file browser and profiles.**
 
@@ -131,7 +131,7 @@ Web front-end for Nous Research's Hermes Agent, written in Python with vanilla J
 <sub>Docker + Compose · Needs Hermes Agent, Python 3 · Models: OpenAI, Anthropic, Google, DeepSeek, Nous Portal · port 8787 · [Repo](https://github.com/nesquena/hermes-webui) · [📖 Docs ↗](https://github.com/nesquena/hermes-webui/blob/master/docs/onboarding.md) · [🌐 Site ↗](https://get-hermes.ai/setup/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/hermes-webui/)</sub>
 
 <a name="big-agi"></a>
-### #&#8288;8 [big-AGI](https://github.com/enricoros/big-agi) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.2k · MIT · Dec 2026</sub>
+### #&#8288;8 [big-AGI](https://github.com/enricoros/big-agi) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.2k · MIT · Dec 2026</sub>
 
 **Multi-model chat web app that sends one prompt to several LLMs.**
 
@@ -149,7 +149,7 @@ Big-AGI Open is a TypeScript web chat client for many LLM providers (README clai
 <sub>no GPU · Docker + Compose · Needs LLM provider API keys or a local model server · Models: OpenAI, Anthropic, Google Gemini, Ollama, LM Studio · [Repo](https://github.com/enricoros/big-agi) · [▶️ Demo ↗](https://big-agi.com) · [📖 Docs ↗](https://github.com/enricoros/big-AGI/blob/main/docs/README.md) · [🌐 Site ↗](https://big-agi.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/big-agi/)</sub>
 
 <a name="cherry-studio-app"></a>
-### #&#8288;9 [cherry-studio-app](https://github.com/cherryhq/cherry-studio-app) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: known (48) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.1k · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;9 [cherry-studio-app](https://github.com/cherryhq/cherry-studio-app) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: known (48) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.1k · AGPL-3.0 · Dec 2026</sub>
 
 **Mobile AI chat and agent app for iOS and Android.**
 
@@ -274,26 +274,8 @@ Odysseus is a self-hosted web workspace that combines chat with local or API mod
 
 <sub>GPU optional · Docker + Compose · Needs Docker, Docker Compose · Models: local models, API models, MCP · port 7011 · [Repo](https://github.com/odysseus-dev/odysseus) · [▶️ Demo ↗](https://odysseus-dev.github.io/odysseus/) · [📖 Docs ↗](https://github.com/odysseus-dev/odysseus/blob/dev/website/setup.md) · [🌐 Site ↗](https://odysseus-dev.github.io/odysseus/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/odysseus/)</sub>
 
-<a name="chat-ollama"></a>
-### #&#8288;16 [chat-ollama](https://github.com/sugarforever/chat-ollama) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (43) · Freshness: active (100) · Maintenance: healthy (80) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · custom license · Dec 2026</sub>
-
-**Self-hosted chat app with knowledge bases and MCP tools on SQLite.**
-
-ChatOllama is a SvelteKit/TypeScript chat workspace that runs as one Node.js service with SQLite and local file storage. It talks to any OpenAI-compatible chat and embedding endpoint (Ollama included), supports PDF, Markdown and text knowledge bases with cited answers, and connects stdio or Streamable HTTP MCP servers. Runs continue after the browser closes or the process restarts.
-
-- **+** No separate database or vector service; SQLite and local files hold all data
-- **+** Chat and embedding endpoints are configured independently, including Ollama via its OpenAI-compatible API
-- **+** Active runs survive browser close and app restart on an intact data volume
-- **+** Per-conversation provider/model switching and selectable knowledge bases and MCP servers
-- **−** No application login; anyone with network access can use the app and its tools
-- **−** MCP tools run without per-call approval
-- **−** No OCR; scanned PDFs need external text extraction, 10 MiB per file limit
-- **−** Cannot open databases or indexes from the older ChatOllama; no migration or export/import
-
-<sub>no GPU · Docker + Compose · Needs OpenAI-compatible chat endpoint, OpenAI-compatible embedding endpoint (for knowledge bases), Node.js 24.22.2 and pnpm 10.8.1 (non-Docker install) · Models: OpenAI-compatible APIs, Ollama (via /v1), ChatGPT/Claude subscriptions · port 3000 · [Repo](https://github.com/sugarforever/chat-ollama) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/chat-ollama/)</sub>
-
 <a name="synaplan"></a>
-### #&#8288;17 [synaplan](https://github.com/metadist/synaplan) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (25) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;16 [synaplan](https://github.com/metadist/synaplan) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · Apache-2.0 · Dec 2026</sub>
 
 **Team AI platform that answers on web, WhatsApp, email and Outlook from your files.**
 
@@ -311,7 +293,7 @@ Synaplan is a Symfony and Vue application for chat over your own documents, with
 <sub>RAM ≥ 8 GB · GPU optional · Compose · Needs Docker Compose v2, MariaDB VECTOR or Qdrant, Redis, Ollama (optional) · Models: Ollama, OpenAI, Anthropic, Google, Mistral · port 5173 · [Repo](https://github.com/metadist/synaplan) · [▶️ Demo ↗](https://web.synaplan.com/) · [📖 Docs ↗](https://docs.synaplan.com/) · [🌐 Site ↗](https://www.synaplan.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/synaplan/)</sub>
 
 <a name="huggingface-chat-ui"></a>
-### #&#8288;18 [HuggingChat UI](https://github.com/huggingface/chat-ui) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: popular (74) · Freshness: active (97) · Maintenance: patchy (36) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;17 [HuggingChat UI](https://github.com/huggingface/chat-ui) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: popular (74) · Freshness: active (97) · Maintenance: patchy (36) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · Apache-2.0 · Dec 2026</sub>
 
 **SvelteKit chat front-end for OpenAI-compatible APIs, the code behind HuggingChat.**
 
@@ -329,7 +311,7 @@ Chat UI is a SvelteKit web app that talks to any OpenAI-compatible endpoint set 
 <sub>no GPU · Docker + Compose · Needs MongoDB 6/7 (embedded fallback for dev), OpenAI-compatible API endpoint · Models: OpenAI-compatible API, Hugging Face Inference Providers router, llama.cpp server, Ollama, OpenRouter · port 3000 · [Repo](https://github.com/huggingface/chat-ui) · [▶️ Demo ↗](https://huggingface.co/chat) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/huggingface-chat-ui/)</sub>
 
 <a name="generative-ai-use-cases"></a>
-### #&#8288;19 [generative-ai-use-cases](https://github.com/aws-samples/generative-ai-use-cases) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT-0 · Dec 2026</sub>
+### #&#8288;18 [generative-ai-use-cases](https://github.com/aws-samples/generative-ai-use-cases) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT-0 · Dec 2026</sub>
 
 **AWS CDK web app with business generative AI use cases on Amazon Bedrock.**
 
@@ -347,7 +329,7 @@ GenU is a web application deployed to your AWS account with CDK. It provides cha
 <sub>no GPU · Compose · Needs AWS account, Amazon Bedrock, AWS CDK, Amazon Cognito, Node.js/npm · Models: Amazon Bedrock models · [Repo](https://github.com/aws-samples/generative-ai-use-cases) · [📖 Docs ↗](https://aws-samples.github.io/generative-ai-use-cases/index.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/generative-ai-use-cases/)</sub>
 
 <a name="ollama-gui"></a>
-### #&#8288;20 [ollama-gui](https://github.com/helgesverre/ollama-gui) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (11) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Dec 2026</sub>
+### #&#8288;19 [ollama-gui](https://github.com/helgesverre/ollama-gui) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (11) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Dec 2026</sub>
 
 **Browser chat UI for local Ollama models with versioned replies.**
 
@@ -365,7 +347,7 @@ Ollama GUI is a single-page Vue app that calls the Ollama API directly from the 
 <sub>GPU optional · Docker + Compose · Needs Ollama · Models: Ollama models, vision models (llava, gemma3), thinking models (qwen3, deepseek-r1, gpt-oss) · port 5173 · [Repo](https://github.com/helgesverre/ollama-gui) · [▶️ Demo ↗](https://ollama-gui.vercel.app) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ollama-gui/)</sub>
 
 <a name="deeix-chat"></a>
-### #&#8288;21 [deeix-chat](https://github.com/deeix-ai/deeix-chat) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;20 [deeix-chat](https://github.com/deeix-ai/deeix-chat) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Nov 2026</sub>
 
 **Multi-provider chat platform with model routing, billing, and admin console.**
 
@@ -381,6 +363,24 @@ DEEIX Chat is a Go backend serving a static Next.js chat UI and admin console fr
 - **−** Broad scope (billing, payments, admin) adds configuration burden for personal use
 
 <sub>no GPU · Docker + Compose · Needs PostgreSQL + pgvector (optional), Redis (optional), S3-compatible storage (optional), Apache Tika / Docling / OCR (optional) · Models: OpenAI, Anthropic, Google/Gemini, xAI, OpenRouter · port 8080 · [Repo](https://github.com/deeix-ai/deeix-chat) · [📖 Docs ↗](https://deeix.com/docs/deeix-chat/quickstart) · [🌐 Site ↗](https://deeix.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deeix-chat/)</sub>
+
+<a name="chat-ollama"></a>
+### #&#8288;21 [chat-ollama](https://github.com/sugarforever/chat-ollama) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: known (43) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · custom license · Dec 2026</sub>
+
+**Self-hosted chat app with knowledge bases and MCP tools on SQLite.**
+
+ChatOllama is a SvelteKit/TypeScript chat workspace that runs as one Node.js service with SQLite and local file storage. It talks to any OpenAI-compatible chat and embedding endpoint (Ollama included), supports PDF, Markdown and text knowledge bases with cited answers, and connects stdio or Streamable HTTP MCP servers. Runs continue after the browser closes or the process restarts.
+
+- **+** No separate database or vector service; SQLite and local files hold all data
+- **+** Chat and embedding endpoints are configured independently, including Ollama via its OpenAI-compatible API
+- **+** Active runs survive browser close and app restart on an intact data volume
+- **+** Per-conversation provider/model switching and selectable knowledge bases and MCP servers
+- **−** No application login; anyone with network access can use the app and its tools
+- **−** MCP tools run without per-call approval
+- **−** No OCR; scanned PDFs need external text extraction, 10 MiB per file limit
+- **−** Cannot open databases or indexes from the older ChatOllama; no migration or export/import
+
+<sub>no GPU · Docker + Compose · Needs OpenAI-compatible chat endpoint, OpenAI-compatible embedding endpoint (for knowledge bases), Node.js 24.22.2 and pnpm 10.8.1 (non-Docker install) · Models: OpenAI-compatible APIs, Ollama (via /v1), ChatGPT/Claude subscriptions · port 3000 · [Repo](https://github.com/sugarforever/chat-ollama) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/chat-ollama/)</sub>
 
 <a name="risuai"></a>
 ### #&#8288;22 [risuai](https://github.com/kwaroran/risuai) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: fair (77) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · GPL-3.0 · Dec 2026</sub>
@@ -490,7 +490,7 @@ Mirrai takes uploaded chat logs and photos, runs a multi-stage distillation pipe
 <sub>GPU optional · Docker + Compose · Needs PostgreSQL 14+, Node.js 24+, pnpm, Python 3.9+ (optional), Redis (optional) · Models: OpenAI, Claude, DeepSeek, Kimi, Qwen (Tongyi) · port 3000 · [Repo](https://github.com/ch1rpys/mirrai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mirrai/)</sub>
 
 <a name="sourceweft"></a>
-### #&#8288;28 [sourceweft](https://github.com/sourceweft/sourceweft) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 692 · custom license · Dec 2026</sub>
+### #&#8288;28 [sourceweft](https://github.com/sourceweft/sourceweft) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 695 · custom license · Dec 2026</sub>
 
 **Self-hosted AI workspace with sub-agents, cited knowledge sources and MCP tools.**
 
@@ -526,7 +526,7 @@ SQL Chat is a Next.js web app that connects to MySQL, PostgreSQL, MSSQL, TiDB Cl
 <sub>no GPU · Docker · Needs OpenAI API or compatible endpoint, PostgreSQL (optional, for accounts and quotas) · Models: OpenAI API, Ollama (via OPENAI_API_ENDPOINT) · port 3000 · [Repo](https://github.com/sqlchat/sqlchat) · [▶️ Demo ↗](https://sqlchat.ai) · [🌐 Site ↗](https://sqlchat.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/sqlchat/)</sub>
 
 <a name="bedrock-chat"></a>
-### #&#8288;30 [bedrock-chat](https://github.com/aws-samples/bedrock-chat) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: fair (71) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT-0 · Nov 2026</sub>
+### #&#8288;30 [bedrock-chat](https://github.com/aws-samples/bedrock-chat) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: fair (71) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT-0 · Dec 2026</sub>
 
 **Multi-user chat app on Amazon Bedrock with RAG bots and agents.**
 
@@ -668,7 +668,7 @@ G0DM0D3 is a single-file HTML chat interface that sends one prompt to many model
 <sub>GPU optional · Docker + Compose · Needs OpenRouter, Venice, Ollama, Cloudflare Pages (telemetry), Hugging Face (telemetry) · Models: OpenRouter models, Venice models, OpenAI-compatible local servers, Ollama, LM Studio · port 8000 · [Repo](https://github.com/elder-plinius/g0dm0d3) · [▶️ Demo ↗](https://godmod3.ai) · [📖 Docs ↗](https://github.com/elder-plinius/G0DM0D3/blob/main/API.md) · [🌐 Site ↗](https://godmod3.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/g0dm0d3/)</sub>
 
 <a name="claraverse"></a>
-### #&#8288;38 [ClaraVerse](https://github.com/claraverse-space/claraverse) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: known (46) · Freshness: active (90) · Maintenance: weak (8) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · custom license · Aug 2026</sub>
+### #&#8288;38 [ClaraVerse](https://github.com/claraverse-space/claraverse) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: known (46) · Freshness: active (90) · Maintenance: weak (11) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · custom license · Aug 2026</sub>
 
 **Private AI workspace with chat, agent crews, workflows and Telegram.**
 
@@ -758,7 +758,7 @@ A Vue frontend with a Node backend that talks to the OpenAI API or a compatible 
 <sub>no GPU · Docker + Compose · Needs MongoDB, OpenAI-compatible API, Tavily API (optional) · Models: OpenAI API, vLLM API · port 3002 · [Repo](https://github.com/chatgpt-web-dev/chatgpt-web) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/chatgpt-web/)</sub>
 
 <a name="aidea-server"></a>
-### #&#8288;43 [aidea-server](https://github.com/mylxsw/aidea-server) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: niche (26) · Freshness: recent (70) · Maintenance: patchy (35) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 1.8k · no license · Dec 2026</sub>
+### #&#8288;43 [aidea-server](https://github.com/mylxsw/aidea-server) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: niche (25) · Freshness: recent (70) · Maintenance: patchy (35) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 1.8k · no license · Dec 2026</sub>
 
 **Go backend for the AIdea mobile chat and image-generation app.**
 

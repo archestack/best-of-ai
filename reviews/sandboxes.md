@@ -41,7 +41,7 @@ OpenShell runs each agent in an isolated sandbox where kernel controls limit fil
 <sub>GPU optional · Docker + Compose · Needs Docker, Podman or host virtualization, Kubernetes with NetworkPolicy-enforcing CNI (optional, for Helm) · [Repo](https://github.com/nvidia/openshell) · [▶️ Demo ↗](https://brev.nvidia.com/launchable/deploy/now?launchableID=env-3Ap3tL55zq4a8kew1AuW0FpSLsg) · [📖 Docs ↗](https://docs.nvidia.com/openshell/latest/index.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openshell/)</sub>
 
 <a name="opensandbox"></a>
-### 🥉 [opensandbox](https://github.com/opensandbox-group/opensandbox) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · Apache-2.0 · Dec 2026</sub>
+### 🥉 [opensandbox](https://github.com/opensandbox-group/opensandbox) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · Apache-2.0 · Dec 2026</sub>
 
 **Sandbox runtime and API for agents to run code, commands, files and browsers.**
 
@@ -95,7 +95,7 @@ NemoClaw is NVIDIA's CLI-driven reference stack that installs and runs supported
 <sub>Needs NVIDIA OpenShell · [Repo](https://github.com/nvidia/nemoclaw) · [📖 Docs ↗](https://docs.nvidia.com/nemoclaw/latest/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/nemoclaw/)</sub>
 
 <a name="cubesandbox"></a>
-### #&#8288;6 [cubesandbox](https://github.com/tencentcloud/cubesandbox) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · custom license · Dec 2026</sub>
+### #&#8288;6 [cubesandbox](https://github.com/tencentcloud/cubesandbox) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · custom license · Dec 2026</sub>
 
 **KVM MicroVM sandbox service for AI agents with an E2B-compatible API.**
 
@@ -129,26 +129,8 @@ Microsandbox boots OCI images inside hardware-isolated microVMs, with a stated a
 
 <sub>no GPU · Docker · Needs KVM (Linux), WHP (Windows), OCI registry access · [Repo](https://github.com/superradcompany/microsandbox) · [📖 Docs ↗](https://docs.microsandbox.dev) · [🌐 Site ↗](https://microsandbox.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/microsandbox/)</sub>
 
-<a name="smolvm"></a>
-### #&#8288;8 [smolvm](https://github.com/smol-machines/smolvm) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.3k · Apache-2.0 · Dec 2026</sub>
-
-**MicroVM runtime with live checkpoints and branching for agent sandboxes.**
-
-smolvm runs each workload in its own libkrun microVM with a separate guest kernel, using Hypervisor.framework, KVM or Windows Hypervisor Platform. It boots any OCI image without a Docker daemon. It can checkpoint a running machine (RAM, CPU, disks), branch it copy-on-write, and pack it into a single .smolmachine executable. SDKs for Node, Python, Rust and Go embed it in-process.
-
-- **+** Per-workload VM with own kernel; network off by default, egress limited to named hosts
-- **+** Live checkpoint and copy-on-write branching of running machines, including RAM and CPU state
-- **+** SDKs for Node, Python, Rust and Go run in-process with no daemon
-- **+** Runs on macOS Apple Silicon, Linux (KVM) and Windows; packs to one .smolmachine file
-- **−** No published macOS Intel build; that platform is untested
-- **−** GPU acceleration is unavailable on Windows
-- **−** Linux hosts need KVM (/dev/kvm); Windows needs Windows Hypervisor Platform enabled
-- **−** SDK source and user docs live in separate repositories
-
-<sub>GPU optional · Needs KVM (Linux), Hypervisor.framework (macOS), Windows Hypervisor Platform (Windows), libkrun · [Repo](https://github.com/smol-machines/smolvm) · [📖 Docs ↗](https://smolmachines.com/docs/) · [🌐 Site ↗](https://smolmachines.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/smolvm/)</sub>
-
 <a name="monty"></a>
-### #&#8288;9 [monty](https://github.com/pydantic/monty) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.3k · MIT · Dec 2026</sub>
+### #&#8288;8 [monty](https://github.com/pydantic/monty) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.3k · MIT · Dec 2026</sub>
 
 **Rust-based Python interpreter for safely running LLM-generated code.**
 
@@ -164,6 +146,24 @@ Monty is a Python 3.14 subset interpreter written in Rust, embedded as a package
 - **−** Isolation is by interpreter design rather than OS-level containment
 
 <sub>no GPU · [Repo](https://github.com/pydantic/monty) · [📖 Docs ↗](https://pydantic.dev/docs/monty/) · [🌐 Site ↗](https://pydantic.dev/docs/monty/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/monty/)</sub>
+
+<a name="smolvm"></a>
+### #&#8288;9 [smolvm](https://github.com/smol-machines/smolvm) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.3k · Apache-2.0 · Dec 2026</sub>
+
+**MicroVM runtime with live checkpoints and branching for agent sandboxes.**
+
+smolvm runs each workload in its own libkrun microVM with a separate guest kernel, using Hypervisor.framework, KVM or Windows Hypervisor Platform. It boots any OCI image without a Docker daemon. It can checkpoint a running machine (RAM, CPU, disks), branch it copy-on-write, and pack it into a single .smolmachine executable. SDKs for Node, Python, Rust and Go embed it in-process.
+
+- **+** Per-workload VM with own kernel; network off by default, egress limited to named hosts
+- **+** Live checkpoint and copy-on-write branching of running machines, including RAM and CPU state
+- **+** SDKs for Node, Python, Rust and Go run in-process with no daemon
+- **+** Runs on macOS Apple Silicon, Linux (KVM) and Windows; packs to one .smolmachine file
+- **−** No published macOS Intel build; that platform is untested
+- **−** GPU acceleration is unavailable on Windows
+- **−** Linux hosts need KVM (/dev/kvm); Windows needs Windows Hypervisor Platform enabled
+- **−** SDK source and user docs live in separate repositories
+
+<sub>GPU optional · Needs KVM (Linux), Hypervisor.framework (macOS), Windows Hypervisor Platform (Windows), libkrun · [Repo](https://github.com/smol-machines/smolvm) · [📖 Docs ↗](https://smolmachines.com/docs/) · [🌐 Site ↗](https://smolmachines.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/smolvm/)</sub>
 
 <a name="substrate"></a>
 ### #&#8288;10 [substrate](https://github.com/agent-substrate/substrate) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.9k · Apache-2.0 · Dec 2026</sub>
@@ -220,7 +220,7 @@ Defines a Sandbox custom resource that manages a single pod with stable hostname
 <sub>no GPU · Docker · Needs Kubernetes 1.25+, gVisor or Kata Containers (optional runtime), Gateway API CRDs (optional) · [Repo](https://github.com/kubernetes-sigs/agent-sandbox) · [📖 Docs ↗](https://agent-sandbox.sigs.k8s.io/docs/) · [🌐 Site ↗](https://agent-sandbox.sigs.k8s.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agent-sandbox/)</sub>
 
 <a name="openenv"></a>
-### #&#8288;13 [openenv](https://github.com/openenv/openenv) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: known (34) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · BSD-3-Clause · Dec 2026</sub>
+### #&#8288;13 [openenv](https://github.com/openenv/openenv) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: known (34) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · BSD-3-Clause · Dec 2026</sub>
 
 **Gymnasium-style API for building and serving RL environments for agents.**
 
