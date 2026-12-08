@@ -383,7 +383,7 @@ vLLM Semantic Router sits between an agent harness and several configured model 
 <sub>Docker · Models: local, private and cloud backends · [Repo](https://github.com/vllm-project/semantic-router) · [📖 Docs ↗](https://vllm-sr.ai/docs/intro/) · [🌐 Site ↗](https://vllm-sr.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/semantic-router/)</sub>
 
 <a name="higress"></a>
-### #&#8288;22 [Higress](https://github.com/higress-group/higress) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.9k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;22 [Higress](https://github.com/higress-group/higress) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: fair (77) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.9k · Apache-2.0 · Dec 2026</sub>
 
 **Istio and Envoy API gateway with LLM proxying and MCP server hosting.**
 
@@ -916,7 +916,7 @@ OpenInference defines a specification for recording LLM calls, agents, tools, re
 <sub>no GPU · Needs OpenTelemetry-compatible backend (e.g. Arize Phoenix) · Models: OpenAI, Anthropic, AWS Bedrock, VertexAI, Google GenAI · [Repo](https://github.com/arize-ai/openinference) · [🌐 Site ↗](https://openinf.dev/spec/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openinference/)</sub>
 
 <a name="orcarouter-lite"></a>
-### #&#8288;52 [orcarouter-lite](https://github.com/continuum-ai-corp/orcarouter-lite) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.1k · MIT · Dec 2026</sub>
+### #&#8288;52 [orcarouter-lite](https://github.com/continuum-ai-corp/orcarouter-lite) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.2k · MIT · Dec 2026</sub>
 
 **LLM router that tracks and caps coding-agent spend, with a menu-bar app.**
 
