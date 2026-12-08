@@ -848,26 +848,8 @@ Synthadoc ingests PDFs, spreadsheets, slides, web pages, images, video and Word 
 
 <sub>GPU optional · Docker · Needs Python 3.11+, LLM provider API or local Ollama, Obsidian (optional) · Models: Gemini, Anthropic Claude, OpenAI, DeepSeek, MiniMax · [Repo](https://github.com/axoviq-ai/synthadoc) · [📖 Docs ↗](https://github.com/axoviq-ai/synthadoc/blob/main/docs/user-quick-start-guide.md) · [🌐 Site ↗](https://axoviq.com/resources/synthadoc) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/synthadoc/)</sub>
 
-<a name="deepwiki-open"></a>
-### #&#8288;48 [DeepWiki-Open](https://github.com/asyncfuncai/deepwiki-open) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: widely used (86) · Freshness: active (100) · Maintenance: patchy (34) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 19k · MIT · Nov 2026</sub>
-
-**Generates browsable wikis with diagrams from Git repositories.**
-
-DeepWiki-Open takes a GitHub, GitLab or Bitbucket repository, analyzes the code structure, and generates documentation, diagrams and a navigable wiki, plus a codemap for guided tours. The README documents a Helm chart that runs the published ghcr.io image, reads provider keys (Google, OpenAI) from a Secret and keeps ~/.adalflow on a PVC.
-
-- **+** Accepts GitHub, GitLab and Bitbucket repositories as input
-- **+** Produces diagrams and a codemap, not only text documentation
-- **+** Helm chart and published container image for Kubernetes
-- **+** MIT licensed, with Docker and Compose files included
-- **−** README gives no local setup steps beyond the Helm chart
-- **−** Helm example needs external provider API keys (Google, OpenAI)
-- **−** README lists no supported models or hardware requirements
-- **−** README points to a separate 2.0 version at grok-wiki.com
-
-<sub>Docker + Compose · Needs GOOGLE_API_KEY, OPENAI_API_KEY, Kubernetes (optional, Helm) · Models: Google, OpenAI · port 3000 · [Repo](https://github.com/asyncfuncai/deepwiki-open) · [🌐 Site ↗](https://grok-wiki.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deepwiki-open/)</sub>
-
 <a name="helix-foundry"></a>
-### #&#8288;49 [helix-foundry](https://github.com/helixdb/helix-foundry) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: known (36) · Freshness: active (100) · Maintenance: fair (60) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;48 [helix-foundry](https://github.com/helixdb/helix-foundry) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: known (36) · Freshness: active (100) · Maintenance: fair (60) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · Apache-2.0 · Dec 2026</sub>
 
 **Knowledge graph builder that turns company data into a queryable ontology.**
 
@@ -885,7 +867,7 @@ Helix Foundry connects databases, SaaS tools and documents, has an agent draft a
 <sub>GPU optional · Docker + Compose · Needs Docker Compose v2, HelixDB, MySQL, Ollama or LM Studio or a cloud LLM API key · Models: Claude, OpenAI, Azure OpenAI, Amazon Bedrock, Cohere · port 3000 · [Repo](https://github.com/helixdb/helix-foundry) · [▶️ Demo ↗](https://foundry.helix-db.com/login?return_to=%2Fontology%2Fsample) · [📖 Docs ↗](https://docs.helix-db.com/foundry) · [🌐 Site ↗](https://foundry.helix-db.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/helix-foundry/)</sub>
 
 <a name="company-research-agent"></a>
-### #&#8288;50 [company-research-agent](https://github.com/guy-hartstein/company-research-agent) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: known (35) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · Apache-2.0 · Oct 2026</sub>
+### #&#8288;49 [company-research-agent](https://github.com/guy-hartstein/company-research-agent) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: known (35) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · Apache-2.0 · Oct 2026</sub>
 
 **Turns a company name into a source-backed research briefing with PDF export.**
 
@@ -903,7 +885,7 @@ FastAPI backend and React UI that run a research graph (analyzers, collector, cu
 <sub>no GPU · Docker + Compose · Needs Tavily API, OpenRouter or OpenAI API, MongoDB (optional), Google Maps API (optional) · Models: OpenRouter catalog, OpenAI, Gemini · port 5174 · [Repo](https://github.com/guy-hartstein/company-research-agent) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/company-research-agent/)</sub>
 
 <a name="docling-serve"></a>
-### #&#8288;51 [Docling Serve](https://github.com/docling-project/docling-serve) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (28) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Dec 2026</sub>
+### #&#8288;50 [Docling Serve](https://github.com/docling-project/docling-serve) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (28) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Dec 2026</sub>
 
 **HTTP API server that converts documents to structured text using Docling.**
 
@@ -918,6 +900,24 @@ Docling Serve wraps the Docling document conversion toolkit in a FastAPI service
 - **−** Slim images without bundled model weights are only announced as coming soon
 
 <sub>GPU optional · Docker · Needs Docling, PyTorch · port 5001 · [Repo](https://github.com/docling-project/docling-serve) · [📖 Docs ↗](https://github.com/docling-project/docling-serve/blob/main/docs/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/docling-serve/)</sub>
+
+<a name="deepwiki-open"></a>
+### #&#8288;51 [DeepWiki-Open](https://github.com/asyncfuncai/deepwiki-open) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: widely used (86) · Freshness: active (100) · Maintenance: patchy (32) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 19k · MIT · Nov 2026</sub>
+
+**Generates browsable wikis with diagrams from Git repositories.**
+
+DeepWiki-Open takes a GitHub, GitLab or Bitbucket repository, analyzes the code structure, and generates documentation, diagrams and a navigable wiki, plus a codemap for guided tours. The README documents a Helm chart that runs the published ghcr.io image, reads provider keys (Google, OpenAI) from a Secret and keeps ~/.adalflow on a PVC.
+
+- **+** Accepts GitHub, GitLab and Bitbucket repositories as input
+- **+** Produces diagrams and a codemap, not only text documentation
+- **+** Helm chart and published container image for Kubernetes
+- **+** MIT licensed, with Docker and Compose files included
+- **−** README gives no local setup steps beyond the Helm chart
+- **−** Helm example needs external provider API keys (Google, OpenAI)
+- **−** README lists no supported models or hardware requirements
+- **−** README points to a separate 2.0 version at grok-wiki.com
+
+<sub>Docker + Compose · Needs GOOGLE_API_KEY, OPENAI_API_KEY, Kubernetes (optional, Helm) · Models: Google, OpenAI · port 3000 · [Repo](https://github.com/asyncfuncai/deepwiki-open) · [🌐 Site ↗](https://grok-wiki.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deepwiki-open/)</sub>
 
 <a name="sentrysearch"></a>
 ### #&#8288;52 [sentrysearch](https://github.com/ssrajadh/sentrysearch) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: popular (59) · Freshness: active (100) · Maintenance: fair (57) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · Apache-2.0 · Nov 2026</sub>
