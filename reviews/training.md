@@ -4,26 +4,8 @@ Tools to fine-tune, train or distill models on your own data and GPUs, from LoRA
 
 <sub>🌐 Also on the web: [Training and fine-tuning on archestack.com](https://archestack.com/best-of-ai/training/), each project on its own page.</sub>
 
-<a name="trl"></a>
-### 🥇 [trl](https://github.com/huggingface/trl) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 20k · Apache-2.0 · Dec 2026</sub>
-
-**Python library for post-training LLMs with SFT, DPO, GRPO and KTO.**
-
-TRL provides trainer classes (SFTTrainer, GRPOTrainer, AsyncGRPOTrainer, DPOTrainer, KTOTrainer, RewardTrainer) for post-training Hugging Face Transformers models. It builds on Accelerate for DDP, DeepSpeed and FSDP scaling, and on PEFT for LoRA/QLoRA. A `trl` CLI runs SFT, DPO and KTO without writing code.
-
-- **+** Covers SFT, DPO, KTO, GRPO and reward model training behind one trainer API
-- **+** Scales from one GPU to multi-node via Accelerate, DDP, DeepSpeed ZeRO and FSDP
-- **+** PEFT integration allows LoRA/QLoRA training of large models on modest hardware
-- **+** CLI runs sft, dpo and kto jobs from the shell without code
-- **−** AsyncGRPOTrainer needs a separate vLLM server on a different GPU than the trainer
-- **−** Features under trl.experimental may change or be removed in any release
-- **−** Tied to the Hugging Face Transformers ecosystem and its model formats
-- **−** accuracy_reward needs the extra math-verify install
-
-<sub>GPU optional · Docker · Needs transformers, accelerate, peft, datasets, vllm (AsyncGRPOTrainer), math-verify (accuracy_reward) · Models: Hugging Face Transformers models, LoRA/QLoRA adapters via PEFT · [Repo](https://github.com/huggingface/trl) · [📖 Docs ↗](https://huggingface.co/docs/trl/index) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/trl/)</sub>
-
 <a name="peft"></a>
-### 🥈 [peft](https://github.com/huggingface/peft) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 22k · Apache-2.0 · Dec 2026</sub>
+### 🥇 [peft](https://github.com/huggingface/peft) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 22k · Apache-2.0 · Dec 2026</sub>
 
 **Python library for LoRA and other parameter-efficient fine-tuning methods.**
 
@@ -39,6 +21,24 @@ PEFT wraps a pretrained model with adapter methods such as LoRA, soft prompts an
 - **−** lora-t0-3b scored 0.863 versus 0.892 for Flan-T5 in the README's RAFT table
 
 <sub>GPU optional · Docker · Needs PyTorch, Transformers · Models: LoRA, Soft prompts, IA3, Transformers models, Stable Diffusion · [Repo](https://github.com/huggingface/peft) · [▶️ Demo ↗](https://huggingface.co/spaces/smangrul/peft-lora-sd-dreambooth) · [📖 Docs ↗](https://huggingface.co/docs/peft/main/en/index) · [🌐 Site ↗](https://huggingface.co/PEFT) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/peft/)</sub>
+
+<a name="trl"></a>
+### 🥈 [trl](https://github.com/huggingface/trl) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 20k · Apache-2.0 · Dec 2026</sub>
+
+**Python library for post-training LLMs with SFT, DPO, GRPO and KTO.**
+
+TRL provides trainer classes (SFTTrainer, GRPOTrainer, AsyncGRPOTrainer, DPOTrainer, KTOTrainer, RewardTrainer) for post-training Hugging Face Transformers models. It builds on Accelerate for DDP, DeepSpeed and FSDP scaling, and on PEFT for LoRA/QLoRA. A `trl` CLI runs SFT, DPO and KTO without writing code.
+
+- **+** Covers SFT, DPO, KTO, GRPO and reward model training behind one trainer API
+- **+** Scales from one GPU to multi-node via Accelerate, DDP, DeepSpeed ZeRO and FSDP
+- **+** PEFT integration allows LoRA/QLoRA training of large models on modest hardware
+- **+** CLI runs sft, dpo and kto jobs from the shell without code
+- **−** AsyncGRPOTrainer needs a separate vLLM server on a different GPU than the trainer
+- **−** Features under trl.experimental may change or be removed in any release
+- **−** Tied to the Hugging Face Transformers ecosystem and its model formats
+- **−** accuracy_reward needs the extra math-verify install
+
+<sub>GPU optional · Docker · Needs transformers, accelerate, peft, datasets, vllm (AsyncGRPOTrainer), math-verify (accuracy_reward) · Models: Hugging Face Transformers models, LoRA/QLoRA adapters via PEFT · [Repo](https://github.com/huggingface/trl) · [📖 Docs ↗](https://huggingface.co/docs/trl/index) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/trl/)</sub>
 
 <a name="verl"></a>
 ### 🥉 [verl](https://github.com/verl-project/verl) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (92) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 24k · Apache-2.0 · Dec 2026</sub>
@@ -59,7 +59,7 @@ verl is the open-source implementation of the HybridFlow paper from ByteDance Se
 <sub>GPU required · Docker · Needs PyTorch, vLLM or SGLang, Megatron-LM (optional) · Models: Hugging Face Transformers, ModelScope, Qwen3.5, Qwen3, Qwen2.5 · [Repo](https://github.com/verl-project/verl) · [📖 Docs ↗](https://verl.readthedocs.io/en/latest/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/verl/)</sub>
 
 <a name="megatron-lm"></a>
-### #&#8288;4 [megatron-lm](https://github.com/nvidia/megatron-lm) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 19k · custom license · Dec 2026</sub>
+### #&#8288;4 [megatron-lm](https://github.com/nvidia/megatron-lm) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 19k · custom license · Dec 2026</sub>
 
 **NVIDIA's library for training large transformer models across many GPUs.**
 
@@ -111,8 +111,26 @@ DeepSpeed is a PyTorch library that makes large-model training fit and scale acr
 
 <sub>GPU optional · Needs PyTorch, CUDA or ROCm compiler (nvcc/hipcc), ninja · Models: PyTorch models, Hugging Face Transformers · [Repo](https://github.com/deepspeedai/deepspeed) · [📖 Docs ↗](https://www.deepspeed.ai/getting-started/) · [🌐 Site ↗](https://www.deepspeed.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deepspeed/)</sub>
 
+<a name="oumi"></a>
+### #&#8288;7 [oumi](https://github.com/oumi-ai/oumi) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.4k · Apache-2.0 · Dec 2026</sub>
+
+**Config-driven toolkit for fine-tuning, evaluating and serving LLMs and VLMs.**
+
+Oumi is a Python CLI and library that runs the model lifecycle from YAML recipes: SFT, LoRA/QLoRA, DPO and GRPO training, data synthesis with LLM judges, benchmark evaluation, and inference through vLLM, SGLang or commercial APIs. Jobs can be launched on AWS, Azure, GCP, Lambda, Modal or Slurm with `oumi launch`. Recent releases add tool-calling SFT, executable tool environments, `oumi deploy` and an `oumi-mcp` server.
+
+- **+** One YAML-recipe CLI covers train, evaluate, infer, judge and launch
+- **+** Supports SFT, LoRA, QLoRA, DPO, KTO and GRPO, with FSDP and DeepSpeed
+- **+** Ready recipes for Qwen, Gemma, Llama, gpt-oss and vision-language models
+- **+** Remote job launch on major clouds and Slurm from the same configs
+- **−** README labels the project beta; some advanced features may change
+- **−** Broad scope means many optional extras and heavy dependencies (vLLM, TRL, verl)
+- **−** Not a chat UI or standalone server; inference is driven through CLI and configs
+- **−** Large-model training needs substantial GPU or cloud resources
+
+<sub>GPU optional · Docker · Needs PyTorch, Transformers, TRL, vLLM, SGLang, verl · Models: Llama, Gemma, Qwen, DeepSeek, GLM · [Repo](https://github.com/oumi-ai/oumi) · [📖 Docs ↗](https://oumi.ai/docs/en/latest/index.html) · [🌐 Site ↗](https://oumi.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/oumi/)</sub>
+
 <a name="axolotl"></a>
-### #&#8288;7 [axolotl](https://github.com/axolotl-ai-cloud/axolotl) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;8 [axolotl](https://github.com/axolotl-ai-cloud/axolotl) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · Apache-2.0 · Dec 2026</sub>
 
 **YAML-driven framework for fine-tuning and post-training LLMs.**
 
@@ -130,7 +148,7 @@ Axolotl runs LLM post-training from a single YAML config covering dataset prepro
 <sub>GPU required · Compose · Needs PyTorch, uv, DeepSpeed (optional) · Models: Hugging Face Hub models, LLaMA, Mistral, Mixtral, Qwen · [Repo](https://github.com/axolotl-ai-cloud/axolotl) · [▶️ Demo ↗](https://colab.research.google.com/github/axolotl-ai-cloud/axolotl/blob/main/examples/colab-notebooks/colab-axolotl-example.ipynb) · [📖 Docs ↗](https://docs.axolotl.ai/docs/getting-started.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/axolotl/)</sub>
 
 <a name="soup"></a>
-### #&#8288;8 [soup](https://github.com/makazhanalpamys/soup) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;9 [soup](https://github.com/makazhanalpamys/soup) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · Apache-2.0 · Dec 2026</sub>
 
 **CLI for fine-tuning and post-training LLMs from a single YAML config.**
 
@@ -148,7 +166,7 @@ Soup is a Python CLI that runs LoRA/QLoRA fine-tuning and preference training (S
 <sub>GPU optional · Docker + Compose · Needs PyTorch, transformers, peft, trl, Hugging Face Hub · Models: Hugging Face AutoModelForCausalLM models, Llama 3.x/4, Qwen 2.5/3, Gemma 3, Mistral/Mixtral · port 7860 · [Repo](https://github.com/makazhanalpamys/soup) · [📖 Docs ↗](https://github.com/MakazhanAlpamys/Soup/tree/main/docs) · [🌐 Site ↗](https://trysoup.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/soup/)</sub>
 
 <a name="art"></a>
-### #&#8288;9 [art](https://github.com/openpipe/art) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;10 [art](https://github.com/openpipe/art) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · Apache-2.0 · Dec 2026</sub>
 
 **Python RL framework that trains LLM agents with GRPO from rollout rewards.**
 
@@ -164,24 +182,6 @@ ART wraps GRPO reinforcement learning around existing Python agent code. An Open
 - **−** Serverless path depends on a W&B account and API key
 
 <sub>GPU required · Docker · Needs vLLM, Unsloth, W&B (optional, Serverless RL) · Models: vLLM/HuggingFace causal LMs, Qwen, LoRA · [Repo](https://github.com/openpipe/art) · [📖 Docs ↗](https://art.openpipe.ai) · [🌐 Site ↗](https://art.openpipe.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/art/)</sub>
-
-<a name="oumi"></a>
-### #&#8288;10 [oumi](https://github.com/oumi-ai/oumi) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.4k · Apache-2.0 · Dec 2026</sub>
-
-**Config-driven toolkit for fine-tuning, evaluating and serving LLMs and VLMs.**
-
-Oumi is a Python CLI and library that runs the model lifecycle from YAML recipes: SFT, LoRA/QLoRA, DPO and GRPO training, data synthesis with LLM judges, benchmark evaluation, and inference through vLLM, SGLang or commercial APIs. Jobs can be launched on AWS, Azure, GCP, Lambda, Modal or Slurm with `oumi launch`. Recent releases add tool-calling SFT, executable tool environments, `oumi deploy` and an `oumi-mcp` server.
-
-- **+** One YAML-recipe CLI covers train, evaluate, infer, judge and launch
-- **+** Supports SFT, LoRA, QLoRA, DPO, KTO and GRPO, with FSDP and DeepSpeed
-- **+** Ready recipes for Qwen, Gemma, Llama, gpt-oss and vision-language models
-- **+** Remote job launch on major clouds and Slurm from the same configs
-- **−** README labels the project beta; some advanced features may change
-- **−** Broad scope means many optional extras and heavy dependencies (vLLM, TRL, verl)
-- **−** Not a chat UI or standalone server; inference is driven through CLI and configs
-- **−** Large-model training needs substantial GPU or cloud resources
-
-<sub>GPU optional · Docker · Needs PyTorch, Transformers, TRL, vLLM, SGLang, verl · Models: Llama, Gemma, Qwen, DeepSeek, GLM · [Repo](https://github.com/oumi-ai/oumi) · [📖 Docs ↗](https://oumi.ai/docs/en/latest/index.html) · [🌐 Site ↗](https://oumi.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/oumi/)</sub>
 
 <a name="ms-swift"></a>
 ### #&#8288;11 [ms-swift](https://github.com/modelscope/ms-swift) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (86) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · Apache-2.0 · Dec 2026</sub>
@@ -202,7 +202,7 @@ ms-swift, from the ModelScope community, is a Python framework covering pre-trai
 <sub>GPU optional · Needs PyTorch, transformers, peft, ModelScope, DeepSpeed, vLLM, SGLang, LMDeploy, EvalScope, Gradio · Models: Qwen3, Llama4, DeepSeek-R1, GLM4.5, Mistral · [Repo](https://github.com/modelscope/ms-swift) · [📖 Docs ↗](https://swift.readthedocs.io/en/latest/) · [🌐 Site ↗](https://modelscope.cn/home) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ms-swift/)</sub>
 
 <a name="areal"></a>
-### #&#8288;12 [areal](https://github.com/areal-project/areal) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.0k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;12 [areal](https://github.com/areal-project/areal) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.0k · Apache-2.0 · Dec 2026</sub>
 
 **Asynchronous reinforcement learning system for training reasoning and agentic LLMs.**
 
@@ -345,7 +345,7 @@ Ludwig trains, fine-tunes and serves models from a YAML config and a CLI, with n
 <sub>GPU optional · Docker · Needs PyTorch 2.7+, Transformers 5, Ray 2.54, Hugging Face Hub token (gated models) · Models: Hugging Face Transformers, LoRA, QLoRA, DoRA, VeRA · port 8000 · [Repo](https://github.com/ludwig-ai/ludwig) · [📖 Docs ↗](https://ludwig.ai/latest/getting_started/) · [🌐 Site ↗](https://ludwig.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ludwig/)</sub>
 
 <a name="liger-kernel"></a>
-### #&#8288;20 [liger-kernel](https://github.com/linkedin/liger-kernel) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.7k · BSD-2-Clause · Dec 2026</sub>
+### #&#8288;20 [liger-kernel](https://github.com/linkedin/liger-kernel) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.7k · BSD-2-Clause · Dec 2026</sub>
 
 **Triton kernels that cut memory and raise throughput for LLM training.**
 
@@ -469,26 +469,8 @@ RLinf is a Python RL training infrastructure for embodied and agentic AI. It run
 
 <sub>GPU required · Docker · Needs PyTorch, Megatron, SGLang, Simulators (LIBERO, RoboTwin, Isaac Lab) · Models: OpenPI π₀ / π₀.₅, π₀-FAST, OpenVLA-OFT, GR00T-N1.6/N1.7, Cosmos3 · [Repo](https://github.com/rlinf/rlinf) · [📖 Docs ↗](https://rlinf.readthedocs.io/en/latest/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/rlinf/)</sub>
 
-<a name="lightly"></a>
-### #&#8288;27 [lightly](https://github.com/lightly-ai/lightly) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · MIT · Dec 2026</sub>
-
-**PyTorch library for self-supervised vision pretraining and latent world models.**
-
-LightlySSL is a Python framework of modular building blocks (loss functions, model heads, transforms) for self-supervised pretraining of computer vision models. It ships PyTorch and PyTorch Lightning examples for about 25 methods, including SimCLR, MoCo, BYOL, DINO, DINOv2, MAE and LeJEPA, plus LeWM for training world models and planning with them. Custom backbones are supported, and distributed training goes through PyTorch Lightning.
-
-- **+** Covers MoCo (2019) through LeJEPA and Pixio (2025), each with docs and Colab notebooks
-- **+** Modular losses and heads that can be mixed with custom backbones
-- **+** PyTorch and PyTorch Lightning examples, including distributed, for every listed model
-- **+** Adds LeWM for training a world model from frames and actions, with a tutorial
-- **−** Computer vision only; no text or speech pretraining
-- **−** Docker support and one-command pretraining are in the commercial edition
-- **−** Library only: no UI, serving layer or pretrained model hub
-- **−** LeWM requires PyTorch 2.0+ and the timm extra
-
-<sub>Needs PyTorch 2.0+, timm, PyTorch Lightning · Models: MoCo, SimCLR, BYOL, SwAV, DINO · [Repo](https://github.com/lightly-ai/lightly) · [📖 Docs ↗](https://docs.lightly.ai/self-supervised-learning/) · [🌐 Site ↗](https://www.lightly.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/lightly/)</sub>
-
 <a name="fingpt"></a>
-### #&#8288;28 [fingpt](https://github.com/ai4finance-foundation/fingpt) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: widely used (91) · Freshness: active (95) · Maintenance: fair (63) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 22k · MIT · Dec 2026</sub>
+### #&#8288;27 [fingpt](https://github.com/ai4finance-foundation/fingpt) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: widely used (91) · Freshness: active (95) · Maintenance: fair (63) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 22k · MIT · Dec 2026</sub>
 
 **LoRA fine-tuned financial LLMs, datasets and notebooks for sentiment and forecasting.**
 
@@ -506,7 +488,7 @@ FinGPT is a collection of LoRA adapters, instruction datasets and training noteb
 <sub>GPU optional · Needs Hugging Face Transformers, PEFT, OpenAI API (optional cloud provider) · Models: Llama2-7B, Llama2-13B, Falcon-7B, BLOOM-7B1, MPT-7B · [Repo](https://github.com/ai4finance-foundation/fingpt) · [▶️ Demo ↗](https://huggingface.co/spaces/FinGPT/FinGPT-Forecaster) · [🌐 Site ↗](https://ai4finance.org/research/fingpt-open-source-finllm.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/fingpt/)</sub>
 
 <a name="fractalworkspace"></a>
-### #&#8288;29 [fractalworkspace](https://github.com/fractal-compute-orchestrations/fractalworkspace) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: fair (70) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.1k · custom license · Nov 2026</sub>
+### #&#8288;28 [fractalworkspace](https://github.com/fractal-compute-orchestrations/fractalworkspace) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: fair (70) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.1k · custom license · Nov 2026</sub>
 
 **Federated training and split-model inference across Android phones.**
 
@@ -522,6 +504,24 @@ Fractal pairs a Python Flask control plane (FractalCore) with a Kotlin Android n
 - **−** No release published; README gives no benchmarks or latency figures
 
 <sub>Needs Firebase Firestore, Android Studio, Python 3.10+, Docker Compose, TFLite, ExecuTorch, torchao, XNNPACK · Models: Llama 3 8B, TinyLlama, TFLite (.tflite), ExecuTorch (.pte) · port 5000 · [Repo](https://github.com/fractal-compute-orchestrations/fractalworkspace) · [🌐 Site ↗](https://www.behance.net/gallery/221459335/Fractal) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/fractalworkspace/)</sub>
+
+<a name="lightly"></a>
+### #&#8288;29 [lightly](https://github.com/lightly-ai/lightly) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · MIT · Dec 2026</sub>
+
+**PyTorch library for self-supervised vision pretraining and latent world models.**
+
+LightlySSL is a Python framework of modular building blocks (loss functions, model heads, transforms) for self-supervised pretraining of computer vision models. It ships PyTorch and PyTorch Lightning examples for about 25 methods, including SimCLR, MoCo, BYOL, DINO, DINOv2, MAE and LeJEPA, plus LeWM for training world models and planning with them. Custom backbones are supported, and distributed training goes through PyTorch Lightning.
+
+- **+** Covers MoCo (2019) through LeJEPA and Pixio (2025), each with docs and Colab notebooks
+- **+** Modular losses and heads that can be mixed with custom backbones
+- **+** PyTorch and PyTorch Lightning examples, including distributed, for every listed model
+- **+** Adds LeWM for training a world model from frames and actions, with a tutorial
+- **−** Computer vision only; no text or speech pretraining
+- **−** Docker support and one-command pretraining are in the commercial edition
+- **−** Library only: no UI, serving layer or pretrained model hub
+- **−** LeWM requires PyTorch 2.0+ and the timm extra
+
+<sub>Needs PyTorch 2.0+, timm, PyTorch Lightning · Models: MoCo, SimCLR, BYOL, SwAV, DINO · [Repo](https://github.com/lightly-ai/lightly) · [📖 Docs ↗](https://docs.lightly.ai/self-supervised-learning/) · [🌐 Site ↗](https://www.lightly.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/lightly/)</sub>
 
 <a name="mergekit"></a>
 ### #&#8288;30 [mergekit](https://github.com/arcee-ai/mergekit) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: fair (69) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.5k · LGPL-3.0 · Dec 2026</sub>
@@ -559,8 +559,26 @@ SwanLab is a Python SDK and dashboard for tracking ML training runs, similar in 
 
 <sub>Needs Docker or Kubernetes (self-hosting) · Models: PyTorch, HuggingFace Transformers, PyTorch Lightning, LLaMA Factory, veRL · [Repo](https://github.com/swanhubx/swanlab) · [▶️ Demo ↗](https://swanlab.cn/@ZeyiLin/swanlab-echarts-demo/charts) · [📖 Docs ↗](https://docs.swanlab.cn) · [🌐 Site ↗](https://swanlab.cn) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/swanlab/)</sub>
 
+<a name="maxtext"></a>
+### #&#8288;32 [maxtext](https://github.com/ai-hypercomputer/maxtext) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (39) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · Apache-2.0 · Dec 2026</sub>
+
+**JAX library for pre-training and post-training LLMs on TPUs and GPUs.**
+
+MaxText is a pure Python/JAX reference implementation for training LLMs on Google Cloud TPUs and GPUs. It covers pre-training and post-training (SFT, GRPO, GSPO) for Gemma, Llama, DeepSeek, Qwen, Kimi, Mistral and GPT-OSS models. It is built on Flax, Tunix, Orbax, Optax and Grain, and uses vLLM for RL sampling.
+
+- **+** Large model library: Gemma, Llama, DeepSeek V4, Qwen 3.x, Kimi K2.x, GPT-OSS, Mixtral
+- **+** Pre-training and post-training (SFT, GRPO, GSPO) in one codebase
+- **+** Scales from a single host to tens of thousands of chips
+- **+** Installable from PyPI, with versioned releases and release notes
+- **−** Primarily targets Google Cloud TPUs; GPU support is secondary
+- **−** README says the main branch is not production-ready; use PyPI releases
+- **−** Python 3.12 is the primary supported version; others may have issues
+- **−** Diffusion models are in a separate repo (MaxDiffusion)
+
+<sub>GPU optional · Needs JAX, Flax, Tunix, Orbax, Optax, Grain, vLLM, Google Cloud TPU · Models: Gemma, Llama, DeepSeek, Qwen, Kimi · [Repo](https://github.com/ai-hypercomputer/maxtext) · [📖 Docs ↗](https://maxtext.readthedocs.io/en) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/maxtext/)</sub>
+
 <a name="auto-round"></a>
-### #&#8288;32 [auto-round](https://github.com/intel/auto-round) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;33 [auto-round](https://github.com/intel/auto-round) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Dec 2026</sub>
 
 **Post-training quantization toolkit for LLMs and VLMs, with GGUF and GPTQ/AWQ export.**
 
@@ -578,7 +596,7 @@ AutoRound quantizes LLMs and vision-language models after training using SignRou
 <sub>GPU optional · Needs PyTorch, Transformers · Models: LLMs, VLMs, GGUF, GPTQ, AWQ · [Repo](https://github.com/intel/auto-round) · [📖 Docs ↗](https://github.com/intel/auto-round/blob/main/docs/step_by_step.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/auto-round/)</sub>
 
 <a name="talos"></a>
-### #&#8288;33 [talos](https://github.com/autonomio/talos) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Nov 2026</sub>
+### #&#8288;34 [talos](https://github.com/autonomio/talos) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Nov 2026</sub>
 
 **Hyperparameter sweeps for Keras, TensorFlow and PyTorch models.**
 
@@ -596,7 +614,7 @@ Talos runs hyperparameter experiments around a model and training code you alrea
 <sub>GPU optional · Needs Python 3.11-3.13, Keras, TensorFlow, PyTorch · Models: Keras, TensorFlow/tf.keras, PyTorch · [Repo](https://github.com/autonomio/talos) · [📖 Docs ↗](https://autonomio.github.io/talos/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/talos/)</sub>
 
 <a name="skillopt"></a>
-### #&#8288;34 [skillopt](https://github.com/microsoft/skillopt) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: fair (51) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 20k · MIT · Dec 2026</sub>
+### #&#8288;35 [skillopt](https://github.com/microsoft/skillopt) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: fair (51) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 20k · MIT · Dec 2026</sub>
 
 **Trains agent skill documents against a frozen model with validation-gated edits.**
 
@@ -613,8 +631,26 @@ SkillOpt treats a single skill document as the trainable state of a frozen agent
 
 <sub>no GPU · Needs Python 3.10+, LLM API access (OpenAI, Azure, Claude, Qwen, MiniMax or OpenAI-compatible) · Models: OpenAI, Azure OpenAI, Claude, Qwen, MiniMax · port 7860 · [Repo](https://github.com/microsoft/skillopt) · [▶️ Demo ↗](https://youtu.be/JUBMDTCiM0M) · [📖 Docs ↗](https://github.com/microsoft/SkillOpt/blob/main/docs/index.md) · [🌐 Site ↗](https://microsoft.github.io/SkillOpt/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/skillopt/)</sub>
 
+<a name="medicalgpt"></a>
+### #&#8288;36 [medicalgpt](https://github.com/shibing624/medicalgpt) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.9k · Apache-2.0 · Dec 2026</sub>
+
+**Training scripts for medical LLMs: pretraining, SFT, RLHF, DPO, GRPO.**
+
+MedicalGPT is a set of Python scripts that train domain LLMs through continued pretraining, supervised fine-tuning, reward modeling with PPO/RLOO, DPO, ORPO, GRPO and on-policy distillation. It supports Qwen, Llama-3, Mixtral and other model families, with LoRA/QLoRA and DeepSpeed ZeRO configs. Gradio, FastAPI and OpenAI-style demo servers are included for inference.
+
+- **+** Covers PT, SFT, RM, PPO, DPO, ORPO, GRPO and OPD in one repo with shell launchers
+- **+** Ships DeepSpeed ZeRO-1/2/3 configs and a VRAM table (QLoRA 4-bit 7B about 6GB)
+- **+** Supports tool-call fine-tuning via SFT and DPO using ShareGPT-format jsonl
+- **+** Colab notebooks run full PT+SFT+DPO or PPO pipelines in roughly 15-20 minutes
+- **−** Script collection, not a packaged library or UI; you edit shell scripts and arguments
+- **−** Stages are chained by hand, merging LoRA adapters between each one
+- **−** README is mostly Chinese; the English version is a separate file
+- **−** No Docker or compose files; setup is pip install -r requirements.txt
+
+<sub>GPU required · Needs PyTorch, Hugging Face Transformers, PEFT, DeepSpeed · Models: Qwen 2/2.5/3.5, Llama-3, Mixtral 8x7B, Baichuan, ChatGLM · [Repo](https://github.com/shibing624/medicalgpt) · [📖 Docs ↗](https://github.com/shibing624/MedicalGPT/wiki) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/medicalgpt/)</sub>
+
 <a name="llm-compressor"></a>
-### #&#8288;35 [llm-compressor](https://github.com/vllm-project/llm-compressor) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;37 [llm-compressor](https://github.com/vllm-project/llm-compressor) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · Apache-2.0 · Dec 2026</sub>
 
 **Python library that quantizes and prunes Hugging Face models for vLLM.**
 
@@ -631,26 +667,26 @@ llmcompressor applies post-training quantization and expert pruning to Hugging F
 
 <sub>Needs PyTorch, Hugging Face Transformers, compressed-tensors, vLLM (for inference) · Models: Hugging Face Transformers LLMs, MoE models, Vision-language models, Audio-language models, compressed-tensors output · [Repo](https://github.com/vllm-project/llm-compressor) · [📖 Docs ↗](https://docs.vllm.ai/projects/llm-compressor/en/latest/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/llm-compressor/)</sub>
 
-<a name="maxtext"></a>
-### #&#8288;36 [maxtext](https://github.com/ai-hypercomputer/maxtext) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: known (39) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · Apache-2.0 · Dec 2026</sub>
+<a name="veomni"></a>
+### #&#8288;38 [veomni](https://github.com/bytedance-seed/veomni) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: known (36) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · Apache-2.0 · Dec 2026</sub>
 
-**JAX library for pre-training and post-training LLMs on TPUs and GPUs.**
+**PyTorch distributed training framework for text, vision-language and omni models.**
 
-MaxText is a pure Python/JAX reference implementation for training LLMs on Google Cloud TPUs and GPUs. It covers pre-training and post-training (SFT, GRPO, GSPO) for Gemma, Llama, DeepSeek, Qwen, Kimi, Mistral and GPT-OSS models. It is built on Flax, Tunix, Orbax, Optax and Grain, and uses vLLM for RL sampling.
+VeOmni is a PyTorch-native framework for pre-training and post-training text, multimodal and diffusion-transformer models. It uses FSDP2, DeepSpeed Ulysses sequence parallelism and expert parallelism for MoE models, and loads HuggingFace Transformers models. Training runs from linear scripts rather than a mandatory Trainer class, with a basic trainer and an RL trainer backend also provided.
 
-- **+** Large model library: Gemma, Llama, DeepSeek V4, Qwen 3.x, Kimi K2.x, GPT-OSS, Mixtral
-- **+** Pre-training and post-training (SFT, GRPO, GSPO) in one codebase
-- **+** Scales from a single host to tens of thousands of chips
-- **+** Installable from PyPI, with versioned releases and release notes
-- **−** Primarily targets Google Cloud TPUs; GPU support is secondary
-- **−** README says the main branch is not production-ready; use PyPI releases
-- **−** Python 3.12 is the primary supported version; others may have issues
-- **−** Diffusion models are in a separate repo (MaxDiffusion)
+- **+** Combines FSDP2, Ulysses sequence parallelism and expert parallelism for large MoE training
+- **+** Example configs for Qwen3, Qwen3-VL, DeepSeek, Llama3, GPT-OSS, Wan and LTX-2.3
+- **+** Runs on NVIDIA GPU, AMD ROCm, Ascend NPU and Cambricon MLU
+- **+** Linear training scripts expose the full training loop instead of hiding it in a Trainer
+- **−** RL post-training for omni models with VeRL is listed as upcoming
+- **−** Some model support is marked experimental, such as HunyuanVideo 1.5
+- **−** No Docker or compose files detected for setup
+- **−** Validation dataset during training is still a planned feature
 
-<sub>GPU optional · Needs JAX, Flax, Tunix, Orbax, Optax, Grain, vLLM, Google Cloud TPU · Models: Gemma, Llama, DeepSeek, Qwen, Kimi · [Repo](https://github.com/ai-hypercomputer/maxtext) · [📖 Docs ↗](https://maxtext.readthedocs.io/en) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/maxtext/)</sub>
+<sub>GPU required · Docker · Needs PyTorch, HuggingFace Transformers, Liger-Kernel, wandb (optional tracking) · Models: Qwen2/3, Qwen3-VL, Qwen3-MoE, Qwen Omni, DeepSeek · [Repo](https://github.com/bytedance-seed/veomni) · [📖 Docs ↗](https://veomni.readthedocs.io/en/latest/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/veomni/)</sub>
 
 <a name="trainer"></a>
-### #&#8288;37 [trainer](https://github.com/kubeflow/trainer) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: known (35) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;39 [trainer](https://github.com/kubeflow/trainer) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: known (35) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · Apache-2.0 · Dec 2026</sub>
 
 **Kubernetes operator for distributed training and LLM fine-tuning jobs.**
 
@@ -668,7 +704,7 @@ Kubeflow Trainer is a Kubernetes-native system that runs distributed training an
 <sub>GPU optional · Needs Kubernetes, Helm, JobSet, LeaderWorkerSet · Models: PyTorch, MLX, HuggingFace, DeepSpeed, Megatron-LM · [Repo](https://github.com/kubeflow/trainer) · [📖 Docs ↗](https://trainer.kubeflow.org/en/latest/getting-started/index.html) · [🌐 Site ↗](https://trainer.kubeflow.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/trainer/)</sub>
 
 <a name="miles"></a>
-### #&#8288;38 [miles](https://github.com/radixark/miles) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (50) · Freshness: active (100) · Maintenance: fair (71) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;40 [miles](https://github.com/radixark/miles) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (50) · Freshness: active (100) · Maintenance: fair (71) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · Apache-2.0 · Dec 2026</sub>
 
 **RL post-training framework pairing SGLang rollout with Megatron-LM training.**
 
@@ -685,26 +721,8 @@ Miles is a Python reinforcement learning framework for post-training large model
 
 <sub>GPU required · Docker · Needs SGLang, Megatron-LM, Ray, Kubernetes (optional, via Helm) · Models: DeepSeek-V4, Kimi-K2.6, Kimi-K3, Qwen3.5, Qwen3.8 · [Repo](https://github.com/radixark/miles) · [📖 Docs ↗](https://miles.radixark.com/docs) · [🌐 Site ↗](https://miles.radixark.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/miles/)</sub>
 
-<a name="veomni"></a>
-### #&#8288;39 [veomni](https://github.com/bytedance-seed/veomni) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (36) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · Apache-2.0 · Dec 2026</sub>
-
-**PyTorch distributed training framework for text, vision-language and omni models.**
-
-VeOmni is a PyTorch-native framework for pre-training and post-training text, multimodal and diffusion-transformer models. It uses FSDP2, DeepSpeed Ulysses sequence parallelism and expert parallelism for MoE models, and loads HuggingFace Transformers models. Training runs from linear scripts rather than a mandatory Trainer class, with a basic trainer and an RL trainer backend also provided.
-
-- **+** Combines FSDP2, Ulysses sequence parallelism and expert parallelism for large MoE training
-- **+** Example configs for Qwen3, Qwen3-VL, DeepSeek, Llama3, GPT-OSS, Wan and LTX-2.3
-- **+** Runs on NVIDIA GPU, AMD ROCm, Ascend NPU and Cambricon MLU
-- **+** Linear training scripts expose the full training loop instead of hiding it in a Trainer
-- **−** RL post-training for omni models with VeRL is listed as upcoming
-- **−** Some model support is marked experimental, such as HunyuanVideo 1.5
-- **−** No Docker or compose files detected for setup
-- **−** Validation dataset during training is still a planned feature
-
-<sub>GPU required · Docker · Needs PyTorch, HuggingFace Transformers, Liger-Kernel, wandb (optional tracking) · Models: Qwen2/3, Qwen3-VL, Qwen3-MoE, Qwen Omni, DeepSeek · [Repo](https://github.com/bytedance-seed/veomni) · [📖 Docs ↗](https://veomni.readthedocs.io/en/latest/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/veomni/)</sub>
-
 <a name="slime"></a>
-### #&#8288;40 [slime](https://github.com/thudm/slime) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: fair (52) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.9k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;41 [slime](https://github.com/thudm/slime) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: fair (52) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.9k · Apache-2.0 · Dec 2026</sub>
 
 **RL post-training framework connecting Megatron training with SGLang rollout.**
 
@@ -721,7 +739,7 @@ slime is a reinforcement-learning post-training framework for LLMs. It runs Mega
 <sub>GPU required · Docker · Needs Megatron-LM, SGLang, Ray · Models: GLM, Qwen3.8, Qwen3.6, Qwen3.5, Qwen3-Next · [Repo](https://github.com/thudm/slime) · [📖 Docs ↗](https://thudm.github.io/slime/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/slime/)</sub>
 
 <a name="prime-rl"></a>
-### #&#8288;41 [prime-rl](https://github.com/primeintellect-ai/prime-rl) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (35) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;42 [prime-rl](https://github.com/primeintellect-ai/prime-rl) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (35) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · Apache-2.0 · Dec 2026</sub>
 
 **Asynchronous RL trainer for large LLMs, built on FSDP2 and vLLM.**
 
@@ -739,7 +757,7 @@ prime-rl is a Python framework for SFT, asynchronous RL training and evals of LL
 <sub>GPU required · Docker · Needs NVIDIA GPU, uv, vLLM, flash-attn, Python 3.12, Slurm (multi-node), W&B (optional) · Models: Llama, Qwen3, Qwen3.5, GLM-4/4.5/5, GPT-OSS · [Repo](https://github.com/primeintellect-ai/prime-rl) · [📖 Docs ↗](https://github.com/PrimeIntellect-ai/prime-rl/tree/main/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/prime-rl/)</sub>
 
 <a name="minimind"></a>
-### #&#8288;42 [minimind](https://github.com/jingyaogong/minimind) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: widely used (98) · Freshness: active (81) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 76k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;43 [minimind](https://github.com/jingyaogong/minimind) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: widely used (98) · Freshness: active (81) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 76k · Apache-2.0 · Nov 2026</sub>
 
 **Train a 64M-parameter LLM from scratch in plain PyTorch.**
 
@@ -757,7 +775,7 @@ MiniMind is a from-scratch training stack for small language models: a Qwen3-sty
 <sub>GPU optional · Needs PyTorch, Streamlit (optional web UI), wandb or SwanLab (optional logging) · Models: PyTorch .pth, Transformers format, llama.cpp, vllm, ollama · [Repo](https://github.com/jingyaogong/minimind) · [▶️ Demo ↗](https://www.modelscope.cn/studios/gongjy/MiniMind) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/minimind/)</sub>
 
 <a name="verl-omni"></a>
-### #&#8288;43 [verl-omni](https://github.com/verl-project/verl-omni) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;44 [verl-omni](https://github.com/verl-project/verl-omni) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Dec 2026</sub>
 
 **RL post-training framework for diffusion and omni-modal models, built on verl.**
 
@@ -775,7 +793,7 @@ VeRL-Omni runs reinforcement-learning post-training for diffusion image/video/au
 <sub>GPU required · Docker · Needs verl, vLLM-Omni, VeOmni, FSDP2, Hydra · Models: Qwen-Image, Qwen-Image-Edit, Wan2.2, LTX2.3, MiniMax-H3 · [Repo](https://github.com/verl-project/verl-omni) · [📖 Docs ↗](https://verl-omni.readthedocs.io/en/latest/index.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/verl-omni/)</sub>
 
 <a name="geti"></a>
-### #&#8288;44 [geti](https://github.com/open-edge-platform/geti) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;45 [geti](https://github.com/open-edge-platform/geti) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Dec 2026</sub>
 
 **Platform for annotating, training and deploying computer vision models.**
 
@@ -793,7 +811,7 @@ Geti is a no-code application, with a Python library called getitune, for buildi
 <sub>GPU optional · Needs OpenVINO, PyTorch · Models: RF-DETR, D-FINE, YOLO26, YOLOX, Mask2Former · [Repo](https://github.com/open-edge-platform/geti) · [📖 Docs ↗](https://docs.geti.intel.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/geti/)</sub>
 
 <a name="colossalai"></a>
-### #&#8288;45 [colossalai](https://github.com/hpcaitech/colossalai) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: widely used (95) · Freshness: recent (70) · Maintenance: fair (62) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 41k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;46 [colossalai](https://github.com/hpcaitech/colossalai) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: widely used (95) · Freshness: recent (70) · Maintenance: fair (62) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 41k · Apache-2.0 · Dec 2026</sub>
 
 **Distributed training library for large models with many parallelism strategies.**
 
@@ -809,24 +827,6 @@ Colossal-AI is a PyTorch-based library for distributed training and inference of
 - **−** Many news and example items date from 2023-2024 and may be stale
 
 <sub>GPU required · Docker · Needs PyTorch · Models: LLaMA, GPT-2, GPT-3, BERT, ViT · [Repo](https://github.com/hpcaitech/colossalai) · [▶️ Demo ↗](https://colossalai.org/zh-Hans/docs/get_started/bonus/) · [📖 Docs ↗](https://www.colossalai.org/) · [🌐 Site ↗](https://www.colossalai.org/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/colossalai/)</sub>
-
-<a name="litgpt"></a>
-### #&#8288;46 [litgpt](https://github.com/lightning-ai/litgpt) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: patchy (41) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · Apache-2.0 · Nov 2026</sub>
-
-**PyTorch LLM implementations with CLI recipes to pretrain, finetune and serve.**
-
-LitGPT reimplements 20+ open LLM families (Llama, Gemma, Phi, Qwen, Mistral, Falcon and others) from scratch in PyTorch, without abstraction layers. A single `litgpt` CLI and a Python `LLM` API cover pretraining, continued pretraining, finetuning (LoRA, QLoRA, adapter), evaluation, chat and serving. Training scales with FSDP, and quantization reduces memory use.
-
-- **+** Single-file model implementations are easy to read and debug
-- **+** One CLI covers finetune, pretrain, evaluate, chat and serve
-- **+** Supports LoRA, QLoRA, adapter, FSDP and fp4/8/16/32 precision
-- **+** Apache-2.0 license with YAML training recipes
-- **−** Only covers the architectures reimplemented in the repo, not arbitrary checkpoints
-- **−** `litgpt serve` shows a simple /predict endpoint, not an OpenAI-style API
-- **−** README repeatedly promotes Lightning Cloud GPU and hosting products
-- **−** No Docker image or compose file in the repo
-
-<sub>GPU optional · Needs PyTorch, Hugging Face Hub (weight downloads) · Models: Llama 2/3.x, Gemma 1/2/3, Phi 1.5-4, Qwen2.5/Qwen3, Mistral/Mixtral · port 8000 · [Repo](https://github.com/lightning-ai/litgpt) · [🌐 Site ↗](https://lightning.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/litgpt/)</sub>
 
 <a name="saelens"></a>
 ### #&#8288;47 [saelens](https://github.com/decoderesearch/saelens) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Dec 2026</sub>
@@ -862,26 +862,8 @@ nnU-Net analyzes a training dataset, builds a fingerprint, and configures 2D and
 
 <sub>Needs PyTorch · Models: U-Net (2D, 3D fullres, cascade), Residual encoder U-Net presets · [Repo](https://github.com/mic-dkfz/nnunet) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/nnunet/)</sub>
 
-<a name="gym"></a>
-### #&#8288;49 [gym](https://github.com/nvidia-nemo/gym) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Dec 2026</sub>
-
-**Library for evaluating and RL-training agents in verifiable environments.**
-
-NeMo Gym provides infrastructure to build environments (dataset, agent harness, verifier, per-task state) and run them at scale for model and agent evaluation or RL/SFT training. It ships a hub of benchmarks and training environments, built-in harnesses such as OpenHands, Mini SWE Agent and LangGraph, and a `gym` CLI that starts local servers for model, agent and resources. It integrates with NeMo RL, Unsloth and VeRL.
-
-- **+** Many ready environments, each with example data, configs and tests
-- **+** Built-in harnesses (OpenHands, Mini SWE Agent, LangGraph, Codex CLI) and several sandbox providers
-- **+** Same environments serve evaluation and RL training via NeMo RL, Unsloth or VeRL
-- **+** Library itself needs no GPU; works with OpenAI, Azure OpenAI or vLLM
-- **−** Requires Python 3.13.14 or newer, a narrow and recent version
-- **−** Quickstart assumes an OpenAI API key with credits
-- **−** Many environments have no public train or validation dataset
-- **−** README says a plain script suffices for simple stateless scoring
-
-<sub>RAM ≥ 8 GB · GPU optional · Docker · Needs uv, Python 3.13.14+, OpenAI API key (quickstart), vLLM (optional) · Models: OpenAI, Azure OpenAI, vLLM, Fireworks, OpenRouter · [Repo](https://github.com/nvidia-nemo/gym) · [📖 Docs ↗](https://docs.nvidia.com/nemo/gym/main/about/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/gym/)</sub>
-
 <a name="gptqmodel"></a>
-### #&#8288;50 [gptqmodel](https://github.com/modelcloud/gptqmodel) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · custom license · Dec 2026</sub>
+### #&#8288;49 [gptqmodel](https://github.com/modelcloud/gptqmodel) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · custom license · Dec 2026</sub>
 
 **Python toolkit for quantizing LLMs with GPTQ, AWQ, EXL3 and more.**
 
@@ -899,7 +881,7 @@ GPT-QModel calibrates, quantizes, evaluates and runs LLMs from one Python librar
 <sub>GPU optional · Needs PyTorch, Hugging Face Transformers, llama-cpp-python (gguf extra) · Models: GPTQ, AWQ, EXL3, GGUF, FP8 · [Repo](https://github.com/modelcloud/gptqmodel) · [📖 Docs ↗](https://github.com/ModelCloud/GPTQModel/wiki) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/gptqmodel/)</sub>
 
 <a name="ignite"></a>
-### #&#8288;51 [pytorch/ignite](https://github.com/pytorch/ignite) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.8k · BSD-3-Clause · Dec 2026</sub>
+### #&#8288;50 [pytorch/ignite](https://github.com/pytorch/ignite) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: patchy (49) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.8k · BSD-3-Clause · Dec 2026</sub>
 
 **PyTorch library for training and evaluating models with engines, events and metrics.**
 
@@ -915,6 +897,24 @@ Ignite is a Python library on top of PyTorch that replaces hand-written epoch an
 - **−** You still write the train step yourself; it is not a turnkey trainer
 
 <sub>GPU optional · Docker · Needs PyTorch · Models: PyTorch models · [Repo](https://github.com/pytorch/ignite) · [▶️ Demo ↗](https://code-generator.pytorch-ignite.ai/) · [📖 Docs ↗](https://pytorch.org/ignite/) · [🌐 Site ↗](https://pytorch-ignite.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ignite/)</sub>
+
+<a name="litgpt"></a>
+### #&#8288;51 [litgpt](https://github.com/lightning-ai/litgpt) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: patchy (32) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · Apache-2.0 · Nov 2026</sub>
+
+**PyTorch LLM implementations with CLI recipes to pretrain, finetune and serve.**
+
+LitGPT reimplements 20+ open LLM families (Llama, Gemma, Phi, Qwen, Mistral, Falcon and others) from scratch in PyTorch, without abstraction layers. A single `litgpt` CLI and a Python `LLM` API cover pretraining, continued pretraining, finetuning (LoRA, QLoRA, adapter), evaluation, chat and serving. Training scales with FSDP, and quantization reduces memory use.
+
+- **+** Single-file model implementations are easy to read and debug
+- **+** One CLI covers finetune, pretrain, evaluate, chat and serve
+- **+** Supports LoRA, QLoRA, adapter, FSDP and fp4/8/16/32 precision
+- **+** Apache-2.0 license with YAML training recipes
+- **−** Only covers the architectures reimplemented in the repo, not arbitrary checkpoints
+- **−** `litgpt serve` shows a simple /predict endpoint, not an OpenAI-style API
+- **−** README repeatedly promotes Lightning Cloud GPU and hosting products
+- **−** No Docker image or compose file in the repo
+
+<sub>GPU optional · Needs PyTorch, Hugging Face Hub (weight downloads) · Models: Llama 2/3.x, Gemma 1/2/3, Phi 1.5-4, Qwen2.5/Qwen3, Mistral/Mixtral · port 8000 · [Repo](https://github.com/lightning-ai/litgpt) · [🌐 Site ↗](https://lightning.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/litgpt/)</sub>
 
 <a name="rl"></a>
 ### #&#8288;52 [rl](https://github.com/nvidia-nemo/rl) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: known (33) · Freshness: active (100) · Maintenance: fair (55) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · Apache-2.0 · Dec 2026</sub>
@@ -935,7 +935,7 @@ NeMo RL is an NVIDIA post-training library that runs GRPO, GSPO, DAPO, DPO, SFT 
 <sub>GPU required · Docker · Needs Ray, vLLM, SGLang, NeMo Automodel, Megatron Bridge, CUDA, Hugging Face · Models: Qwen3.5, GLM-4.7-Flash, Nemotron 3, Gemma 4, Hugging Face models · [Repo](https://github.com/nvidia-nemo/rl) · [📖 Docs ↗](https://docs.nvidia.com/nemo/rl/latest/index.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/rl/)</sub>
 
 <a name="ml-agents"></a>
-### #&#8288;53 [ml-agents](https://github.com/unity-technologies/ml-agents) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: widely used (90) · Freshness: recent (77) · Maintenance: patchy (48) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 20k · custom license · Oct 2026</sub>
+### #&#8288;53 [ml-agents](https://github.com/unity-technologies/ml-agents) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: widely used (90) · Freshness: recent (76) · Maintenance: patchy (48) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 20k · custom license · Oct 2026</sub>
 
 **Train game agents with reinforcement learning inside Unity environments.**
 
@@ -952,26 +952,8 @@ Unity SDK plus a PyTorch-based Python trainer that turns Unity scenes into reinf
 
 <sub>GPU optional · Docker · Needs Unity (2020.1 or later), Python, PyTorch · Models: PPO, SAC, MA-POCA, BC, GAIL · [Repo](https://github.com/unity-technologies/ml-agents) · [📖 Docs ↗](https://docs.unity3d.com/Packages/com.unity.ml-agents@latest) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ml-agents/)</sub>
 
-<a name="medicalgpt"></a>
-### #&#8288;54 [medicalgpt](https://github.com/shibing624/medicalgpt) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: popular (67) · Freshness: active (96) · Maintenance: fair (51) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.9k · Apache-2.0 · Sep 2026</sub>
-
-**Training scripts for medical LLMs: pretraining, SFT, RLHF, DPO, GRPO.**
-
-MedicalGPT is a set of Python scripts that train domain LLMs through continued pretraining, supervised fine-tuning, reward modeling with PPO/RLOO, DPO, ORPO, GRPO and on-policy distillation. It supports Qwen, Llama-3, Mixtral and other model families, with LoRA/QLoRA and DeepSpeed ZeRO configs. Gradio, FastAPI and OpenAI-style demo servers are included for inference.
-
-- **+** Covers PT, SFT, RM, PPO, DPO, ORPO, GRPO and OPD in one repo with shell launchers
-- **+** Ships DeepSpeed ZeRO-1/2/3 configs and a VRAM table (QLoRA 4-bit 7B about 6GB)
-- **+** Supports tool-call fine-tuning via SFT and DPO using ShareGPT-format jsonl
-- **+** Colab notebooks run full PT+SFT+DPO or PPO pipelines in roughly 15-20 minutes
-- **−** Script collection, not a packaged library or UI; you edit shell scripts and arguments
-- **−** Stages are chained by hand, merging LoRA adapters between each one
-- **−** README is mostly Chinese; the English version is a separate file
-- **−** No Docker or compose files; setup is pip install -r requirements.txt
-
-<sub>GPU required · Needs PyTorch, Hugging Face Transformers, PEFT, DeepSpeed · Models: Qwen 2/2.5/3.5, Llama-3, Mixtral 8x7B, Baichuan, ChatGLM · [Repo](https://github.com/shibing624/medicalgpt) · [📖 Docs ↗](https://github.com/shibing624/MedicalGPT/wiki) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/medicalgpt/)</sub>
-
 <a name="tensorflow-federated"></a>
-### #&#8288;55 [tensorflow-federated](https://github.com/google-parfait/tensorflow-federated) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: known (38) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;54 [tensorflow-federated](https://github.com/google-parfait/tensorflow-federated) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: known (38) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · Apache-2.0 · Dec 2026</sub>
 
 **Federated learning and analytics framework for decentralized data, built on TensorFlow.**
 
@@ -989,7 +971,7 @@ TensorFlow Federated is a Python framework for running machine learning and othe
 <sub>Needs TensorFlow · Models: TensorFlow models · [Repo](https://github.com/google-parfait/tensorflow-federated) · [📖 Docs ↗](https://github.com/google-parfait/tensorflow-federated/blob/main/docs/get_started.md) · [🌐 Site ↗](http://www.tensorflow.org/federated) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/tensorflow-federated/)</sub>
 
 <a name="microduck-rl"></a>
-### #&#8288;56 [microduck_rl](https://github.com/pollen-robotics/microduck_rl) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: known (47) · Freshness: active (100) · Maintenance: patchy (39) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;55 [microduck_rl](https://github.com/pollen-robotics/microduck_rl) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: known (47) · Freshness: active (100) · Maintenance: patchy (39) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · Apache-2.0 · Dec 2026</sub>
 
 **PPO training environments for the Microduck biped robot.**
 
@@ -1007,7 +989,7 @@ RL training environments for the ~800 g Microduck biped, built on mjlab (MuJoCo 
 <sub>GPU required · Needs uv, mjlab, MuJoCo Warp, BAM, Weights & Biases, Hugging Face Hub · Models: PPO policies, ONNX export · [Repo](https://github.com/pollen-robotics/microduck_rl) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/microduck-rl/)</sub>
 
 <a name="transformerlab-app"></a>
-### #&#8288;57 [transformerlab-app](https://github.com/transformerlab/transformerlab-app) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: popular (62) · Freshness: active (92) · Maintenance: weak (27) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.2k · AGPL-3.0 · Aug 2026</sub>
+### #&#8288;56 [transformerlab-app](https://github.com/transformerlab/transformerlab-app) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: popular (62) · Freshness: active (91) · Maintenance: weak (27) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.2k · AGPL-3.0 · Aug 2026</sub>
 
 **ML research workbench for training, fine-tuning, evaluating and chatting with models.**
 
@@ -1025,7 +1007,7 @@ Transformer Lab is a web UI and Python backend for downloading LLMs, fine-tuning
 <sub>GPU required · Compose · Needs Conda, Node.js 22 (frontend development), Slurm or SkyPilot (Teams edition) · Models: Llama 3, DeepSeek, Mistral, Qwen, Phi · port 8338 · [Repo](https://github.com/transformerlab/transformerlab-app) · [▶️ Demo ↗](https://youtu.be/tY5TAvKviLo) · [📖 Docs ↗](https://lab.cloud/for-teams/) · [🌐 Site ↗](https://lab.cloud) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/transformerlab-app/)</sub>
 
 <a name="roll"></a>
-### #&#8288;58 [roll](https://github.com/alibaba/roll) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: patchy (42) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;57 [roll](https://github.com/alibaba/roll) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: patchy (42) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · Apache-2.0 · Dec 2026</sub>
 
 **Ray-based reinforcement learning library for post-training LLMs on GPU clusters.**
 
@@ -1043,7 +1025,7 @@ ROLL is an Alibaba library for reinforcement learning on large language models, 
 <sub>GPU required · Docker · Needs Ray, vLLM, SGLang, Megatron-Core, FSDP2 · Models: Qwen2.5, Qwen3, Qwen3-MoE, Qwen3-Next, Qwen3.5 · [Repo](https://github.com/alibaba/roll) · [📖 Docs ↗](https://alibaba.github.io/ROLL/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/roll/)</sub>
 
 <a name="easyedit"></a>
-### #&#8288;59 [easyedit](https://github.com/zjunlp/easyedit) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: known (45) · Freshness: active (100) · Maintenance: fair (60) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · MIT · Nov 2026</sub>
+### #&#8288;58 [easyedit](https://github.com/zjunlp/easyedit) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: known (45) · Freshness: active (100) · Maintenance: fair (60) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · MIT · Nov 2026</sub>
 
 **Python toolkit for editing facts and behavior in LLMs without retraining.**
 
@@ -1061,7 +1043,7 @@ EasyEdit is a Python framework for knowledge editing of large language models. I
 <sub>GPU required · Docker · Needs PyTorch, Hugging Face Transformers · Models: Llama, Mistral, Baichuan2, ChatGLM2, InternLM · [Repo](https://github.com/zjunlp/easyedit) · [▶️ Demo ↗](https://huggingface.co/spaces/zjunlp/EasyEdit) · [📖 Docs ↗](https://ribbon-muskox-3ac.notion.site/EasyEdit1-0-213e624c1c2680318840d9abbdaa83c5) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/easyedit/)</sub>
 
 <a name="lightly-train"></a>
-### #&#8288;60 [lightly-train](https://github.com/lightly-ai/lightly-train) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;59 [lightly-train](https://github.com/lightly-ai/lightly-train) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · AGPL-3.0 · Dec 2026</sub>
 
 **Python library for pretraining, distilling and fine-tuning computer vision models.**
 
@@ -1077,6 +1059,24 @@ LightlyTrain is a Python package for training computer vision models: self-super
 - **−** Pretraining results depend on data; the README points struggling users to paid expert contact
 
 <sub>GPU optional · Needs PyTorch, TensorRT (optional, for export), ONNX Runtime (optional) · Models: DINOv2, DINOv3, LTDETR, LTDETRv2, EoMT · [Repo](https://github.com/lightly-ai/lightly-train) · [📖 Docs ↗](https://docs.lightly.ai/train/stable/) · [🌐 Site ↗](https://www.lightly.ai/lightly-train) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/lightly-train/)</sub>
+
+<a name="gym"></a>
+### #&#8288;60 [gym](https://github.com/nvidia-nemo/gym) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: fair (62) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Dec 2026</sub>
+
+**Library for evaluating and RL-training agents in verifiable environments.**
+
+NeMo Gym provides infrastructure to build environments (dataset, agent harness, verifier, per-task state) and run them at scale for model and agent evaluation or RL/SFT training. It ships a hub of benchmarks and training environments, built-in harnesses such as OpenHands, Mini SWE Agent and LangGraph, and a `gym` CLI that starts local servers for model, agent and resources. It integrates with NeMo RL, Unsloth and VeRL.
+
+- **+** Many ready environments, each with example data, configs and tests
+- **+** Built-in harnesses (OpenHands, Mini SWE Agent, LangGraph, Codex CLI) and several sandbox providers
+- **+** Same environments serve evaluation and RL training via NeMo RL, Unsloth or VeRL
+- **+** Library itself needs no GPU; works with OpenAI, Azure OpenAI or vLLM
+- **−** Requires Python 3.13.14 or newer, a narrow and recent version
+- **−** Quickstart assumes an OpenAI API key with credits
+- **−** Many environments have no public train or validation dataset
+- **−** README says a plain script suffices for simple stateless scoring
+
+<sub>RAM ≥ 8 GB · GPU optional · Docker · Needs uv, Python 3.13.14+, OpenAI API key (quickstart), vLLM (optional) · Models: OpenAI, Azure OpenAI, vLLM, Fireworks, OpenRouter · [Repo](https://github.com/nvidia-nemo/gym) · [📖 Docs ↗](https://docs.nvidia.com/nemo/gym/main/about/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/gym/)</sub>
 
 <a name="polyaxon"></a>
 ### #&#8288;61 [polyaxon](https://github.com/polyaxon/polyaxon) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · Apache-2.0 · Dec 2026</sub>
@@ -1203,7 +1203,7 @@ MuZero General uses Python 3.12+, PyTorch and Ray to train agents that learn env
 <sub>GPU optional · Needs Python 3.12+, PyTorch, Ray, Gymnasium Box2D (Lunar Lander), Graphviz executable (search tree visualization) · Models: Fully connected MuZero networks, Residual MuZero networks, MuZero model.checkpoint files · [Repo](https://github.com/werner-duvaud/muzero-general) · [📖 Docs ↗](https://github.com/werner-duvaud/muzero-general/wiki/MuZero-Documentation) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/muzero-general/)</sub>
 
 <a name="rllm"></a>
-### #&#8288;68 [rllm](https://github.com/rllm-org/rllm) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: popular (67) · Freshness: active (97) · Maintenance: weak (25) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.9k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;68 [rllm](https://github.com/rllm-org/rllm) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: popular (67) · Freshness: active (96) · Maintenance: weak (24) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.9k · Apache-2.0 · Nov 2026</sub>
 
 **RL training framework for language agents, on any harness or sandbox.**
 
@@ -1238,7 +1238,7 @@ XTuner V1 is a PyTorch training engine for pre-training, instruction fine-tuning
 <sub>GPU required · Docker · Needs PyTorch · Models: Intern S1, Intern VL, Qwen3 Dense, Qwen3 MoE, GPT OSS · [Repo](https://github.com/internlm/xtuner) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/xtuner/)</sub>
 
 <a name="deepmd-kit"></a>
-### #&#8288;70 [deepmd-kit](https://github.com/deepmodeling/deepmd-kit) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: known (31) · Freshness: active (100) · Maintenance: patchy (47) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · LGPL-3.0 · Dec 2026</sub>
+### #&#8288;70 [deepmd-kit](https://github.com/deepmodeling/deepmd-kit) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: known (31) · Freshness: active (100) · Maintenance: patchy (46) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · LGPL-3.0 · Dec 2026</sub>
 
 **Train and fine-tune machine-learning interatomic potentials for molecular dynamics.**
 
@@ -1273,26 +1273,8 @@ torchdistill is a PyTorch library for knowledge distillation where experiments a
 
 <sub>GPU optional · Needs PyTorch, torchvision, Hugging Face Transformers, PyYAML · Models: torchvision models, PyTorch Hub models, timm, Hugging Face Transformers · [Repo](https://github.com/yoshitomo-matsubara/torchdistill) · [▶️ Demo ↗](https://colab.research.google.com/github/yoshitomo-matsubara/torchdistill/blob/main/demo/cifar_kd.ipynb) · [📖 Docs ↗](https://yoshitomo-matsubara.net/torchdistill/usage.html) · [🌐 Site ↗](https://yoshitomo-matsubara.net/torchdistill/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/torchdistill/)</sub>
 
-<a name="nanochat"></a>
-### #&#8288;72 [nanochat](https://github.com/karpathy/nanochat) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: widely used (97) · Freshness: recent (76) · Maintenance: weak (4) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 61k · MIT · Jul 2026</sub>
-
-**Minimal PyTorch codebase to train and chat with a small GPT-2-class LLM.**
-
-nanochat covers tokenizer training, pretraining, SFT, RL, evaluation and a CLI chat interface in one small Python codebase. A single `--depth` setting derives width, heads, learning rate and training horizon, so one knob produces a compute-optimal model series. The reference speedrun trains a GPT-2-grade model in about 1.65 hours on an 8xH100 node per the leaderboard.
-
-- **+** Covers tokenizer, pretraining, SFT, RL, eval and inference in one repo
-- **+** Single `--depth` dial sets all other hyperparameters automatically
-- **+** Public time-to-GPT-2 leaderboard with commits and CORE scores
-- **+** Same scripts run on one GPU via gradient accumulation, or on CPU/MPS
-- **−** Reference speedrun needs an 8xH100 node, roughly $48 of rented compute
-- **−** Under 80GB VRAM requires manually lowering `--device-batch-size`
-- **−** CPU/MPS path only trains a tiny model with weak results
-- **−** Chat is CLI-only in the README; resulting model is small and hallucinates
-
-<sub>GPU required · Needs PyTorch, uv, wandb · Models: nanochat GPT (depth-scaled), bfloat16, float32, float16 · [Repo](https://github.com/karpathy/nanochat) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/nanochat/)</sub>
-
 <a name="alignment-handbook"></a>
-### #&#8288;73 [alignment-handbook](https://github.com/huggingface/alignment-handbook) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: weak (20) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.7k · Apache-2.0 · Sep 2026</sub>
+### #&#8288;72 [alignment-handbook](https://github.com/huggingface/alignment-handbook) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: weak (20) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.7k · Apache-2.0 · Sep 2026</sub>
 
 **Training scripts and YAML recipes for SFT, DPO and ORPO of LLMs.**
 
@@ -1310,7 +1292,7 @@ Hugging Face's reference repo for post-training language models. It provides scr
 <sub>GPU required · Needs PyTorch 2.6.0, Flash Attention 2 (2.7.4.post1), DeepSpeed, Hugging Face Hub account, Git LFS · Models: Zephyr 7B, Gemma 7B, Mixtral 8x22B, SmolLM / SmolLM2 / SmolLM3, StarChat2 15B · [Repo](https://github.com/huggingface/alignment-handbook) · [📖 Docs ↗](https://arxiv.org/abs/2310.16944) · [🌐 Site ↗](https://huggingface.co/collections/alignment-handbook/handbook-v01-models-and-datasets-654e424d22e6880da5ebc015) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/alignment-handbook/)</sub>
 
 <a name="reagent"></a>
-### #&#8288;74 [reagent](https://github.com/facebookresearch/reagent) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: patchy (30) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.7k · BSD-3-Clause · Nov 2026</sub>
+### #&#8288;73 [reagent](https://github.com/facebookresearch/reagent) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: patchy (30) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.7k · BSD-3-Clause · Nov 2026</sub>
 
 **Archived Meta platform for offline reinforcement learning on PyTorch.**
 
@@ -1327,8 +1309,26 @@ ReAgent is a Python platform from Meta for applied reinforcement learning, using
 
 <sub>Needs PyTorch, TorchScript · Models: PyTorch, TorchScript · [Repo](https://github.com/facebookresearch/reagent) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/reagent/)</sub>
 
+<a name="nanochat"></a>
+### #&#8288;74 [nanochat](https://github.com/karpathy/nanochat) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: widely used (97) · Freshness: recent (75) · Maintenance: weak (4) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 61k · MIT · Jul 2026</sub>
+
+**Minimal PyTorch codebase to train and chat with a small GPT-2-class LLM.**
+
+nanochat covers tokenizer training, pretraining, SFT, RL, evaluation and a CLI chat interface in one small Python codebase. A single `--depth` setting derives width, heads, learning rate and training horizon, so one knob produces a compute-optimal model series. The reference speedrun trains a GPT-2-grade model in about 1.65 hours on an 8xH100 node per the leaderboard.
+
+- **+** Covers tokenizer, pretraining, SFT, RL, eval and inference in one repo
+- **+** Single `--depth` dial sets all other hyperparameters automatically
+- **+** Public time-to-GPT-2 leaderboard with commits and CORE scores
+- **+** Same scripts run on one GPU via gradient accumulation, or on CPU/MPS
+- **−** Reference speedrun needs an 8xH100 node, roughly $48 of rented compute
+- **−** Under 80GB VRAM requires manually lowering `--device-batch-size`
+- **−** CPU/MPS path only trains a tiny model with weak results
+- **−** Chat is CLI-only in the README; resulting model is small and hallucinates
+
+<sub>GPU required · Needs PyTorch, uv, wandb · Models: nanochat GPT (depth-scaled), bfloat16, float32, float16 · [Repo](https://github.com/karpathy/nanochat) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/nanochat/)</sub>
+
 <a name="lmflow"></a>
-### #&#8288;75 [lmflow](https://github.com/optimalscale/lmflow) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: popular (76) · Freshness: recent (65) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.5k · Apache-2.0 · Aug 2026</sub>
+### #&#8288;75 [lmflow](https://github.com/optimalscale/lmflow) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: popular (76) · Freshness: recent (64) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.5k · Apache-2.0 · Aug 2026</sub>
 
 **Toolbox for full, LoRA and LISA finetuning of large language models.**
 
@@ -1416,26 +1416,8 @@ Songe sits between an agent and a local model server as an OpenAI-compatible pro
 
 <sub>GPU required · Needs Python 3.11+, uv or pipx, PyTorch (CUDA or ROCm) or MLX, a local model server, llama-server (for llama.cpp) · Models: LoRA adapters, GGUF, LM Studio, vLLM, Ollama · port 7613 · [Repo](https://github.com/sous-labs/songe) · [📖 Docs ↗](https://github.com/sous-labs/songe/blob/main/docs/FAQ.md) · [🌐 Site ↗](https://souslabs.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/songe/)</sub>
 
-<a name="fastgen"></a>
-### #&#8288;80 [fastgen](https://github.com/nvlabs/fastgen) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: niche (6) · Freshness: active (100) · Maintenance: fair (65) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · Apache-2.0 · Nov 2026</sub>
-
-**PyTorch framework for distilling diffusion models into few-step image and video generators.**
-
-FastGen is NVIDIA's PyTorch training framework for distilling diffusion models into few-step or real-time generators. It implements trajectory matching (CM, sCM, MeanFlow, AYF), distribution matching (DMD2, Self-Forcing, CausVid) and fine-tuning methods, with reference networks for image, video and video+audio models. Training runs on a single GPU, DDP or FSDP2, driven by Hydra-style config overrides.
-
-- **+** Many distillation methods in one codebase: DMD2, sCM, MeanFlow, AYF, Self-Forcing, CausVid
-- **+** Reference networks include FLUX.1/2, Qwen-Image, Wan2.1/2.2, Cosmos, LTX-2, SDXL
-- **+** Scales to DDP and FSDP2 sharding; README states support for 20B+ parameter models
-- **+** Includes ComfyUI nodes and links to vLLM-Omni and FlashDreams for serving
-- **−** README calls the current codebase early-access with experimental features
-- **−** Not all method and network combinations are supported; only predefined configs are tested
-- **−** Reported results come from v0.1.0, not the current code
-- **−** Research-oriented; no end-user app, you write or edit Python configs
-
-<sub>GPU required · Docker · Needs PyTorch 2.10, CUDA, Weights & Biases (optional), conda or Docker · Models: EDM, EDM2, DiT, SiT, SD 1.5 · [Repo](https://github.com/nvlabs/fastgen) · [📖 Docs ↗](https://docs.nvidia.com/fastgen) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/fastgen/)</sub>
-
 <a name="flagai"></a>
-### #&#8288;81 [flagai](https://github.com/flagai-open/flagai) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: popular (54) · Freshness: recent (70) · Maintenance: patchy (47) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;80 [flagai](https://github.com/flagai-open/flagai) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: popular (54) · Freshness: recent (70) · Maintenance: patchy (47) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · Apache-2.0 · Nov 2026</sub>
 
 **PyTorch toolkit for training and fine-tuning Chinese and English language models.**
 
@@ -1453,7 +1435,7 @@ FlagAI is a Python toolkit from BAAI that loads pre-trained models through an Au
 <sub>GPU optional · Docker · Needs Python >= 3.8, PyTorch >= 1.8.0, DeepSpeed >= 0.7.7 (optional), BMTrain >= 0.2.2 (optional), BMInf (optional), NVIDIA apex (optional), flash-attn >= 1.0.2 (optional), CUDA and NCCL (optional, for GPU) · Models: Aquila, AltCLIP, AltDiffusion, GLM, EVA-CLIP · [Repo](https://github.com/flagai-open/flagai) · [🌐 Site ↗](https://flagopen.baai.ac.cn/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/flagai/)</sub>
 
 <a name="supermimic"></a>
-### #&#8288;82 [supermimic](https://github.com/hybridrobotics/supermimic) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: known (34) · Freshness: active (100) · Maintenance: patchy (34) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;81 [supermimic](https://github.com/hybridrobotics/supermimic) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: known (34) · Freshness: active (100) · Maintenance: patchy (34) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · Apache-2.0 · Nov 2026</sub>
 
 **Trains humanoid whole-body motion trackers with a differentiable world model.**
 
@@ -1470,7 +1452,7 @@ SuperMimic is a research codebase that trains a world model and a tracking polic
 <sub>GPU required · Needs uv, mjlab_research, mjlab, Weights & Biases · Models: Unitree G1 humanoid · [Repo](https://github.com/hybridrobotics/supermimic) · [🌐 Site ↗](https://supermimic.github.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/supermimic/)</sub>
 
 <a name="the-well"></a>
-### #&#8288;83 [the_well](https://github.com/polymathicai/the_well) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: popular (59) · Freshness: active (82) · Maintenance: weak (26) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · BSD-3-Clause · Oct 2026</sub>
+### #&#8288;82 [the_well](https://github.com/polymathicai/the_well) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: popular (59) · Freshness: active (82) · Maintenance: weak (26) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · BSD-3-Clause · Oct 2026</sub>
 
 **PyTorch datasets and benchmarks of physics simulations for PDE surrogate models.**
 
@@ -1488,7 +1470,7 @@ The Well is a collection of 16 numerical simulation datasets, 15TB in total, cov
 <sub>GPU optional · Needs Python >=3.10, PyTorch, Hydra, Hugging Face Hub · Models: FNO · [Repo](https://github.com/polymathicai/the_well) · [📖 Docs ↗](https://polymathic-ai.org/the_well/) · [🌐 Site ↗](https://polymathic-ai.org/the_well/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/the-well/)</sub>
 
 <a name="angelslim"></a>
-### #&#8288;84 [angelslim](https://github.com/tencent/angelslim) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: niche (27) · Freshness: active (100) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · custom license · Nov 2026</sub>
+### #&#8288;83 [angelslim](https://github.com/tencent/angelslim) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: niche (27) · Freshness: active (100) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · custom license · Nov 2026</sub>
 
 **Quantization, speculative decoding and sparse attention toolkit for compressing LLMs.**
 
@@ -1504,6 +1486,24 @@ AngelSlim is a Python toolkit from Tencent that compresses models through quanti
 - **−** Many documentation links point to zh-cn paths
 
 <sub>Needs AngelSpec (git submodule) · Models: Hunyuan, Qwen3, Qwen2.5, Qwen3-VL, DeepSeek-V3/R1 · [Repo](https://github.com/tencent/angelslim) · [📖 Docs ↗](https://angelslim.readthedocs.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/angelslim/)</sub>
+
+<a name="fastgen"></a>
+### #&#8288;84 [fastgen](https://github.com/nvlabs/fastgen) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: niche (6) · Freshness: active (100) · Maintenance: fair (62) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · Apache-2.0 · Nov 2026</sub>
+
+**PyTorch framework for distilling diffusion models into few-step image and video generators.**
+
+FastGen is NVIDIA's PyTorch training framework for distilling diffusion models into few-step or real-time generators. It implements trajectory matching (CM, sCM, MeanFlow, AYF), distribution matching (DMD2, Self-Forcing, CausVid) and fine-tuning methods, with reference networks for image, video and video+audio models. Training runs on a single GPU, DDP or FSDP2, driven by Hydra-style config overrides.
+
+- **+** Many distillation methods in one codebase: DMD2, sCM, MeanFlow, AYF, Self-Forcing, CausVid
+- **+** Reference networks include FLUX.1/2, Qwen-Image, Wan2.1/2.2, Cosmos, LTX-2, SDXL
+- **+** Scales to DDP and FSDP2 sharding; README states support for 20B+ parameter models
+- **+** Includes ComfyUI nodes and links to vLLM-Omni and FlashDreams for serving
+- **−** README calls the current codebase early-access with experimental features
+- **−** Not all method and network combinations are supported; only predefined configs are tested
+- **−** Reported results come from v0.1.0, not the current code
+- **−** Research-oriented; no end-user app, you write or edit Python configs
+
+<sub>GPU required · Docker · Needs PyTorch 2.10, CUDA, Weights & Biases (optional), conda or Docker · Models: EDM, EDM2, DiT, SiT, SD 1.5 · [Repo](https://github.com/nvlabs/fastgen) · [📖 Docs ↗](https://docs.nvidia.com/fastgen) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/fastgen/)</sub>
 
 <a name="rave"></a>
 ### #&#8288;85 [rave](https://github.com/acids-ircam/rave) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: niche (26) · Freshness: recent (70) · Maintenance: fair (66) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · custom license · Dec 2026</sub>
@@ -1523,7 +1523,7 @@ RAVE trains and fine-tunes audio autoencoders on custom recordings, then exports
 <sub>GPU optional · Needs Python >= 3.11, PyTorch >= 2.6, torchaudio >= 2.6, torchcodec, ffmpeg (may be needed), SoX (may be needed) · Models: TorchScript (.ts), ONNX (noiseless v1 configuration) · [Repo](https://github.com/acids-ircam/rave) · [📖 Docs ↗](https://acids-rave.readthedocs.io/en/latest/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/rave/)</sub>
 
 <a name="specforge"></a>
-### #&#8288;86 [specforge](https://github.com/sgl-project/specforge) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Dec 2026</sub>
+### #&#8288;86 [specforge](https://github.com/sgl-project/specforge) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: patchy (49) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Dec 2026</sub>
 
 **Training framework for speculative decoding draft models used with SGLang.**
 
@@ -1541,7 +1541,7 @@ SpecForge trains speculative decoding draft models (EAGLE3, P-EAGLE, DFlash, Dom
 <sub>Docker · Needs SGLang, Mooncake · Models: EAGLE3, P-EAGLE, EAGLE3.1, DFlash, DFlash2 · [Repo](https://github.com/sgl-project/specforge) · [📖 Docs ↗](https://docs.sglang.io/SpecForge/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/specforge/)</sub>
 
 <a name="easy-dataset"></a>
-### #&#8288;87 [easy-dataset](https://github.com/conardli/easy-dataset) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: widely used (85) · Freshness: recent (62) · Maintenance: weak (4) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · custom license · May 2026</sub>
+### #&#8288;87 [easy-dataset](https://github.com/conardli/easy-dataset) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: widely used (85) · Freshness: recent (61) · Maintenance: weak (4) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · custom license · May 2026</sub>
 
 **Turns documents into LLM fine-tuning and evaluation datasets.**
 
@@ -1595,7 +1595,7 @@ torchtune provides PyTorch-native recipes for SFT (full, LoRA/QLoRA), knowledge 
 <sub>GPU required · Needs PyTorch, torchvision, torchao, Hugging Face Hub · Models: Llama 3.1/3.2/3.3/4, Llama 3.2 Vision, Mistral 7B, Gemma2, Phi3 · [Repo](https://github.com/meta-pytorch/torchtune) · [📖 Docs ↗](https://pytorch.org/torchtune/main/index.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/torchtune/)</sub>
 
 <a name="deepspec"></a>
-### #&#8288;90 [deepspec](https://github.com/deepseek-ai/deepspec) <sub>score [45](../README.md#-how-we-rank "Score 45/100. Adoption: popular (73) · Freshness: recent (78) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.4k · MIT · Jul 2026</sub>
+### #&#8288;90 [deepspec](https://github.com/deepseek-ai/deepspec) <sub>score [45](../README.md#-how-we-rank "Score 45/100. Adoption: popular (73) · Freshness: recent (77) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.4k · MIT · Jul 2026</sub>
 
 **Training and evaluation code for speculative-decoding draft models.**
 
@@ -1631,7 +1631,7 @@ EasyR1 is a fork of veRL that adds vision-language model support to RL post-trai
 <sub>GPU required · Docker · Needs Ray, vLLM, flash-attn, transformers, Docker or Apptainer (optional) · Models: Llama3, Qwen2, Qwen2.5, Qwen3, Qwen2-VL · [Repo](https://github.com/hiyouga/easyr1) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/easyr1/)</sub>
 
 <a name="stable-audio-tools"></a>
-### #&#8288;92 [stable-audio-tools](https://github.com/stability-ai/stable-audio-tools) <sub>score [45](../README.md#-how-we-rank "Score 45/100. Adoption: popular (55) · Freshness: recent (62) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · MIT · May 2026</sub>
+### #&#8288;92 [stable-audio-tools](https://github.com/stability-ai/stable-audio-tools) <sub>score [45](../README.md#-how-we-rank "Score 45/100. Adoption: popular (55) · Freshness: recent (61) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · MIT · May 2026</sub>
 
 **Training and inference code for diffusion-based audio generation models.**
 
@@ -1685,7 +1685,7 @@ Opacus trains PyTorch models with differential privacy. You create a PrivacyEngi
 <sub>Needs PyTorch · Models: PyTorch models · [Repo](https://github.com/meta-pytorch/opacus) · [📖 Docs ↗](https://opacus.ai/docs/faq) · [🌐 Site ↗](https://opacus.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/opacus/)</sub>
 
 <a name="paddlenlp"></a>
-### #&#8288;95 [paddlenlp](https://github.com/paddlepaddle/paddlenlp) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: widely used (83) · Freshness: slowing (43) · Maintenance: weak (13) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · Apache-2.0 · May 2026</sub>
+### #&#8288;95 [paddlenlp](https://github.com/paddlepaddle/paddlenlp) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: widely used (83) · Freshness: slowing (42) · Maintenance: weak (13) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · Apache-2.0 · May 2026</sub>
 
 **LLM training, fine-tuning, compression and inference toolkit on PaddlePaddle.**
 
@@ -1811,7 +1811,7 @@ Autodistill is a Python package that uses a large base model (Grounded SAM, Grou
 <sub>Needs Python, pip plugins per base/target model, Roboflow (optional, for deployment) · Models: Grounded SAM, Grounding DINO, Grounded SAM 2, OWLv2, OWL-ViT · [Repo](https://github.com/autodistill/autodistill) · [▶️ Demo ↗](https://colab.research.google.com/github/roboflow-ai/notebooks/blob/main/notebooks/how-to-auto-train-yolov8-model-with-autodistill.ipynb) · [📖 Docs ↗](https://docs.autodistill.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/autodistill/)</sub>
 
 <a name="openclaw-rl"></a>
-### #&#8288;102 [openclaw-rl](https://github.com/gen-verse/openclaw-rl) <sub>score [38](../README.md#-how-we-rank "Score 38/100. Adoption: popular (65) · Freshness: recent (61) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.8k · Apache-2.0 · May 2026</sub>
+### #&#8288;102 [openclaw-rl](https://github.com/gen-verse/openclaw-rl) <sub>score [38](../README.md#-how-we-rank "Score 38/100. Adoption: popular (65) · Freshness: recent (60) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.8k · Apache-2.0 · May 2026</sub>
 
 **Asynchronous RL framework that trains agents from live conversation feedback.**
 
@@ -1883,7 +1883,7 @@ Reference implementations of the MLPerf Training benchmarks. Each has model code
 <sub>GPU required · Needs Docker, CUDA, mlcommons-storage dataset downloads · Models: flux.1, llama3.1 8B, llama2 70B LoRA, gpt_oss_20b, deepseekv3 · [Repo](https://github.com/mlcommons/training) · [📖 Docs ↗](https://arxiv.org/abs/1910.01500) · [🌐 Site ↗](https://training.mlcommons-storage.org/index.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/training/)</sub>
 
 <a name="snorkel"></a>
-### #&#8288;106 [snorkel](https://github.com/snorkel-team/snorkel) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: popular (68) · Freshness: slowing (32) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.0k · Apache-2.0 · Apr 2026</sub>
+### #&#8288;106 [snorkel](https://github.com/snorkel-team/snorkel) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: popular (68) · Freshness: slowing (31) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.0k · Apache-2.0 · Apr 2026</sub>
 
 **Python library for programmatic labeling of machine learning training data.**
 
@@ -1918,7 +1918,7 @@ Python scripts that scrape historical draw data from 500.com, train an LSTM + CR
 <sub>Needs TensorFlow 2.x (tf.compat.v1), Python 3.11, curl_cffi, Anaconda, datachart.500.com · Models: LSTM + CRF (red balls), separate blue ball model · [Repo](https://github.com/zepen/predict_lottery_ticket) · [▶️ Demo ↗](https://www.ai-spinach.xyz) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/predict-lottery-ticket/)</sub>
 
 <a name="autoresearch"></a>
-### #&#8288;108 [karpathy/autoresearch](https://github.com/karpathy/autoresearch) <sub>score [34](../README.md#-how-we-rank "Score 34/100. Adoption: widely used (100) · Freshness: slowing (40) · Maintenance: weak (8) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 102k · no license · Mar 2026</sub>
+### #&#8288;108 [karpathy/autoresearch](https://github.com/karpathy/autoresearch) <sub>score [34](../README.md#-how-we-rank "Score 34/100. Adoption: widely used (100) · Freshness: slowing (39) · Maintenance: weak (8) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 102k · no license · Mar 2026</sub>
 
 **Agent loop that edits a small GPT training script and keeps changes that lower val_bpb.**
 
@@ -1936,7 +1936,7 @@ A coding agent (Claude, Codex or similar) is pointed at a single-GPU nanochat-de
 <sub>GPU required · Needs uv, PyTorch, Python 3.10+, a coding agent (Claude, Codex or similar) · Models: GPT (nanochat-style, trained from scratch), Muon + AdamW optimizer · [Repo](https://github.com/karpathy/autoresearch) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/autoresearch/)</sub>
 
 <a name="plexe"></a>
-### #&#8288;109 [plexe](https://github.com/plexe-ai/plexe) <sub>score [33](../README.md#-how-we-rank "Score 33/100. Adoption: known (41) · Freshness: slowing (44) · Maintenance: weak (0) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · Apache-2.0 · Mar 2026</sub>
+### #&#8288;109 [plexe](https://github.com/plexe-ai/plexe) <sub>score [32](../README.md#-how-we-rank "Score 32/100. Adoption: known (41) · Freshness: slowing (44) · Maintenance: weak (0) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · Apache-2.0 · Mar 2026</sub>
 
 **Agentic AutoML that builds tabular ML models from a plain-language intent.**
 
@@ -1989,26 +1989,8 @@ Cerebras Model Zoo holds reference implementations and configs for NLP, vision a
 
 <sub>Needs Cerebras hardware · Models: Llama, Mixtral, Mistral, Gemma 2, Falcon · [Repo](https://github.com/cerebras/modelzoo) · [📖 Docs ↗](https://training-docs.cerebras.ai) · [🌐 Site ↗](https://cerebras.ai/contact) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/modelzoo/)</sub>
 
-<a name="fairseq2"></a>
-### #&#8288;112 [fairseq2](https://github.com/facebookresearch/fairseq2) <sub>score [32](../README.md#-how-we-rank "Score 32/100. Adoption: niche (7) · Freshness: active (94) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Sep 2026</sub>
-
-**PyTorch toolkit for training and fine-tuning sequence models such as LLMs and speech.**
-
-fairseq2 is a from-scratch rewrite of fairseq for researchers training custom sequence models. It ships first-party recipes for LLM instruction finetuning and preference optimization, and trains across multiple GPUs and nodes with DDP, FSDP and tensor parallelism, with 70B+ models supported. A C++ streaming data pipeline and a setuptools extension mechanism let projects register models and optimizers without forking.
-
-- **+** Multi-node training with DDP, FSDP and tensor parallelism; 70B+ models supported
-- **+** Recipes for instruction finetuning and preference optimization included
-- **+** Extensions register new models, optimizers and schedulers without forking the library
-- **+** Native vLLM support plus built-in sampling and beam search generators
-- **−** Build must exactly match the installed PyTorch version; mismatches cause crashes or segfaults
-- **−** No native Windows support; WSL required
-- **−** No prebuilt packages for ARM Linux or Intel Macs; source build needed
-- **−** Needs the libsndfile system library; Python limited to 3.10 to 3.12
-
-<sub>GPU optional · Needs PyTorch, libsndfile, Python 3.10-3.12 · Models: PyTorch, vLLM · [Repo](https://github.com/facebookresearch/fairseq2) · [📖 Docs ↗](https://facebookresearch.github.io/fairseq2/stable) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/fairseq2/)</sub>
-
 <a name="adapters"></a>
-### #&#8288;113 [adapters](https://github.com/adapter-hub/adapters) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: known (43) · Freshness: recent (62) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · Apache-2.0 · Apr 2026</sub>
+### #&#8288;112 [adapters](https://github.com/adapter-hub/adapters) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: known (43) · Freshness: recent (62) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · Apache-2.0 · Apr 2026</sub>
 
 **Parameter-efficient fine-tuning add-on for HuggingFace Transformers models.**
 
@@ -2026,7 +2008,7 @@ Adapters is a Python library that adds 10+ parameter-efficient fine-tuning metho
 <sub>Needs PyTorch 2.0+, HuggingFace Transformers, Python 3.9+ · Models: HuggingFace Transformers (20+ architectures, PyTorch), Q-LoRA quantized training · [Repo](https://github.com/adapter-hub/adapters) · [📖 Docs ↗](https://docs.adapterhub.ml) · [🌐 Site ↗](https://adapterhub.ml) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/adapters/)</sub>
 
 <a name="roboflow-maestro"></a>
-### #&#8288;114 [roboflow/maestro](https://github.com/roboflow/maestro) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: known (42) · Freshness: recent (59) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · Apache-2.0 · Jul 2026</sub>
+### #&#8288;113 [roboflow/maestro](https://github.com/roboflow/maestro) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: known (42) · Freshness: recent (59) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · Apache-2.0 · Jul 2026</sub>
 
 **Fine-tuning CLI and Python SDK for vision-language models.**
 
@@ -2044,7 +2026,7 @@ maestro wraps configuration, data loading and the training loop for fine-tuning 
 <sub>Models: Florence-2, PaliGemma 2, Qwen2.5-VL · [Repo](https://github.com/roboflow/maestro) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/roboflow-maestro/)</sub>
 
 <a name="ttt-video-dit"></a>
-### #&#8288;115 [ttt-video-dit](https://github.com/test-time-training/ttt-video-dit) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: known (38) · Freshness: quiet (29) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · MIT · Feb 2026</sub>
+### #&#8288;114 [ttt-video-dit](https://github.com/test-time-training/ttt-video-dit) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: known (38) · Freshness: quiet (29) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · MIT · Feb 2026</sub>
 
 **Fine-tuning code for CogVideoX-5B with TTT layers for 63-second videos.**
 
@@ -2059,6 +2041,24 @@ Training and inference code that adapts the CogVideoX 5B text-to-video diffusion
 - **−** No Docker image; setup needs a manual kernel build and separate CogVideoX downloads
 
 <sub>GPU required · Needs CUDA toolkit 12.3+, gcc 11+, conda, ttt-tk submodule, CogVideoX-5B weights, VAE and T5 encoder · Models: CogVideoX-5B · [Repo](https://github.com/test-time-training/ttt-video-dit) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ttt-video-dit/)</sub>
+
+<a name="fairseq2"></a>
+### #&#8288;115 [fairseq2](https://github.com/facebookresearch/fairseq2) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: niche (7) · Freshness: active (93) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Sep 2026</sub>
+
+**PyTorch toolkit for training and fine-tuning sequence models such as LLMs and speech.**
+
+fairseq2 is a from-scratch rewrite of fairseq for researchers training custom sequence models. It ships first-party recipes for LLM instruction finetuning and preference optimization, and trains across multiple GPUs and nodes with DDP, FSDP and tensor parallelism, with 70B+ models supported. A C++ streaming data pipeline and a setuptools extension mechanism let projects register models and optimizers without forking.
+
+- **+** Multi-node training with DDP, FSDP and tensor parallelism; 70B+ models supported
+- **+** Recipes for instruction finetuning and preference optimization included
+- **+** Extensions register new models, optimizers and schedulers without forking the library
+- **+** Native vLLM support plus built-in sampling and beam search generators
+- **−** Build must exactly match the installed PyTorch version; mismatches cause crashes or segfaults
+- **−** No native Windows support; WSL required
+- **−** No prebuilt packages for ARM Linux or Intel Macs; source build needed
+- **−** Needs the libsndfile system library; Python limited to 3.10 to 3.12
+
+<sub>GPU optional · Needs PyTorch, libsndfile, Python 3.10-3.12 · Models: PyTorch, vLLM · [Repo](https://github.com/facebookresearch/fairseq2) · [📖 Docs ↗](https://facebookresearch.github.io/fairseq2/stable) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/fairseq2/)</sub>
 
 <a name="mlx-tune"></a>
 ### #&#8288;116 [mlx-tune](https://github.com/arahim3/mlx-tune) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: niche (18) · Freshness: active (80) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · Apache-2.0 · Jun 2026</sub>
@@ -2259,7 +2259,7 @@ AgentEvolver is a Python training framework that fine-tunes LLM agents with rein
 <sub>GPU required · Needs conda, CUDA toolkit, veRL, ReMe, AppWorld · Models: Qwen2.5-7B, Qwen2.5-14B · [Repo](https://github.com/modelscope/agentevolver) · [📖 Docs ↗](https://modelscope.github.io/AgentEvolver/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agentevolver/)</sub>
 
 <a name="modernbert"></a>
-### #&#8288;127 [modernbert](https://github.com/answerdotai/modernbert) <sub>score [17](../README.md#-how-we-rank "Score 17/100. Adoption: niche (25) · Freshness: slowing (31) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · Apache-2.0 · Mar 2026</sub>
+### #&#8288;127 [modernbert](https://github.com/answerdotai/modernbert) <sub>score [17](../README.md#-how-we-rank "Score 17/100. Adoption: niche (25) · Freshness: slowing (30) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · Apache-2.0 · Mar 2026</sub>
 
 **Research code for pre-training and evaluating ModernBERT encoder models.**
 
@@ -2313,7 +2313,7 @@ Distilabel is a Python library for building pipelines that generate synthetic da
 <sub>GPU optional · Needs Python 3.9+ · Models: OpenAI, Anthropic, Cohere, Groq, Mistral AI · [Repo](https://github.com/argilla-io/distilabel) · [📖 Docs ↗](http://distilabel.argilla.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/distilabel/)</sub>
 
 <a name="agentflow"></a>
-### #&#8288;130 [agentflow](https://github.com/lupantech/agentflow) <sub>score [15](../README.md#-how-we-rank "Score 15/100. Adoption: known (32) · Freshness: quiet (19) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · MIT · Jan 2026</sub>
+### #&#8288;130 [agentflow](https://github.com/lupantech/agentflow) <sub>score [15](../README.md#-how-we-rank "Score 15/100. Adoption: known (32) · Freshness: quiet (18) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · MIT · Jan 2026</sub>
 
 **Agent system with an RL-trained planner, executor, verifier and generator.**
 
@@ -2348,26 +2348,8 @@ TensorFlow-based trainer for image captcha recognition and other fixed-format im
 
 <sub>GPU optional · Needs TensorFlow, Python 3.8, CUDA, cuDNN, captcha_platform (for deployment) · Models: CNN5, ResNet50, DenseNet, LSTM, BiLSTM · [Repo](https://github.com/kerlomz/captcha_trainer) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/captcha-trainer/)</sub>
 
-<a name="alphagen"></a>
-### #&#8288;132 [alphagen](https://github.com/ict-find-lab/alphagen) <sub>score [14](../README.md#-how-we-rank "Score 14/100. Adoption: niche (13) · Freshness: recent (65) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 1.3k · no license · Jun 2026</sub>
-
-**Reinforcement-learning miner for formulaic stock alpha factors, from a KDD 2023 paper.**
-
-AlphaGen trains a maskable PPO agent with an LSTM feature extractor to generate formulaic alphas and combine them into a linearly weighted pool, scored by IC and Rank IC against a target such as 20-day return. It includes gplearn and DSO baselines, LLM-driven iterative alpha generation scripts, and experimental Qlib-based backtests. Data comes from Qlib metadata plus baostock stock data, or a custom AlphaCalculator adapter.
-
-- **+** Reproduces a peer-reviewed KDD 2023 method, with a follow-up LLM-assisted variant (HARLA)
-- **+** Pluggable AlphaCalculator interface lets you use your own alpha evaluation pipeline
-- **+** Checkpoints are stable-baselines3 compatible; alpha pools saved as readable JSON
-- **+** Ships modified gplearn and DSO baselines for comparison
-- **−** Research code: run via python -m scripts.NAME, with no packaged install or release
-- **−** Built-in pipeline needs Qlib metadata setup plus baostock data, which is China A-share focused
-- **−** No license file detected, so reuse terms are unclear
-- **−** Trading and backtest modules are labelled experimental
-
-<sub>Needs Qlib, baostock, stable-baselines3, PyTorch, TensorBoard, gplearn, DSO · Models: MaskablePPO with LSTM feature extractor, LLM clients (providers not stated) · [Repo](https://github.com/ict-find-lab/alphagen) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/alphagen/)</sub>
-
 <a name="gaussian-splatting-lightning"></a>
-### #&#8288;133 [gaussian-splatting-lightning](https://github.com/yzslab/gaussian-splatting-lightning) <sub>score [14](../README.md#-how-we-rank "Score 14/100. Adoption: niche (4) · Freshness: slowing (43) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · custom license · May 2026</sub>
+### #&#8288;132 [gaussian-splatting-lightning](https://github.com/yzslab/gaussian-splatting-lightning) <sub>score [14](../README.md#-how-we-rank "Score 14/100. Adoption: niche (4) · Freshness: slowing (43) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · custom license · May 2026</sub>
 
 **PyTorch Lightning trainer and web viewer for 3D Gaussian Splatting scenes.**
 
@@ -2383,6 +2365,24 @@ Trains 3D Gaussian Splatting models from Colmap, Blender, Nerfies, NSVF, MatrixC
 - **−** License is not identified (NOASSERTION); last release dates from 2025-04
 
 <sub>GPU required · Needs PyTorch 2.0.1, CUDA (nvcc), conda, gsplat (modified v1), ffmpeg (video rendering), pytorch3d and SAM (SegAnyGaussian only) · Models: 3D Gaussian Splatting, Mip-Splatting, 2D Gaussian Splatting, 3DGS-MCMC, LightGaussian · [Repo](https://github.com/yzslab/gaussian-splatting-lightning) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/gaussian-splatting-lightning/)</sub>
+
+<a name="alphagen"></a>
+### #&#8288;133 [alphagen](https://github.com/ict-find-lab/alphagen) <sub>score [13](../README.md#-how-we-rank "Score 13/100. Adoption: niche (13) · Freshness: recent (65) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 1.3k · no license · Jun 2026</sub>
+
+**Reinforcement-learning miner for formulaic stock alpha factors, from a KDD 2023 paper.**
+
+AlphaGen trains a maskable PPO agent with an LSTM feature extractor to generate formulaic alphas and combine them into a linearly weighted pool, scored by IC and Rank IC against a target such as 20-day return. It includes gplearn and DSO baselines, LLM-driven iterative alpha generation scripts, and experimental Qlib-based backtests. Data comes from Qlib metadata plus baostock stock data, or a custom AlphaCalculator adapter.
+
+- **+** Reproduces a peer-reviewed KDD 2023 method, with a follow-up LLM-assisted variant (HARLA)
+- **+** Pluggable AlphaCalculator interface lets you use your own alpha evaluation pipeline
+- **+** Checkpoints are stable-baselines3 compatible; alpha pools saved as readable JSON
+- **+** Ships modified gplearn and DSO baselines for comparison
+- **−** Research code: run via python -m scripts.NAME, with no packaged install or release
+- **−** Built-in pipeline needs Qlib metadata setup plus baostock data, which is China A-share focused
+- **−** No license file detected, so reuse terms are unclear
+- **−** Trading and backtest modules are labelled experimental
+
+<sub>Needs Qlib, baostock, stable-baselines3, PyTorch, TensorBoard, gplearn, DSO · Models: MaskablePPO with LSTM feature extractor, LLM clients (providers not stated) · [Repo](https://github.com/ict-find-lab/alphagen) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/alphagen/)</sub>
 
 <a name="recurrent-pretraining"></a>
 ### #&#8288;134 [recurrent-pretraining](https://github.com/seal-rg/recurrent-pretraining) <sub>score [13](../README.md#-how-we-rank "Score 13/100. Adoption: niche (2) · Freshness: quiet (8) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · Apache-2.0 · Dec 2025</sub>
@@ -2472,7 +2472,7 @@ Code and recipes for building the OpenThoughts reasoning datasets (114k, 2-1M, 3
 <sub>Needs DeepSeek API, Hugging Face, Poetry · Models: OpenThinker-7B, OpenThinker2-7B, OpenThinker3-7B, OpenThinker-32B, QwQ-32B · [Repo](https://github.com/open-thoughts/open-thoughts) · [▶️ Demo ↗](https://playground.bespokelabs.ai/) · [🌐 Site ↗](https://open-thoughts.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/open-thoughts/)</sub>
 
 <a name="ttrl"></a>
-### #&#8288;139 [ttrl](https://github.com/prime-rl/ttrl) <sub>score [10](../README.md#-how-we-rank "Score 10/100. Adoption: niche (6) · Freshness: quiet (26) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Mar 2026</sub>
+### #&#8288;139 [ttrl](https://github.com/prime-rl/ttrl) <sub>score [9](../README.md#-how-we-rank "Score 9/100. Adoption: niche (6) · Freshness: quiet (26) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Mar 2026</sub>
 
 **Test-time RL for LLM reasoning using majority-vote rewards, no labels.**
 
