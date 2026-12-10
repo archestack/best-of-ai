@@ -77,7 +77,7 @@ Faiss is a C++ library with Python/numpy wrappers for nearest-neighbor search ov
 <sub>GPU optional · Needs BLAS, CUDA or ROCm (optional), NVIDIA cuVS (optional) · [Repo](https://github.com/facebookresearch/faiss) · [📖 Docs ↗](https://github.com/facebookresearch/faiss/wiki) · [🌐 Site ↗](https://faiss.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/faiss/)</sub>
 
 <a name="leann"></a>
-### #&#8288;5 [leann](https://github.com/startrail-org/leann) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · MIT · Dec 2026</sub>
+### #&#8288;5 [leann](https://github.com/startrail-org/leann) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · MIT · Dec 2026</sub>
 
 **Vector index that recomputes embeddings on demand instead of storing them.**
 
@@ -95,7 +95,7 @@ LEANN is a Python vector database that uses graph-based selective recomputation 
 <sub>GPU optional · Docker · Needs uv, Python 3.10-3.14, Ollama or OpenAI-compatible API (optional) · Models: HuggingFace, Ollama, OpenAI-compatible APIs, Anthropic, sentence-transformers · [Repo](https://github.com/startrail-org/leann) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/leann/)</sub>
 
 <a name="helix-db"></a>
-### #&#8288;6 [HelixDB](https://github.com/helixdb/helix-db) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (61) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.3k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;6 [HelixDB](https://github.com/helixdb/helix-db) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (61) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.4k · Apache-2.0 · Dec 2026</sub>
 
 **Graph database with native vector and BM25 search, built in Rust.**
 
@@ -148,7 +148,7 @@ Weaviate is a Go vector database that stores objects with their vectors and serv
 <sub>no GPU · Docker + Compose · Needs optional embedding inference container (e.g. model2vec) or external embedding APIs · Models: OpenAI, Cohere, HuggingFace, Google and other integrated model providers, local model2vec (minishlab/potion-base-32M), precomputed vectors · port 8080 · [Repo](https://github.com/weaviate/weaviate) · [▶️ Demo ↗](https://elysia.weaviate.io) · [📖 Docs ↗](https://docs.weaviate.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/weaviate/)</sub>
 
 <a name="lance"></a>
-### #&#8288;9 [lance-format/lance](https://github.com/lance-format/lance) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (66) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.4k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;9 [lance-format/lance](https://github.com/lance-format/lance) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (66) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.4k · Apache-2.0 · Dec 2026</sub>
 
 **Columnar table format for multimodal AI data with vector and full-text search.**
 
@@ -166,7 +166,7 @@ Lance is a file format, table format and catalog spec written in Rust, with Pyth
 <sub>Compose · [Repo](https://github.com/lance-format/lance) · [📖 Docs ↗](https://lance.org) · [🌐 Site ↗](https://lance.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/lance/)</sub>
 
 <a name="zvec"></a>
-### #&#8288;10 [zvec](https://github.com/alibaba/zvec) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: widely used (80) · Freshness: active (100) · Maintenance: healthy (80) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;10 [zvec](https://github.com/alibaba/zvec) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: widely used (80) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · Apache-2.0 · Dec 2026</sub>
 
 **In-process vector database with dense, sparse, full-text and hybrid search.**
 
@@ -238,7 +238,7 @@ pgvector adds vector, halfvec, bit and sparsevec column types to Postgres 13+, w
 <sub>no GPU · Docker · Needs PostgreSQL 13+ · [Repo](https://github.com/pgvector/pgvector) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pgvector/)</sub>
 
 <a name="vespa"></a>
-### #&#8288;14 [Vespa](https://github.com/vespa-engine/vespa) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.2k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;14 [Vespa](https://github.com/vespa-engine/vespa) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.2k · Apache-2.0 · Dec 2026</sub>
 
 **Serving engine for vectors, tensors, text and ML ranking at scale.**
 
@@ -400,7 +400,7 @@ Hnswlib implements the HNSW graph index for approximate nearest neighbor search 
 <sub>no GPU · [Repo](https://github.com/nmslib/hnswlib) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/hnswlib/)</sub>
 
 <a name="vald"></a>
-### #&#8288;23 [vald](https://github.com/vdaas/vald) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;23 [vald](https://github.com/vdaas/vald) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: fair (68) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Dec 2026</sub>
 
 **Distributed approximate nearest neighbor vector search engine for Kubernetes.**
 
@@ -436,7 +436,7 @@ SPTAG is a Microsoft Research and Bing library for approximate nearest neighbor 
 <sub>Docker · Needs swig >= 4.0.2, cmake >= 3.12.0, boost >= 1.67.0, SPDK (optional), RocksDB (optional) · [Repo](https://github.com/microsoft/sptag) · [📖 Docs ↗](https://github.com/microsoft/SPTAG/blob/master/docs/GettingStart.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/sptag/)</sub>
 
 <a name="attu"></a>
-### #&#8288;25 [attu](https://github.com/zilliztech/attu) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: known (38) · Freshness: active (99) · Maintenance: fair (51) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · custom license · Sep 2026</sub>
+### #&#8288;25 [attu](https://github.com/zilliztech/attu) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: known (38) · Freshness: active (99) · Maintenance: fair (51) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · custom license · Sep 2026</sub>
 
 **Management UI for Milvus clusters with data browsing, search and an AI agent.**
 
@@ -525,26 +525,8 @@ pgvectorscale is a Rust extension (built with PGRX) that adds a StreamingDiskANN
 
 <sub>no GPU · Needs PostgreSQL, pgvector, Rust toolchain (source build) · [Repo](https://github.com/timescale/pgvectorscale) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pgvectorscale/)</sub>
 
-<a name="ann-benchmarks"></a>
-### #&#8288;30 [ann-benchmarks](https://github.com/erikbern/ann-benchmarks) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: popular (58) · Freshness: recent (77) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.8k · MIT · Jul 2026</sub>
-
-**Benchmark harness comparing approximate nearest neighbor libraries on recall versus speed.**
-
-ANN-Benchmarks runs approximate nearest neighbor algorithms, each built in its own Docker container, against pre-split HDF5 datasets such as SIFT, GloVe, GIST and NYTimes. It sweeps hyperparameters, keeps the precision-performance frontier, and plots recall against queries per second. The README states the project is no longer actively maintained and points to VIBE as a successor.
-
-- **+** Covers about 40 implementations including FAISS, hnswlib, Annoy, pgvector, Qdrant, Milvus and DiskANN
-- **+** Datasets ship pre-split with top-100 ground truth in HDF5, with Euclidean, angular and Jaccard metrics
-- **+** Each algorithm has a Dockerfile, config.yml and CI test, so results are reproducible
-- **+** Adding an algorithm needs a Python wrapper, a Dockerfile and a config file
-- **−** No longer actively maintained; README recommends VIBE instead
-- **−** Published plots are from April 2025, and the README has a TODO to update the website plots
-- **−** Full run can take days; the Docker image build alone takes 10-30 minutes
-- **−** Single-CPU, in-RAM datasets only; GPU support exists just for FAISS and needs a local build
-
-<sub>GPU optional · Needs Docker, Python 3.10 · Models: HDF5 datasets · [Repo](https://github.com/erikbern/ann-benchmarks) · [🌐 Site ↗](http://ann-benchmarks.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ann-benchmarks/)</sub>
-
 <a name="sqlite-vec"></a>
-### #&#8288;31 [sqlite-vec](https://github.com/asg017/sqlite-vec) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: popular (68) · Freshness: recent (65) · Maintenance: weak (2) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.3k · Apache-2.0 · May 2026</sub>
+### #&#8288;30 [sqlite-vec](https://github.com/asg017/sqlite-vec) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: popular (68) · Freshness: recent (64) · Maintenance: weak (2) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.3k · Apache-2.0 · May 2026</sub>
 
 **Vector search extension for SQLite, written in pure C.**
 
@@ -560,6 +542,24 @@ sqlite-vec adds vec0 virtual tables to SQLite for storing float, int8 and binary
 - **−** Embedded library only; no standalone server mode
 
 <sub>no GPU · Needs SQLite · Models: float vectors, int8 vectors, binary vectors · [Repo](https://github.com/asg017/sqlite-vec) · [📖 Docs ↗](https://alexgarcia.xyz/sqlite-vec/installation.html) · [🌐 Site ↗](https://alexgarcia.xyz/sqlite-vec/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/sqlite-vec/)</sub>
+
+<a name="ann-benchmarks"></a>
+### #&#8288;31 [ann-benchmarks](https://github.com/erikbern/ann-benchmarks) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: popular (58) · Freshness: recent (77) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.8k · MIT · Jul 2026</sub>
+
+**Benchmark harness comparing approximate nearest neighbor libraries on recall versus speed.**
+
+ANN-Benchmarks runs approximate nearest neighbor algorithms, each built in its own Docker container, against pre-split HDF5 datasets such as SIFT, GloVe, GIST and NYTimes. It sweeps hyperparameters, keeps the precision-performance frontier, and plots recall against queries per second. The README states the project is no longer actively maintained and points to VIBE as a successor.
+
+- **+** Covers about 40 implementations including FAISS, hnswlib, Annoy, pgvector, Qdrant, Milvus and DiskANN
+- **+** Datasets ship pre-split with top-100 ground truth in HDF5, with Euclidean, angular and Jaccard metrics
+- **+** Each algorithm has a Dockerfile, config.yml and CI test, so results are reproducible
+- **+** Adding an algorithm needs a Python wrapper, a Dockerfile and a config file
+- **−** No longer actively maintained; README recommends VIBE instead
+- **−** Published plots are from April 2025, and the README has a TODO to update the website plots
+- **−** Full run can take days; the Docker image build alone takes 10-30 minutes
+- **−** Single-CPU, in-RAM datasets only; GPU support exists just for FAISS and needs a local build
+
+<sub>GPU optional · Needs Docker, Python 3.10 · Models: HDF5 datasets · [Repo](https://github.com/erikbern/ann-benchmarks) · [🌐 Site ↗](http://ann-benchmarks.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ann-benchmarks/)</sub>
 
 <a name="dingo"></a>
 ### #&#8288;32 [dingo](https://github.com/dingodb/dingo) <sub>score [37](../README.md#-how-we-rank "Score 37/100. Adoption: niche (19) · Freshness: recent (70) · Maintenance: patchy (34) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Sep 2026</sub>
@@ -598,7 +598,7 @@ chromem-go is a Go library that stores documents and embeddings in memory, with 
 <sub>no GPU · Models: OpenAI, Azure OpenAI, GCP Vertex AI, Cohere, Mistral · [Repo](https://github.com/philippgille/chromem-go) · [📖 Docs ↗](https://pkg.go.dev/github.com/philippgille/chromem-go) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/chromem-go/)</sub>
 
 <a name="nmslib"></a>
-### #&#8288;34 [nmslib](https://github.com/nmslib/nmslib) <sub>score [25](../README.md#-how-we-rank "Score 25/100. Adoption: known (42) · Freshness: quiet (9) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · Apache-2.0 · Jan 2026</sub>
+### #&#8288;34 [nmslib](https://github.com/nmslib/nmslib) <sub>score [25](../README.md#-how-we-rank "Score 25/100. Adoption: known (42) · Freshness: quiet (8) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · Apache-2.0 · Jan 2026</sub>
 
 **Approximate nearest-neighbor search library for metric and non-metric spaces.**
 
