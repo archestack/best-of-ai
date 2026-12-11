@@ -77,7 +77,7 @@ Community-maintained Electron app that installs the upstream Hermes Agent into ~
 <sub>no GPU · Needs Hermes Agent, Git, uv, Python 3.11+ · Models: OpenRouter, Anthropic, OpenAI, Google Gemini, xAI Grok · port 8642 · [Repo](https://github.com/fathah/hermes-desktop) · [🌐 Site ↗](https://hermesone.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/hermes-desktop/)</sub>
 
 <a name="dsh-go"></a>
-### #&#8288;5 [dsh-go](https://github.com/ccch1mneyyy/dsh-go) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 44k · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;5 [dsh-go](https://github.com/ccch1mneyyy/dsh-go) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 45k · AGPL-3.0 · Dec 2026</sub>
 
 **Android client for DeepSeek Harness, local or remote.**
 
@@ -184,25 +184,8 @@ OpenMausBot is a desktop messaging-style app for macOS, Windows and Ubuntu in wh
 
 <sub>no GPU · Docker + Compose · Needs claude CLI, codex CLI, grok CLI, Composio, boat.dev · Models: Claude, Codex, Grok · port 5199 · README: alternative to Manus · [Repo](https://github.com/milind-soni/openmausbot) · [🌐 Site ↗](https://www.openmausbot.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openmausbot/)</sub>
 
-<a name="deepchat"></a>
-### #&#8288;11 [deepchat](https://github.com/thinkinaixyz/deepchat) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.4k · Apache-2.0 · Dec 2026</sub>
-
-**Electron desktop client for cloud and Ollama models with MCP, Skills and ACP.**
-
-DeepChat is an Electron desktop app for Windows, macOS and Linux that connects to cloud providers (OpenAI, Anthropic, Gemini, DeepSeek and others) and to local Ollama models. It adds MCP tools, installable Skills, ACP agents in the model selector, and a session Tape with request tracing. Sessions can also be driven remotely from Telegram, Feishu/Lark, QQBot, Discord and WeChat iLink.
-
-- **+** Supports MCP Resources, Prompts and Tools over StreamableHTTP, SSE and Stdio, with one-click DeepLink install
-- **+** Skills can be imported and exported with Claude Code, Codex, Cursor and similar tools
-- **+** Session Tape and Trace preview show request sequences, provider metadata and token budgets
-- **+** Remote control of sessions from five messaging apps, with commands like /new, /stop and /model
-- **−** Desktop-only Electron app; no web or server deployment described in the README
-- **−** Encryption and obfuscation are described as reserved interfaces, not enabled features
-- **−** Messaging integrations lean toward Chinese platforms; no Slack or Matrix mentioned
-
-<sub>GPU optional · Docker · Needs Ollama (optional, for local models), Node.js toolchain (installed from Settings for npx-style MCP services) · Models: OpenAI, Anthropic, Gemini, DeepSeek, Moonshot · [Repo](https://github.com/thinkinaixyz/deepchat) · [🌐 Site ↗](https://deepchatai.cn) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deepchat/)</sub>
-
 <a name="jan"></a>
-### #&#8288;12 [jan](https://github.com/janhq/jan) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (97) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 47k · custom license · Nov 2026</sub>
+### #&#8288;11 [jan](https://github.com/janhq/jan) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (97) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 47k · custom license · Nov 2026</sub>
 
 **Desktop app that runs local models or cloud APIs, with a local server.**
 
@@ -220,7 +203,7 @@ Jan is a Tauri desktop app for Windows, macOS and Linux that downloads LLMs from
 <sub>RAM ≥ 8 GB · GPU optional · Models: GGUF via llama.cpp, Hugging Face models, OpenAI, Anthropic, Mistral · port 1337 · [Repo](https://github.com/janhq/jan) · [📖 Docs ↗](https://jan.ai/docs) · [🌐 Site ↗](https://jan.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/jan/)</sub>
 
 <a name="nightly-labs-openbot"></a>
-### #&#8288;13 [nightly-labs/openbot](https://github.com/nightly-labs/openbot) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · custom license · Dec 2026</sub>
+### #&#8288;12 [nightly-labs/openbot](https://github.com/nightly-labs/openbot) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · custom license · Dec 2026</sub>
 
 **Desktop workspace that runs coding-agent CLIs as persistent teammates.**
 
@@ -238,7 +221,7 @@ OpenBot is an Electron desktop app that wraps local agent CLIs (Codex, Claude Co
 <sub>no GPU · Docker + Compose · Needs Agent CLIs (Codex, Claude Code, etc.), Bun 1.4.2 and Node.js 24 (development only), Cloudflare Workers and D1 (optional accounts) · Models: Codex, Claude Code, Grok CLI, OpenCode, Gemini · [Repo](https://github.com/nightly-labs/openbot) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/nightly-labs-openbot/)</sub>
 
 <a name="read-frog"></a>
-### #&#8288;14 [read-frog](https://github.com/mengxi-ream/read-frog) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · GPL-3.0 · Dec 2026</sub>
+### #&#8288;13 [read-frog](https://github.com/mengxi-ream/read-frog) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · GPL-3.0 · Dec 2026</sub>
 
 **Browser extension that translates pages and subtitles for language learners.**
 
@@ -256,7 +239,7 @@ Read Frog is a Chrome, Edge and Firefox extension for language learners. It tran
 <sub>no GPU · Needs Chrome, Edge or Firefox, LLM provider API key or free translation service · Models: OpenAI, Anthropic Claude, Google Gemini, DeepSeek, xAI Grok · [Repo](https://github.com/mengxi-ream/read-frog) · [📖 Docs ↗](https://www.readfrog.app/en/docs) · [🌐 Site ↗](https://www.readfrog.app/en) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/read-frog/)</sub>
 
 <a name="open-codesign"></a>
-### #&#8288;15 [open-codesign](https://github.com/opencoworkai/open-codesign) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.3k · MIT · Dec 2026</sub>
+### #&#8288;14 [open-codesign](https://github.com/opencoworkai/open-codesign) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.3k · MIT · Dec 2026</sub>
 
 **Desktop app that turns prompts into prototypes and slide decks.**
 
@@ -274,7 +257,7 @@ Open CoDesign is an Electron desktop app for macOS, Windows and Linux in which a
 <sub>no GPU · Needs API key, ChatGPT subscription, or local Ollama · Models: Claude, GPT, Gemini, DeepSeek, Kimi · [Repo](https://github.com/opencoworkai/open-codesign) · [📖 Docs ↗](https://opencoworkai.github.io/open-codesign/quickstart) · [🌐 Site ↗](https://opencoworkai.github.io/open-codesign/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/open-codesign/)</sub>
 
 <a name="lobsterai"></a>
-### #&#8288;16 [lobsterai](https://github.com/netease-youdao/lobsterai) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (66) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.4k · MIT · Dec 2026</sub>
+### #&#8288;15 [lobsterai](https://github.com/netease-youdao/lobsterai) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.5k · MIT · Dec 2026</sub>
 
 **Electron desktop agent that edits files, drives a browser, and takes tasks from chat apps.**
 
@@ -290,6 +273,23 @@ LobsterAI is an Electron app for macOS and Windows where an agent works on a loc
 - **−** Building from source needs Node 24.15+, npm 11.17+, pnpm and a fetched OpenClaw checkout
 
 <sub>no GPU · Needs OpenClaw runtime (bundled), SQLite (local), Node.js >=24.15.0 <25 (build from source) · Models: DeepSeek, GLM, Kimi, Qwen, MiniMax · [Repo](https://github.com/netease-youdao/lobsterai) · [🌐 Site ↗](https://lobsterai.youdao.com/#/download-list) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/lobsterai/)</sub>
+
+<a name="deepchat"></a>
+### #&#8288;16 [deepchat](https://github.com/thinkinaixyz/deepchat) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (66) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.4k · Apache-2.0 · Dec 2026</sub>
+
+**Electron desktop client for cloud and Ollama models with MCP, Skills and ACP.**
+
+DeepChat is an Electron desktop app for Windows, macOS and Linux that connects to cloud providers (OpenAI, Anthropic, Gemini, DeepSeek and others) and to local Ollama models. It adds MCP tools, installable Skills, ACP agents in the model selector, and a session Tape with request tracing. Sessions can also be driven remotely from Telegram, Feishu/Lark, QQBot, Discord and WeChat iLink.
+
+- **+** Supports MCP Resources, Prompts and Tools over StreamableHTTP, SSE and Stdio, with one-click DeepLink install
+- **+** Skills can be imported and exported with Claude Code, Codex, Cursor and similar tools
+- **+** Session Tape and Trace preview show request sequences, provider metadata and token budgets
+- **+** Remote control of sessions from five messaging apps, with commands like /new, /stop and /model
+- **−** Desktop-only Electron app; no web or server deployment described in the README
+- **−** Encryption and obfuscation are described as reserved interfaces, not enabled features
+- **−** Messaging integrations lean toward Chinese platforms; no Slack or Matrix mentioned
+
+<sub>GPU optional · Docker · Needs Ollama (optional, for local models), Node.js toolchain (installed from Settings for npx-style MCP services) · Models: OpenAI, Anthropic, Gemini, DeepSeek, Moonshot · [Repo](https://github.com/thinkinaixyz/deepchat) · [🌐 Site ↗](https://deepchatai.cn) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deepchat/)</sub>
 
 <a name="dataelement-dsh-desktop"></a>
 ### #&#8288;17 [dataelement/dsh-desktop](https://github.com/dataelement/dsh-desktop) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 20k · MIT · Dec 2026</sub>
@@ -418,7 +418,7 @@ Coopanion is a desktop app for Windows, macOS and Linux that shows an animated p
 <sub>no GPU · Needs Git (optional, for memory history), xdotool and zenity (Linux computer use), API key from a model provider or ChatGPT account · Models: OpenAI, Anthropic, Gemini, xAI, OpenRouter · [Repo](https://github.com/pal-ai-lab/coopanion) · [🌐 Site ↗](https://coo.palailab.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/coopanion/)</sub>
 
 <a name="openworker"></a>
-### #&#8288;24 [openworker](https://github.com/andrewyng/openworker) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 23k · MIT · Dec 2026</sub>
+### #&#8288;24 [openworker](https://github.com/andrewyng/openworker) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: healthy (80) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 23k · MIT · Dec 2026</sub>
 
 **Desktop AI coworker with approval gates, plus an SDK for agent apps.**
 
@@ -616,7 +616,7 @@ SmartSub is an Electron desktop app that runs a subtitle pipeline: download onli
 <sub>GPU optional · Needs yt-dlp, lux, Ollama (optional) · Models: whisper.cpp ggml, faster-whisper, FunASR, Qwen3-ASR, FireRedASR · [Repo](https://github.com/buxuku/smartsub) · [🌐 Site ↗](https://smartsub.linxiaodong.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/smartsub/)</sub>
 
 <a name="chaterm"></a>
-### #&#8288;35 [chaterm](https://github.com/chaterm/chaterm) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: known (44) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · custom license · Dec 2026</sub>
+### #&#8288;35 [chaterm](https://github.com/chaterm/chaterm) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: known (44) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · custom license · Dec 2026</sub>
 
 **AI-native SSH terminal that plans and runs ops tasks across servers and Kubernetes.**
 
@@ -652,7 +652,7 @@ iPolloWork is an Electron desktop app written in TypeScript that puts several ag
 <sub>Needs OpenCode (sidecar), Node.js 22+, pnpm 11, Bun 1.3.10+, Codex (optional), DeepSeek Harness (optional), iPolloCloud (optional) · Models: OpenCode providers, Codex, DeepSeek Harness · [Repo](https://github.com/devin-axis/ipollowork) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ipollowork/)</sub>
 
 <a name="locally-uncensored"></a>
-### #&#8288;37 [locally-uncensored](https://github.com/purpledoubled/locally-uncensored) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.0k · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;37 [locally-uncensored](https://github.com/purpledoubled/locally-uncensored) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.5k · AGPL-3.0 · Dec 2026</sub>
 
 **Desktop app for local chat, image and video generation, and a coding agent.**
 
@@ -705,26 +705,8 @@ React Native app for Android, iOS and Apple Silicon Macs that runs GGUF models o
 
 <sub>GPU optional · Models: GGUF, Stable Diffusion, Whisper, SmolVLM, Qwen3-VL · [Repo](https://github.com/off-grid-ai/ogam) · [📖 Docs ↗](https://github.com/off-grid-ai/OGAM/blob/main/docs/ARCHITECTURE.md) · [🌐 Site ↗](https://getoffgridai.co/pro/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ogam/)</sub>
 
-<a name="tgpt"></a>
-### #&#8288;40 [tgpt](https://github.com/aandrew-me/tgpt) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: known (46) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · GPL-3.0 · Dec 2026</sub>
-
-**Terminal client for chatting with AI providers from the command line.**
-
-tgpt is a Go command-line client that sends prompts to a set of AI providers from the terminal. It ships as a single cross-platform binary, installable via script, Homebrew, pacman, Scoop, Chocolatey, FreeBSD ports or `go install`. HTTP and SOCKS5 proxies are configured through an environment variable or a proxy.txt file.
-
-- **+** Single Go binary for Linux, macOS, Windows and FreeBSD
-- **+** Packaged in Homebrew, pacman, Scoop, Chocolatey and FreeBSD ports
-- **+** Proxy support: HTTP, HTTP auth, SOCKS5 and SOCKS5 auth
-- **+** Self-update with `tgpt -u` for script installs
-- **−** Client for remote providers; README does not describe running local models
-- **−** Prompts go to third-party providers, so queries leave your host
-- **−** Provider list and usage docs are in separate files, not the README
-- **−** Terminal only, with no web UI or user accounts
-
-<sub>no GPU · Needs Remote AI providers · [Repo](https://github.com/aandrew-me/tgpt) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/tgpt/)</sub>
-
 <a name="oh-my-ppt"></a>
-### #&#8288;41 [oh-my-ppt](https://github.com/arcsin1/oh-my-ppt) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: known (39) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;40 [oh-my-ppt](https://github.com/arcsin1/oh-my-ppt) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: known (39) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · Apache-2.0 · Dec 2026</sub>
 
 **Desktop app that generates editable HTML slide decks and exports to PPTX.**
 
@@ -741,8 +723,26 @@ Oh My PPT is an Electron and React desktop app that has an LLM plan an outline, 
 
 <sub>no GPU · Needs Text LLM API or local Ollama, Image generation provider (optional) · Models: OpenAI-compatible APIs, Ollama, DeepSeek, Kimi, Qwen · [Repo](https://github.com/arcsin1/oh-my-ppt) · [📖 Docs ↗](https://www.ohmyppt.cc/#/help) · [🌐 Site ↗](https://www.ohmyppt.cc) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/oh-my-ppt/)</sub>
 
+<a name="tgpt"></a>
+### #&#8288;41 [tgpt](https://github.com/aandrew-me/tgpt) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: known (46) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · GPL-3.0 · Dec 2026</sub>
+
+**Terminal client for chatting with AI providers from the command line.**
+
+tgpt is a Go command-line client that sends prompts to a set of AI providers from the terminal. It ships as a single cross-platform binary, installable via script, Homebrew, pacman, Scoop, Chocolatey, FreeBSD ports or `go install`. HTTP and SOCKS5 proxies are configured through an environment variable or a proxy.txt file.
+
+- **+** Single Go binary for Linux, macOS, Windows and FreeBSD
+- **+** Packaged in Homebrew, pacman, Scoop, Chocolatey and FreeBSD ports
+- **+** Proxy support: HTTP, HTTP auth, SOCKS5 and SOCKS5 auth
+- **+** Self-update with `tgpt -u` for script installs
+- **−** Client for remote providers; README does not describe running local models
+- **−** Prompts go to third-party providers, so queries leave your host
+- **−** Provider list and usage docs are in separate files, not the README
+- **−** Terminal only, with no web UI or user accounts
+
+<sub>no GPU · Needs Remote AI providers · [Repo](https://github.com/aandrew-me/tgpt) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/tgpt/)</sub>
+
 <a name="ballonstranslator"></a>
-### #&#8288;42 [ballonstranslator](https://github.com/dmmaze/ballonstranslator) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (59) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.4k · GPL-3.0 · Dec 2026</sub>
+### #&#8288;42 [ballonstranslator](https://github.com/dmmaze/ballonstranslator) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (59) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.4k · GPL-3.0 · Dec 2026</sub>
 
 **Desktop app for translating and lettering comics.**
 
@@ -882,7 +882,7 @@ RetainPDF translates scanned and text-based PDFs, preserving multi-column layout
 <sub>Needs OCR API, Translation API · port 40001 · [Repo](https://github.com/wxyhgk/retain-pdf) · [📖 Docs ↗](https://github.com/wxyhgk/retain-pdf/blob/416aa918225a8f982a4a6e48ed86971eced27501/docs/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/retain-pdf/)</sub>
 
 <a name="translatebookswithllms"></a>
-### #&#8288;50 [translatebookswithllms](https://github.com/hydropix/translatebookswithllms) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: known (35) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;50 [translatebookswithllms](https://github.com/hydropix/translatebookswithllms) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: known (35) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · AGPL-3.0 · Dec 2026</sub>
 
 **Translates EPUB, SRT, DOCX, PDF, TXT and PGN files with local or cloud LLMs.**
 
@@ -918,7 +918,7 @@ Open Science Desktop is a Tauri 2 and React app for macOS, Windows and Linux tha
 <sub>Needs OpenCode (bundled), uv (bundled, for Jupyter), WebKitGTK 4.1 (Linux desktop without root) · Models: OpenCode provider catalog, Anthropic, custom OpenAI-compatible endpoints, ACP agents (Codex, Gemini CLI, Claude Code) · [Repo](https://github.com/ai4s-research/open-science) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ai4s-research-open-science/)</sub>
 
 <a name="craft-agents-oss"></a>
-### #&#8288;52 [craft-agents-oss](https://github.com/craft-ai-agents/craft-agents-oss) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: fair (70) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.4k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;52 [craft-agents-oss](https://github.com/craft-ai-agents/craft-agents-oss) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: fair (70) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.4k · Apache-2.0 · Dec 2026</sub>
 
 **Electron desktop client for Claude and Pi agents with MCP and API sources.**
 
@@ -952,7 +952,7 @@ Translumo 1.1.0 reads text from a selected screen region and displays the transl
 <sub>RAM ≥ 2 GB · GPU required · Needs Windows 10 version 2004 (build 19041) or later, or Windows 11, DirectX 11-compatible GPU for Windows OCR, NVIDIA GPU with CUDA 11.8 support for EasyOCR, Google Translate, DeepL API, or Yandex Translate API, Visual Studio 2022 and .NET 8 SDK for source builds · [Repo](https://github.com/ramjke/translumo) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/translumo/)</sub>
 
 <a name="yogurt"></a>
-### #&#8288;54 [yogurt](https://github.com/frigadehq/yogurt) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.5k · MIT · Dec 2026</sub>
+### #&#8288;54 [yogurt](https://github.com/frigadehq/yogurt) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · MIT · Dec 2026</sub>
 
 **Local meeting recorder that transcribes and summarizes on your own computer.**
 
@@ -986,26 +986,8 @@ Pinvou Agent runs on Windows, macOS, and Linux and connects to local vLLM or an 
 
 <sub>Needs Accessible OpenAI-compatible model endpoint, Git with submodule support, Node.js, npm, Rust, and Tauri 2 system dependencies for source builds, Optional external tools for PDF, Office, OCR, and archive parsing, WebKitGTK 2.40 or later for the Linux deb package · Models: Local vLLM, Custom OpenAI-compatible endpoints, Built-in templates for DeepSeek, Kimi, Qwen, Doubao, MiniMax, Zhipu (GLM), MiMo, OpenAI, Anthropic, Gemini, and xAI · [Repo](https://github.com/pinvou/pinvou-agent) · [▶️ Demo ↗](https://pinvou.com/assets/videos/pinvou-agent-feature-update-2026-07.mp4) · [📖 Docs ↗](https://github.com/Pinvou/pinvou-agent/blob/main/pinvou3-app/INSTALL.md) · [🌐 Site ↗](https://pinvou.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pinvou-agent/)</sub>
 
-<a name="everroom"></a>
-### #&#8288;56 [everroom](https://github.com/nxcoreai/everroom) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (39) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · custom license · Sep 2026</sub>
-
-**Electron desktop workspace that groups files, memory and agents into project Rooms.**
-
-Everroom is an Electron + React desktop app backed by a local Fastify gateway and SQLite storage. It ingests files, repos, audio and connected apps as versioned evidence, organizes them into per-project Context Rooms with a wiki and layered memory (L0-L3), and runs scoped Agent sessions that edit versioned documents through reviewable operations. The default agent runtime is a fake one; a real model requires configuring an OpenAI-style provider.
-
-- **+** Data, indexes and documents stored locally in SQLite and content-addressed objects by default
-- **+** Agents get Room-scoped tools only, with cancellation and reviewable document edits
-- **+** Exposes a bearer-protected MCP documents endpoint and OpenAPI docs on the local gateway
-- **+** Optional services degrade to explicit fallback states without blocking local documents
-- **−** macOS is the development target; Windows installer is unsigned and needs a Rust toolchain
-- **−** APIs, storage schemas and agent contracts may change during development
-- **−** Memory and knowledge features depend on separate local services and model credentials
-- **−** README says Apache-2.0 but detected license is NOASSERTION; verify before use
-
-<sub>no GPU · Needs Node.js 22+, pnpm 11, MemoryCore (optional), Knowledge service (optional), OpenConnector (optional), Nango (optional) · Models: OpenAI-compatible APIs via Pi runtime, OpenAI Responses API · [Repo](https://github.com/nxcoreai/everroom) · [🌐 Site ↗](https://r.nxcore.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/everroom/)</sub>
-
 <a name="holaos"></a>
-### #&#8288;57 [holaos](https://github.com/holaboss-ai/holaos) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: popular (80) · Freshness: active (100) · Maintenance: weak (27) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · custom license · Nov 2026</sub>
+### #&#8288;56 [holaos](https://github.com/holaboss-ai/holaos) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: popular (80) · Freshness: active (100) · Maintenance: weak (27) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · custom license · Nov 2026</sub>
 
 **Electron desktop workspace that runs agents beside live apps, with local memory.**
 
@@ -1022,8 +1004,26 @@ holaOS is an Electron desktop app where agents (Claude Code, Codex, or a built-i
 
 <sub>no GPU · Needs Node.js 24.14.1, npm, git, Electron · Models: Kimi K3, GLM 5.2, GPT 5.6, Claude Opus 5, OpenAI-compatible endpoints · [Repo](https://github.com/holaboss-ai/holaos) · [📖 Docs ↗](https://www.holaos.ai/docs/getting-started) · [🌐 Site ↗](https://www.holaos.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/holaos/)</sub>
 
+<a name="everroom"></a>
+### #&#8288;57 [everroom](https://github.com/nxcoreai/everroom) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (39) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · custom license · Sep 2026</sub>
+
+**Electron desktop workspace that groups files, memory and agents into project Rooms.**
+
+Everroom is an Electron + React desktop app backed by a local Fastify gateway and SQLite storage. It ingests files, repos, audio and connected apps as versioned evidence, organizes them into per-project Context Rooms with a wiki and layered memory (L0-L3), and runs scoped Agent sessions that edit versioned documents through reviewable operations. The default agent runtime is a fake one; a real model requires configuring an OpenAI-style provider.
+
+- **+** Data, indexes and documents stored locally in SQLite and content-addressed objects by default
+- **+** Agents get Room-scoped tools only, with cancellation and reviewable document edits
+- **+** Exposes a bearer-protected MCP documents endpoint and OpenAPI docs on the local gateway
+- **+** Optional services degrade to explicit fallback states without blocking local documents
+- **−** macOS is the development target; Windows installer is unsigned and needs a Rust toolchain
+- **−** APIs, storage schemas and agent contracts may change during development
+- **−** Memory and knowledge features depend on separate local services and model credentials
+- **−** README says Apache-2.0 but detected license is NOASSERTION; verify before use
+
+<sub>no GPU · Needs Node.js 22+, pnpm 11, MemoryCore (optional), Knowledge service (optional), OpenConnector (optional), Nango (optional) · Models: OpenAI-compatible APIs via Pi runtime, OpenAI Responses API · [Repo](https://github.com/nxcoreai/everroom) · [🌐 Site ↗](https://r.nxcore.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/everroom/)</sub>
+
 <a name="liveagent"></a>
-### #&#8288;58 [liveagent](https://github.com/stack-cairn/liveagent) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (31) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · MIT · Dec 2026</sub>
+### #&#8288;58 [liveagent](https://github.com/stack-cairn/liveagent) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (30) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · MIT · Dec 2026</sub>
 
 **Tauri desktop agent with local file and shell tools, MCP and a browser gateway.**
 
@@ -1077,7 +1077,7 @@ BaoCut is an Electron desktop video editor with a local Runtime, a `baocut` CLI,
 <sub>GPU optional · Needs ffmpeg, ffprobe, Codex CLI or Claude Code (agent engine) · Models: Whisper large-v3, Qwen3-ASR, HTDemucs, Qwen3-TTS, Qwen-Image · [Repo](https://github.com/jimliu/baocut) · [🌐 Site ↗](https://baocut.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/baocut/)</sub>
 
 <a name="codex-desktop-linux"></a>
-### #&#8288;61 [codex-desktop-linux](https://github.com/ilysenko/codex-desktop-linux) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: fair (66) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · MIT · Dec 2026</sub>
+### #&#8288;61 [codex-desktop-linux](https://github.com/ilysenko/codex-desktop-linux) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: fair (65) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · MIT · Dec 2026</sub>
 
 **Community repackaging of OpenAI's Linux ChatGPT desktop app with optional add-ons.**
 
@@ -1112,23 +1112,23 @@ oterm is a Python terminal client for chatting with models from Ollama, OpenAI, 
 
 <sub>Needs Ollama or an OpenAI/Anthropic/pydantic-ai provider, uv · Models: Ollama, OpenAI, Anthropic, pydantic-ai providers · [Repo](https://github.com/ggozad/oterm) · [📖 Docs ↗](https://ggozad.github.io/oterm/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/oterm/)</sub>
 
-<a name="beav"></a>
-### #&#8288;63 [beav](https://github.com/jamailar/beav) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: known (35) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · custom license · Dec 2026</sub>
+<a name="atomic-chat"></a>
+### #&#8288;63 [atomic-chat](https://github.com/atomicbot-ai/atomic-chat) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: known (36) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · custom license · Dec 2026</sub>
 
-**Desktop workspace for social-media creators: research, drafting, image and video editing.**
+**Desktop app for running local LLMs with an OpenAI-compatible API.**
 
-Beav is a Tauri and Rust desktop app for solo creators and small teams. It saves links from Xiaohongshu, Douyin, Bilibili and others into a local knowledge base with auto transcription, then drafts posts using per-account memory, generates images from templates, and cuts spoken-word video in a built-in multi-track editor. The public source is frozen at 2.5.0; the maintained release is a separate codebase.
+Tauri desktop app for macOS, Windows and Linux, with iOS and Android versions, that runs open-weight models locally and also connects to cloud providers. It manages twelve inference engines, including llama.cpp, MLX-VLM, vLLM, SGLang and stable-diffusion.cpp, and serves them through one OpenAI-compatible endpoint at localhost:1337/v1. It also launches coding agents, connects MCP servers and generates images and video.
 
-- **+** Covers collection, drafting, image generation and video editing in one app
-- **+** Per-account spaces keep positioning, style and published posts as long-term memory
-- **+** Connects Codex, Claude Code and Cursor via MCP config that Beav writes for you
-- **+** Accepts OpenAI-compatible providers or local models; macOS, Windows and Linux builds
-- **−** Open-source code is stuck at 2.5.0 and differs from the current release
-- **−** MIT Non-Commercial license; commercial use needs written permission from the author
-- **−** README and UI are Chinese only, and supported platforms are mostly Chinese
-- **−** No Docker or compose files; server use is only via a Linux build
+- **+** Twelve engines behind one local endpoint, including llama.cpp, MLX-VLM, vLLM, SGLang and NPU runtimes
+- **+** Speculative decoding (MTP, DFlash, EAGLE-3) and TurboQuant KV cache for faster, lower-memory inference
+- **+** Mixes local models with cloud providers (OpenAI, Anthropic, Mistral, Groq) using your own keys
+- **+** One-click launch of agents such as Claude Code, Codex CLI, Cline and OpenCode on local models
+- **−** License is reported as NOASSERTION, so reuse terms are unclear
+- **−** vLLM, SGLang and TensorRT-LLM need an NVIDIA GPU on Linux or WSL 2
+- **−** DFlash runs on Apple Silicon only and cannot be enabled together with MTP
+- **−** Desktop app only; the README documents no Docker image or headless deployment of the app
 
-<sub>Needs Chrome or Edge extension (optional) · Models: OpenAI-compatible APIs, local models, official hosted AI · [Repo](https://github.com/jamailar/beav) · [🌐 Site ↗](https://beav.pro/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/beav/)</sub>
+<sub>RAM ≥ 8 GB · GPU optional · Needs Node.js >= 20 (build from source), Yarn >= 4.5.3 (build from source), Rust (build from source), Vulkan loader (optional, Linux GPU), WSL 2 (vLLM, SGLang, TensorRT-LLM on Windows) · Models: GGUF, MLX, ONNX, LiteRT-LM, Hugging Face checkpoints · port 1337 · [Repo](https://github.com/atomicbot-ai/atomic-chat) · [🌐 Site ↗](https://atomic.chat/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/atomic-chat/)</sub>
 
 <a name="local-studio"></a>
 ### #&#8288;64 [local-studio](https://github.com/sybil-solutions/local-studio) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Oct 2026</sub>
@@ -1148,23 +1148,23 @@ Local Studio is a thin fork of T3 Code, an Electron app that runs coding agents 
 
 <sub>GPU optional · Needs Tailscale (for fleet), ssh (for remote controller install), Agent CLI such as pi or omp, Node 24, pnpm 11, Bun 1.3.14 (development only) · Models: vLLM, SGLang, llama.cpp, OpenAI-compatible /v1/models servers · port 18091 · [Repo](https://github.com/sybil-solutions/local-studio) · [📖 Docs ↗](https://github.com/sybil-solutions/local-studio/blob/main/docs/local-studio/controller.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/local-studio/)</sub>
 
-<a name="atomic-chat"></a>
-### #&#8288;65 [atomic-chat](https://github.com/atomicbot-ai/atomic-chat) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: known (36) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · custom license · Dec 2026</sub>
+<a name="beav"></a>
+### #&#8288;65 [beav](https://github.com/jamailar/beav) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: known (35) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · custom license · Dec 2026</sub>
 
-**Desktop app for running local LLMs with an OpenAI-compatible API.**
+**Desktop workspace for social-media creators: research, drafting, image and video editing.**
 
-Tauri desktop app for macOS, Windows and Linux, with iOS and Android versions, that runs open-weight models locally and also connects to cloud providers. It manages twelve inference engines, including llama.cpp, MLX-VLM, vLLM, SGLang and stable-diffusion.cpp, and serves them through one OpenAI-compatible endpoint at localhost:1337/v1. It also launches coding agents, connects MCP servers and generates images and video.
+Beav is a Tauri and Rust desktop app for solo creators and small teams. It saves links from Xiaohongshu, Douyin, Bilibili and others into a local knowledge base with auto transcription, then drafts posts using per-account memory, generates images from templates, and cuts spoken-word video in a built-in multi-track editor. The public source is frozen at 2.5.0; the maintained release is a separate codebase.
 
-- **+** Twelve engines behind one local endpoint, including llama.cpp, MLX-VLM, vLLM, SGLang and NPU runtimes
-- **+** Speculative decoding (MTP, DFlash, EAGLE-3) and TurboQuant KV cache for faster, lower-memory inference
-- **+** Mixes local models with cloud providers (OpenAI, Anthropic, Mistral, Groq) using your own keys
-- **+** One-click launch of agents such as Claude Code, Codex CLI, Cline and OpenCode on local models
-- **−** License is reported as NOASSERTION, so reuse terms are unclear
-- **−** vLLM, SGLang and TensorRT-LLM need an NVIDIA GPU on Linux or WSL 2
-- **−** DFlash runs on Apple Silicon only and cannot be enabled together with MTP
-- **−** Desktop app only; the README documents no Docker image or headless deployment of the app
+- **+** Covers collection, drafting, image generation and video editing in one app
+- **+** Per-account spaces keep positioning, style and published posts as long-term memory
+- **+** Connects Codex, Claude Code and Cursor via MCP config that Beav writes for you
+- **+** Accepts OpenAI-compatible providers or local models; macOS, Windows and Linux builds
+- **−** Open-source code is stuck at 2.5.0 and differs from the current release
+- **−** MIT Non-Commercial license; commercial use needs written permission from the author
+- **−** README and UI are Chinese only, and supported platforms are mostly Chinese
+- **−** No Docker or compose files; server use is only via a Linux build
 
-<sub>RAM ≥ 8 GB · GPU optional · Needs Node.js >= 20 (build from source), Yarn >= 4.5.3 (build from source), Rust (build from source), Vulkan loader (optional, Linux GPU), WSL 2 (vLLM, SGLang, TensorRT-LLM on Windows) · Models: GGUF, MLX, ONNX, LiteRT-LM, Hugging Face checkpoints · port 1337 · [Repo](https://github.com/atomicbot-ai/atomic-chat) · [🌐 Site ↗](https://atomic.chat/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/atomic-chat/)</sub>
+<sub>Needs Chrome or Edge extension (optional) · Models: OpenAI-compatible APIs, local models, official hosted AI · [Repo](https://github.com/jamailar/beav) · [🌐 Site ↗](https://beav.pro/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/beav/)</sub>
 
 <a name="wisp-science"></a>
 ### #&#8288;66 [wisp-science](https://github.com/xuzhougeng/wisp-science) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (3) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · AGPL-3.0 · Dec 2026</sub>
@@ -1237,7 +1237,7 @@ OpenCluely is an Electron desktop app that shows a floating overlay excluded fro
 <sub>GPU optional · Needs Node.js 18+, Gemini API key, Python with openai-whisper (optional), Azure Speech (optional), ffmpeg and sox (optional) · Models: Gemini, OpenAI Whisper, Azure Speech · [Repo](https://github.com/techycsr/opencluely) · [▶️ Demo ↗](https://github.com/user-attachments/assets/896a7140-1e85-405d-bfbe-e05c9f3a816b) · [🌐 Site ↗](https://opencluely.techycsr.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/opencluely/)</sub>
 
 <a name="thoughtdag"></a>
-### #&#8288;70 [thoughtdag](https://github.com/chenxiachan/thoughtdag) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 838 · MIT · Dec 2026</sub>
+### #&#8288;70 [thoughtdag](https://github.com/chenxiachan/thoughtdag) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 839 · MIT · Dec 2026</sub>
 
 **Node-based AI chat canvas where wires choose what context the model sees.**
 
@@ -1255,7 +1255,7 @@ ThoughtDAG turns each chat exchange into a node on a canvas, and the wires betwe
 <sub>GPU optional · Needs Node.js and npm (source build), Model provider API key or local Ollama · Models: Ollama, OpenAI-compatible endpoints, Remote providers (unspecified) · [Repo](https://github.com/chenxiachan/thoughtdag) · [▶️ Demo ↗](https://app.thoughtdag.workers.dev) · [📖 Docs ↗](https://chenxiachan.github.io/thoughtdag/docs/) · [🌐 Site ↗](https://chenxiachan.github.io/thoughtdag/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/thoughtdag/)</sub>
 
 <a name="survival-llm"></a>
-### #&#8288;71 [survival-llm](https://github.com/anonnerdfrenzy/survival-llm) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · custom license · Oct 2026</sub>
+### #&#8288;71 [survival-llm](https://github.com/anonnerdfrenzy/survival-llm) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · custom license · Oct 2026</sub>
 
 **Offline desktop assistant that answers from a local survival and medical library.**
 
@@ -1291,7 +1291,7 @@ Desktop app (Mac and Windows) that runs a local model through Ollama and searche
 <sub>Needs Python, Node.js, uv · Models: OpenAI, Azure, Anthropic, Google, Mistral · [Repo](https://github.com/nanbingxyz/5ire) · [🌐 Site ↗](https://5ire.app) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/5ire/)</sub>
 
 <a name="comic-translate"></a>
-### #&#8288;73 [comic-translate](https://github.com/ogkalu2/comic-translate) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: known (42) · Freshness: active (100) · Maintenance: fair (52) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · Apache-2.0 · Sep 2026</sub>
+### #&#8288;73 [comic-translate](https://github.com/ogkalu2/comic-translate) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: known (42) · Freshness: active (99) · Maintenance: fair (52) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · Apache-2.0 · Sep 2026</sub>
 
 **Desktop app that translates and reletters comics.**
 
@@ -1450,7 +1450,7 @@ Enchanted is a Swift app for macOS, iOS and visionOS that connects to an Ollama 
 <sub>Needs Ollama v0.1.14 or later, ngrok (to expose a local Ollama server) · Models: Ollama models (Llama 2, Mistral, Vicuna, Starling) · [Repo](https://github.com/gluonfield/enchanted) · [▶️ Demo ↗](https://www.youtube.com/watch?v=zW3roZ_vM5Q) · [🌐 Site ↗](https://apps.apple.com/gb/app/enchanted-llm/id6474268307) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/enchanted/)</sub>
 
 <a name="portable-local-studio"></a>
-### #&#8288;82 [portable-local-studio](https://github.com/techjarves/portable-local-studio) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: niche (28) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · MIT · Nov 2026</sub>
+### #&#8288;82 [portable-local-studio](https://github.com/techjarves/portable-local-studio) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (28) · Freshness: active (100) · Maintenance: patchy (49) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · MIT · Nov 2026</sub>
 
 **Offline web UI for local image generation, LLM chat, Whisper and Kokoro TTS.**
 
@@ -1467,26 +1467,8 @@ Portable AI Studio is a self-contained web UI, served on port 1420, that wraps s
 
 <sub>GPU optional · Needs Node.js 22 (bundled portable), stable-diffusion.cpp, llama.cpp, whisper.cpp, kokoro-js · Models: Stable Diffusion 1.5 (.safetensors, .ckpt), SDXL single-file checkpoints, GGUF LLMs (llama.cpp), whisper.cpp .bin, Kokoro-82M ONNX · port 1420 · [Repo](https://github.com/techjarves/portable-local-studio) · [▶️ Demo ↗](https://youtu.be/yeFvP3SWMak) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/portable-local-studio/)</sub>
 
-<a name="cotabby"></a>
-### #&#8288;83 [cotabby](https://github.com/fujacob/cotabby) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: niche (5) · Freshness: active (100) · Maintenance: fair (59) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · AGPL-3.0 · Dec 2026</sub>
-
-**Inline AI autocomplete for text fields on macOS, with local models.**
-
-Cotabby is a Swift menu bar app that shows gray ghost-text suggestions in almost any macOS text field; Tab accepts a word at a time. It generates with Apple Intelligence, local GGUF base models run in-process via llama.cpp, or an optional OpenAI-compatible endpoint such as Ollama. It also provides emoji completion, inline macros and one-key autocorrect.
-
-- **+** Default engines generate on-device; README states no telemetry, analytics or crash reporting
-- **+** Works in most macOS text fields and blocks generation in password fields
-- **+** Bring-your-own GGUF model by dropping a file into the models folder
-- **+** Installable via Homebrew cask; also offers emoji completion, macros and autocorrect
-- **−** macOS only: requires macOS 14+, and the Apple Intelligence engine needs macOS 26+
-- **−** Still labeled beta
-- **−** Needs Accessibility permission, plus Screen Recording for optional visual context
-- **−** AGPL-3.0 adds obligations if you distribute or host modified versions
-
-<sub>GPU optional · Needs macOS 14+, Xcode (to build from source) · Models: Apple Intelligence, GGUF base models via llama.cpp, OpenAI-compatible endpoints, Ollama · [Repo](https://github.com/fujacob/cotabby) · [▶️ Demo ↗](https://www.youtube.com/watch?v=p3TIgxQFQGE) · [🌐 Site ↗](https://cotabby.app) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/cotabby/)</sub>
-
 <a name="autoshorts"></a>
-### #&#8288;84 [autoshorts](https://github.com/jaywebtech/autoshorts) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 1.6k · no license · Nov 2026</sub>
+### #&#8288;83 [autoshorts](https://github.com/jaywebtech/autoshorts) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 1.6k · no license · Nov 2026</sub>
 
 **Desktop app that cuts long recordings into ranked vertical short-form clips.**
 
@@ -1502,6 +1484,24 @@ AutoShorts is a Tauri 2 desktop app (React, Rust, SQLite) that imports video or 
 - **−** Builds are unsigned; macOS Gatekeeper and Windows SmartScreen warnings need bypassing
 
 <sub>Needs ffmpeg, ffprobe, Deepgram API (cloud transcription), Ollama (offline mode), openai-whisper via Python (offline mode), PostOnce (optional posting) · Models: DeepSeek, Claude, Gemini, OpenAI, Groq · [Repo](https://github.com/jaywebtech/autoshorts) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/autoshorts/)</sub>
+
+<a name="cotabby"></a>
+### #&#8288;84 [cotabby](https://github.com/fujacob/cotabby) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (5) · Freshness: active (100) · Maintenance: fair (59) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · AGPL-3.0 · Dec 2026</sub>
+
+**Inline AI autocomplete for text fields on macOS, with local models.**
+
+Cotabby is a Swift menu bar app that shows gray ghost-text suggestions in almost any macOS text field; Tab accepts a word at a time. It generates with Apple Intelligence, local GGUF base models run in-process via llama.cpp, or an optional OpenAI-compatible endpoint such as Ollama. It also provides emoji completion, inline macros and one-key autocorrect.
+
+- **+** Default engines generate on-device; README states no telemetry, analytics or crash reporting
+- **+** Works in most macOS text fields and blocks generation in password fields
+- **+** Bring-your-own GGUF model by dropping a file into the models folder
+- **+** Installable via Homebrew cask; also offers emoji completion, macros and autocorrect
+- **−** macOS only: requires macOS 14+, and the Apple Intelligence engine needs macOS 26+
+- **−** Still labeled beta
+- **−** Needs Accessibility permission, plus Screen Recording for optional visual context
+- **−** AGPL-3.0 adds obligations if you distribute or host modified versions
+
+<sub>GPU optional · Needs macOS 14+, Xcode (to build from source) · Models: Apple Intelligence, GGUF base models via llama.cpp, OpenAI-compatible endpoints, Ollama · [Repo](https://github.com/fujacob/cotabby) · [▶️ Demo ↗](https://www.youtube.com/watch?v=p3TIgxQFQGE) · [🌐 Site ↗](https://cotabby.app) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/cotabby/)</sub>
 
 <a name="ultimatevocalremovergui"></a>
 ### #&#8288;85 [ultimatevocalremovergui](https://github.com/anjok07/ultimatevocalremovergui) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: widely used (91) · Freshness: recent (70) · Maintenance: weak (9) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 28k · MIT · Oct 2026</sub>
@@ -1773,26 +1773,8 @@ Tauri 2 desktop app that captures system audio or microphone input, transcribes 
 
 <sub>GPU optional · Needs Soniox API key, OpenAI API key, Alibaba DashScope API key, Edge TTS / Google Cloud TTS / ElevenLabs (optional) · Models: Soniox, OpenAI gpt-realtime-translate, qwen3-livetranslate-flash-realtime, MLX Whisper + Gemma · [Repo](https://github.com/phuc-nt/my-translator) · [📖 Docs ↗](https://github.com/phuc-nt/my-translator/blob/main/docs/installation_guide.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/my-translator/)</sub>
 
-<a name="aichat"></a>
-### #&#8288;100 [aichat](https://github.com/sigoden/aichat) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: popular (78) · Freshness: quiet (21) · Maintenance: weak (3) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · Apache-2.0 · Feb 2026</sub>
-
-**Rust command-line LLM client with shell assistant, REPL, RAG and agents.**
-
-AIChat is a Rust CLI that talks to over 20 LLM providers through one interface, in single-prompt CMD mode or an interactive REPL. It adds roles, sessions, macros, RAG over local documents, function calling and agents, plus a built-in HTTP server exposing chat, embeddings and rerank endpoints with a playground and arena.
-
-- **+** Single Rust binary, installable via cargo, brew, pacman, scoop or Termux
-- **+** Covers OpenAI, Claude, Gemini, Ollama, Bedrock, VertexAI and any OpenAI-compatible API
-- **+** Built-in server exposes chat, embeddings and rerank endpoints plus a web playground and arena
-- **+** Accepts stdin, files, directories, URLs and command output as input
-- **−** Terminal-first; the web playground is the only graphical interface
-- **−** No multi-user accounts or chat history UI described
-- **−** Last release 2025-07-06, older than the latest commit
-- **−** Tool and agent setup relies on the separate llm-functions repository
-
-<sub>no GPU · Needs LLM provider API key or local Ollama, llm-functions (optional, for tools and agents) · Models: OpenAI, Claude, Gemini, Ollama, Groq · port 8000 · [Repo](https://github.com/sigoden/aichat) · [📖 Docs ↗](https://github.com/sigoden/aichat/wiki/Command-Line-Guide) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/aichat/)</sub>
-
 <a name="witsy"></a>
-### #&#8288;101 [witsy](https://github.com/kochava-studios/witsy) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: niche (26) · Freshness: recent (52) · Maintenance: weak (3) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · AGPL-3.0 · Apr 2026</sub>
+### #&#8288;100 [witsy](https://github.com/kochava-studios/witsy) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: niche (26) · Freshness: recent (52) · Maintenance: weak (3) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · AGPL-3.0 · Apr 2026</sub>
 
 **Desktop AI chat app and MCP client that works with many LLM providers.**
 
@@ -1808,6 +1790,24 @@ Witsy is a bring-your-own-keys desktop app (TypeScript, Electron-style tray app)
 - **−** Desktop only; no multi-user server or Docker deployment
 
 <sub>GPU optional · Needs Ollama (optional, for local models), LLM provider API keys, Tavily API key (optional, for search) · Models: OpenAI, Anthropic, Google Gemini, xAI Grok, Meta Llama · port 8090 · [Repo](https://github.com/kochava-studios/witsy) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/witsy/)</sub>
+
+<a name="aichat"></a>
+### #&#8288;101 [aichat](https://github.com/sigoden/aichat) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: popular (78) · Freshness: quiet (20) · Maintenance: weak (3) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · Apache-2.0 · Feb 2026</sub>
+
+**Rust command-line LLM client with shell assistant, REPL, RAG and agents.**
+
+AIChat is a Rust CLI that talks to over 20 LLM providers through one interface, in single-prompt CMD mode or an interactive REPL. It adds roles, sessions, macros, RAG over local documents, function calling and agents, plus a built-in HTTP server exposing chat, embeddings and rerank endpoints with a playground and arena.
+
+- **+** Single Rust binary, installable via cargo, brew, pacman, scoop or Termux
+- **+** Covers OpenAI, Claude, Gemini, Ollama, Bedrock, VertexAI and any OpenAI-compatible API
+- **+** Built-in server exposes chat, embeddings and rerank endpoints plus a web playground and arena
+- **+** Accepts stdin, files, directories, URLs and command output as input
+- **−** Terminal-first; the web playground is the only graphical interface
+- **−** No multi-user accounts or chat history UI described
+- **−** Last release 2025-07-06, older than the latest commit
+- **−** Tool and agent setup relies on the separate llm-functions repository
+
+<sub>no GPU · Needs LLM provider API key or local Ollama, llm-functions (optional, for tools and agents) · Models: OpenAI, Claude, Gemini, Ollama, Groq · port 8000 · [Repo](https://github.com/sigoden/aichat) · [📖 Docs ↗](https://github.com/sigoden/aichat/wiki/Command-Line-Guide) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/aichat/)</sub>
 
 <a name="uncensored-local-ai-multiplatform"></a>
 ### #&#8288;102 [uncensored-local-ai-multiplatform](https://github.com/techjarves/uncensored-local-ai-multiplatform) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: niche (22) · Freshness: active (96) · Maintenance: weak (9) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 1.9k · no license · Nov 2026</sub>
@@ -1846,7 +1846,7 @@ TUUI is a desktop app built with Vue 3, Vuetify and TypeScript that connects to 
 <sub>no GPU · Needs Node.js (for npx MCP servers), Python and uv (for uvx MCP servers), Docker (for Docker-based MCP servers), LLM backend with tool calling · Models: OpenAI-style chat completions APIs, OpenRouter, DeepInfra, Qwen, Claude · [Repo](https://github.com/ai-ql/tuui) · [🌐 Site ↗](https://www.tuui.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/tuui/)</sub>
 
 <a name="llmfarm"></a>
-### #&#8288;104 [llmfarm](https://github.com/guinmoon/llmfarm) <sub>score [19](../README.md#-how-we-rank "Score 19/100. Adoption: niche (27) · Freshness: quiet (13) · Maintenance: weak (22) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · MIT · Jan 2026</sub>
+### #&#8288;104 [llmfarm](https://github.com/guinmoon/llmfarm) <sub>score [18](../README.md#-how-we-rank "Score 18/100. Adoption: niche (27) · Freshness: quiet (13) · Maintenance: weak (22) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · MIT · Jan 2026</sub>
 
 **iOS and macOS app for running llama.cpp-based LLMs on-device.**
 
@@ -1864,7 +1864,7 @@ LLMFarm is a native iOS (16+) and macOS (13+) app that loads local LLMs through 
 <sub>GPU optional · Needs llama.cpp, ggml, llmfarm_core.swift · Models: LLaMA, Gemma, Phi, Qwen, Mixtral · [Repo](https://github.com/guinmoon/llmfarm) · [📖 Docs ↗](https://llmfarm.tech/docs) · [🌐 Site ↗](https://llmfarm.tech) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/llmfarm/)</sub>
 
 <a name="llamachat"></a>
-### #&#8288;105 [llamachat](https://github.com/alexrozanski/llamachat) <sub>score [19](../README.md#-how-we-rank "Score 19/100. Adoption: niche (14) · Freshness: slowing (48) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Jun 2026</sub>
+### #&#8288;105 [llamachat](https://github.com/alexrozanski/llamachat) <sub>score [18](../README.md#-how-we-rank "Score 18/100. Adoption: niche (14) · Freshness: slowing (48) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Jun 2026</sub>
 
 **Native macOS app for chatting with LLaMA, Alpaca and GPT4All models.**
 
