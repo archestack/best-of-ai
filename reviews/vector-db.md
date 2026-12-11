@@ -59,7 +59,7 @@ Meilisearch is a search engine written in Rust that serves full-text, semantic a
 <sub>Docker · Models: embedding models for semantic search (providers unknown) · port 7700 · [Repo](https://github.com/meilisearch/meilisearch) · [▶️ Demo ↗](https://where2watch.meilisearch.com/) · [📖 Docs ↗](https://www.meilisearch.com/docs) · [🌐 Site ↗](https://www.meilisearch.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/meilisearch/)</sub>
 
 <a name="faiss"></a>
-### #&#8288;4 [faiss](https://github.com/facebookresearch/faiss) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 42k · MIT · Dec 2026</sub>
+### #&#8288;4 [faiss](https://github.com/facebookresearch/faiss) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (94) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 42k · MIT · Dec 2026</sub>
 
 **C++ library for similarity search and clustering of dense vectors.**
 
@@ -381,26 +381,8 @@ Python SDK for Qdrant with type definitions for the whole API, over REST or gRPC
 
 <sub>GPU optional · Needs Qdrant server (optional, local mode needs none), FastEmbed (optional), orjson (optional) · Models: sentence-transformers/all-MiniLM-L6-v2 (via FastEmbed, example) · [Repo](https://github.com/qdrant/qdrant-client) · [📖 Docs ↗](https://qdrant.tech/documentation/) · [🌐 Site ↗](https://qdrant.tech) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/qdrant-client/)</sub>
 
-<a name="hnswlib"></a>
-### #&#8288;22 [hnswlib](https://github.com/nmslib/hnswlib) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: popular (56) · Freshness: active (94) · Maintenance: fair (54) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.4k · Apache-2.0 · Sep 2026</sub>
-
-**Header-only C++ library for approximate nearest neighbor search with HNSW graphs.**
-
-Hnswlib implements the HNSW graph index for approximate nearest neighbor search as a header-only C++11 library with Python bindings. It supports L2, inner product and cosine distances, incremental inserts, updates, label filtering and marking elements as deleted. Indexes are saved to disk or pickled in Python, and C++ users can define custom distances.
-
-- **+** Header-only with no dependencies beyond C++11; installs with pip install hnswlib
-- **+** Supports incremental inserts, in-place updates, and deletion with slot reuse
-- **+** Python index is picklable; C++ supports custom distances, multivector and epsilon search
-- **+** Optional -fno-exceptions C++ API via *NoExceptions methods returning Status
-- **−** Library only: no server, REST API or built-in metadata storage
-- **−** Only l2, ip and cosine in Python; other spaces need nmslib
-- **−** max_elements must be set up front; resizing is not thread-safe with add or query
-- **−** Python filtered search is slow in multithreaded mode because of the GIL
-
-<sub>no GPU · [Repo](https://github.com/nmslib/hnswlib) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/hnswlib/)</sub>
-
 <a name="vald"></a>
-### #&#8288;23 [vald](https://github.com/vdaas/vald) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: fair (68) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;22 [vald](https://github.com/vdaas/vald) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: fair (68) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Dec 2026</sub>
 
 **Distributed approximate nearest neighbor vector search engine for Kubernetes.**
 
@@ -416,6 +398,24 @@ Vald is a distributed dense-vector search engine written in Go that uses the NGT
 - **−** Default Helm values install nightly images, not a release
 
 <sub>no GPU · Needs Kubernetes 1.19+, Helm, AVX2-capable CPUs · [Repo](https://github.com/vdaas/vald) · [📖 Docs ↗](https://vald.vdaas.org/docs/tutorial/get-started) · [🌐 Site ↗](https://vald.vdaas.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/vald/)</sub>
+
+<a name="hnswlib"></a>
+### #&#8288;23 [hnswlib](https://github.com/nmslib/hnswlib) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: popular (56) · Freshness: active (94) · Maintenance: patchy (49) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.4k · Apache-2.0 · Sep 2026</sub>
+
+**Header-only C++ library for approximate nearest neighbor search with HNSW graphs.**
+
+Hnswlib implements the HNSW graph index for approximate nearest neighbor search as a header-only C++11 library with Python bindings. It supports L2, inner product and cosine distances, incremental inserts, updates, label filtering and marking elements as deleted. Indexes are saved to disk or pickled in Python, and C++ users can define custom distances.
+
+- **+** Header-only with no dependencies beyond C++11; installs with pip install hnswlib
+- **+** Supports incremental inserts, in-place updates, and deletion with slot reuse
+- **+** Python index is picklable; C++ supports custom distances, multivector and epsilon search
+- **+** Optional -fno-exceptions C++ API via *NoExceptions methods returning Status
+- **−** Library only: no server, REST API or built-in metadata storage
+- **−** Only l2, ip and cosine in Python; other spaces need nmslib
+- **−** max_elements must be set up front; resizing is not thread-safe with add or query
+- **−** Python filtered search is slow in multithreaded mode because of the GIL
+
+<sub>no GPU · [Repo](https://github.com/nmslib/hnswlib) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/hnswlib/)</sub>
 
 <a name="sptag"></a>
 ### #&#8288;24 [sptag](https://github.com/microsoft/sptag) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.0k · MIT · Sep 2026</sub>
