@@ -400,7 +400,7 @@ Higress is a cloud-native API gateway built on Istio and Envoy, extended through
 <sub>no GPU · Docker · Needs Docker or Kubernetes · Models: multiple domestic and international LLM providers via ai-proxy plugin · port 8001 · [Repo](https://github.com/higress-group/higress) · [▶️ Demo ↗](https://demo.higress.io/) · [📖 Docs ↗](https://higress.cn/en/docs/latest/overview/what-is-higress/) · [🌐 Site ↗](https://higress.ai/en/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/higress/)</sub>
 
 <a name="langwatch"></a>
-### #&#8288;23 [LangWatch](https://github.com/langwatch/langwatch) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.1k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;23 [LangWatch](https://github.com/langwatch/langwatch) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: healthy (80) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.1k · Apache-2.0 · Dec 2026</sub>
 
 **Tracing, evals, prompt management and an LLM gateway for AI apps and coding agents.**
 
@@ -435,26 +435,8 @@ Tokscale is a Rust CLI, distributed on npm, that reads the local session files o
 
 <sub>no GPU · Docker + Compose · Needs Bun or Node.js (npm package) · Models: Claude Code, Codex CLI, OpenCode, Gemini CLI, GitHub Copilot CLI · [Repo](https://github.com/junhoyeo/tokscale) · [🌐 Site ↗](https://tokscale.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/tokscale/)</sub>
 
-<a name="giskard-oss"></a>
-### #&#8288;25 [giskard-oss](https://github.com/giskard-ai/giskard-oss) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.0k · Apache-2.0 · Dec 2026</sub>
-
-**Python library for evals and red-team scans of LLM agents.**
-
-Giskard v3 is a modular Python library for testing agentic systems. giskard-checks provides a scenario API with string, regex, semantic-similarity and LLM-as-judge checks (Groundedness, Conformity, LLMJudge) for multi-turn evals. giskard-scan generates adversarial suites from a plain-language agent description, covering prompt injection, harmful content and misinformation, and adds RAG knowledge-base quality evaluation.
-
-- **+** Wraps any sync or async callable, so LLMs, black-box agents and pipelines are all testable
-- **+** Supports multi-turn scenarios and suites, not just single-prompt assertions
-- **+** Scan generates adversarial tests across OWASP LLM Top-10 categories from a text description
-- **+** Split into packages, so installs carry only the dependencies needed
-- **−** LLM judges and scan generators need a provider extra and API key; default judge is openai/gpt-4o-mini
-- **−** Requires Python 3.12+
-- **−** Tabular/ML model scan and Hub exist only in v2, which is no longer actively maintained
-- **−** Optional telemetry is on unless disabled via environment variable
-
-<sub>no GPU · Needs Python 3.12+, LLM provider API key (e.g. OpenAI) for judges and scan generators · Models: OpenAI, Anthropic, other providers via giskard-llm · [Repo](https://github.com/giskard-ai/giskard-oss) · [📖 Docs ↗](https://docs.giskard.ai/oss) · [🌐 Site ↗](https://www.giskard.ai/?utm_source=github&utm_medium=github&utm_campaign=github_readme&utm_id=readmeblog) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/giskard-oss/)</sub>
-
 <a name="withcoral-coral"></a>
-### #&#8288;26 [withcoral/coral](https://github.com/withcoral/coral) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.1k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;25 [withcoral/coral](https://github.com/withcoral/coral) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.1k · Apache-2.0 · Dec 2026</sub>
 
 **MCP gateway where agents write TypeScript against tools, with policy checks and approvals.**
 
@@ -472,7 +454,7 @@ Coral is a self-hosted MCP gateway written in Rust. Agents call provider tools b
 <sub>no GPU · Docker · Needs OIDC identity provider (shared server), Reverse proxy for TLS (shared server), SQLite or Postgres (shared server) · Models: Any MCP client (Claude Code, Codex, Cursor, VS Code, OpenCode) · [Repo](https://github.com/withcoral/coral) · [▶️ Demo ↗](https://www.youtube.com/watch?v=p0PKOlHLyVI) · [📖 Docs ↗](https://withcoral.com/docs) · [🌐 Site ↗](https://withcoral.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/withcoral-coral/)</sub>
 
 <a name="logfire"></a>
-### #&#8288;27 [logfire](https://github.com/pydantic/logfire) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · MIT · Dec 2026</sub>
+### #&#8288;26 [logfire](https://github.com/pydantic/logfire) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · MIT · Dec 2026</sub>
 
 **Python SDK for OpenTelemetry tracing, with a SQL-queryable hosted backend.**
 
@@ -489,7 +471,7 @@ Logfire is a Python SDK wrapping OpenTelemetry that emits traces, metrics and lo
 <sub>no GPU · Needs Logfire platform or other OTel-compatible backend · [Repo](https://github.com/pydantic/logfire) · [📖 Docs ↗](https://pydantic.dev/docs/logfire/) · [🌐 Site ↗](https://pydantic.dev/logfire) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/logfire/)</sub>
 
 <a name="archestra"></a>
-### #&#8288;28 [archestra](https://github.com/archestra-ai/archestra) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.5k · custom license · Dec 2026</sub>
+### #&#8288;27 [archestra](https://github.com/archestra-ai/archestra) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.5k · custom license · Dec 2026</sub>
 
 **Self-hosted LLM and MCP gateway with chat, agents, and guardrails.**
 
@@ -507,7 +489,7 @@ Archestra is a self-hosted platform that puts an LLM gateway (Anthropic, OpenAI,
 <sub>no GPU · Needs Docker, PostgreSQL (bundled in quickstart image), Kubernetes (for MCP orchestrator and Helm) · Models: Anthropic, OpenAI, Azure, Bedrock, DeepSeek · port 3000 · [Repo](https://github.com/archestra-ai/archestra) · [📖 Docs ↗](https://archestra.ai/docs/get-started) · [🌐 Site ↗](https://archestra.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/archestra/)</sub>
 
 <a name="deepeval"></a>
-### #&#8288;29 [deepeval](https://github.com/confident-ai/deepeval) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 20k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;28 [deepeval](https://github.com/confident-ai/deepeval) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 20k · Apache-2.0 · Dec 2026</sub>
 
 **Pytest-style framework for evaluating LLM apps, agents and RAG pipelines.**
 
@@ -525,7 +507,7 @@ DeepEval is a Python library that runs LLM app tests through `deepeval test run`
 <sub>GPU optional · Needs Python>=3.10, OpenAI API key or custom LLM judge · Models: OpenAI, Anthropic, custom LLMs · [Repo](https://github.com/confident-ai/deepeval) · [📖 Docs ↗](https://deepeval.com/docs/getting-started) · [🌐 Site ↗](https://www.confident-ai.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deepeval/)</sub>
 
 <a name="plano"></a>
-### #&#8288;30 [Plano](https://github.com/katanemo/plano) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.2k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;29 [Plano](https://github.com/katanemo/plano) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.2k · Apache-2.0 · Dec 2026</sub>
 
 **Envoy-based proxy that routes agents and LLMs, with tracing and guardrails.**
 
@@ -540,6 +522,24 @@ Plano is an out-of-process proxy and data plane, built on Envoy and written in R
 - **−** Agent logic itself is not provided; you still write each agent as an HTTP service
 
 <sub>Docker · Needs Envoy, OpenAI or Anthropic API keys (or other providers), Plano-Orchestrator model (hosted or local) · Models: OpenAI, Anthropic, Plano-Orchestrator (4B) · [Repo](https://github.com/katanemo/plano) · [📖 Docs ↗](https://docs.planoai.dev) · [🌐 Site ↗](https://planoai.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/plano/)</sub>
+
+<a name="giskard-oss"></a>
+### #&#8288;30 [giskard-oss](https://github.com/giskard-ai/giskard-oss) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.0k · Apache-2.0 · Dec 2026</sub>
+
+**Python library for evals and red-team scans of LLM agents.**
+
+Giskard v3 is a modular Python library for testing agentic systems. giskard-checks provides a scenario API with string, regex, semantic-similarity and LLM-as-judge checks (Groundedness, Conformity, LLMJudge) for multi-turn evals. giskard-scan generates adversarial suites from a plain-language agent description, covering prompt injection, harmful content and misinformation, and adds RAG knowledge-base quality evaluation.
+
+- **+** Wraps any sync or async callable, so LLMs, black-box agents and pipelines are all testable
+- **+** Supports multi-turn scenarios and suites, not just single-prompt assertions
+- **+** Scan generates adversarial tests across OWASP LLM Top-10 categories from a text description
+- **+** Split into packages, so installs carry only the dependencies needed
+- **−** LLM judges and scan generators need a provider extra and API key; default judge is openai/gpt-4o-mini
+- **−** Requires Python 3.12+
+- **−** Tabular/ML model scan and Hub exist only in v2, which is no longer actively maintained
+- **−** Optional telemetry is on unless disabled via environment variable
+
+<sub>no GPU · Needs Python 3.12+, LLM provider API key (e.g. OpenAI) for judges and scan generators · Models: OpenAI, Anthropic, other providers via giskard-llm · [Repo](https://github.com/giskard-ai/giskard-oss) · [📖 Docs ↗](https://docs.giskard.ai/oss) · [🌐 Site ↗](https://www.giskard.ai/?utm_source=github&utm_medium=github&utm_campaign=github_readme&utm_id=readmeblog) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/giskard-oss/)</sub>
 
 <a name="mcp-context-forge"></a>
 ### #&#8288;31 [ContextForge MCP Gateway](https://github.com/ibm/mcp-context-forge) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (59) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.0k · Apache-2.0 · Dec 2026</sub>
