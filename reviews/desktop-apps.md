@@ -95,7 +95,7 @@ Prompt Optimizer is a TypeScript app that rewrites system prompts, user prompts 
 <sub>no GPU · Docker + Compose · Needs Model provider API key or local Ollama endpoint · Models: OpenAI, Gemini, DeepSeek, Grok, Zhipu AI · port 28081 · [Repo](https://github.com/linshenkx/prompt-optimizer) · [▶️ Demo ↗](https://prompt.always200.com) · [📖 Docs ↗](https://docs.always200.com) · [🌐 Site ↗](https://always200.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/prompt-optimizer/)</sub>
 
 <a name="dsh-go"></a>
-### #&#8288;6 [dsh-go](https://github.com/ccch1mneyyy/dsh-go) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 66k · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;6 [dsh-go](https://github.com/ccch1mneyyy/dsh-go) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 67k · AGPL-3.0 · Dec 2026</sub>
 
 **Android client for DeepSeek Harness, local or remote.**
 
@@ -113,7 +113,7 @@ DSH Go is a Flutter Android app that provides a chat UI for DeepSeek Harness (DS
 <sub>no GPU · Needs DeepSeek Harness, Model provider API, Shizuku or ADB (optional, do-not-disturb phone control) · Models: Models from the provider configured in DeepSeek Harness · [Repo](https://github.com/ccch1mneyyy/dsh-go) · [📖 Docs ↗](https://github.com/ccch1mneyyy/dsh-go/blob/main/docs/guide/README.md) · [🌐 Site ↗](https://go.dshtui.com/download) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/dsh-go/)</sub>
 
 <a name="anarlog"></a>
-### #&#8288;7 [anarlog](https://github.com/fastrepl/anarlog) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Dec 2026</sub>
+### #&#8288;7 [anarlog](https://github.com/fastrepl/anarlog) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: popular (80) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Dec 2026</sub>
 
 **Local-first meeting notetaker that records device audio without a bot joining.**
 
@@ -185,7 +185,7 @@ OpenMausBot is a desktop messaging-style app for macOS, Windows and Ubuntu in wh
 <sub>no GPU · Docker + Compose · Needs claude CLI, codex CLI, grok CLI, Composio, boat.dev · Models: Claude, Codex, Grok · port 5199 · README: alternative to Manus · [Repo](https://github.com/milind-soni/openmausbot) · [🌐 Site ↗](https://www.openmausbot.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openmausbot/)</sub>
 
 <a name="ohmygame"></a>
-### #&#8288;11 [ohmygame](https://github.com/whitetowerai/ohmygame) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: popular (66) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.5k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;11 [ohmygame](https://github.com/whitetowerai/ohmygame) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: popular (66) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.6k · Apache-2.0 · Dec 2026</sub>
 
 **Desktop studio where an AI agent designs, builds and playtests games.**
 
@@ -238,26 +238,8 @@ OpenBot is an Electron desktop app that wraps local agent CLIs (Codex, Claude Co
 
 <sub>no GPU · Docker + Compose · Needs Agent CLIs (Codex, Claude Code, etc.), Bun 1.4.2 and Node.js 24 (development only), Cloudflare Workers and D1 (optional accounts) · Models: Codex, Claude Code, Grok CLI, OpenCode, Gemini · [Repo](https://github.com/nightly-labs/openbot) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/nightly-labs-openbot/)</sub>
 
-<a name="presenton"></a>
-### #&#8288;14 [presenton](https://github.com/presenton/presenton) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · Apache-2.0 · Dec 2026</sub>
-
-**AI presentation generator with editable PPTX export and an API.**
-
-Presenton generates slide decks from a prompt, an uploaded document or your own PowerPoint design, then lets you edit them in a drag-and-drop editor and export to PPTX or PDF. It runs as a Docker web app or an Electron desktop app, and works with Ollama, LM Studio, OpenAI, Gemini, Anthropic, Bedrock, Azure and other OpenAI-compatible providers. It also exposes a generation API and a built-in MCP server.
-
-- **+** Exports fully editable PPTX as well as PDF
-- **+** Many text providers, including local Ollama and LM Studio, plus any OpenAI-compatible endpoint
-- **+** Built-in generation API and MCP server for programmatic use
-- **+** Custom templates in HTML and Tailwind CSS, or generated from an existing PPTX
-- **−** SSO, SCIM, audit logs and Helm charts are Enterprise-only
-- **−** Community gallery calls the Presenton cloud by default; air-gapped setups must disable it
-- **−** Image generation relies on external services such as GPT Image, Gemini, Pexels or Pixabay
-- **−** Long list of provider environment variables makes configuration verbose
-
-<sub>GPU optional · Docker + Compose · Needs Docker, Node.js, Python 3.11, uv · Models: Ollama, LM Studio, OpenAI, Google Gemini, Vertex AI · port 5001 · [Repo](https://github.com/presenton/presenton) · [📖 Docs ↗](https://docs.presenton.ai/) · [🌐 Site ↗](https://presenton.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/presenton/)</sub>
-
 <a name="read-frog"></a>
-### #&#8288;15 [read-frog](https://github.com/mengxi-ream/read-frog) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · GPL-3.0 · Dec 2026</sub>
+### #&#8288;14 [read-frog](https://github.com/mengxi-ream/read-frog) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · GPL-3.0 · Dec 2026</sub>
 
 **Browser extension that translates pages and subtitles for language learners.**
 
@@ -275,7 +257,7 @@ Read Frog is a Chrome, Edge and Firefox extension for language learners. It tran
 <sub>no GPU · Needs Chrome, Edge or Firefox, LLM provider API key or free translation service · Models: OpenAI, Anthropic Claude, Google Gemini, DeepSeek, xAI Grok · [Repo](https://github.com/mengxi-ream/read-frog) · [📖 Docs ↗](https://www.readfrog.app/en/docs) · [🌐 Site ↗](https://www.readfrog.app/en) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/read-frog/)</sub>
 
 <a name="open-codesign"></a>
-### #&#8288;16 [open-codesign](https://github.com/opencoworkai/open-codesign) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.4k · MIT · Dec 2026</sub>
+### #&#8288;15 [open-codesign](https://github.com/opencoworkai/open-codesign) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.4k · MIT · Dec 2026</sub>
 
 **Desktop app that turns prompts into prototypes and slide decks.**
 
@@ -293,7 +275,7 @@ Open CoDesign is an Electron desktop app for macOS, Windows and Linux in which a
 <sub>no GPU · Needs API key, ChatGPT subscription, or local Ollama · Models: Claude, GPT, Gemini, DeepSeek, Kimi · [Repo](https://github.com/opencoworkai/open-codesign) · [📖 Docs ↗](https://opencoworkai.github.io/open-codesign/quickstart) · [🌐 Site ↗](https://opencoworkai.github.io/open-codesign/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/open-codesign/)</sub>
 
 <a name="lobsterai"></a>
-### #&#8288;17 [lobsterai](https://github.com/netease-youdao/lobsterai) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.8k · MIT · Dec 2026</sub>
+### #&#8288;16 [lobsterai](https://github.com/netease-youdao/lobsterai) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.8k · MIT · Dec 2026</sub>
 
 **Electron desktop agent that edits files, drives a browser, and takes tasks from chat apps.**
 
@@ -311,7 +293,7 @@ LobsterAI is an Electron app for macOS and Windows where an agent works on a loc
 <sub>no GPU · Needs OpenClaw runtime (bundled), SQLite (local), Node.js >=24.15.0 <25 (build from source) · Models: DeepSeek, GLM, Kimi, Qwen, MiniMax · [Repo](https://github.com/netease-youdao/lobsterai) · [🌐 Site ↗](https://lobsterai.youdao.com/#/download-list) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/lobsterai/)</sub>
 
 <a name="deepchat"></a>
-### #&#8288;18 [deepchat](https://github.com/thinkinaixyz/deepchat) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (66) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.5k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;17 [deepchat](https://github.com/thinkinaixyz/deepchat) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (66) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.5k · Apache-2.0 · Dec 2026</sub>
 
 **Electron desktop client for cloud and Ollama models with MCP, Skills and ACP.**
 
@@ -328,7 +310,7 @@ DeepChat is an Electron desktop app for Windows, macOS and Linux that connects t
 <sub>GPU optional · Docker · Needs Ollama (optional, for local models), Node.js toolchain (installed from Settings for npx-style MCP services) · Models: OpenAI, Anthropic, Gemini, DeepSeek, Moonshot · [Repo](https://github.com/thinkinaixyz/deepchat) · [🌐 Site ↗](https://deepchatai.cn) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deepchat/)</sub>
 
 <a name="dataelement-dsh-desktop"></a>
-### #&#8288;19 [dataelement/dsh-desktop](https://github.com/dataelement/dsh-desktop) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 21k · MIT · Dec 2026</sub>
+### #&#8288;18 [dataelement/dsh-desktop](https://github.com/dataelement/dsh-desktop) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 21k · MIT · Dec 2026</sub>
 
 **Desktop agent app for macOS and Windows with Office document templates.**
 
@@ -345,8 +327,26 @@ DSH Desktop wraps the DeepSeek Harness agent runtime in a native Electron-style 
 
 <sub>Needs DeepSeek Harness, Cloudflare Quick Tunnel (optional, phone access), Pinggy (optional fallback tunnel) · Models: Third-party model providers via configurable provider setup · [Repo](https://github.com/dataelement/dsh-desktop) · [🌐 Site ↗](https://www.dshdesktop.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/dataelement-dsh-desktop/)</sub>
 
+<a name="presenton"></a>
+### #&#8288;19 [presenton](https://github.com/presenton/presenton) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · Apache-2.0 · Dec 2026</sub>
+
+**AI presentation generator with editable PPTX export and an API.**
+
+Presenton generates slide decks from a prompt, an uploaded document or your own PowerPoint design, then lets you edit them in a drag-and-drop editor and export to PPTX or PDF. It runs as a Docker web app or an Electron desktop app, and works with Ollama, LM Studio, OpenAI, Gemini, Anthropic, Bedrock, Azure and other OpenAI-compatible providers. It also exposes a generation API and a built-in MCP server.
+
+- **+** Exports fully editable PPTX as well as PDF
+- **+** Many text providers, including local Ollama and LM Studio, plus any OpenAI-compatible endpoint
+- **+** Built-in generation API and MCP server for programmatic use
+- **+** Custom templates in HTML and Tailwind CSS, or generated from an existing PPTX
+- **−** SSO, SCIM, audit logs and Helm charts are Enterprise-only
+- **−** Community gallery calls the Presenton cloud by default; air-gapped setups must disable it
+- **−** Image generation relies on external services such as GPT Image, Gemini, Pexels or Pixabay
+- **−** Long list of provider environment variables makes configuration verbose
+
+<sub>GPU optional · Docker + Compose · Needs Docker, Node.js, Python 3.11, uv · Models: Ollama, LM Studio, OpenAI, Google Gemini, Vertex AI · port 5001 · [Repo](https://github.com/presenton/presenton) · [📖 Docs ↗](https://docs.presenton.ai/) · [🌐 Site ↗](https://presenton.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/presenton/)</sub>
+
 <a name="deep-live-cam"></a>
-### #&#8288;20 [deep-live-cam](https://github.com/hacksider/deep-live-cam) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 100k · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;20 [deep-live-cam](https://github.com/hacksider/deep-live-cam) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 100k · AGPL-3.0 · Dec 2026</sub>
 
 **Real-time webcam face swap and video deepfake from a single source image.**
 
@@ -364,7 +364,7 @@ Python desktop app (Tkinter GUI, with a CLI) that swaps a face from one source i
 <sub>GPU optional · Needs Python 3.11-3.14, ffmpeg, onnxruntime, gfpgan-1024.onnx, inswapper_128_fp16.onnx, CUDA 12.8 (NVIDIA) · Models: ONNX, inswapper_128_fp16, GFPGAN · [Repo](https://github.com/hacksider/deep-live-cam) · [📖 Docs ↗](https://deeplivecam.net/index.php/quickstart) · [🌐 Site ↗](https://deeplivecam.net) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deep-live-cam/)</sub>
 
 <a name="eigent"></a>
-### #&#8288;21 [eigent](https://github.com/eigent-ai/eigent) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;21 [eigent](https://github.com/eigent-ai/eigent) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · Apache-2.0 · Dec 2026</sub>
 
 **Desktop app running single agents or parallel multi-agent teams on your machine.**
 
@@ -400,7 +400,7 @@ PocketPal is a React Native app for iOS and Android that runs GGUF models on the
 <sub>GPU optional · Models: GGUF, GGML (Whisper), ONNX (TTS) · [Repo](https://github.com/a-ghorbani/pocketpal-ai) · [🌐 Site ↗](https://pocketpal.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pocketpal-ai/)</sub>
 
 <a name="koharu"></a>
-### #&#8288;23 [koharu](https://github.com/koharu-rs/koharu) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.1k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;23 [koharu](https://github.com/koharu-rs/koharu) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.1k · Apache-2.0 · Dec 2026</sub>
 
 **Desktop manga translator with local detection, OCR, inpainting and LLM translation.**
 
@@ -543,26 +543,8 @@ ClawX is an Electron and React desktop app that embeds the OpenClaw runtime and 
 
 <sub>RAM ≥ 4 GB · no GPU · Needs OpenClaw (bundled), Node.js 24.16+ for the rollback helper, pnpm (build from source) · Models: OpenAI, Anthropic, Z.AI / GLM, OpenAI-compatible custom providers, DeepSeek · [Repo](https://github.com/valuecell-ai/clawx) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/clawx/)</sub>
 
-<a name="openworker"></a>
-### #&#8288;31 [openworker](https://github.com/andrewyng/openworker) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 24k · MIT · Dec 2026</sub>
-
-**Desktop AI coworker with approval gates, plus an SDK for agent apps.**
-
-OpenWorker is a Tauri desktop app backed by a local Python agent server that researches, writes documents, reviews code and acts across 25+ connectors and MCP tools. Actions are approval-gated, recorded in an audit trail, and can run in an NVIDIA OpenShell, macOS or Windows sandbox. The repo also ships a Harness SDK (TypeScript on npm, Rust engine) for embedding the agent loop in your own apps.
-
-- **+** Tiered approvals with hard floors and per-tool-call audit records showing approval provenance
-- **+** Sandboxing via OpenShell, built-in macOS sandbox, or a restricted Windows account
-- **+** Works with OpenAI, Anthropic, Gemini, OpenRouter, or local Ollama, LM Studio, llama.cpp, vLLM
-- **+** Local-first: conversations, model keys and connector tokens stay in a local secret store
-- **−** Desktop app is in open beta; Windows builds are not code-signed yet
-- **−** Prebuilt downloads only for macOS Apple Silicon and Windows x64; no Linux build listed
-- **−** Connector OAuth uses a cloud broker service unless you set manual credentials
-- **−** Maintainers may reject PRs that diverge from their internal roadmap
-
-<sub>GPU optional · Docker + Compose · Needs Python 3.10+, Node 20+, Rust toolchain (source build), NVIDIA OpenShell (optional sandbox), Ollama (optional local models) · Models: OpenAI, Anthropic, Google Gemini, OpenRouter, Ollama · port 8765 · [Repo](https://github.com/andrewyng/openworker) · [🌐 Site ↗](https://openworker.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openworker/)</sub>
-
 <a name="everywhere"></a>
-### #&#8288;32 [everywhere](https://github.com/sylinko/everywhere) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.4k · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;31 [everywhere](https://github.com/sylinko/everywhere) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.4k · AGPL-3.0 · Dec 2026</sub>
 
 **Hotkey-invoked desktop AI assistant that reads on-screen context in Windows and macOS apps.**
 
@@ -579,8 +561,26 @@ Everywhere is a C# desktop app (.NET 10, Avalonia) for Windows and macOS. A glob
 
 <sub>Needs Ollama (optional, for local models) · Models: OpenAI, Anthropic, Google Gemini, DeepSeek, Moonshot (Kimi) · [Repo](https://github.com/sylinko/everywhere) · [📖 Docs ↗](https://everywhere.sylinko.com) · [🌐 Site ↗](https://everywhere.sylinko.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/everywhere/)</sub>
 
+<a name="openworker"></a>
+### #&#8288;32 [openworker](https://github.com/andrewyng/openworker) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 24k · MIT · Dec 2026</sub>
+
+**Desktop AI coworker with approval gates, plus an SDK for agent apps.**
+
+OpenWorker is a Tauri desktop app backed by a local Python agent server that researches, writes documents, reviews code and acts across 25+ connectors and MCP tools. Actions are approval-gated, recorded in an audit trail, and can run in an NVIDIA OpenShell, macOS or Windows sandbox. The repo also ships a Harness SDK (TypeScript on npm, Rust engine) for embedding the agent loop in your own apps.
+
+- **+** Tiered approvals with hard floors and per-tool-call audit records showing approval provenance
+- **+** Sandboxing via OpenShell, built-in macOS sandbox, or a restricted Windows account
+- **+** Works with OpenAI, Anthropic, Gemini, OpenRouter, or local Ollama, LM Studio, llama.cpp, vLLM
+- **+** Local-first: conversations, model keys and connector tokens stay in a local secret store
+- **−** Desktop app is in open beta; Windows builds are not code-signed yet
+- **−** Prebuilt downloads only for macOS Apple Silicon and Windows x64; no Linux build listed
+- **−** Connector OAuth uses a cloud broker service unless you set manual credentials
+- **−** Maintainers may reject PRs that diverge from their internal roadmap
+
+<sub>GPU optional · Docker + Compose · Needs Python 3.10+, Node 20+, Rust toolchain (source build), NVIDIA OpenShell (optional sandbox), Ollama (optional local models) · Models: OpenAI, Anthropic, Google Gemini, OpenRouter, Ollama · port 8765 · [Repo](https://github.com/andrewyng/openworker) · [🌐 Site ↗](https://openworker.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openworker/)</sub>
+
 <a name="locally-uncensored"></a>
-### #&#8288;33 [locally-uncensored](https://github.com/purpledoubled/locally-uncensored) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.9k · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;33 [locally-uncensored](https://github.com/purpledoubled/locally-uncensored) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 10.0k · AGPL-3.0 · Dec 2026</sub>
 
 **Desktop app for local chat, image and video generation, and a coding agent.**
 
@@ -903,7 +903,7 @@ TBL splits a document into token-based chunks (450 by default), sends each to an
 <sub>GPU optional · Docker + Compose · Needs Ollama (for local models), Python 3.8+ (source install) · Models: Ollama, OpenAI, Gemini, Mistral, DeepSeek · port 5000 · [Repo](https://github.com/hydropix/translatebookswithllms) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/translatebookswithllms/)</sub>
 
 <a name="yogurt"></a>
-### #&#8288;51 [yogurt](https://github.com/frigadehq/yogurt) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.1k · MIT · Dec 2026</sub>
+### #&#8288;51 [yogurt](https://github.com/frigadehq/yogurt) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (58) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.1k · MIT · Dec 2026</sub>
 
 **Local meeting recorder that transcribes and summarizes on your own computer.**
 
@@ -921,7 +921,7 @@ Yogurt is an Electron desktop app for Mac, Windows and Linux that records microp
 <sub>RAM ≥ 8 GB · Models: Parakeet TDT 0.6B v3, Whisper large-v3-turbo, Apple SpeechAnalyzer, Gemma 4, gpt-oss · README: alternative to Otter.ai, Granola · [Repo](https://github.com/frigadehq/yogurt) · [🌐 Site ↗](https://yogurt.so) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/yogurt/)</sub>
 
 <a name="retain-pdf"></a>
-### #&#8288;52 [retain-pdf](https://github.com/wxyhgk/retain-pdf) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (37) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · MIT · Dec 2026</sub>
+### #&#8288;52 [retain-pdf](https://github.com/wxyhgk/retain-pdf) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (37) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · MIT · Dec 2026</sub>
 
 **Desktop app that translates PDFs while preserving page layout.**
 
@@ -936,7 +936,7 @@ RetainPDF translates scanned and text-based PDFs, preserving multi-column layout
 <sub>Needs OCR API, Translation API · port 40001 · [Repo](https://github.com/wxyhgk/retain-pdf) · [📖 Docs ↗](https://github.com/wxyhgk/retain-pdf/blob/416aa918225a8f982a4a6e48ed86971eced27501/docs/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/retain-pdf/)</sub>
 
 <a name="ai4s-research-open-science"></a>
-### #&#8288;53 [ai4s-research/open-science](https://github.com/ai4s-research/open-science) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: niche (28) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · custom license · Dec 2026</sub>
+### #&#8288;53 [ai4s-research/open-science](https://github.com/ai4s-research/open-science) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: niche (28) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · custom license · Dec 2026</sub>
 
 **Desktop AI research workbench with agents, notebooks, and provenance tracking.**
 
@@ -1006,7 +1006,7 @@ holaOS is an Electron desktop app where agents (Claude Code, Codex, or a built-i
 <sub>no GPU · Needs Node.js 24.14.1, npm, git, Electron · Models: Kimi K3, GLM 5.2, GPT 5.6, Claude Opus 5, OpenAI-compatible endpoints · [Repo](https://github.com/holaboss-ai/holaos) · [📖 Docs ↗](https://www.holaos.ai/docs/getting-started) · [🌐 Site ↗](https://www.holaos.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/holaos/)</sub>
 
 <a name="atomic-chat"></a>
-### #&#8288;57 [atomic-chat](https://github.com/atomicbot-ai/atomic-chat) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · custom license · Dec 2026</sub>
+### #&#8288;57 [atomic-chat](https://github.com/atomicbot-ai/atomic-chat) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · custom license · Dec 2026</sub>
 
 **Desktop app for running local LLMs with an OpenAI-compatible API.**
 
@@ -1024,7 +1024,7 @@ Tauri desktop app for macOS, Windows and Linux, with iOS and Android versions, t
 <sub>RAM ≥ 8 GB · GPU optional · Needs Node.js >= 20 (build from source), Yarn >= 4.5.3 (build from source), Rust (build from source), Vulkan loader (optional, Linux GPU), WSL 2 (vLLM, SGLang, TensorRT-LLM on Windows) · Models: GGUF, MLX, ONNX, LiteRT-LM, Hugging Face checkpoints · port 1337 · [Repo](https://github.com/atomicbot-ai/atomic-chat) · [🌐 Site ↗](https://atomic.chat/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/atomic-chat/)</sub>
 
 <a name="pinvou-agent"></a>
-### #&#8288;58 [pinvou-agent](https://github.com/pinvou/pinvou-agent) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (40) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · MIT · Dec 2026</sub>
+### #&#8288;58 [pinvou-agent](https://github.com/pinvou/pinvou-agent) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (40) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · MIT · Dec 2026</sub>
 
 **Desktop AI agent for working with files, creating visuals, and coding.**
 
@@ -1095,7 +1095,7 @@ Verifies OpenAI's signed Linux ChatGPT .deb, patches resources/app.asar minimall
 <sub>Needs Node.js 20+, npm, Python 3, curl, gpgv, dpkg-deb, Rust, C/C++ toolchain, OpenAI signed Linux ChatGPT .deb · Models: OpenAI ChatGPT/Codex, API-key compatible providers · [Repo](https://github.com/ilysenko/codex-desktop-linux) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/codex-desktop-linux/)</sub>
 
 <a name="oterm"></a>
-### #&#8288;62 [oterm](https://github.com/ggozad/oterm) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: known (33) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · MIT · Nov 2026</sub>
+### #&#8288;62 [oterm](https://github.com/ggozad/oterm) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: known (33) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · MIT · Dec 2026</sub>
 
 **Terminal chat client for Ollama, OpenAI, Anthropic and pydantic-ai providers.**
 
@@ -1255,7 +1255,7 @@ Everroom is an Electron + React desktop app backed by a local Fastify gateway an
 <sub>no GPU · Needs Node.js 22+, pnpm 11, MemoryCore (optional), Knowledge service (optional), OpenConnector (optional), Nango (optional) · Models: OpenAI-compatible APIs via Pi runtime, OpenAI Responses API · [Repo](https://github.com/nxcoreai/everroom) · [🌐 Site ↗](https://r.nxcore.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/everroom/)</sub>
 
 <a name="thoughtdag"></a>
-### #&#8288;71 [thoughtdag](https://github.com/chenxiachan/thoughtdag) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 857 · MIT · Dec 2026</sub>
+### #&#8288;71 [thoughtdag](https://github.com/chenxiachan/thoughtdag) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 858 · MIT · Dec 2026</sub>
 
 **Node-based AI chat canvas where wires choose what context the model sees.**
 
@@ -1343,7 +1343,7 @@ OpenFic is a novel-writing app that pairs an editor with configurable AI agents.
 <sub>no GPU · Docker + Compose · Needs OpenAI-compatible LLM provider API · Models: OpenAI-compatible APIs, ChatGPT, Claude, Gemini, Kimi · port 8000 · [Repo](https://github.com/syrizelink/openfic) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openfic/)</sub>
 
 <a name="5ire"></a>
-### #&#8288;76 [5ire](https://github.com/nanbingxyz/5ire) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (59) · Freshness: active (92) · Maintenance: patchy (41) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.4k · custom license · Dec 2026</sub>
+### #&#8288;76 [5ire](https://github.com/nanbingxyz/5ire) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: popular (59) · Freshness: active (92) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.4k · custom license · Dec 2026</sub>
 
 **Desktop chat app and MCP client with local knowledge base.**
 
@@ -1629,8 +1629,26 @@ Noi is a desktop app that runs AI chat sessions in multiple windows with isolate
 
 <sub>[Repo](https://github.com/lencx/noi) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/noi/)</sub>
 
+<a name="minecontext"></a>
+### #&#8288;92 [minecontext](https://github.com/volcengine/minecontext) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: popular (60) · Freshness: recent (53) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.6k · Apache-2.0 · May 2026</sub>
+
+**Desktop app that screenshots your screen and generates summaries and to-dos.**
+
+MineContext is an Electron desktop app with a Python FastAPI backend that captures periodic screenshots, interprets them with a vision-language model, and stores the results in SQLite and ChromaDB. It generates daily and weekly summaries, to-dos and activity records in the background, and offers chat over the collected context. Models come from Doubao, OpenAI, or any OpenAI-compatible endpoint, including local ones such as LM Studio.
+
+- **+** Data stored locally by default; works with any OpenAI-compatible local model endpoint
+- **+** Installers for macOS (.dmg) and Windows (.exe); macOS builds are Apple-notarized
+- **+** Backend debug page shows token usage and lets you edit task intervals and system prompts
+- **+** Backend runs standalone via `uv run opencontext start` with a YAML config
+- **−** Only screenshots and note editing are marked done; file upload, link upload, meetings are planned
+- **−** Needs a vision-language model and an embedding model; recommended setup uses Doubao cloud API
+- **−** Screenshots are sent to the configured model provider unless a local model is used
+- **−** First run installs the backend environment, taking about two minutes
+
+<sub>Needs SQLite, ChromaDB, uv, Doubao, OpenAI or OpenAI-compatible API · Models: Doubao, OpenAI, OpenAI-compatible local models (LM Studio) · port 1733 · [Repo](https://github.com/volcengine/minecontext) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/minecontext/)</sub>
+
 <a name="b"></a>
-### #&#8288;92 [b](https://github.com/ahmadhassan-bted/b) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: popular (58) · Freshness: recent (72) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.1k · MIT · Jul 2026</sub>
+### #&#8288;93 [b](https://github.com/ahmadhassan-bted/b) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: popular (57) · Freshness: recent (72) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.1k · MIT · Jul 2026</sub>
 
 **Proactive desktop companion that reads your screen and speaks.**
 
@@ -1648,7 +1666,7 @@ B is a PyQt6 desktop overlay with an animated face. It reads the active window t
 <sub>RAM ≥ 16 GB · GPU optional · Needs Groq API key, Tesseract OCR, Piper ONNX voices, Faster-Whisper · Models: Groq API, llama-cpp GGUF · [Repo](https://github.com/ahmadhassan-bted/b) · [▶️ Demo ↗](https://raw.githubusercontent.com/Ahmad-Hassan-0/B---desktop-companion/main/docs/assets/demo-video.mp4) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/b/)</sub>
 
 <a name="aisuperdomain"></a>
-### #&#8288;93 [aisuperdomain](https://github.com/win4r/aisuperdomain) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: niche (25) · Freshness: recent (70) · Maintenance: patchy (36) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;94 [aisuperdomain](https://github.com/win4r/aisuperdomain) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: niche (25) · Freshness: recent (70) · Maintenance: patchy (36) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · Apache-2.0 · Dec 2026</sub>
 
 **Desktop app that sends one prompt to many AI chat sites side by side.**
 
@@ -1664,24 +1682,6 @@ Aila is a C# desktop app for Windows and macOS that shows several AI chat web in
 - **−** Last release 2024-03-24; site scripts may break when chat pages change
 
 <sub>no GPU · Needs .NET 8 (Windows), accounts on the third-party AI websites · Models: ChatGPT, Gemini, Claude, Copilot, Mistral · [Repo](https://github.com/win4r/aisuperdomain) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/aisuperdomain/)</sub>
-
-<a name="minecontext"></a>
-### #&#8288;94 [minecontext](https://github.com/volcengine/minecontext) <sub>score [38](../README.md#-how-we-rank "Score 38/100. Adoption: popular (60) · Freshness: recent (53) · Maintenance: weak (13) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.6k · Apache-2.0 · May 2026</sub>
-
-**Desktop app that screenshots your screen and generates summaries and to-dos.**
-
-MineContext is an Electron desktop app with a Python FastAPI backend that captures periodic screenshots, interprets them with a vision-language model, and stores the results in SQLite and ChromaDB. It generates daily and weekly summaries, to-dos and activity records in the background, and offers chat over the collected context. Models come from Doubao, OpenAI, or any OpenAI-compatible endpoint, including local ones such as LM Studio.
-
-- **+** Data stored locally by default; works with any OpenAI-compatible local model endpoint
-- **+** Installers for macOS (.dmg) and Windows (.exe); macOS builds are Apple-notarized
-- **+** Backend debug page shows token usage and lets you edit task intervals and system prompts
-- **+** Backend runs standalone via `uv run opencontext start` with a YAML config
-- **−** Only screenshots and note editing are marked done; file upload, link upload, meetings are planned
-- **−** Needs a vision-language model and an embedding model; recommended setup uses Doubao cloud API
-- **−** Screenshots are sent to the configured model provider unless a local model is used
-- **−** First run installs the backend environment, taking about two minutes
-
-<sub>Needs SQLite, ChromaDB, uv, Doubao, OpenAI or OpenAI-compatible API · Models: Doubao, OpenAI, OpenAI-compatible local models (LM Studio) · port 1733 · [Repo](https://github.com/volcengine/minecontext) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/minecontext/)</sub>
 
 <a name="open-interface"></a>
 ### #&#8288;95 [open-interface](https://github.com/ambersahdev/open-interface) <sub>score [38](../README.md#-how-we-rank "Score 38/100. Adoption: known (36) · Freshness: recent (70) · Maintenance: weak (19) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · GPL-3.0 · Nov 2026</sub>
