@@ -5,7 +5,7 @@ Libraries for building agents and LLM apps in code: tool calling, planning, mult
 <sub>🌐 Also on the web: [Agent frameworks and SDKs on archestack.com](https://archestack.com/best-of-ai/agent-frameworks/), each project on its own page.</sub>
 
 <a name="ppt-master"></a>
-### 🥇 [ppt-master](https://github.com/hugohe3/ppt-master) <sub>score [96](../README.md#-how-we-rank "Score 96/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 84k · MIT · Dec 2026</sub>
+### 🥇 [ppt-master](https://github.com/hugohe3/ppt-master) <sub>score [96](../README.md#-how-we-rank "Score 96/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 86k · MIT · Dec 2026</sub>
 
 **Agent skill that turns documents into natively editable PowerPoint decks.**
 
@@ -59,7 +59,7 @@ Mastra is a TypeScript framework for building agents and graph-based workflows, 
 <sub>no GPU · Needs Node.js, LLM provider API key · Models: OpenAI, Anthropic, Gemini, xAI, 40+ providers via model router · port 4111 · [Repo](https://github.com/mastra-ai/mastra) · [📖 Docs ↗](https://mastra.ai/docs) · [🌐 Site ↗](https://mastra.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mastra/)</sub>
 
 <a name="copilotkit"></a>
-### #&#8288;4 [copilotkit](https://github.com/copilotkit/copilotkit) <sub>score [93](../README.md#-how-we-rank "Score 93/100. Adoption: widely used (94) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 39k · MIT · Dec 2026</sub>
+### #&#8288;4 [copilotkit](https://github.com/copilotkit/copilotkit) <sub>score [93](../README.md#-how-we-rank "Score 93/100. Adoption: widely used (94) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 39k · MIT · Dec 2026</sub>
 
 **React and Angular SDK for adding agent chat and generative UI to apps.**
 
@@ -77,7 +77,7 @@ CopilotKit is a TypeScript SDK and runtime that connects an existing agent (Lang
 <sub>no GPU · Needs Node.js/npm, LLM provider API key (e.g. OpenAI) · Models: OpenAI (built-in agent), LangGraph, CrewAI, Mastra, Google ADK · [Repo](https://github.com/copilotkit/copilotkit) · [📖 Docs ↗](https://docs.copilotkit.ai) · [🌐 Site ↗](https://www.copilotkit.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/copilotkit/)</sub>
 
 <a name="haystack"></a>
-### #&#8288;5 [haystack](https://github.com/deepset-ai/haystack) <sub>score [92](../README.md#-how-we-rank "Score 92/100. Adoption: widely used (90) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 27k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;5 [haystack](https://github.com/deepset-ai/haystack) <sub>score [92](../README.md#-how-we-rank "Score 92/100. Adoption: widely used (90) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 27k · Apache-2.0 · Dec 2026</sub>
 
 **Python framework for building RAG pipelines and agents from modular components.**
 
@@ -95,7 +95,7 @@ Haystack is a Python framework for composing LLM applications as pipelines of co
 <sub>GPU optional · Docker · Needs Python, LLM provider or local model · Models: OpenAI, Anthropic, Mistral, Cohere, Hugging Face · [Repo](https://github.com/deepset-ai/haystack) · [📖 Docs ↗](https://docs.haystack.deepset.ai) · [🌐 Site ↗](https://haystack.deepset.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/haystack/)</sub>
 
 <a name="browser-use"></a>
-### #&#8288;6 [browser-use](https://github.com/browser-use/browser-use) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 123k · MIT · Dec 2026</sub>
+### #&#8288;6 [browser-use](https://github.com/browser-use/browser-use) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 124k · MIT · Dec 2026</sub>
 
 **Python browser agent that drives Chrome through a REPL and raw CDP.**
 
@@ -113,7 +113,7 @@ Browser Use runs a model-driven agent that completes tasks in a real browser by 
 <sub>no GPU · Docker · Needs Python 3.11+, Chrome or Chromium (local mode), Browser Use Cloud API key (default model and browser) · Models: bu-4.0 (Browser Use gateway), OpenAI, Anthropic, Google, Pydantic AI models · [Repo](https://github.com/browser-use/browser-use) · [▶️ Demo ↗](https://browser-use.com/showcase) · [📖 Docs ↗](https://docs.browser-use.com) · [🌐 Site ↗](https://browser-use.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/browser-use/)</sub>
 
 <a name="agent-browser"></a>
-### #&#8288;7 [agent-browser](https://github.com/vercel-labs/agent-browser) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: widely used (97) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 56k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;7 [agent-browser](https://github.com/vercel-labs/agent-browser) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: widely used (97) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 57k · Apache-2.0 · Dec 2026</sub>
 
 **Native Rust CLI that lets AI agents drive a browser via accessibility snapshots.**
 
@@ -131,7 +131,7 @@ agent-browser is a Rust CLI that controls Chrome over the DevTools Protocol thro
 <sub>no GPU · Docker + Compose · Needs Chrome for Testing, Node.js (npm install) · [Repo](https://github.com/vercel-labs/agent-browser) · [📖 Docs ↗](https://agent-browser.dev) · [🌐 Site ↗](https://agent-browser.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agent-browser/)</sub>
 
 <a name="pydantic-ai"></a>
-### #&#8288;8 [pydantic-ai](https://github.com/pydantic/pydantic-ai) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: widely used (86) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 22k · MIT · Dec 2026</sub>
+### #&#8288;8 [pydantic-ai](https://github.com/pydantic/pydantic-ai) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: widely used (86) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 22k · MIT · Dec 2026</sub>
 
 **Typed Python SDK for building LLM agents across many model providers.**
 
@@ -149,7 +149,7 @@ Pydantic AI is a Python agent framework built on Pydantic validation. Agents tak
 <sub>no GPU · Needs Model provider API key or local model server such as Ollama, Optional: Temporal, DBOS or Prefect for durable execution, Optional: Logfire or any OpenTelemetry backend · Models: OpenAI, Anthropic, Google, Bedrock, Azure AI Foundry · [Repo](https://github.com/pydantic/pydantic-ai) · [📖 Docs ↗](https://pydantic.dev/docs/ai/) · [🌐 Site ↗](https://pydantic.dev/docs/ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pydantic-ai/)</sub>
 
 <a name="crewai"></a>
-### #&#8288;9 [crewai](https://github.com/crewaiinc/crewai) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (97) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 62k · MIT · Dec 2026</sub>
+### #&#8288;9 [crewai](https://github.com/crewaiinc/crewai) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (97) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 62k · MIT · Dec 2026</sub>
 
 **Python framework for multi-agent workflows with role-based Crews and event-driven Flows.**
 
@@ -167,7 +167,7 @@ CrewAI is a Python framework for building multi-agent workflows. Crews are role-
 <sub>no GPU · Needs Python >=3.10,<3.14, uv, LLM provider API key, Serper.dev API key (optional, for web search) · Models: OpenAI (openai/gpt-4o in examples), other providers via LLM setup docs · [Repo](https://github.com/crewaiinc/crewai) · [📖 Docs ↗](https://docs.crewai.com) · [🌐 Site ↗](https://crewai.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/crewai/)</sub>
 
 <a name="gradio"></a>
-### #&#8288;10 [gradio](https://github.com/gradio-app/gradio) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 44k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;10 [gradio](https://github.com/gradio-app/gradio) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 44k · Apache-2.0 · Dec 2026</sub>
 
 **Python library for building web UIs around ML models and functions.**
 
@@ -185,7 +185,7 @@ Gradio wraps any Python function in a browser UI using Interface, Blocks for cus
 <sub>no GPU · Needs Python 3.10+ · Models: any Python function, Hugging Face models · port 7860 · [Repo](https://github.com/gradio-app/gradio) · [📖 Docs ↗](https://gradio.app/docs/) · [🌐 Site ↗](https://gradio.app) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/gradio/)</sub>
 
 <a name="agno"></a>
-### #&#8288;11 [agno](https://github.com/agno-agi/agno) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: fair (77) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 43k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;11 [agno](https://github.com/agno-agi/agno) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: fair (77) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 44k · Apache-2.0 · Dec 2026</sub>
 
 **Python SDK and runtime for building and serving agents and workflows.**
 
@@ -202,26 +202,26 @@ Agno is a Python framework for building agents, teams and workflows, plus AgentO
 
 <sub>Needs PostgreSQL · Models: Agno SDK, Claude Agent SDK, Codex SDK · [Repo](https://github.com/agno-agi/agno) · [📖 Docs ↗](https://docs.agno.com) · [🌐 Site ↗](https://agno.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agno/)</sub>
 
-<a name="openai-python"></a>
-### #&#8288;12 [openai-python](https://github.com/openai/openai-python) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 32k · Apache-2.0 · Dec 2026</sub>
+<a name="agent-desktop"></a>
+### #&#8288;12 [agent-desktop](https://github.com/vercel-labs/agent-desktop) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 29k · Apache-2.0 · Dec 2026</sub>
 
-**Official Python client for the OpenAI REST API, sync and async.**
+**Desktop app control for AI agents via the OS accessibility tree.**
 
-Typed Python 3.10+ SDK for the OpenAI API, generated from the OpenAPI spec. It covers the Responses and Chat Completions APIs, streaming, Realtime over WebSocket, file uploads, pagination, webhook verification and workload identity auth. Sync and async clients run on HTTPX2, with an optional aiohttp transport.
+agent-desktop is a Rust CLI and C library that reads a desktop app's accessibility tree (AX API on macOS, UI Automation on Windows, AT-SPI on Linux) and returns it as JSON with a ref per actionable element. The calling agent clicks or types on refs and re-reads the UI to verify; no model is bundled. It also serves its commands as MCP tools over stdio.
 
-- **+** Type definitions for all request params; responses are Pydantic models
-- **+** Sync and async clients with identical interfaces, plus optional aiohttp transport
-- **+** Workload identity auth for Kubernetes, Azure, GCP and X.509 mTLS instead of static keys
-- **+** Auto-paginating iterators and built-in webhook signature verification
-- **−** Client for OpenAI's hosted API; it does not run or serve models locally
-- **−** Requires an OpenAI API key or workload identity credentials
-- **−** Custom HTTP clients need migration to HTTPX2 per the migration guide
-- **−** X.509 workload identity supports HTTP only, not Realtime or WebSockets
+- **+** Uses accessibility tree refs instead of screenshots or pixel matching
+- **+** Runs on macOS 13+, Windows 10 1809+, and Ubuntu 24.04+
+- **+** Ref actions are headless by default, without moving the pointer or taking focus
+- **+** Ships a CLI, a C library, and an MCP server (agent-desktop mcp)
+- **−** No model or agent loop included; you must supply and drive the agent
+- **−** Refs go stale when the UI changes, so snapshots must be retaken
+- **−** Four commands (key-down, key-up, mouse-down, mouse-up) refuse to run without a daemon
+- **−** Linux support is documented only for Ubuntu 24.04 or later
 
-<sub>no GPU · Needs OpenAI API, HTTPX2, websockets (Realtime), aiohttp (optional) · Models: OpenAI hosted models via Responses API, Chat Completions API, Realtime API · [Repo](https://github.com/openai/openai-python) · [📖 Docs ↗](https://platform.openai.com/docs/api-reference) · [🌐 Site ↗](https://platform.openai.com/docs/api-reference) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openai-python/)</sub>
+<sub>no GPU · Needs OS accessibility permissions · [Repo](https://github.com/vercel-labs/agent-desktop) · [📖 Docs ↗](https://agent-browser.dev/desktop) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agent-desktop/)</sub>
 
 <a name="ai"></a>
-### #&#8288;13 [vercel/ai](https://github.com/vercel/ai) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (90) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 28k · custom license · Dec 2026</sub>
+### #&#8288;13 [vercel/ai](https://github.com/vercel/ai) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (90) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 29k · custom license · Dec 2026</sub>
 
 **Provider-agnostic TypeScript toolkit for text, structured output, agents and chat UIs.**
 
@@ -238,43 +238,8 @@ The AI SDK is a TypeScript library with one API for generating text and structur
 
 <sub>no GPU · Needs Node.js 22+, Vercel AI Gateway or provider API keys · Models: OpenAI, Anthropic, Google · [Repo](https://github.com/vercel/ai) · [📖 Docs ↗](https://ai-sdk.dev/docs) · [🌐 Site ↗](https://ai-sdk.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ai/)</sub>
 
-<a name="pipecat"></a>
-### #&#8288;14 [pipecat](https://github.com/pipecat-ai/pipecat) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · BSD-2-Clause · Dec 2026</sub>
-
-**Python framework for real-time voice and multimodal agent pipelines.**
-
-Pipecat is a Python framework that chains speech-to-text, LLM, text-to-speech and speech-to-speech services into streaming pipelines, using transports such as WebSockets and WebRTC. It also supports multi-agent setups with handoff, parallel fan-out and distributed workers, plus Pipecat Flows for structured conversations. Client SDKs, a CLI, a debugger and telephony examples surround the core library.
-
-- **+** Many pluggable providers: about 25 STT, 27 LLM and 35 TTS services listed
-- **+** Client SDKs for JavaScript, React, React Native, Swift, Kotlin, C++ and ESP32
-- **+** Telephony examples for Twilio, Telnyx, Plivo, Vonage, Genesys and Daily SIP
-- **+** Includes Pipecat Flows, a CLI, the Whisker debugger and the Tail terminal dashboard
-- **−** Most listed STT, LLM and TTS services are hosted APIs needing separate keys
-- **−** Library only: no ready-made end-user app or chat UI included
-- **−** CLI and skills steer production deployment toward Pipecat Cloud
-
-<sub>GPU optional · Needs Python, STT, LLM and TTS provider APIs · Models: Ollama, OpenAI, Anthropic, Gemini, Whisper · [Repo](https://github.com/pipecat-ai/pipecat) · [📖 Docs ↗](https://docs.pipecat.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pipecat/)</sub>
-
-<a name="nanobrowser"></a>
-### #&#8288;15 [nanobrowser](https://github.com/nanobrowser/nanobrowser) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · Apache-2.0 · Dec 2026</sub>
-
-**Chrome and Edge extension that lets an LLM agent operate your browser tabs.**
-
-Nanobrowser is a Chrome and Edge extension that runs a browser agent from a side panel. It reads pages, clicks, types and switches tabs using your own API key or a local model, and asks before it submits, sends, deletes or uploads. Actions go through chrome.debugger, with Puppeteer used to track frames, and each task runs in its own tab group.
-
-- **+** Ask and Auto modes, plus per-site Allow, Ask or Block rules in Settings
-- **+** Works with Anthropic, OpenAI, Gemini, Bedrock, OpenRouter, Ollama, LM Studio and OpenAI-compatible endpoints
-- **+** Deterministic control layer: element IDs go stale instead of pointing at a different element
-- **+** Runs several tasks side by side, each in its own tab group
-- **−** Only Chrome and Edge are supported; Firefox, Safari, Brave, Arc and Opera are untested
-- **−** Models must support tool calling; local models suit only simple tasks
-- **−** README says prompt-injection protection is partial
-- **−** Sends anonymous daily user and usage counts to the project
-
-<sub>GPU optional · Needs Chrome or Edge, LLM API key or local model server (Ollama, LM Studio), Node.js 24 and pnpm 10 (build from source only) · Models: Anthropic, OpenAI, Google Gemini, AWS Bedrock, OpenRouter · [Repo](https://github.com/nanobrowser/nanobrowser) · [🌐 Site ↗](https://chromewebstore.google.com/detail/nanobrowser/imbddededgmcgfhfpcjmijokokekbkal) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/nanobrowser/)</sub>
-
 <a name="sandcastle"></a>
-### #&#8288;16 [sandcastle](https://github.com/mattpocock/sandcastle) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.5k · MIT · Dec 2026</sub>
+### #&#8288;14 [sandcastle](https://github.com/mattpocock/sandcastle) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.6k · MIT · Dec 2026</sub>
 
 **TypeScript library that runs coding agents in isolated sandboxes on git branches.**
 
@@ -290,8 +255,44 @@ Sandcastle is a TypeScript library where a single `sandcastle.run()` call starts
 
 <sub>no GPU · Needs Node.js, Bubblewrap (Linux/WSL2), Docker or Podman (optional), Daytona, E2B, Fly.io Sprites, Modal or Vercel (optional) · [Repo](https://github.com/mattpocock/sandcastle) · [📖 Docs ↗](https://www.aihero.dev/sandcastle) · [🌐 Site ↗](https://www.aihero.dev/sandcastle) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/sandcastle/)</sub>
 
+<a name="deepagents"></a>
+### #&#8288;15 [deepagents](https://github.com/langchain-ai/deepagents) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 32k · MIT · Dec 2026</sub>
+
+**Python agent harness on LangGraph with sub-agents, filesystem and context management.**
+
+Deep Agents is a Python library whose create_deep_agent() call returns a preconfigured LangGraph agent for long, multi-step tasks. It bundles planning, sub-agents with isolated context, a pluggable filesystem backend, shell access, context summarization, skills, human-in-the-loop approval and MCP tool support. It works with any tool-calling LangChain chat model, including Ollama, vLLM and llama.cpp.
+
+- **+** Sub-agents run with isolated context windows; any LangGraph CompiledStateGraph can be a sub-agent
+- **+** Works with any tool-calling LangChain chat model, including Ollama, vLLM and llama.cpp
+- **+** Filesystem and memory backends are pluggable: local, sandboxed or remote
+- **+** Human approval can gate tool calls; tools can be custom functions or MCP servers
+- **−** Follows a trust-the-LLM model; boundaries must be enforced in tools or sandbox
+- **−** Tracing, evaluation and deployment integrations point to LangSmith, a separate product
+- **−** Built on the LangChain and LangGraph stack; no standalone runtime or UI
+- **−** Python only here; the JavaScript version is a separate repository
+
+<sub>GPU optional · Needs LangGraph, LangChain, LLM provider or local model server, LangSmith (optional) · Models: OpenAI, Anthropic, Google, Baseten, Fireworks · [Repo](https://github.com/langchain-ai/deepagents) · [📖 Docs ↗](https://docs.langchain.com/oss/python/deepagents/overview) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deepagents/)</sub>
+
+<a name="browseros"></a>
+### #&#8288;16 [browseros](https://github.com/browseros-ai/browseros) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · AGPL-3.0 · Dec 2026</sub>
+
+**Chromium fork that lets coding agents browse in your signed-in session.**
+
+BrowserOS neo is a Chromium-based desktop browser that exposes itself over MCP, so agents such as Claude Code, Codex, Cursor, VS Code and Zed can drive it with your real logins. Each agent gets its own tab group, sessions can be watched live or replayed, and pages are read as short text rather than screenshots. Sessions and history stay on your machine; anonymous usage events are sent unless turned off in Settings.
+
+- **+** Works with any MCP agent; one-click setup for Claude Code, Codex, Cursor, OpenCode, VS Code, Zed
+- **+** Agents use logins imported from Chrome, avoiding the blank-profile sign-in problem
+- **+** Per-agent tab groups let several agents run while your own tabs stay untouched
+- **+** Live view, session replay, and a hand-off notification when an agent hits a login
+- **−** Benchmark figures are approximate and the full write-up is not yet published
+- **−** Agents act in your real accounts, so mistakes affect live data
+- **−** AGPL-3.0 license may limit use inside proprietary products
+- **−** Building the browser itself needs about 100 GB of disk
+
+<sub>no GPU · Needs An MCP-capable agent such as Claude Code, Codex or Cursor · Models: Any MCP-capable agent · [Repo](https://github.com/browseros-ai/browseros) · [📖 Docs ↗](https://docs.browseros.com) · [🌐 Site ↗](https://www.browseros.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/browseros/)</sub>
+
 <a name="langchain"></a>
-### #&#8288;17 [langchain-ai/langchain](https://github.com/langchain-ai/langchain) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 151k · MIT · Dec 2026</sub>
+### #&#8288;17 [langchain-ai/langchain](https://github.com/langchain-ai/langchain) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 151k · MIT · Dec 2026</sub>
 
 **Python framework for building LLM agents and apps from interoperable components.**
 
@@ -309,7 +310,7 @@ LangChain is a Python library that gives a standard interface to chat models, em
 <sub>Needs Model provider API or other model backend · Models: OpenAI (README example), Other providers via integrations · [Repo](https://github.com/langchain-ai/langchain) · [📖 Docs ↗](https://docs.langchain.com/oss/python/langchain/overview) · [🌐 Site ↗](https://www.langchain.com/langsmith) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/langchain/)</sub>
 
 <a name="tradingagents"></a>
-### #&#8288;18 [tradingagents](https://github.com/tauricresearch/tradingagents) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 126k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;18 [tradingagents](https://github.com/tauricresearch/tradingagents) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 127k · Apache-2.0 · Dec 2026</sub>
 
 **Multi-agent LLM framework that simulates a trading firm's analysis process.**
 
@@ -326,61 +327,8 @@ TradingAgents is a LangGraph-based Python framework in which LLM agents act as a
 
 <sub>GPU optional · Needs LLM provider API key or Ollama, Yahoo Finance, SEC EDGAR, FRED (optional), Alpha Vantage (optional) · Models: OpenAI, Anthropic, Google Gemini, xAI Grok, DeepSeek · [Repo](https://github.com/tauricresearch/tradingagents) · [▶️ Demo ↗](https://www.youtube.com/watch?v=90gr5lwjIho) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/tradingagents/)</sub>
 
-<a name="deepagents"></a>
-### #&#8288;19 [deepagents](https://github.com/langchain-ai/deepagents) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 32k · MIT · Dec 2026</sub>
-
-**Python agent harness on LangGraph with sub-agents, filesystem and context management.**
-
-Deep Agents is a Python library whose create_deep_agent() call returns a preconfigured LangGraph agent for long, multi-step tasks. It bundles planning, sub-agents with isolated context, a pluggable filesystem backend, shell access, context summarization, skills, human-in-the-loop approval and MCP tool support. It works with any tool-calling LangChain chat model, including Ollama, vLLM and llama.cpp.
-
-- **+** Sub-agents run with isolated context windows; any LangGraph CompiledStateGraph can be a sub-agent
-- **+** Works with any tool-calling LangChain chat model, including Ollama, vLLM and llama.cpp
-- **+** Filesystem and memory backends are pluggable: local, sandboxed or remote
-- **+** Human approval can gate tool calls; tools can be custom functions or MCP servers
-- **−** Follows a trust-the-LLM model; boundaries must be enforced in tools or sandbox
-- **−** Tracing, evaluation and deployment integrations point to LangSmith, a separate product
-- **−** Built on the LangChain and LangGraph stack; no standalone runtime or UI
-- **−** Python only here; the JavaScript version is a separate repository
-
-<sub>GPU optional · Needs LangGraph, LangChain, LLM provider or local model server, LangSmith (optional) · Models: OpenAI, Anthropic, Google, Baseten, Fireworks · [Repo](https://github.com/langchain-ai/deepagents) · [📖 Docs ↗](https://docs.langchain.com/oss/python/deepagents/overview) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deepagents/)</sub>
-
-<a name="agent-desktop"></a>
-### #&#8288;20 [agent-desktop](https://github.com/vercel-labs/agent-desktop) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 29k · Apache-2.0 · Dec 2026</sub>
-
-**Desktop app control for AI agents via the OS accessibility tree.**
-
-agent-desktop is a Rust CLI and C library that reads a desktop app's accessibility tree (AX API on macOS, UI Automation on Windows, AT-SPI on Linux) and returns it as JSON with a ref per actionable element. The calling agent clicks or types on refs and re-reads the UI to verify; no model is bundled. It also serves its commands as MCP tools over stdio.
-
-- **+** Uses accessibility tree refs instead of screenshots or pixel matching
-- **+** Runs on macOS 13+, Windows 10 1809+, and Ubuntu 24.04+
-- **+** Ref actions are headless by default, without moving the pointer or taking focus
-- **+** Ships a CLI, a C library, and an MCP server (agent-desktop mcp)
-- **−** No model or agent loop included; you must supply and drive the agent
-- **−** Refs go stale when the UI changes, so snapshots must be retaken
-- **−** Four commands (key-down, key-up, mouse-down, mouse-up) refuse to run without a daemon
-- **−** Linux support is documented only for Ubuntu 24.04 or later
-
-<sub>no GPU · Needs OS accessibility permissions · [Repo](https://github.com/vercel-labs/agent-desktop) · [📖 Docs ↗](https://agent-browser.dev/desktop) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agent-desktop/)</sub>
-
-<a name="eliza"></a>
-### #&#8288;21 [eliza](https://github.com/elizaos/eliza) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 20k · MIT · Dec 2026</sub>
-
-**Specification workspace for Eliza v4, an on-device agent OS built on Vibestack.**
-
-This repository holds the Eliza v4 specification for Vibestack: requirements, Quint models and generated contracts for the kernel, agent host, device image, cloud services and assistant plugins. Agents run on the device, while the cloud handles identity, billing and model access. Implementation is in VibeLang and Effect, with verification through Quint, Dafny and Bombadil.
-
-- **+** Formal specs with Quint models and Dafny proofs of safety obligations
-- **+** Generated contracts and replay checks run through pnpm check and pnpm verify
-- **+** MIT licensed, with recent commits and a release in November 2026
-- **−** README covers specification and contributor workflow, not installing or running an assistant
-- **−** Requires Node 26, pnpm 10.24.0 and Dafny 4.11, a narrow toolchain
-- **−** Depends on the VibeLang and Vibestack toolchain, which is niche
-- **−** Contribution rules are strict: full verify suite and before/after evidence required
-
-<sub>Needs Node 26, pnpm 10.24.0, Dafny 4.11, Vibestack toolchain, Android 15+ emulator (password tests only) · [Repo](https://github.com/elizaos/eliza) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/eliza/)</sub>
-
 <a name="langgraph"></a>
-### #&#8288;22 [langgraph](https://github.com/langchain-ai/langgraph) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 46k · MIT · Dec 2026</sub>
+### #&#8288;19 [langgraph](https://github.com/langchain-ai/langgraph) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 47k · MIT · Dec 2026</sub>
 
 **Python framework for building long-running, stateful agents as graphs.**
 
@@ -397,8 +345,26 @@ LangGraph is a low-level Python library for orchestrating stateful agents and wo
 
 <sub>no GPU · Models: model-agnostic; LangChain integrations optional · [Repo](https://github.com/langchain-ai/langgraph) · [📖 Docs ↗](https://docs.langchain.com/oss/python/langgraph/overview) · [🌐 Site ↗](https://www.langchain.com/langgraph) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/langgraph/)</sub>
 
+<a name="openai-python"></a>
+### #&#8288;20 [openai-python](https://github.com/openai/openai-python) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 32k · Apache-2.0 · Dec 2026</sub>
+
+**Official Python client for the OpenAI REST API, sync and async.**
+
+Typed Python 3.10+ SDK for the OpenAI API, generated from the OpenAPI spec. It covers the Responses and Chat Completions APIs, streaming, Realtime over WebSocket, file uploads, pagination, webhook verification and workload identity auth. Sync and async clients run on HTTPX2, with an optional aiohttp transport.
+
+- **+** Type definitions for all request params; responses are Pydantic models
+- **+** Sync and async clients with identical interfaces, plus optional aiohttp transport
+- **+** Workload identity auth for Kubernetes, Azure, GCP and X.509 mTLS instead of static keys
+- **+** Auto-paginating iterators and built-in webhook signature verification
+- **−** Client for OpenAI's hosted API; it does not run or serve models locally
+- **−** Requires an OpenAI API key or workload identity credentials
+- **−** Custom HTTP clients need migration to HTTPX2 per the migration guide
+- **−** X.509 workload identity supports HTTP only, not Realtime or WebSockets
+
+<sub>no GPU · Needs OpenAI API, HTTPX2, websockets (Realtime), aiohttp (optional) · Models: OpenAI hosted models via Responses API, Chat Completions API, Realtime API · [Repo](https://github.com/openai/openai-python) · [📖 Docs ↗](https://platform.openai.com/docs/api-reference) · [🌐 Site ↗](https://platform.openai.com/docs/api-reference) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openai-python/)</sub>
+
 <a name="adk-python"></a>
-### #&#8288;23 [adk-python](https://github.com/google/adk-python) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 23k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;21 [adk-python](https://github.com/google/adk-python) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 23k · Apache-2.0 · Dec 2026</sub>
 
 **Code-first Python framework for building and deploying multi-agent apps.**
 
@@ -415,8 +381,25 @@ Google's Agent Development Kit lets you define agents in Python with instruction
 
 <sub>no GPU · Needs Python 3.11+, LLM provider (Gemini by default) · Models: Gemini, other providers (model-agnostic) · [Repo](https://github.com/google/adk-python) · [📖 Docs ↗](https://adk.dev/) · [🌐 Site ↗](https://adk.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/adk-python/)</sub>
 
+<a name="eliza"></a>
+### #&#8288;22 [eliza](https://github.com/elizaos/eliza) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 20k · MIT · Dec 2026</sub>
+
+**Specification workspace for Eliza v4, an on-device agent OS built on Vibestack.**
+
+This repository holds the Eliza v4 specification for Vibestack: requirements, Quint models and generated contracts for the kernel, agent host, device image, cloud services and assistant plugins. Agents run on the device, while the cloud handles identity, billing and model access. Implementation is in VibeLang and Effect, with verification through Quint, Dafny and Bombadil.
+
+- **+** Formal specs with Quint models and Dafny proofs of safety obligations
+- **+** Generated contracts and replay checks run through pnpm check and pnpm verify
+- **+** MIT licensed, with recent commits and a release in November 2026
+- **−** README covers specification and contributor workflow, not installing or running an assistant
+- **−** Requires Node 26, pnpm 10.24.0 and Dafny 4.11, a narrow toolchain
+- **−** Depends on the VibeLang and Vibestack toolchain, which is niche
+- **−** Contribution rules are strict: full verify suite and before/after evidence required
+
+<sub>Needs Node 26, pnpm 10.24.0, Dafny 4.11, Vibestack toolchain, Android 15+ emulator (password tests only) · [Repo](https://github.com/elizaos/eliza) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/eliza/)</sub>
+
 <a name="chatterbot"></a>
-### #&#8288;24 [chatterbot](https://github.com/gunthercox/chatterbot) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (80) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · BSD-3-Clause · Nov 2026</sub>
+### #&#8288;23 [chatterbot](https://github.com/gunthercox/chatterbot) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (80) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · BSD-3-Clause · Dec 2026</sub>
 
 **Python library for retrieval-based chatbots trained on example conversations.**
 
@@ -434,7 +417,7 @@ ChatterBot is a Python library that builds a conversational engine from collecti
 <sub>no GPU · Models: ChatterBot corpus training data · [Repo](https://github.com/gunthercox/chatterbot) · [📖 Docs ↗](https://docs.chatterbot.us) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/chatterbot/)</sub>
 
 <a name="agent-native"></a>
-### #&#8288;25 [agent-native](https://github.com/builderio/agent-native) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.9k · MIT · Dec 2026</sub>
+### #&#8288;24 [agent-native](https://github.com/builderio/agent-native) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (66) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.9k · MIT · Dec 2026</sub>
 
 **TypeScript framework for agents that share actions and state with an app UI.**
 
@@ -450,8 +433,26 @@ Agent-Native is a TypeScript framework where each capability is defined once as 
 
 <sub>Docker · Needs Node.js, PostgreSQL (production), PGlite (local development), LLM provider · [Repo](https://github.com/builderio/agent-native) · [📖 Docs ↗](https://agent-native.com/docs) · [🌐 Site ↗](https://agent-native.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agent-native/)</sub>
 
+<a name="open-connector"></a>
+### #&#8288;25 [open-connector](https://github.com/oomol-lab/open-connector) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (61) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.4k · custom license · Dec 2026</sub>
+
+**Connector gateway exposing 1,000+ SaaS providers to agents via MCP, HTTP and SDK.**
+
+OpenConnector stores user credentials for third-party apps (API key, OAuth2, custom, no-auth) and exposes a shared catalog of 1,000+ providers and 10,000+ prebuilt Actions through MCP, HTTP/OpenAPI, a TypeScript SDK and the oo CLI. Provider secrets stay inside the runtime; agents get schemas, scopes and results. It runs on Node.js or Docker with SQLite or PostgreSQL, on Helm, or on Cloudflare, with a web console for debugging and run logs.
+
+- **+** Large catalog: 1,000+ providers and 10,000+ Actions with inspectable request/response schemas and scopes
+- **+** Built-in OAuth 2.1 server with PKCE S256 and revocable, policy-scoped tokens for remote MCP clients
+- **+** Many deployment targets: Docker, Node.js, Helm, Cloudflare Workers, SQLite or PostgreSQL 15+
+- **+** Action allow/block policies and redacted run logs keep provider credentials out of the agent process
+- **−** Modified Apache-2.0 license: offering it to third parties as a hosted service needs a commercial license
+- **−** Self-hosting requires registering your own OAuth apps per provider; managed OAuth is only on OOMOL hosted
+- **−** PostgreSQL migrations must be run manually with npm run runtime:migrate before upgrading
+- **−** Requires recent Node.js (22.23.4+, 24.22.1+ or 26.12.1+) outside Docker
+
+<sub>no GPU · Docker + Compose · Needs Node.js 22+, SQLite or PostgreSQL 15+, S3-compatible storage (optional), Docker (optional) · port 3000 · [Repo](https://github.com/oomol-lab/open-connector) · [📖 Docs ↗](https://oomol.com/docs/openconnector-self-hosting/) · [🌐 Site ↗](https://oomol.com/apps) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/open-connector/)</sub>
+
 <a name="ag-ui"></a>
-### #&#8288;26 [ag-ui](https://github.com/ag-ui-protocol/ag-ui) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 23k · MIT · Dec 2026</sub>
+### #&#8288;26 [ag-ui](https://github.com/ag-ui-protocol/ag-ui) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 23k · MIT · Dec 2026</sub>
 
 **Event-based protocol connecting agent backends to user-facing apps.**
 
@@ -486,8 +487,26 @@ Parlant is a Python SDK and server for building customer-facing conversational a
 
 <sub>no GPU · Needs LLM provider API key (OpenRouter by default), Parlant Dashboard project token · Models: OpenRouter, OpenAI, Anthropic, Gemini, LiteLLM · [Repo](https://github.com/emcie-co/parlant) · [📖 Docs ↗](https://www.parlant.io/docs/sdk/overview) · [🌐 Site ↗](https://www.parlant.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/parlant/)</sub>
 
+<a name="nanobrowser"></a>
+### #&#8288;28 [nanobrowser](https://github.com/nanobrowser/nanobrowser) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · Apache-2.0 · Dec 2026</sub>
+
+**Chrome and Edge extension that lets an LLM agent operate your browser tabs.**
+
+Nanobrowser is a Chrome and Edge extension that runs a browser agent from a side panel. It reads pages, clicks, types and switches tabs using your own API key or a local model, and asks before it submits, sends, deletes or uploads. Actions go through chrome.debugger, with Puppeteer used to track frames, and each task runs in its own tab group.
+
+- **+** Ask and Auto modes, plus per-site Allow, Ask or Block rules in Settings
+- **+** Works with Anthropic, OpenAI, Gemini, Bedrock, OpenRouter, Ollama, LM Studio and OpenAI-compatible endpoints
+- **+** Deterministic control layer: element IDs go stale instead of pointing at a different element
+- **+** Runs several tasks side by side, each in its own tab group
+- **−** Only Chrome and Edge are supported; Firefox, Safari, Brave, Arc and Opera are untested
+- **−** Models must support tool calling; local models suit only simple tasks
+- **−** README says prompt-injection protection is partial
+- **−** Sends anonymous daily user and usage counts to the project
+
+<sub>GPU optional · Needs Chrome or Edge, LLM API key or local model server (Ollama, LM Studio), Node.js 24 and pnpm 10 (build from source only) · Models: Anthropic, OpenAI, Google Gemini, AWS Bedrock, OpenRouter · [Repo](https://github.com/nanobrowser/nanobrowser) · [🌐 Site ↗](https://chromewebstore.google.com/detail/nanobrowser/imbddededgmcgfhfpcjmijokokekbkal) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/nanobrowser/)</sub>
+
 <a name="camofox-browser"></a>
-### #&#8288;28 [camofox-browser](https://github.com/jo-inc/camofox-browser) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · MIT · Nov 2026</sub>
+### #&#8288;29 [camofox-browser](https://github.com/jo-inc/camofox-browser) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · MIT · Nov 2026</sub>
 
 **REST API browser server for agents, built on the Camoufox anti-detection Firefox fork.**
 
@@ -504,26 +523,26 @@ Wraps Camoufox, a Firefox fork that spoofs fingerprints at the C++ level, in a R
 
 <sub>no GPU · Docker · Needs Camoufox, yt-dlp (optional), Docker (optional) · port 9377 · [Repo](https://github.com/jo-inc/camofox-browser) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/camofox-browser/)</sub>
 
-<a name="open-connector"></a>
-### #&#8288;29 [open-connector](https://github.com/oomol-lab/open-connector) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: popular (61) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.4k · custom license · Dec 2026</sub>
+<a name="spring-ai-alibaba"></a>
+### #&#8288;30 [spring-ai-alibaba](https://github.com/alibaba/spring-ai-alibaba) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · Apache-2.0 · Dec 2026</sub>
 
-**Connector gateway exposing 1,000+ SaaS providers to agents via MCP, HTTP and SDK.**
+**Java framework for multi-agent and graph workflow apps on Spring AI.**
 
-OpenConnector stores user credentials for third-party apps (API key, OAuth2, custom, no-auth) and exposes a shared catalog of 1,000+ providers and 10,000+ prebuilt Actions through MCP, HTTP/OpenAPI, a TypeScript SDK and the oo CLI. Provider secrets stay inside the runtime; agents get schemas, scopes and results. It runs on Node.js or Docker with SQLite or PostgreSQL, on Helm, or on Cloudflare, with a web console for debugging and run logs.
+Spring AI Alibaba is a Java framework built on Spring Boot and Spring AI. It provides a ReactAgent framework, built-in multi-agent patterns (Sequential, Parallel, Routing, Loop) and a graph runtime with checkpointing and streaming. It also supports A2A through Nacos and MCP, and includes an embedded debugging Studio.
 
-- **+** Large catalog: 1,000+ providers and 10,000+ Actions with inspectable request/response schemas and scopes
-- **+** Built-in OAuth 2.1 server with PKCE S256 and revocable, policy-scoped tokens for remote MCP clients
-- **+** Many deployment targets: Docker, Node.js, Helm, Cloudflare Workers, SQLite or PostgreSQL 15+
-- **+** Action allow/block policies and redacted run logs keep provider credentials out of the agent process
-- **−** Modified Apache-2.0 license: offering it to third parties as a hosted service needs a commercial license
-- **−** Self-hosting requires registering your own OAuth apps per provider; managed OAuth is only on OOMOL hosted
-- **−** PostgreSQL migrations must be run manually with npm run runtime:migrate before upgrading
-- **−** Requires recent Node.js (22.23.4+, 24.22.1+ or 26.12.1+) outside Docker
+- **+** Native Spring Boot and Spring AI integration via Maven BOMs and starters
+- **+** Graph runtime with persistence, streaming, nested graphs and Mermaid/PlantUML export
+- **+** ReactAgent has human approval, tool call limits and context compaction built in
+- **+** A2A and MCP support with Nacos integration for distributed agents
+- **−** Java only; needs JDK 17+ and Spring Boot 4.2.0
+- **−** Quick-start example needs a DashScope (Bailian) API key
+- **−** Admin visual platform lives in a separate repository
+- **−** Contact channels listed are DingTalk and WeChat only
 
-<sub>no GPU · Docker + Compose · Needs Node.js 22+, SQLite or PostgreSQL 15+, S3-compatible storage (optional), Docker (optional) · port 3000 · [Repo](https://github.com/oomol-lab/open-connector) · [📖 Docs ↗](https://oomol.com/docs/openconnector-self-hosting/) · [🌐 Site ↗](https://oomol.com/apps) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/open-connector/)</sub>
+<sub>no GPU · Needs JDK 17+, Spring Boot 4.2.0, DashScope API key (for the example), Nacos (for A2A and dynamic config) · Models: DashScope, OpenAI · port 8080 · [Repo](https://github.com/alibaba/spring-ai-alibaba) · [📖 Docs ↗](https://java2ai.com/docs/overview) · [🌐 Site ↗](https://java2ai.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/spring-ai-alibaba/)</sub>
 
 <a name="agentscope"></a>
-### #&#8288;30 [agentscope](https://github.com/agentscope-ai/agentscope) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (94) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 37k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;31 [agentscope](https://github.com/agentscope-ai/agentscope) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (94) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 38k · Apache-2.0 · Dec 2026</sub>
 
 **Python framework for building tool-using agents, with a FastAPI service and web UI.**
 
@@ -541,7 +560,7 @@ AgentScope 2.0 is a Python 3.11+ SDK for composing ReAct agents from a toolkit (
 <sub>no GPU · Needs Python 3.11+, pnpm (web UI), LLM provider API key or Ollama · Models: OpenAI, Anthropic, Gemini, DashScope, DeepSeek · [Repo](https://github.com/agentscope-ai/agentscope) · [📖 Docs ↗](https://docs.agentscope.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agentscope/)</sub>
 
 <a name="ego-lite"></a>
-### #&#8288;31 [ego-lite](https://github.com/citrolabs/ego-lite) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (90) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 27k · MIT · Dec 2026</sub>
+### #&#8288;32 [ego-lite](https://github.com/citrolabs/ego-lite) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 29k · MIT · Dec 2026</sub>
 
 **Desktop browser that AI agents drive through isolated per-agent Spaces.**
 
@@ -558,43 +577,25 @@ ego lite is a Chromium-based desktop browser for macOS and Windows that gives ea
 
 <sub>Needs Agent CLI (Claude Code, Codex, Cursor or custom), ego lite desktop browser app · Models: Model-agnostic; depends on the agent CLI · [Repo](https://github.com/citrolabs/ego-lite) · [📖 Docs ↗](https://lite.ego.app/document/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ego-lite/)</sub>
 
-<a name="agent-s"></a>
-### #&#8288;32 [agent-s](https://github.com/simular-ai/agent-s) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · Apache-2.0 · Dec 2026</sub>
+<a name="pipecat"></a>
+### #&#8288;33 [pipecat](https://github.com/pipecat-ai/pipecat) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · BSD-2-Clause · Dec 2026</sub>
 
-**Computer-use agent that clicks and types in desktop apps from plain-English tasks.**
+**Python framework for real-time voice and multimodal agent pipelines.**
 
-Agent S takes a plain-English task, reads the screen, and completes it by clicking, typing and scrolling in ordinary desktop and web apps on macOS, Windows and Linux. It ships as a Python library (gui-agents, current agent Agent S3) and as a macOS app for Apple Silicon with a Linux VM sandbox. Inference can run on-device through Ollama or go to hosted models such as OpenRouter.
+Pipecat is a Python framework that chains speech-to-text, LLM, text-to-speech and speech-to-speech services into streaming pipelines, using transports such as WebSockets and WebRTC. It also supports multi-agent setups with handoff, parallel fan-out and distributed workers, plus Pipecat Flows for structured conversations. Client SDKs, a CLI, a debugger and telephony examples surround the core library.
 
-- **+** Runs on macOS, Windows and Linux via the gui-agents Python library
-- **+** macOS app can run fully on-device with a Linux VM sandbox and local Ollama model
-- **+** Documents benchmark results: Agent S3 at 72.60% on OSWorld, with papers for each version
-- **+** Multiple agent generations (S1 to S4) kept in the repo with separate READMEs
-- **−** Desktop app is macOS only, requiring Apple Silicon and macOS 14 or later
-- **−** The production agent (Sai) and the Simular API are hosted services, not in this repo
-- **−** Versions are split across several subdirectories, so setup differs per agent
+- **+** Many pluggable providers: about 25 STT, 27 LLM and 35 TTS services listed
+- **+** Client SDKs for JavaScript, React, React Native, Swift, Kotlin, C++ and ESP32
+- **+** Telephony examples for Twilio, Telnyx, Plivo, Vonage, Genesys and Daily SIP
+- **+** Includes Pipecat Flows, a CLI, the Whisker debugger and the Tail terminal dashboard
+- **−** Most listed STT, LLM and TTS services are hosted APIs needing separate keys
+- **−** Library only: no ready-made end-user app or chat UI included
+- **−** CLI and skills steer production deployment toward Pipecat Cloud
 
-<sub>Needs Ollama (optional, for on-device inference), OpenRouter (optional, hosted inference), Linux VM sandbox (macOS app) · Models: Ollama local models, OpenRouter, Claude Code, DeepSeek, Qwen3.8-27B (Agent S4) · [Repo](https://github.com/simular-ai/agent-s) · [📖 Docs ↗](https://platform.simular.ai/documentation) · [🌐 Site ↗](https://www.simular.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agent-s/)</sub>
-
-<a name="spring-ai-alibaba"></a>
-### #&#8288;33 [spring-ai-alibaba](https://github.com/alibaba/spring-ai-alibaba) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · Apache-2.0 · Dec 2026</sub>
-
-**Java framework for multi-agent and graph workflow apps on Spring AI.**
-
-Spring AI Alibaba is a Java framework built on Spring Boot and Spring AI. It provides a ReactAgent framework, built-in multi-agent patterns (Sequential, Parallel, Routing, Loop) and a graph runtime with checkpointing and streaming. It also supports A2A through Nacos and MCP, and includes an embedded debugging Studio.
-
-- **+** Native Spring Boot and Spring AI integration via Maven BOMs and starters
-- **+** Graph runtime with persistence, streaming, nested graphs and Mermaid/PlantUML export
-- **+** ReactAgent has human approval, tool call limits and context compaction built in
-- **+** A2A and MCP support with Nacos integration for distributed agents
-- **−** Java only; needs JDK 17+ and Spring Boot 4.2.0
-- **−** Quick-start example needs a DashScope (Bailian) API key
-- **−** Admin visual platform lives in a separate repository
-- **−** Contact channels listed are DingTalk and WeChat only
-
-<sub>no GPU · Needs JDK 17+, Spring Boot 4.2.0, DashScope API key (for the example), Nacos (for A2A and dynamic config) · Models: DashScope, OpenAI · port 8080 · [Repo](https://github.com/alibaba/spring-ai-alibaba) · [📖 Docs ↗](https://java2ai.com/docs/overview) · [🌐 Site ↗](https://java2ai.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/spring-ai-alibaba/)</sub>
+<sub>GPU optional · Needs Python, STT, LLM and TTS provider APIs · Models: Ollama, OpenAI, Anthropic, Gemini, Whisper · [Repo](https://github.com/pipecat-ai/pipecat) · [📖 Docs ↗](https://docs.pipecat.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pipecat/)</sub>
 
 <a name="harness-sdk"></a>
-### #&#8288;34 [harness-sdk](https://github.com/strands-agents/harness-sdk) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.4k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;34 [harness-sdk](https://github.com/strands-agents/harness-sdk) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.5k · Apache-2.0 · Dec 2026</sub>
 
 **Python and TypeScript SDK for building agents with a built-in agent loop.**
 
@@ -630,7 +631,7 @@ ADK Go is Google's Agent Development Kit for Go, installed as the module google.
 <sub>Needs Go 1.26.10+ · Models: Gemini · [Repo](https://github.com/google/adk-go) · [📖 Docs ↗](https://google.github.io/adk-docs/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/adk-go/)</sub>
 
 <a name="open-multi-agent"></a>
-### #&#8288;36 [open-multi-agent](https://github.com/open-multi-agent/open-multi-agent) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.1k · MIT · Dec 2026</sub>
+### #&#8288;36 [open-multi-agent](https://github.com/open-multi-agent/open-multi-agent) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.1k · MIT · Dec 2026</sub>
 
 **TypeScript runtime for multi-agent teams with approval gates and offline run review.**
 
@@ -648,7 +649,7 @@ OMA is a TypeScript library that coordinates teams of agents. In runTeam(), one 
 <sub>no GPU · Needs Node.js 20+ · Models: Anthropic, OpenAI, Azure OpenAI, Bedrock, Gemini · [Repo](https://github.com/open-multi-agent/open-multi-agent) · [📖 Docs ↗](https://open-multi-agent.com/getting-started/introduction/?utm_source=github&utm_medium=readme) · [🌐 Site ↗](https://open-multi-agent.com/?utm_source=github&utm_medium=readme) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/open-multi-agent/)</sub>
 
 <a name="stagehand"></a>
-### #&#8288;37 [stagehand](https://github.com/browserbase/stagehand) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 26k · MIT · Dec 2026</sub>
+### #&#8288;37 [stagehand](https://github.com/browserbase/stagehand) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 26k · MIT · Dec 2026</sub>
 
 **Playwright-style SDK that drives browsers with act, observe and extract calls.**
 
@@ -666,7 +667,7 @@ Stagehand is an SDK for TypeScript, Python and Go that drives Chrome through Pla
 <sub>no GPU · Needs Chrome, LLM provider API key, Browserbase (optional) · Models: OpenAI (openai/gpt-5.4-mini in examples), Browserbase Model Gateway · [Repo](https://github.com/browserbase/stagehand) · [📖 Docs ↗](https://docs.stagehand.dev) · [🌐 Site ↗](https://stagehand.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/stagehand/)</sub>
 
 <a name="stickman-video-director"></a>
-### #&#8288;38 [stickman-video-director](https://github.com/kaomei/stickman-video-director) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Dec 2026</sub>
+### #&#8288;38 [stickman-video-director](https://github.com/kaomei/stickman-video-director) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · MIT · Dec 2026</sub>
 
 **Agent Skill that turns a topic or script into stickman explainer videos.**
 
@@ -684,7 +685,7 @@ An installable Skill for AI assistants (Codex, Claude Code, Cursor and similar) 
 <sub>Needs Codex, Claude Code, Cursor or similar coding agent, Google Flow, Runway, Luma or Kling (Director Mode), CapCut or Premiere (Director Mode editing) · [Repo](https://github.com/kaomei/stickman-video-director) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/stickman-video-director/)</sub>
 
 <a name="runanywhere-sdks"></a>
-### #&#8288;39 [runanywhere-sdks](https://github.com/runanywhereai/runanywhere-sdks) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · custom license · Nov 2026</sub>
+### #&#8288;39 [runanywhere-sdks](https://github.com/runanywhereai/runanywhere-sdks) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · custom license · Nov 2026</sub>
 
 **On-device LLM, speech, vision and RAG SDKs for mobile, web and desktop.**
 
@@ -702,7 +703,7 @@ Eight SDKs (Swift, Kotlin, Flutter, React Native, Web, Electron, Python, and the
 <sub>GPU optional · Models: GGUF, safetensors (MLX), ONNX, Core ML · port 8080 · [Repo](https://github.com/runanywhereai/runanywhere-sdks) · [📖 Docs ↗](https://docs.runanywhere.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/runanywhere-sdks/)</sub>
 
 <a name="flue"></a>
-### #&#8288;40 [flue](https://github.com/withastro/flue) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.7k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;40 [flue](https://github.com/withastro/flue) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.7k · Apache-2.0 · Dec 2026</sub>
 
 **TypeScript framework for building autonomous agents with sandboxes, skills and tools.**
 
@@ -719,25 +720,8 @@ Flue is a TypeScript agent harness where an agent is a function that composes a 
 
 <sub>no GPU · Needs Node.js, Postgres (optional persistence adapter) · Models: Anthropic (claude-sonnet-4-6 in example) · [Repo](https://github.com/withastro/flue) · [📖 Docs ↗](https://flueframework.com/docs/guide/building-agents/) · [🌐 Site ↗](https://flueframework.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/flue/)</sub>
 
-<a name="praisonai"></a>
-### #&#8288;41 [praisonai](https://github.com/mervinpraison/praisonai) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.9k · MIT · Dec 2026</sub>
-
-**Python multi-agent framework with bots, coding agent, MCP server and fine-tuning.**
-
-PraisonAI is a Python framework for building agents and multi-agent flows (AgentFlow, AgentTeam, YAML workflows) with memory, knowledge, tools and MCP. Companion packages add a Telegram/Discord/Slack/WhatsApp bot, a terminal coding agent, an MCP server for Cursor and Claude Desktop, and a fine-tuning tool. Agents run on cloud providers or local models via Ollama, vLLM or LM Studio, and tools can run in Docker, E2B, Modal and other sandboxes.
-
-- **+** Runs fully offline with Ollama, vLLM or LM Studio, no API key needed
-- **+** Flow patterns: route, parallel, loop, repeat, handoffs, also expressible in YAML
-- **+** Tools can execute in Docker, E2B, Modal, Daytona, Fly.io, SSH or subprocess
-- **+** Separate pip packages for core, bot, code, MCP and train; install only what you need
-- **−** Broad scope across many packages; the README spreads over several products
-- **−** Private AI handover for regulated teams is early access, via contact form
-- **−** Whole-agent run_on hosting is limited to some runtimes; e2b cannot host an agent loop
-
-<sub>GPU optional · Docker + Compose · Needs Ollama (optional, for local models), Docker (optional, for sandboxes) · Models: OpenAI, Anthropic, Ollama, vLLM, LM Studio · [Repo](https://github.com/mervinpraison/praisonai) · [📖 Docs ↗](https://praison.ai/docs) · [🌐 Site ↗](https://praison.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/praisonai/)</sub>
-
 <a name="ruby-llm"></a>
-### #&#8288;42 [ruby_llm](https://github.com/crmne/ruby_llm) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.5k · MIT · Dec 2026</sub>
+### #&#8288;41 [ruby_llm](https://github.com/crmne/ruby_llm) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.5k · MIT · Dec 2026</sub>
 
 **Ruby library for chat, tools, agents and evals across 23 LLM providers.**
 
@@ -754,8 +738,42 @@ RubyLLM is a Ruby gem with one API for chat, streaming, attachments, structured 
 
 <sub>no GPU · Docker · Needs Ruby, Provider API keys, Rails (optional) · Models: OpenAI, Anthropic, Gemini, VertexAI, Bedrock · [Repo](https://github.com/crmne/ruby_llm) · [📖 Docs ↗](https://rubyllm.com/getting-started/) · [🌐 Site ↗](https://rubyllm.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ruby-llm/)</sub>
 
+<a name="agent-s"></a>
+### #&#8288;42 [agent-s](https://github.com/simular-ai/agent-s) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · Apache-2.0 · Dec 2026</sub>
+
+**Computer-use agent that clicks and types in desktop apps from plain-English tasks.**
+
+Agent S takes a plain-English task, reads the screen, and completes it by clicking, typing and scrolling in ordinary desktop and web apps on macOS, Windows and Linux. It ships as a Python library (gui-agents, current agent Agent S3) and as a macOS app for Apple Silicon with a Linux VM sandbox. Inference can run on-device through Ollama or go to hosted models such as OpenRouter.
+
+- **+** Runs on macOS, Windows and Linux via the gui-agents Python library
+- **+** macOS app can run fully on-device with a Linux VM sandbox and local Ollama model
+- **+** Documents benchmark results: Agent S3 at 72.60% on OSWorld, with papers for each version
+- **+** Multiple agent generations (S1 to S4) kept in the repo with separate READMEs
+- **−** Desktop app is macOS only, requiring Apple Silicon and macOS 14 or later
+- **−** The production agent (Sai) and the Simular API are hosted services, not in this repo
+- **−** Versions are split across several subdirectories, so setup differs per agent
+
+<sub>Needs Ollama (optional, for on-device inference), OpenRouter (optional, hosted inference), Linux VM sandbox (macOS app) · Models: Ollama local models, OpenRouter, Claude Code, DeepSeek, Qwen3.8-27B (Agent S4) · [Repo](https://github.com/simular-ai/agent-s) · [📖 Docs ↗](https://platform.simular.ai/documentation) · [🌐 Site ↗](https://www.simular.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agent-s/)</sub>
+
+<a name="praisonai"></a>
+### #&#8288;43 [praisonai](https://github.com/mervinpraison/praisonai) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Dec 2026</sub>
+
+**Python multi-agent framework with bots, coding agent, MCP server and fine-tuning.**
+
+PraisonAI is a Python framework for building agents and multi-agent flows (AgentFlow, AgentTeam, YAML workflows) with memory, knowledge, tools and MCP. Companion packages add a Telegram/Discord/Slack/WhatsApp bot, a terminal coding agent, an MCP server for Cursor and Claude Desktop, and a fine-tuning tool. Agents run on cloud providers or local models via Ollama, vLLM or LM Studio, and tools can run in Docker, E2B, Modal and other sandboxes.
+
+- **+** Runs fully offline with Ollama, vLLM or LM Studio, no API key needed
+- **+** Flow patterns: route, parallel, loop, repeat, handoffs, also expressible in YAML
+- **+** Tools can execute in Docker, E2B, Modal, Daytona, Fly.io, SSH or subprocess
+- **+** Separate pip packages for core, bot, code, MCP and train; install only what you need
+- **−** Broad scope across many packages; the README spreads over several products
+- **−** Private AI handover for regulated teams is early access, via contact form
+- **−** Whole-agent run_on hosting is limited to some runtimes; e2b cannot host an agent loop
+
+<sub>GPU optional · Docker + Compose · Needs Ollama (optional, for local models), Docker (optional, for sandboxes) · Models: OpenAI, Anthropic, Ollama, vLLM, LM Studio · [Repo](https://github.com/mervinpraison/praisonai) · [📖 Docs ↗](https://praison.ai/docs) · [🌐 Site ↗](https://praison.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/praisonai/)</sub>
+
 <a name="dspy"></a>
-### #&#8288;43 [dspy](https://github.com/stanfordnlp/dspy) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 39k · MIT · Dec 2026</sub>
+### #&#8288;44 [dspy](https://github.com/stanfordnlp/dspy) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (94) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 40k · MIT · Dec 2026</sub>
 
 **Python framework for building LM programs and optimizing their prompts and weights.**
 
@@ -773,7 +791,7 @@ DSPy lets you write LM pipelines as modular Python code instead of hand-written 
 <sub>Needs Python, lm15 (bundled) · Models: provider LMs via bundled lm15 engines · [Repo](https://github.com/stanfordnlp/dspy) · [📖 Docs ↗](https://dspy.ai) · [🌐 Site ↗](https://dspy.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/dspy/)</sub>
 
 <a name="semantic-kernel"></a>
-### #&#8288;44 [semantic-kernel](https://github.com/microsoft/semantic-kernel) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 29k · MIT · Dec 2026</sub>
+### #&#8288;45 [semantic-kernel](https://github.com/microsoft/semantic-kernel) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 29k · MIT · Dec 2026</sub>
 
 **Model-agnostic SDK for building agents and plugins in C#, Python and Java.**
 
@@ -790,61 +808,26 @@ Semantic Kernel is a Microsoft SDK for building LLM agents and multi-agent syste
 
 <sub>no GPU · Needs OpenAI or Azure OpenAI API key, or a local model runtime · Models: OpenAI, Azure OpenAI, Hugging Face, NVIDIA, Ollama · [Repo](https://github.com/microsoft/semantic-kernel) · [📖 Docs ↗](https://learn.microsoft.com/en-us/semantic-kernel/get-started/quick-start-guide) · [🌐 Site ↗](https://aka.ms/sk/learn) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/semantic-kernel/)</sub>
 
-<a name="browseros"></a>
-### #&#8288;45 [browseros](https://github.com/browseros-ai/browseros) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · AGPL-3.0 · Dec 2026</sub>
+<a name="mobilerun"></a>
+### #&#8288;46 [mobilerun](https://github.com/droidrun/mobilerun) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · MIT · Dec 2026</sub>
 
-**Chromium fork that lets coding agents browse in your signed-in session.**
+**LLM agent framework that drives real Android and iOS devices.**
 
-BrowserOS neo is a Chromium-based desktop browser that exposes itself over MCP, so agents such as Claude Code, Codex, Cursor, VS Code and Zed can drive it with your real logins. Each agent gets its own tab group, sessions can be watched live or replayed, and pages are read as short text rather than screenshots. Sessions and history stay on your machine; anonymous usage events are sent unless turned off in Settings.
+Mobilerun runs LLM agents that operate Android and iOS devices by reading accessibility trees and screenshots, then tapping, swiping and typing. It is used through a `mobilerun run "<task>"` CLI, a terminal UI, Docker or a Python API, with an optional manager-executor reasoning mode and structured output. Local control goes through a Portal app on the device; a separate Mobilerun Cloud offers hosted phones.
 
-- **+** Works with any MCP agent; one-click setup for Claude Code, Codex, Cursor, OpenCode, VS Code, Zed
-- **+** Agents use logins imported from Chrome, avoiding the blank-profile sign-in problem
-- **+** Per-agent tab groups let several agents run while your own tabs stay untouched
-- **+** Live view, session replay, and a hand-off notification when an agent hits a login
-- **−** Benchmark figures are approximate and the full write-up is not yet published
-- **−** Agents act in your real accounts, so mistakes affect live data
-- **−** AGPL-3.0 license may limit use inside proprietary products
-- **−** Building the browser itself needs about 100 GB of disk
+- **+** Supports Android devices and emulators, iPhones over USB, and the iOS Simulator
+- **+** Works with OpenAI, Anthropic, Gemini, xAI, Ollama, DeepSeek, OpenRouter and OpenAI-compatible APIs
+- **+** Vision-only mode handles apps that expose no accessibility tree
+- **+** Traces with Arize Phoenix or Langfuse; custom tools and structured output
+- **−** Requires ADB, USB debugging and a Portal app installed on the device
+- **−** Python 3.14 is not supported; needs >=3.11,<3.14
+- **−** Hosted phones, scheduling and fleet features are in the Cloud product
+- **−** iOS real-device control depends on a separate mobilerun-ios component
 
-<sub>no GPU · Needs An MCP-capable agent such as Claude Code, Codex or Cursor · Models: Any MCP-capable agent · [Repo](https://github.com/browseros-ai/browseros) · [📖 Docs ↗](https://docs.browseros.com) · [🌐 Site ↗](https://www.browseros.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/browseros/)</sub>
-
-<a name="llm"></a>
-### #&#8288;46 [llm](https://github.com/simonw/llm) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · Apache-2.0 · Dec 2026</sub>
-
-**Command-line tool and Python library for prompting local and hosted LLMs.**
-
-LLM is a Python CLI and library that sends prompts to OpenAI, Anthropic, Gemini and other models, including local ones installed through plugins. It logs prompts and responses to SQLite and supports attachments, tools, schema-based structured extraction, templates, fragments and embeddings. Providers such as Gemini, Anthropic and Ollama are added through plugins like llm-gemini, llm-anthropic and llm-ollama.
-
-- **+** Logs prompts and responses to SQLite, with a setting to turn logging off
-- **+** Plugins add remote providers, local models, tools, fragments and embedding models
-- **+** Installs with pip, pipx, uv or Homebrew; uvx runs it without installing
-- **+** Talks to any OpenAI-compatible endpoint, such as LM Studio, with one command
-- **−** Anthropic, Gemini and Ollama access each need a separate plugin installed
-- **−** Terminal and Python API only; no web UI in the main package
-- **−** Local inference relies on plugins or external servers such as Ollama
-- **−** Homebrew install carries a documented warning about PyTorch-based plugins
-
-<sub>Needs Python, SQLite, provider API key or local model plugin · Models: OpenAI, Anthropic (plugin), Gemini (plugin), Ollama (plugin), OpenAI-compatible endpoints · [Repo](https://github.com/simonw/llm) · [▶️ Demo ↗](https://www.youtube.com/watch?v=QUXQNi6jQ30) · [📖 Docs ↗](https://llm.datasette.io/en/stable/) · [🌐 Site ↗](https://llm.datasette.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/llm/)</sub>
-
-<a name="tambo"></a>
-### #&#8288;47 [tambo](https://github.com/tambo-ai/tambo) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: fair (68) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Oct 2026</sub>
-
-**React toolkit where an agent picks and renders your components.**
-
-Tambo is a React SDK plus backend for generative UI. You register components with Zod schemas, and the agent chooses one and streams its props to it. The backend runs the LLM loop and conversation state, supports MCP servers and browser-side tools, and works with OpenAI, Anthropic, Gemini, Mistral, Cerebras or OpenAI-compatible providers. Tambo Cloud shuts down October 31, 2026, so new use means self-hosting.
-
-- **+** Zod-schema components become LLM tool definitions; props stream to the UI
-- **+** Supports MCP tools, prompts, elicitations and sampling
-- **+** Browser-side local tools can touch the DOM or React state
-- **+** SDK and backend are MIT; some workspaces such as apps/api are Apache-2.0
-- **−** Hosted Tambo Cloud closes October 31, 2026; user data is deleted November 30
-- **−** New signups are closed, and the team has moved on to a different product
-- **−** React only; no other frontend frameworks are mentioned
-
-<sub>no GPU · Compose · Needs LLM provider API key · Models: OpenAI, Anthropic, Google Gemini, Mistral, Cerebras · [Repo](https://github.com/tambo-ai/tambo) · [📖 Docs ↗](https://docs.tambo.co) · [🌐 Site ↗](https://tambo.co) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/tambo/)</sub>
+<sub>no GPU · Docker · Needs ADB, Mobilerun Portal app, mobilerun-ios (iPhone), LLM provider API or Ollama · Models: OpenAI, Anthropic, Gemini, xAI, Ollama · [Repo](https://github.com/droidrun/mobilerun) · [📖 Docs ↗](https://docs.mobilerun.ai) · [🌐 Site ↗](https://mobilerun.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mobilerun/)</sub>
 
 <a name="rig"></a>
-### #&#8288;48 [rig](https://github.com/0xplaygrounds/rig) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.4k · MIT · Dec 2026</sub>
+### #&#8288;47 [rig](https://github.com/0xplaygrounds/rig) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.5k · MIT · Dec 2026</sub>
 
 **Rust library for LLM apps, plus a terminal coding agent.**
 
@@ -862,7 +845,7 @@ Rig is a Rust library that puts over 20 model providers and a dozen vector store
 <sub>GPU optional · Needs Rust 1.97.1+ (coding agent), Provider API key such as OPENAI_API_KEY · Models: OpenAI, 20+ providers, AWS Bedrock, Vertex AI, Gemini gRPC · [Repo](https://github.com/0xplaygrounds/rig) · [📖 Docs ↗](https://docs.rs/rig) · [🌐 Site ↗](https://rig.rs/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/rig/)</sub>
 
 <a name="flowgram-ai"></a>
-### #&#8288;49 [flowgram.ai](https://github.com/bytedance/flowgram.ai) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.6k · MIT · Nov 2026</sub>
+### #&#8288;48 [flowgram.ai](https://github.com/bytedance/flowgram.ai) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.7k · MIT · Dec 2026</sub>
 
 **TypeScript toolkit for embedding visual workflow editors in your own product.**
 
@@ -879,7 +862,7 @@ FlowGram is a set of TypeScript packages for building a node-based workflow edit
 <sub>no GPU · Needs Node.js, npm · port 3000 · [Repo](https://github.com/bytedance/flowgram.ai) · [▶️ Demo ↗](https://codesandbox.io/p/github/louisyoungx/flowgram-demo/main) · [📖 Docs ↗](https://flowgram.ai/guide/getting-started/introduction.html) · [🌐 Site ↗](https://flowgram.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/flowgram-ai/)</sub>
 
 <a name="eve"></a>
-### #&#8288;50 [vercel/eve](https://github.com/vercel/eve) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.3k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;49 [vercel/eve](https://github.com/vercel/eve) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.3k · Apache-2.0 · Dec 2026</sub>
 
 **TypeScript framework for durable agents defined as files in an agent/ directory.**
 
@@ -897,7 +880,7 @@ eve is a TypeScript framework where an agent is defined by a conventional direct
 <sub>no GPU · Needs Node.js and npm, Vercel AI Gateway, Vercel project (for Web Chat and deploy) · Models: AI Gateway model IDs (e.g. openai/gpt-5.6-terra) · [Repo](https://github.com/vercel/eve) · [📖 Docs ↗](https://eve.dev/docs) · [🌐 Site ↗](https://eve.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/eve/)</sub>
 
 <a name="langchainjs"></a>
-### #&#8288;51 [langchainjs](https://github.com/langchain-ai/langchainjs) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · MIT · Dec 2026</sub>
+### #&#8288;50 [langchainjs](https://github.com/langchain-ai/langchainjs) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · MIT · Dec 2026</sub>
 
 **TypeScript framework for building LLM apps and agents with swappable model integrations.**
 
@@ -915,7 +898,7 @@ LangChain.js is a TypeScript library that gives agents, chat models, embeddings,
 <sub>no GPU · Needs Node.js 20/22/24 or Deno/Bun, LLM provider API · Models: Multiple providers via integrations · [Repo](https://github.com/langchain-ai/langchainjs) · [📖 Docs ↗](https://docs.langchain.com/oss/javascript/langchain/overview) · [🌐 Site ↗](https://www.langchain.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/langchainjs/)</sub>
 
 <a name="instructor"></a>
-### #&#8288;52 [instructor](https://github.com/567-labs/instructor) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: widely used (80) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · MIT · Nov 2026</sub>
+### #&#8288;51 [instructor](https://github.com/567-labs/instructor) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: widely used (80) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · MIT · Nov 2026</sub>
 
 **Python library that returns Pydantic-validated structured output from LLM calls.**
 
@@ -932,8 +915,43 @@ Instructor wraps LLM provider clients so a chat completion call takes a Pydantic
 
 <sub>no GPU · Needs Pydantic, LLM provider API or local Ollama · Models: OpenAI, Anthropic, Google, Groq, Ollama · [Repo](https://github.com/567-labs/instructor) · [📖 Docs ↗](https://python.useinstructor.com) · [🌐 Site ↗](https://python.useinstructor.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/instructor/)</sub>
 
+<a name="llm"></a>
+### #&#8288;52 [llm](https://github.com/simonw/llm) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · Apache-2.0 · Dec 2026</sub>
+
+**Command-line tool and Python library for prompting local and hosted LLMs.**
+
+LLM is a Python CLI and library that sends prompts to OpenAI, Anthropic, Gemini and other models, including local ones installed through plugins. It logs prompts and responses to SQLite and supports attachments, tools, schema-based structured extraction, templates, fragments and embeddings. Providers such as Gemini, Anthropic and Ollama are added through plugins like llm-gemini, llm-anthropic and llm-ollama.
+
+- **+** Logs prompts and responses to SQLite, with a setting to turn logging off
+- **+** Plugins add remote providers, local models, tools, fragments and embedding models
+- **+** Installs with pip, pipx, uv or Homebrew; uvx runs it without installing
+- **+** Talks to any OpenAI-compatible endpoint, such as LM Studio, with one command
+- **−** Anthropic, Gemini and Ollama access each need a separate plugin installed
+- **−** Terminal and Python API only; no web UI in the main package
+- **−** Local inference relies on plugins or external servers such as Ollama
+- **−** Homebrew install carries a documented warning about PyTorch-based plugins
+
+<sub>Needs Python, SQLite, provider API key or local model plugin · Models: OpenAI, Anthropic (plugin), Gemini (plugin), Ollama (plugin), OpenAI-compatible endpoints · [Repo](https://github.com/simonw/llm) · [▶️ Demo ↗](https://www.youtube.com/watch?v=QUXQNi6jQ30) · [📖 Docs ↗](https://llm.datasette.io/en/stable/) · [🌐 Site ↗](https://llm.datasette.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/llm/)</sub>
+
+<a name="tambo"></a>
+### #&#8288;53 [tambo](https://github.com/tambo-ai/tambo) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: fair (66) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Oct 2026</sub>
+
+**React toolkit where an agent picks and renders your components.**
+
+Tambo is a React SDK plus backend for generative UI. You register components with Zod schemas, and the agent chooses one and streams its props to it. The backend runs the LLM loop and conversation state, supports MCP servers and browser-side tools, and works with OpenAI, Anthropic, Gemini, Mistral, Cerebras or OpenAI-compatible providers. Tambo Cloud shuts down October 31, 2026, so new use means self-hosting.
+
+- **+** Zod-schema components become LLM tool definitions; props stream to the UI
+- **+** Supports MCP tools, prompts, elicitations and sampling
+- **+** Browser-side local tools can touch the DOM or React state
+- **+** SDK and backend are MIT; some workspaces such as apps/api are Apache-2.0
+- **−** Hosted Tambo Cloud closes October 31, 2026; user data is deleted November 30
+- **−** New signups are closed, and the team has moved on to a different product
+- **−** React only; no other frontend frameworks are mentioned
+
+<sub>no GPU · Compose · Needs LLM provider API key · Models: OpenAI, Anthropic, Google Gemini, Mistral, Cerebras · [Repo](https://github.com/tambo-ai/tambo) · [📖 Docs ↗](https://docs.tambo.co) · [🌐 Site ↗](https://tambo.co) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/tambo/)</sub>
+
 <a name="agentscope-java"></a>
-### #&#8288;53 [agentscope-java](https://github.com/agentscope-ai/agentscope-java) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.6k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;54 [agentscope-java](https://github.com/agentscope-ai/agentscope-java) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.7k · Apache-2.0 · Dec 2026</sub>
 
 **Java framework for building multi-tenant agents with sandboxes and tool approvals.**
 
@@ -951,7 +969,7 @@ AgentScope Java 2.0 is a JDK 17+ library for building agents on a ReAct core. It
 <sub>no GPU · Needs JDK 17+, Maven, Redis (optional), MySQL (optional), PostgreSQL (optional), Docker or Kubernetes (optional sandbox) · Models: DashScope, OpenAI, Anthropic, Gemini, Ollama · [Repo](https://github.com/agentscope-ai/agentscope-java) · [📖 Docs ↗](https://java.agentscope.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agentscope-java/)</sub>
 
 <a name="openai-agents-js"></a>
-### #&#8288;54 [openai-agents-js](https://github.com/openai/openai-agents-js) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: known (48) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.1k · MIT · Dec 2026</sub>
+### #&#8288;55 [openai-agents-js](https://github.com/openai/openai-agents-js) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: known (48) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.1k · MIT · Dec 2026</sub>
 
 **TypeScript SDK for multi-agent workflows with handoffs, guardrails and tracing.**
 
@@ -969,7 +987,7 @@ OpenAI's TypeScript SDK for building agents in code. It covers text agents, sand
 <sub>no GPU · Needs Node.js 22+, zod, OPENAI_API_KEY · Models: OpenAI APIs, other providers (unspecified) · [Repo](https://github.com/openai/openai-agents-js) · [📖 Docs ↗](https://openai.github.io/openai-agents-js) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openai-agents-js/)</sub>
 
 <a name="llama-index"></a>
-### #&#8288;55 [llama_index](https://github.com/run-llama/llama_index) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: fair (69) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 53k · MIT · Dec 2026</sub>
+### #&#8288;56 [llama_index](https://github.com/run-llama/llama_index) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: fair (69) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 53k · MIT · Dec 2026</sub>
 
 **Python framework for RAG and agent apps over your own data.**
 
@@ -987,7 +1005,7 @@ LlamaIndex is a Python toolkit that loads data from files, APIs and SQL, builds 
 <sub>GPU optional · Needs Python, LLM provider API key or local Ollama, LlamaParse account (optional) · Models: OpenAI, Ollama, Hugging Face embeddings · [Repo](https://github.com/run-llama/llama_index) · [📖 Docs ↗](https://developers.llamaindex.ai/python/framework/) · [🌐 Site ↗](https://llamaindex.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/llama-index/)</sub>
 
 <a name="openui"></a>
-### #&#8288;56 [thesysdev/openui](https://github.com/thesysdev/openui) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 22k · MIT · Dec 2026</sub>
+### #&#8288;57 [thesysdev/openui](https://github.com/thesysdev/openui) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: fair (77) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 25k · MIT · Dec 2026</sub>
 
 **Generative UI framework that streams model-written UI via a compact language.**
 
@@ -1005,7 +1023,7 @@ OpenUI defines OpenUI Lang, a compact streaming-first language that models emit 
 <sub>no GPU · Needs Node.js, LLM provider · Models: unknown · [Repo](https://github.com/thesysdev/openui) · [▶️ Demo ↗](https://www.openui.com/playground) · [📖 Docs ↗](https://openui.com) · [🌐 Site ↗](https://www.openui.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openui/)</sub>
 
 <a name="ten-framework"></a>
-### #&#8288;57 [ten-framework](https://github.com/ten-framework/ten-framework) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · custom license · Dec 2026</sub>
+### #&#8288;58 [ten-framework](https://github.com/ten-framework/ten-framework) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · custom license · Dec 2026</sub>
 
 **Framework for building real-time voice and multimodal conversational agents.**
 
@@ -1022,26 +1040,8 @@ TEN is a framework for real-time multimodal conversational agents, built from ex
 
 <sub>RAM ≥ 4 GB · no GPU · Needs Docker, Node.js 18, Agora App ID and Certificate, OpenAI API key, Deepgram API key, ElevenLabs API key · Models: OpenAI, Deepgram, ElevenLabs · port 3000 · [Repo](https://github.com/ten-framework/ten-framework) · [📖 Docs ↗](https://theten.ai/docs) · [🌐 Site ↗](https://theten.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ten-framework/)</sub>
 
-<a name="paperspine"></a>
-### #&#8288;58 [paperspine](https://github.com/wubing2023/paperspine) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.6k · MIT · Dec 2026</sub>
-
-**Agent skill that drafts research papers with analysis, figures and review.**
-
-PaperSpine is a set of agent Skills, invoked as $paper-spine in a chat host such as Codex, that take a research question, data or a draft and produce an editable manuscript with analysis code, vector figures and review notes. It ships as a full-workflow Skill, a pack of five stage Skills, and an optional Windows x64 web workbench. A Python 3.12+ install manager verifies ZIPs by SHA-256.
-
-- **+** Five stage Skills can be called separately, e.g. followwriting to revise one section
-- **+** Example papers ship with public data, analysis code and editable source ZIPs
-- **+** Install manager checks SHA-256 and supports update, rollback and uninstall
-- **+** Review step saves critique and figures with the manuscript, plus a record of changes
-- **−** Current release is a V6 beta (6.0.0-beta.2)
-- **−** Web workbench is Windows x64 only and requires the Codex CLI
-- **−** Needs a host agent and model; no standalone model support is documented
-- **−** Example papers were all produced with GPT-6.1 Sol; other hosts are not shown
-
-<sub>Needs Python 3.12+, Codex CLI (web workbench), agent host such as Codex · Models: GPT-6.1 Sol (used in example runs) · [Repo](https://github.com/wubing2023/paperspine) · [📖 Docs ↗](https://wubing2023.github.io/PaperSpine/v6/llms.txt) · [🌐 Site ↗](https://wubing2023.github.io/PaperSpine/v6/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/paperspine/)</sub>
-
 <a name="voltagent"></a>
-### #&#8288;59 [voltagent](https://github.com/voltagent/voltagent) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: fair (64) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Dec 2026</sub>
+### #&#8288;59 [voltagent](https://github.com/voltagent/voltagent) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: fair (65) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Dec 2026</sub>
 
 **TypeScript framework for building multi-agent apps, with a companion observability console.**
 
@@ -1058,41 +1058,41 @@ VoltAgent is an MIT-licensed TypeScript framework for defining agents with tools
 
 <sub>no GPU · Needs Node.js, LLM provider API key (e.g. OpenAI), VoltOps Console (optional, cloud or self-hosted) · Models: OpenAI, Anthropic, Google, other providers via AI SDK · port 3141 · [Repo](https://github.com/voltagent/voltagent) · [▶️ Demo ↗](https://console.voltagent.dev/demo) · [📖 Docs ↗](https://voltagent.dev/docs/) · [🌐 Site ↗](https://voltagent.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/voltagent/)</sub>
 
-<a name="copilot-sdk"></a>
-### #&#8288;60 [copilot-sdk](https://github.com/github/copilot-sdk) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Dec 2026</sub>
+<a name="genkit"></a>
+### #&#8288;60 [genkit](https://github.com/genkit-ai/genkit) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.7k · Apache-2.0 · Dec 2026</sub>
 
-**SDKs that embed the GitHub Copilot CLI agent runtime in your own apps.**
+**Multi-language SDK for building LLM flows, tools and agents, with a local dev UI.**
 
-Official SDKs for Python, TypeScript, Go, .NET, Java and Rust that drive the Copilot CLI agent runtime over JSON-RPC, so an application can run planning, tool calls and file edits without building its own orchestration. Custom agents, skills and tools can be defined, and an experimental in-process transport loads the native runtime through a C ABI instead of spawning the CLI. Requires a Copilot subscription unless you use BYOK with your own provider keys.
+Genkit is a framework from Google's Firebase team for adding model calls, structured output, tool calling, RAG and multi-step flows to server-side apps. It has SDKs for JavaScript/TypeScript and Go (production-ready), Python (Beta) and Dart (Preview), with plugins for Google, OpenAI, Anthropic and Ollama. A local CLI and Developer UI run flows, show execution traces and review evaluations.
 
-- **+** Six official language SDKs: Node.js, Python, Go, .NET, Java, Rust
-- **+** Node.js, .NET and Rust bundle the CLI; Python downloads it on first use
-- **+** BYOK mode supports OpenAI, Microsoft Foundry and Anthropic keys without GitHub auth
-- **+** Per-SDK permission handler lets the app approve or deny tool calls
-- **−** Standard use needs a GitHub Copilot subscription; usage counts against Copilot allowance
-- **−** Go and Java do not bundle the CLI; it must be embedded or installed manually
-- **−** BYOK is key-only; Entra ID and managed identities are not supported
-- **−** In-process transport is experimental; elicitation schema handling differs across languages
+- **+** Same API across TypeScript, Go, Python and Dart SDKs
+- **+** Local Developer UI with playgrounds, execution traces and evaluation results
+- **+** Provider plugins for Google, OpenAI, Anthropic and Ollama behind one interface
+- **+** Deploys to Firebase, Cloud Run or any host that runs the chosen language
+- **−** Python is Beta and Dart is Preview; only JS/TS and Go are production-ready
+- **−** Production monitoring dashboard is described in the Firebase console, tying it to Google
+- **−** Anthropic plugin is linked from a third-party docs site, not the main docs
+- **−** Library only: no hosted UI, user accounts or ready-made agent app
 
-<sub>no GPU · Needs GitHub Copilot CLI, GitHub Copilot subscription or BYOK API key · Models: Models available via Copilot CLI, BYOK: OpenAI, BYOK: Microsoft Foundry, BYOK: Anthropic · [Repo](https://github.com/github/copilot-sdk) · [📖 Docs ↗](https://github.com/github/copilot-sdk/blob/main/docs/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/copilot-sdk/)</sub>
+<sub>no GPU · Needs Model provider API key (e.g. Google, OpenAI, Anthropic) or local Ollama · Models: Google Gemini, OpenAI, Anthropic, Ollama, Vertex AI · [Repo](https://github.com/genkit-ai/genkit) · [▶️ Demo ↗](https://examples.genkit.dev) · [📖 Docs ↗](https://genkit.dev/docs/js/get-started/) · [🌐 Site ↗](https://genkit.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/genkit/)</sub>
 
-<a name="mobilerun"></a>
-### #&#8288;61 [mobilerun](https://github.com/droidrun/mobilerun) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · MIT · Dec 2026</sub>
+<a name="paperspine"></a>
+### #&#8288;61 [paperspine](https://github.com/wubing2023/paperspine) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.6k · MIT · Dec 2026</sub>
 
-**LLM agent framework that drives real Android and iOS devices.**
+**Agent skill that drafts research papers with analysis, figures and review.**
 
-Mobilerun runs LLM agents that operate Android and iOS devices by reading accessibility trees and screenshots, then tapping, swiping and typing. It is used through a `mobilerun run "<task>"` CLI, a terminal UI, Docker or a Python API, with an optional manager-executor reasoning mode and structured output. Local control goes through a Portal app on the device; a separate Mobilerun Cloud offers hosted phones.
+PaperSpine is a set of agent Skills, invoked as $paper-spine in a chat host such as Codex, that take a research question, data or a draft and produce an editable manuscript with analysis code, vector figures and review notes. It ships as a full-workflow Skill, a pack of five stage Skills, and an optional Windows x64 web workbench. A Python 3.12+ install manager verifies ZIPs by SHA-256.
 
-- **+** Supports Android devices and emulators, iPhones over USB, and the iOS Simulator
-- **+** Works with OpenAI, Anthropic, Gemini, xAI, Ollama, DeepSeek, OpenRouter and OpenAI-compatible APIs
-- **+** Vision-only mode handles apps that expose no accessibility tree
-- **+** Traces with Arize Phoenix or Langfuse; custom tools and structured output
-- **−** Requires ADB, USB debugging and a Portal app installed on the device
-- **−** Python 3.14 is not supported; needs >=3.11,<3.14
-- **−** Hosted phones, scheduling and fleet features are in the Cloud product
-- **−** iOS real-device control depends on a separate mobilerun-ios component
+- **+** Five stage Skills can be called separately, e.g. followwriting to revise one section
+- **+** Example papers ship with public data, analysis code and editable source ZIPs
+- **+** Install manager checks SHA-256 and supports update, rollback and uninstall
+- **+** Review step saves critique and figures with the manuscript, plus a record of changes
+- **−** Current release is a V6 beta (6.0.0-beta.2)
+- **−** Web workbench is Windows x64 only and requires the Codex CLI
+- **−** Needs a host agent and model; no standalone model support is documented
+- **−** Example papers were all produced with GPT-6.1 Sol; other hosts are not shown
 
-<sub>no GPU · Docker · Needs ADB, Mobilerun Portal app, mobilerun-ios (iPhone), LLM provider API or Ollama · Models: OpenAI, Anthropic, Gemini, xAI, Ollama · [Repo](https://github.com/droidrun/mobilerun) · [📖 Docs ↗](https://docs.mobilerun.ai) · [🌐 Site ↗](https://mobilerun.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mobilerun/)</sub>
+<sub>Needs Python 3.12+, Codex CLI (web workbench), agent host such as Codex · Models: GPT-6.1 Sol (used in example runs) · [Repo](https://github.com/wubing2023/paperspine) · [📖 Docs ↗](https://wubing2023.github.io/PaperSpine/v6/llms.txt) · [🌐 Site ↗](https://wubing2023.github.io/PaperSpine/v6/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/paperspine/)</sub>
 
 <a name="aurelio-labs-semantic-router"></a>
 ### #&#8288;62 [aurelio-labs/semantic-router](https://github.com/aurelio-labs/semantic-router) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: known (48) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.1k · MIT · Dec 2026</sub>
@@ -1112,42 +1112,26 @@ Semantic Router is a Python library that decides which predefined route a user m
 
 <sub>Compose · Needs Pinecone (optional), Qdrant (optional), Postgres (optional) · Models: FastEmbed (BAAI/bge-small-en-v1.5), OpenAI embeddings, Cohere embeddings, Hugging Face encoders, TypeSafe Jev, Laya, Von decision models · [Repo](https://github.com/aurelio-labs/semantic-router) · [📖 Docs ↗](https://docs.aurelio.ai/docs/semantic-router/v1/get-started/introduction) · [🌐 Site ↗](https://aurelio.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/aurelio-labs-semantic-router/)</sub>
 
-<a name="langchain4j"></a>
-### #&#8288;63 [langchain4j](https://github.com/langchain4j/langchain4j) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · Apache-2.0 · Dec 2026</sub>
+<a name="copilot-sdk"></a>
+### #&#8288;63 [copilot-sdk](https://github.com/github/copilot-sdk) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Dec 2026</sub>
 
-**Java library for building LLM apps and agents with tools, RAG and memory.**
+**SDKs that embed the GitHub Copilot CLI agent runtime in your own apps.**
 
-LangChain4j is a Java library (Java 17+) that wraps 20+ LLM providers and 40+ embedding stores behind one API. You declare an AI Service as a Java interface and it handles tool calls, chat memory, RAG, structured outputs, guardrails and agent workflows. It integrates with Quarkus, Spring Boot, Helidon, Micronaut and Jakarta EE. It is independent of the Python LangChain.
+Official SDKs for Python, TypeScript, Go, .NET, Java and Rust that drive the Copilot CLI agent runtime over JSON-RPC, so an application can run planning, tool calls and file edits without building its own orchestration. Custom agents, skills and tools can be defined, and an experimental in-process transport loads the native runtime through a C ABI instead of spawning the CLI. Requires a Copilot subscription unless you use BYOK with your own provider keys.
 
-- **+** Interface-based AI Services with annotated tools and typed structured outputs, in plain Java
-- **+** 20+ LLM providers and 40+ vector stores behind one API
-- **+** Official integrations for Quarkus, Spring Boot, Helidon, Micronaut and Jakarta EE
-- **+** Includes MCP, A2A, guardrails, observability and mock-model testing support
-- **−** JVM only: Java 17 or newer, with Kotlin coroutine support as the one other language
-- **−** Modules marked -beta and @Experimental APIs can change between releases
-- **−** Minor releases about every three weeks, so version alignment through the BOM is needed
-- **−** Feature support such as tool calling and multimodal input varies by provider integration
+- **+** Six official language SDKs: Node.js, Python, Go, .NET, Java, Rust
+- **+** Node.js, .NET and Rust bundle the CLI; Python downloads it on first use
+- **+** BYOK mode supports OpenAI, Microsoft Foundry and Anthropic keys without GitHub auth
+- **+** Per-SDK permission handler lets the app approve or deny tool calls
+- **−** Standard use needs a GitHub Copilot subscription; usage counts against Copilot allowance
+- **−** Go and Java do not bundle the CLI; it must be embedded or installed manually
+- **−** BYOK is key-only; Entra ID and managed identities are not supported
+- **−** In-process transport is experimental; elicitation schema handling differs across languages
 
-<sub>no GPU · Needs Java 17+, Maven or Gradle, LLM provider API or local model such as Ollama · Models: OpenAI, Anthropic, Google Gemini, Amazon Bedrock, Azure OpenAI · [Repo](https://github.com/langchain4j/langchain4j) · [▶️ Demo ↗](https://chat.langchain4j.dev/) · [📖 Docs ↗](https://docs.langchain4j.dev/get-started) · [🌐 Site ↗](https://docs.langchain4j.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/langchain4j/)</sub>
-
-<a name="langchaingo"></a>
-### #&#8288;64 [langchaingo](https://github.com/tmc/langchaingo) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.8k · MIT · Dec 2026</sub>
-
-**Go port of LangChain for building LLM applications.**
-
-LangChainGo is the Go implementation of LangChain, a library for composing LLM calls in Go programs. The README shows an OpenAI example using the llms package and points to a docs site, a pkg.go.dev reference and an examples directory. Provider, vector store and feature coverage are not listed in the README.
-
-- **+** Native Go library that compiles into your service binary
-- **+** MIT license with a docs site, API reference and examples directory
-- **+** Common llms interface across providers, shown with OpenAI in the README
-- **+** Linked blog posts cover Gemini and Ollama usage from Go
-- **−** README says development is moving to a community effort and seeks maintainers
-- **−** README shows only a basic completion example, no agents or RAG
-
-<sub>no GPU · Needs Go toolchain, LLM provider API (e.g. OpenAI) · Models: OpenAI, Gemini, Ollama · [Repo](https://github.com/tmc/langchaingo) · [📖 Docs ↗](https://tmc.github.io/langchaingo/docs/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/langchaingo/)</sub>
+<sub>no GPU · Needs GitHub Copilot CLI, GitHub Copilot subscription or BYOK API key · Models: Models available via Copilot CLI, BYOK: OpenAI, BYOK: Microsoft Foundry, BYOK: Anthropic · [Repo](https://github.com/github/copilot-sdk) · [📖 Docs ↗](https://github.com/github/copilot-sdk/blob/main/docs/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/copilot-sdk/)</sub>
 
 <a name="spring-ai"></a>
-### #&#8288;65 [spring-ai](https://github.com/spring-projects/spring-ai) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.7k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;64 [spring-ai](https://github.com/spring-projects/spring-ai) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.8k · Apache-2.0 · Dec 2026</sub>
 
 **Spring-style Java API for chat models, embeddings, vector stores and tool calling.**
 
@@ -1164,26 +1148,8 @@ Spring AI is a Java library that gives Spring Boot applications a portable API o
 
 <sub>no GPU · Needs Spring Boot, Maven, Model provider API or local runtime such as Ollama, Optional vector store · Models: Anthropic, OpenAI, Amazon Bedrock, Google, Ollama · [Repo](https://github.com/spring-projects/spring-ai) · [📖 Docs ↗](https://docs.spring.io/spring-ai/reference/getting-started.html) · [🌐 Site ↗](https://docs.spring.io/spring-ai/reference/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/spring-ai/)</sub>
 
-<a name="genkit"></a>
-### #&#8288;66 [genkit](https://github.com/genkit-ai/genkit) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.7k · Apache-2.0 · Dec 2026</sub>
-
-**Multi-language SDK for building LLM flows, tools and agents, with a local dev UI.**
-
-Genkit is a framework from Google's Firebase team for adding model calls, structured output, tool calling, RAG and multi-step flows to server-side apps. It has SDKs for JavaScript/TypeScript and Go (production-ready), Python (Beta) and Dart (Preview), with plugins for Google, OpenAI, Anthropic and Ollama. A local CLI and Developer UI run flows, show execution traces and review evaluations.
-
-- **+** Same API across TypeScript, Go, Python and Dart SDKs
-- **+** Local Developer UI with playgrounds, execution traces and evaluation results
-- **+** Provider plugins for Google, OpenAI, Anthropic and Ollama behind one interface
-- **+** Deploys to Firebase, Cloud Run or any host that runs the chosen language
-- **−** Python is Beta and Dart is Preview; only JS/TS and Go are production-ready
-- **−** Production monitoring dashboard is described in the Firebase console, tying it to Google
-- **−** Anthropic plugin is linked from a third-party docs site, not the main docs
-- **−** Library only: no hosted UI, user accounts or ready-made agent app
-
-<sub>no GPU · Needs Model provider API key (e.g. Google, OpenAI, Anthropic) or local Ollama · Models: Google Gemini, OpenAI, Anthropic, Ollama, Vertex AI · [Repo](https://github.com/genkit-ai/genkit) · [▶️ Demo ↗](https://examples.genkit.dev) · [📖 Docs ↗](https://genkit.dev/docs/js/get-started/) · [🌐 Site ↗](https://genkit.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/genkit/)</sub>
-
 <a name="atomic-agents"></a>
-### #&#8288;67 [atomic-agents](https://github.com/eigenwise/atomic-agents) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (61) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.4k · MIT · Nov 2026</sub>
+### #&#8288;65 [atomic-agents](https://github.com/eigenwise/atomic-agents) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (61) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.4k · MIT · Dec 2026</sub>
 
 **Python framework for building agents from typed Pydantic input and output schemas.**
 
@@ -1201,7 +1167,7 @@ Atomic Agents is a Python library for composing LLM agents and tools from small 
 <sub>no GPU · Needs Instructor, Pydantic, LLM provider API or local model server · Models: OpenAI, Anthropic, Gemini, Groq, Ollama · [Repo](https://github.com/eigenwise/atomic-agents) · [📖 Docs ↗](https://eigenwise.github.io/atomic-agents/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/atomic-agents/)</sub>
 
 <a name="go-sdk"></a>
-### #&#8288;68 [go-sdk](https://github.com/modelcontextprotocol/go-sdk) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.5k · custom license · Dec 2026</sub>
+### #&#8288;66 [go-sdk](https://github.com/modelcontextprotocol/go-sdk) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.5k · custom license · Dec 2026</sub>
 
 **Official Go SDK for building MCP clients and servers.**
 
@@ -1219,7 +1185,7 @@ Go implementation of the Model Context Protocol, maintained under the modelconte
 <sub>no GPU · Needs Go · [Repo](https://github.com/modelcontextprotocol/go-sdk) · [📖 Docs ↗](https://pkg.go.dev/github.com/modelcontextprotocol/go-sdk/mcp) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/go-sdk/)</sub>
 
 <a name="dimos"></a>
-### #&#8288;69 [dimos](https://github.com/dimensionalos/dimos) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.8k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;67 [dimos](https://github.com/dimensionalos/dimos) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.9k · Apache-2.0 · Dec 2026</sub>
 
 **Python runtime and SDK for controlling robots with agents and MCP skills.**
 
@@ -1236,62 +1202,60 @@ DimOS is a Python runtime for robots (quadrupeds, humanoids, arms, drones) built
 
 <sub>Docker + Compose · Needs Python 3.12, Git LFS (replay data), MuJoCo (simulation), Ollama (optional, local LLM) · Models: LLM agents via MCP, Ollama (local LLM) · [Repo](https://github.com/dimensionalos/dimos) · [📖 Docs ↗](https://docs.dimensional.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/dimos/)</sub>
 
-<a name="agency-swarm"></a>
-### #&#8288;70 [agency-swarm](https://github.com/vrsen/agency-swarm) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.7k · MIT · Dec 2026</sub>
+<a name="smolagents"></a>
+### #&#8288;68 [smolagents](https://github.com/huggingface/smolagents) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: widely used (92) · Freshness: active (100) · Maintenance: fair (54) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 31k · Apache-2.0 · Dec 2026</sub>
 
-**Python multi-agent framework built on the OpenAI Agents SDK.**
+**Python library for agents that write their actions as code.**
 
-Agency Swarm is a Python framework for building multi-agent applications on top of the OpenAI Agents SDK and Responses API. Agents get roles, instructions and Pydantic-typed tools, and an Agency object defines which agents may start conversations with which using directional communication flows (`ceo > dev`). Thread persistence is handled through save/load callbacks, and agencies can be run via a web demo, a terminal UI or async code.
+smolagents is a Python library from Hugging Face for building agents. Its CodeAgent writes tool calls as Python snippets inside a ReAct loop, and a ToolCallingAgent using JSON actions is also included. Core logic in agents.py is under 1,000 lines. Models can be local (transformers, Ollama, llama.cpp), Hub providers, LiteLLM or OpenAI-compatible APIs.
 
-- **+** Explicit directional communication_flows control which agents can message each other
-- **+** Tools can be written with @function_tool, BaseTool or generated from OpenAPI schemas
-- **+** Non-OpenAI models (Claude, Gemini, Grok, OpenRouter) reachable through LiteLLM
-- **+** Built-in web demo, terminal UI and async API for running agencies
-- **−** Tied to the OpenAI Agents SDK and Responses API; other providers go through LiteLLM
-- **−** Requires Python 3.12 or newer
-- **−** v1.x is a breaking rewrite from v0.x; existing projects need migration
-- **−** Persistence is manual: you implement the load and save thread callbacks
+- **+** Core agent logic is under 1,000 lines, so it is easy to read and modify
+- **+** Works with transformers, llama.cpp, LiteLLM, OpenAI-compatible, Azure and Bedrock models
+- **+** Imports tools from MCP servers, LangChain and Hub Spaces; agents can be pushed to the Hub
+- **+** Sandboxed code execution via E2B, Blaxel, Modal or Docker
+- **−** Built-in LocalPythonExecutor is not a security boundary; a sandbox is needed for untrusted code
+- **−** Managed sandbox options (E2B, Blaxel, Modal) are third-party cloud services
+- **−** Code-action advantage over JSON tool calls rests on the project's own cited papers
+- **−** Python only; no bundled web UI or server for deployment
 
-<sub>no GPU · Needs OpenAI API key, OpenAI Agents SDK, LiteLLM (for non-OpenAI models) · Models: OpenAI GPT-5 family, GPT-4o, Anthropic Claude via LiteLLM, Google Gemini via LiteLLM, xAI Grok via LiteLLM · [Repo](https://github.com/vrsen/agency-swarm) · [📖 Docs ↗](https://agency-swarm.ai/welcome/installation) · [🌐 Site ↗](https://agency-swarm.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agency-swarm/)</sub>
+<sub>GPU optional · Docker · Needs E2B, Blaxel, Modal or Docker (sandboxed execution), LLM provider or local model · Models: transformers, Ollama, llama.cpp, Hugging Face Inference Providers, LiteLLM · [Repo](https://github.com/huggingface/smolagents) · [📖 Docs ↗](https://huggingface.co/docs/smolagents) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/smolagents/)</sub>
 
-<a name="baml"></a>
-### #&#8288;71 [baml](https://github.com/boundaryml/baml) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.7k · Apache-2.0 · Dec 2026</sub>
+<a name="langchain4j"></a>
+### #&#8288;69 [langchain4j](https://github.com/langchain4j/langchain4j) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · Apache-2.0 · Dec 2026</sub>
 
-**Typed programming language for writing LLM functions and agents.**
+**Java library for building LLM apps and agents with tools, RAG and memory.**
 
-BAML is a statically typed language with TypeScript-like syntax, implemented in Rust, for defining agent logic and LLM calls. It has a type system that persists at runtime, typed errors, green-thread concurrency, and a built-in test and eval framework. It can run standalone or be called from TypeScript, Python, Go, C# and Java.
+LangChain4j is a Java library (Java 17+) that wraps 20+ LLM providers and 40+ embedding stores behind one API. You declare an AI Service as a Java interface and it handles tool calls, chat memory, RAG, structured outputs, guardrails and agent workflows. It integrates with Quarkus, Spring Boot, Helidon, Micronaut and Jakarta EE. It is independent of the Python LangChain.
 
-- **+** Can be adopted incrementally by calling BAML functions from TS, Python, Go, C#, Java
-- **+** Built-in test and eval framework plus a stdlib for agents
-- **+** Typed, statically analyzed errors and no `any` type
-- **+** Installs via Homebrew, with IDE and agent install commands
-- **−** Requires learning a new language and toolchain instead of a library in your existing one
-- **−** Claims of faster compiles than Go are given without benchmarks
-- **−** Only a Homebrew install is shown; other platforms are not described in the README
-- **−** Needs a separate editor extension and tooling setup for IDE support
+- **+** Interface-based AI Services with annotated tools and typed structured outputs, in plain Java
+- **+** 20+ LLM providers and 40+ vector stores behind one API
+- **+** Official integrations for Quarkus, Spring Boot, Helidon, Micronaut and Jakarta EE
+- **+** Includes MCP, A2A, guardrails, observability and mock-model testing support
+- **−** JVM only: Java 17 or newer, with Kotlin coroutine support as the one other language
+- **−** Modules marked -beta and @Experimental APIs can change between releases
+- **−** Minor releases about every three weeks, so version alignment through the BOM is needed
+- **−** Feature support such as tool calling and multimodal input varies by provider integration
 
-<sub>[Repo](https://github.com/boundaryml/baml) · [📖 Docs ↗](https://boundaryml.com/quickstart) · [🌐 Site ↗](https://www.boundaryml.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/baml/)</sub>
+<sub>no GPU · Needs Java 17+, Maven or Gradle, LLM provider API or local model such as Ollama · Models: OpenAI, Anthropic, Google Gemini, Amazon Bedrock, Azure OpenAI · [Repo](https://github.com/langchain4j/langchain4j) · [▶️ Demo ↗](https://chat.langchain4j.dev/) · [📖 Docs ↗](https://docs.langchain4j.dev/get-started) · [🌐 Site ↗](https://docs.langchain4j.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/langchain4j/)</sub>
 
-<a name="client"></a>
-### #&#8288;72 [client](https://github.com/openai-php/client) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (58) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.8k · MIT · Dec 2026</sub>
+<a name="langchaingo"></a>
+### #&#8288;70 [langchaingo](https://github.com/tmc/langchaingo) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.8k · MIT · Dec 2026</sub>
 
-**PHP client library for the OpenAI API, with typed responses and streaming.**
+**Go port of LangChain for building LLM applications.**
 
-Community-maintained PHP client for the OpenAI API, installed with Composer and requiring PHP 8.2+. It covers Responses, Conversations, Chat, Audio, Embeddings, Files, Images, Vector Stores, Batches and Fine-tuning, plus newer Agents, Skills and Containers resources. A factory sets base URI, organization, project, headers and a custom PSR-18 HTTP client, and an Azure service is listed.
+LangChainGo is the Go implementation of LangChain, a library for composing LLM calls in Go programs. The README shows an OpenAI example using the llms package and points to a docs site, a pkg.go.dev reference and an examples directory. Provider, vector store and feature coverage are not listed in the README.
 
-- **+** Covers Responses, Conversations, Containers, Skills, Agents, Vaults, Batches and Realtime ephemeral keys
-- **+** Streaming supported via createStreamed and retrieveStreamed methods
-- **+** Factory accepts custom base URI, headers, query params and any PSR-18 HTTP client
-- **+** Response objects expose typed properties and a toArray() method
-- **−** Targets the OpenAI API; other providers only via a custom base URI or the Azure service
-- **−** Requires PHP 8.2+ and a PSR-18 HTTP client such as Guzzle
-- **−** Hosted shell and containers run on OpenAI; local command execution is left to your app
-- **−** Several resources (Assistants, Threads, FineTunes, Edits, Completions) are deprecated or legacy
+- **+** Native Go library that compiles into your service binary
+- **+** MIT license with a docs site, API reference and examples directory
+- **+** Common llms interface across providers, shown with OpenAI in the README
+- **+** Linked blog posts cover Gemini and Ollama usage from Go
+- **−** README says development is moving to a community effort and seeks maintainers
+- **−** README shows only a basic completion example, no agents or RAG
 
-<sub>no GPU · Needs PHP 8.2+, Composer, PSR-18 HTTP client (e.g. guzzlehttp/guzzle), OpenAI API key · Models: OpenAI API models · [Repo](https://github.com/openai-php/client) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/client/)</sub>
+<sub>no GPU · Needs Go toolchain, LLM provider API (e.g. OpenAI) · Models: OpenAI, Gemini, Ollama · [Repo](https://github.com/tmc/langchaingo) · [📖 Docs ↗](https://tmc.github.io/langchaingo/docs/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/langchaingo/)</sub>
 
 <a name="ag2"></a>
-### #&#8288;73 [ag2](https://github.com/ag2ai/ag2) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.1k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;71 [ag2](https://github.com/ag2ai/ag2) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.1k · Apache-2.0 · Dec 2026</sub>
 
 **Python framework for building single agents and multi-agent networks.**
 
@@ -1308,8 +1272,26 @@ AG2 v1.0 is an async Python library (import ag2) where an Agent calls a model pr
 
 <sub>no GPU · Needs Python >= 3.11, LLM provider API key (OpenAI, Anthropic, Gemini) or Ollama · Models: OpenAI, Anthropic, Gemini, Ollama · [Repo](https://github.com/ag2ai/ag2) · [▶️ Demo ↗](https://playground.ag2.ai) · [📖 Docs ↗](https://docs.ag2.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ag2/)</sub>
 
+<a name="agency-swarm"></a>
+### #&#8288;72 [agency-swarm](https://github.com/vrsen/agency-swarm) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.7k · MIT · Dec 2026</sub>
+
+**Python multi-agent framework built on the OpenAI Agents SDK.**
+
+Agency Swarm is a Python framework for building multi-agent applications on top of the OpenAI Agents SDK and Responses API. Agents get roles, instructions and Pydantic-typed tools, and an Agency object defines which agents may start conversations with which using directional communication flows (`ceo > dev`). Thread persistence is handled through save/load callbacks, and agencies can be run via a web demo, a terminal UI or async code.
+
+- **+** Explicit directional communication_flows control which agents can message each other
+- **+** Tools can be written with @function_tool, BaseTool or generated from OpenAPI schemas
+- **+** Non-OpenAI models (Claude, Gemini, Grok, OpenRouter) reachable through LiteLLM
+- **+** Built-in web demo, terminal UI and async API for running agencies
+- **−** Tied to the OpenAI Agents SDK and Responses API; other providers go through LiteLLM
+- **−** Requires Python 3.12 or newer
+- **−** v1.x is a breaking rewrite from v0.x; existing projects need migration
+- **−** Persistence is manual: you implement the load and save thread callbacks
+
+<sub>no GPU · Needs OpenAI API key, OpenAI Agents SDK, LiteLLM (for non-OpenAI models) · Models: OpenAI GPT-5 family, GPT-4o, Anthropic Claude via LiteLLM, Google Gemini via LiteLLM, xAI Grok via LiteLLM · [Repo](https://github.com/vrsen/agency-swarm) · [📖 Docs ↗](https://agency-swarm.ai/welcome/installation) · [🌐 Site ↗](https://agency-swarm.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agency-swarm/)</sub>
+
 <a name="langroid"></a>
-### #&#8288;74 [langroid](https://github.com/langroid/langroid) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: known (49) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.2k · MIT · Dec 2026</sub>
+### #&#8288;73 [langroid](https://github.com/langroid/langroid) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: known (48) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.2k · MIT · Dec 2026</sub>
 
 **Python framework for multi-agent LLM apps with tools and RAG.**
 
@@ -1327,7 +1309,7 @@ Langroid is a Python library where Agents, each optionally holding an LLM, a vec
 <sub>GPU optional · Docker · Needs LLM provider or local OpenAI-compatible server (e.g. Ollama), Optional vector store (Qdrant, Milvus, pgvector, etc.) · Models: OpenAI, Ollama, Gemini, DeepSeek, OpenRouter · [Repo](https://github.com/langroid/langroid) · [📖 Docs ↗](https://langroid.github.io/langroid/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/langroid/)</sub>
 
 <a name="page-agent"></a>
-### #&#8288;75 [page-agent](https://github.com/alibaba/page-agent) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: patchy (38) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 30k · MIT · Nov 2026</sub>
+### #&#8288;74 [page-agent](https://github.com/alibaba/page-agent) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: patchy (39) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 30k · MIT · Nov 2026</sub>
 
 **In-page JavaScript agent that operates a web page from natural language.**
 
@@ -1344,8 +1326,26 @@ Page Agent is a TypeScript library that embeds an LLM-driven agent in a web page
 
 <sub>no GPU · Needs LLM API endpoint, Zod (peer dependency) · Models: OpenAI-compatible APIs, Qwen via DashScope, locally deployed models · [Repo](https://github.com/alibaba/page-agent) · [▶️ Demo ↗](https://alibaba.github.io/page-agent/) · [📖 Docs ↗](https://alibaba.github.io/page-agent/docs/introduction/overview) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/page-agent/)</sub>
 
+<a name="baml"></a>
+### #&#8288;75 [baml](https://github.com/boundaryml/baml) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (72) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.7k · Apache-2.0 · Dec 2026</sub>
+
+**Typed programming language for writing LLM functions and agents.**
+
+BAML is a statically typed language with TypeScript-like syntax, implemented in Rust, for defining agent logic and LLM calls. It has a type system that persists at runtime, typed errors, green-thread concurrency, and a built-in test and eval framework. It can run standalone or be called from TypeScript, Python, Go, C# and Java.
+
+- **+** Can be adopted incrementally by calling BAML functions from TS, Python, Go, C#, Java
+- **+** Built-in test and eval framework plus a stdlib for agents
+- **+** Typed, statically analyzed errors and no `any` type
+- **+** Installs via Homebrew, with IDE and agent install commands
+- **−** Requires learning a new language and toolchain instead of a library in your existing one
+- **−** Claims of faster compiles than Go are given without benchmarks
+- **−** Only a Homebrew install is shown; other platforms are not described in the README
+- **−** Needs a separate editor extension and tooling setup for IDE support
+
+<sub>[Repo](https://github.com/boundaryml/baml) · [📖 Docs ↗](https://boundaryml.com/quickstart) · [🌐 Site ↗](https://www.boundaryml.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/baml/)</sub>
+
 <a name="embabel-agent"></a>
-### #&#8288;76 [embabel-agent](https://github.com/embabel/embabel-agent) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;76 [embabel-agent](https://github.com/embabel/embabel-agent) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · Apache-2.0 · Dec 2026</sub>
 
 **JVM framework for agents that plan actions toward goals, in Kotlin or Java.**
 
@@ -1362,26 +1362,8 @@ Embabel is a Kotlin framework, usable from Java, for writing agent flows on Spri
 
 <sub>no GPU · Needs Maven, Spring Boot, OpenAI API key (quick start) · Models: OpenAI, local models (unspecified) · [Repo](https://github.com/embabel/embabel-agent) · [▶️ Demo ↗](https://hub.embabel.com) · [📖 Docs ↗](https://docs.embabel.com/embabel-agent/guide/1.5.0-SNAPSHOT/) · [🌐 Site ↗](https://hub.embabel.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/embabel-agent/)</sub>
 
-<a name="vision-agents"></a>
-### #&#8288;77 [vision-agents](https://github.com/getstream/vision-agents) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.2k · Apache-2.0 · Dec 2026</sub>
-
-**Go backend for text, voice and video agents defined in YAML folders.**
-
-Stream Agents is a Go backend (as of 0.7) for building text, voice and video agents. Each agent is a folder with agent.yaml, routing.yaml, instructions.md, guardrail.md, knowledge and skills. Backend SDKs cover Python, Go, Node, Ruby, PHP, .NET and Rust, and client SDKs cover Swift, Kotlin, React, Flutter and React Native. It adds connectors, telephony, simulations and spend limits, and can be self-hosted or run on Stream's hosted service.
-
-- **+** Agents defined as folder plus YAML, with a CLI to scaffold and test them
-- **+** Built-in connectors: Slack, WhatsApp, SMS, Gmail, Notion, Linear, GitHub, Salesforce and more
-- **+** Inbound and outbound telephony plus scripted caller simulations for regression testing
-- **+** Spend limits in USD per org, API key, user, app or team
-- **−** Rewritten in Go for 0.7; Python is now an SDK rather than the core
-- **−** Edge acceleration and dashboard are tied to Stream's hosted service
-- **−** Benchmarks are listed as coming soon, so performance claims are unverified
-- **−** Hosted usage beyond the free tier is billed per minute and message
-
-<sub>Compose · Needs Stream API key (hosted) · Models: frontier LLM providers via routing, open or self-run models · [Repo](https://github.com/getstream/vision-agents) · [📖 Docs ↗](https://getstream.io/agents/docs/) · [🌐 Site ↗](https://getstream.io/agents/pricing/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/vision-agents/)</sub>
-
 <a name="claude-trading-skills"></a>
-### #&#8288;78 [claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Dec 2026</sub>
+### #&#8288;77 [claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: fair (62) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Dec 2026</sub>
 
 **Claude Skills for market review, trade planning and journaling by individual investors.**
 
@@ -1398,8 +1380,26 @@ A collection of Claude Skills (SKILL.md folders with Python helpers) for market 
 
 <sub>no GPU · Needs Claude (web app or Claude Code), Python 3.11-3.13, FMP API (optional), FINVIZ Elite (optional), Alpaca (optional) · Models: Claude · [Repo](https://github.com/tradermonty/claude-trading-skills) · [📖 Docs ↗](https://tradermonty.github.io/claude-trading-skills/) · [🌐 Site ↗](https://tradermonty.github.io/claude-trading-skills/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/claude-trading-skills/)</sub>
 
+<a name="vision-agents"></a>
+### #&#8288;78 [vision-agents](https://github.com/getstream/vision-agents) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.3k · Apache-2.0 · Dec 2026</sub>
+
+**Go backend for text, voice and video agents defined in YAML folders.**
+
+Stream Agents is a Go backend (as of 0.7) for building text, voice and video agents. Each agent is a folder with agent.yaml, routing.yaml, instructions.md, guardrail.md, knowledge and skills. Backend SDKs cover Python, Go, Node, Ruby, PHP, .NET and Rust, and client SDKs cover Swift, Kotlin, React, Flutter and React Native. It adds connectors, telephony, simulations and spend limits, and can be self-hosted or run on Stream's hosted service.
+
+- **+** Agents defined as folder plus YAML, with a CLI to scaffold and test them
+- **+** Built-in connectors: Slack, WhatsApp, SMS, Gmail, Notion, Linear, GitHub, Salesforce and more
+- **+** Inbound and outbound telephony plus scripted caller simulations for regression testing
+- **+** Spend limits in USD per org, API key, user, app or team
+- **−** Rewritten in Go for 0.7; Python is now an SDK rather than the core
+- **−** Edge acceleration and dashboard are tied to Stream's hosted service
+- **−** Benchmarks are listed as coming soon, so performance claims are unverified
+- **−** Hosted usage beyond the free tier is billed per minute and message
+
+<sub>Compose · Needs Stream API key (hosted) · Models: frontier LLM providers via routing, open or self-run models · [Repo](https://github.com/getstream/vision-agents) · [📖 Docs ↗](https://getstream.io/agents/docs/) · [🌐 Site ↗](https://getstream.io/agents/pricing/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/vision-agents/)</sub>
+
 <a name="rivet"></a>
-### #&#8288;79 [rivet-dev/rivet](https://github.com/rivet-dev/rivet) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.1k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;79 [rivet-dev/rivet](https://github.com/rivet-dev/rivet) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.1k · Apache-2.0 · Dec 2026</sub>
 
 **Stateful Actor runtime with SQLite and WebSockets for durable agents and realtime apps.**
 
@@ -1417,7 +1417,7 @@ Rivet runs long-lived Actors with in-memory state, a per-Actor SQLite database, 
 <sub>no GPU · Docker · Needs S3-compatible object storage (S3, GCS, Azure Blob, MinIO, R2); local filesystem backend for single-machine trials · Models: Vercel AI SDK (README example uses OpenAI) · [Repo](https://github.com/rivet-dev/rivet) · [📖 Docs ↗](https://www.rivet.dev/docs) · [🌐 Site ↗](https://www.rivet.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/rivet/)</sub>
 
 <a name="koog"></a>
-### #&#8288;80 [koog](https://github.com/jetbrains/koog) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: fair (64) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.7k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;80 [koog](https://github.com/jetbrains/koog) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: fair (65) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.7k · Apache-2.0 · Dec 2026</sub>
 
 **Kotlin framework for building tool-calling AI agents on JVM and multiplatform.**
 
@@ -1434,8 +1434,26 @@ Koog is a Kotlin library for writing AI agents with a type-safe DSL, usable from
 
 <sub>no GPU · Needs JDK 17+, Kotlin 2.3.10+, Gradle or Maven · Models: OpenAI, Anthropic, Google, DeepSeek, OpenRouter · [Repo](https://github.com/jetbrains/koog) · [📖 Docs ↗](https://docs.koog.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/koog/)</sub>
 
+<a name="anthropic-sdk-python"></a>
+### #&#8288;81 [anthropic-sdk-python](https://github.com/anthropics/anthropic-sdk-python) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: known (49) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.2k · Apache-2.0 · Dec 2026</sub>
+
+**Official Python client for the Claude API.**
+
+Python client library for the Anthropic Claude API, installed with pip install anthropic. It exposes the messages endpoint through a client object that reads ANTHROPIC_API_KEY from the environment. Requires Python 3.10+ and is licensed Apache-2.0, with earlier releases under MIT.
+
+- **+** Maintained by Anthropic; last release matches the latest commit date
+- **+** Installs from PyPI with a short client setup
+- **+** Apache-2.0 license, with a v1 migration guide for 0.x users
+- **+** Full documentation hosted on platform.claude.com
+- **−** Only talks to Claude models through the hosted Anthropic API
+- **−** Requires an Anthropic API key and network access
+- **−** README is minimal; other features are documented only on the external docs site
+- **−** Thin API client; planning and orchestration must be built on top
+
+<sub>no GPU · Needs Anthropic API key, Python 3.10+ · Models: Claude (via Anthropic API) · [Repo](https://github.com/anthropics/anthropic-sdk-python) · [📖 Docs ↗](https://platform.claude.com/docs/en/api/sdks/python) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/anthropic-sdk-python/)</sub>
+
 <a name="ax-llm-ax"></a>
-### #&#8288;81 [ax-llm/ax](https://github.com/ax-llm/ax) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: known (39) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;82 [ax-llm/ax](https://github.com/ax-llm/ax) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: known (39) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · Apache-2.0 · Dec 2026</sub>
 
 **DSPy-style typed LLM signatures, agents and flows for TypeScript and ports.**
 
@@ -1453,7 +1471,7 @@ Ax is a TypeScript library for typed LLM programs. You declare a signature as a 
 <sub>no GPU · Needs LLM provider API key (OpenAI, Anthropic, Gemini, etc.), Node, Bun, Deno or browser for the TypeScript package · Models: OpenAI, Anthropic, Google Gemini, Meta, Together · [Repo](https://github.com/ax-llm/ax) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ax-llm-ax/)</sub>
 
 <a name="eino"></a>
-### #&#8288;82 [eino](https://github.com/cloudwego/eino) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (80) · Freshness: active (100) · Maintenance: fair (59) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;83 [eino](https://github.com/cloudwego/eino) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (80) · Freshness: active (100) · Maintenance: fair (58) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · Apache-2.0 · Dec 2026</sub>
 
 **Go framework for building LLM agents and graph-based workflows.**
 
@@ -1470,26 +1488,26 @@ Eino is a Go framework for LLM applications, modeled on LangChain and Google ADK
 
 <sub>no GPU · Needs Go 1.18+ · Models: OpenAI, Claude, Gemini, Ark, Ollama · [Repo](https://github.com/cloudwego/eino) · [📖 Docs ↗](https://www.cloudwego.io/zh/docs/eino/) · [🌐 Site ↗](https://www.cloudwego.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/eino/)</sub>
 
-<a name="anthropic-sdk-python"></a>
-### #&#8288;83 [anthropic-sdk-python](https://github.com/anthropics/anthropic-sdk-python) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (49) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.2k · Apache-2.0 · Dec 2026</sub>
+<a name="behaviortree-cpp"></a>
+### #&#8288;84 [behaviortree.cpp](https://github.com/behaviortree/behaviortree.cpp) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (50) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.3k · MIT · Dec 2026</sub>
 
-**Official Python client for the Claude API.**
+**C++17 library for building behavior trees for robots and game AI.**
 
-Python client library for the Anthropic Claude API, installed with pip install anthropic. It exposes the messages endpoint through a client object that reads ANTHROPIC_API_KEY from the environment. Requires Python 3.10+ and is licensed Apache-2.0, with earlier releases under MIT.
+BehaviorTree.CPP 4.9 is a C++17 library for defining behavior trees in XML and loading them at run time. Custom nodes can be linked statically or loaded as plugins. It targets robotics, with ROS2 builds through colcon, but also suits game AI or replacing finite state machines. It has no LLM features.
 
-- **+** Maintained by Anthropic; last release matches the latest commit date
-- **+** Installs from PyPI with a short client setup
-- **+** Apache-2.0 license, with a v1 migration guide for 0.x users
-- **+** Full documentation hosted on platform.claude.com
-- **−** Only talks to Claude models through the hosted Anthropic API
-- **−** Requires an Anthropic API key and network access
-- **−** README is minimal; other features are documented only on the external docs site
-- **−** Thin API client; planning and orchestration must be built on top
+- **+** Asynchronous, non-blocking actions are first-class, with reactive concurrent execution
+- **+** Tree structure lives in XML loaded at run time, not hard-coded in C++
+- **+** Type-safe dataflow between nodes; custom nodes can be run-time plugins
+- **+** Built-in logging and profiling to record, replay and analyze state transitions
+- **−** No LLM, model or tool-calling integration; fits the agent category only loosely
+- **−** Requires a C++17 compiler; Conan builds need CMake 3.23 or newer
+- **−** Graphical editing needs the separate Groot2 tool
+- **−** Commercial support is only by contacting the primary author
 
-<sub>no GPU · Needs Anthropic API key, Python 3.10+ · Models: Claude (via Anthropic API) · [Repo](https://github.com/anthropics/anthropic-sdk-python) · [📖 Docs ↗](https://platform.claude.com/docs/en/api/sdks/python) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/anthropic-sdk-python/)</sub>
+<sub>no GPU · Needs C++17 compiler, CMake, Conan, ZeroMQ, SQLite · [Repo](https://github.com/behaviortree/behaviortree.cpp) · [📖 Docs ↗](https://www.behaviortree.dev/) · [🌐 Site ↗](https://www.behaviortree.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/behaviortree-cpp/)</sub>
 
 <a name="beeai-framework"></a>
-### #&#8288;84 [beeai-framework](https://github.com/i-am-bee/beeai-framework) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (44) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;85 [beeai-framework](https://github.com/i-am-bee/beeai-framework) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (43) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · Apache-2.0 · Dec 2026</sub>
 
 **Python and TypeScript library for building multi-agent systems.**
 
@@ -1507,7 +1525,7 @@ BeeAI Framework is a library for building agents and multi-agent systems in Pyth
 <sub>GPU optional · Needs Ollama (for the example) · Models: Ollama, watsonx, DeepSeek R1, LLaMa 3.3, Granite · [Repo](https://github.com/i-am-bee/beeai-framework) · [📖 Docs ↗](https://framework.beeai.dev/introduction/welcome) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/beeai-framework/)</sub>
 
 <a name="openai"></a>
-### #&#8288;85 [macpaw/openai](https://github.com/macpaw/openai) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (39) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · MIT · Nov 2026</sub>
+### #&#8288;86 [macpaw/openai](https://github.com/macpaw/openai) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (39) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · MIT · Dec 2026</sub>
 
 **Swift client library for the OpenAI API and compatible providers.**
 
@@ -1524,8 +1542,26 @@ A community-maintained Swift package that wraps the OpenAI REST API: Responses, 
 
 <sub>no GPU · Needs OpenAI API key or OpenAI-compatible provider, Swift Package Manager · Models: OpenAI Responses API, OpenAI Chat Completions API, OpenAI-compatible providers (Gemini, DeepSeek, Perplexity, OpenRouter) · [Repo](https://github.com/macpaw/openai) · [📖 Docs ↗](https://platform.openai.com/docs/api-reference) · [🌐 Site ↗](https://swiftpackageindex.com/MacPaw/OpenAI) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openai/)</sub>
 
+<a name="dexter"></a>
+### #&#8288;87 [dexter](https://github.com/virattt/dexter) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: widely used (90) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: minimal (30) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 28k · no license · Sep 2026</sub>
+
+**Terminal agent that plans and runs financial research using live market data.**
+
+Dexter is a TypeScript agent that runs on Bun. It breaks a financial question into research steps, calls tools for income statements, balance sheets and cash flow data from Financial Datasets, and checks its own results before answering. It supports OpenAI, Anthropic, Google, xAI, OpenRouter and Ollama models, and can also be reached through a WhatsApp gateway.
+
+- **+** Logs every tool call and agent step to JSONL scratchpad files for inspection
+- **+** Includes loop detection and step limits against runaway execution
+- **+** Eval suite with LangSmith tracking and LLM-as-judge scoring
+- **+** Multiple model providers, including local Ollama
+- **−** Needs a Financial Datasets API key, a third-party data service
+- **−** Setup lists an OpenAI key as a prerequisite; fully local use is not documented
+- **−** Focused on financial research, not a general-purpose agent library
+- **−** README says it is not intended for real trading or investment
+
+<sub>no GPU · Needs Bun, Financial Datasets API, Exa or Tavily (optional, web search), LangSmith (evals) · Models: OpenAI, Anthropic, Google, xAI, OpenRouter · [Repo](https://github.com/virattt/dexter) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/dexter/)</sub>
+
 <a name="gepa"></a>
-### #&#8288;86 [gepa](https://github.com/gepa-ai/gepa) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (66) · Freshness: active (100) · Maintenance: patchy (45) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.8k · MIT · Dec 2026</sub>
+### #&#8288;88 [gepa](https://github.com/gepa-ai/gepa) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: patchy (45) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.9k · MIT · Dec 2026</sub>
 
 **Python library that evolves prompts and other text artifacts using LLM reflection.**
 
@@ -1542,26 +1578,44 @@ GEPA (Genetic-Pareto) optimizes text parameters such as prompts, code and agent 
 
 <sub>no GPU · Needs LLM API for task and reflection models (e.g. OpenAI) · Models: OpenAI-style provider/model strings, any LLM via adapter, DSPy programs, LangChain pipelines · [Repo](https://github.com/gepa-ai/gepa) · [📖 Docs ↗](https://gepa-ai.github.io/gepa/guides/quickstart/) · [🌐 Site ↗](https://gepa-ai.github.io/gepa/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/gepa/)</sub>
 
-<a name="behaviortree-cpp"></a>
-### #&#8288;87 [behaviortree.cpp](https://github.com/behaviortree/behaviortree.cpp) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (50) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.3k · MIT · Nov 2026</sub>
+<a name="agent-squad"></a>
+### #&#8288;89 [agent-squad](https://github.com/2fastlabs/agent-squad) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (66) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.8k · Apache-2.0 · Dec 2026</sub>
 
-**C++17 library for building behavior trees for robots and game AI.**
+**Routes queries to specialized agents in Python, TypeScript and Swift.**
 
-BehaviorTree.CPP 4.9 is a C++17 library for defining behavior trees in XML and loading them at run time. Custom nodes can be linked statically or loaded as plugins. It targets robotics, with ROS2 builds through colcon, but also suits game AI or replacing finite state machines. It has no LLM features.
+Agent Squad classifies each user query, picks the most suitable agent from those you register, and keeps conversation context across agents and sessions. It ships pre-built agents (Bedrock, Anthropic, OpenAI, Lex, Lambda), classifiers, storage, a SupervisorAgent for parallel team coordination, and a GroundedAgent that separates tool calling from answer writing. Python and TypeScript have feature parity; a Swift runtime targets iOS 16+ and macOS 14+.
 
-- **+** Asynchronous, non-blocking actions are first-class, with reactive concurrent execution
-- **+** Tree structure lives in XML loaded at run time, not hard-coded in C++
-- **+** Type-safe dataflow between nodes; custom nodes can be run-time plugins
-- **+** Built-in logging and profiling to record, replay and analyze state transitions
-- **−** No LLM, model or tool-calling integration; fits the agent category only loosely
-- **−** Requires a C++17 compiler; Conan builds need CMake 3.23 or newer
-- **−** Graphical editing needs the separate Groot2 tool
-- **−** Commercial support is only by contacting the primary author
+- **+** Same orchestration model in Python 3.11+, TypeScript and on-device Swift
+- **+** Classifier routing, streaming and non-streaming responses, pluggable storage and retrievers
+- **+** SupervisorAgent queries sub-agents in parallel; GroundedAgent limits replies to fetched tool output
+- **+** Swift runtime supports MCP tools, realtime voice and OTLP tracing
+- **−** Pre-built agents and examples lean toward AWS (Bedrock, Lex, Lambda)
+- **−** JevClassifier needs a TypeSafe AI API key and a paid external service
+- **−** Swift quick start pins the main branch, not a tagged version
+- **−** Moved from awslabs and renamed from multi-agent-orchestrator; old links and dependencies break
 
-<sub>no GPU · Needs C++17 compiler, CMake, Conan, ZeroMQ, SQLite · [Repo](https://github.com/behaviortree/behaviortree.cpp) · [📖 Docs ↗](https://www.behaviortree.dev/) · [🌐 Site ↗](https://www.behaviortree.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/behaviortree-cpp/)</sub>
+<sub>no GPU · Needs LLM provider API (Bedrock, Anthropic or OpenAI), TypeSafe AI API key (JevClassifier only) · Models: Amazon Bedrock, Anthropic, OpenAI, Amazon Lex, AWS Lambda · [Repo](https://github.com/2fastlabs/agent-squad) · [📖 Docs ↗](https://2fastlabs.github.io/agent-squad/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agent-squad/)</sub>
+
+<a name="client"></a>
+### #&#8288;90 [client](https://github.com/openai-php/client) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (58) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.8k · MIT · Dec 2026</sub>
+
+**PHP client library for the OpenAI API, with typed responses and streaming.**
+
+Community-maintained PHP client for the OpenAI API, installed with Composer and requiring PHP 8.2+. It covers Responses, Conversations, Chat, Audio, Embeddings, Files, Images, Vector Stores, Batches and Fine-tuning, plus newer Agents, Skills and Containers resources. A factory sets base URI, organization, project, headers and a custom PSR-18 HTTP client, and an Azure service is listed.
+
+- **+** Covers Responses, Conversations, Containers, Skills, Agents, Vaults, Batches and Realtime ephemeral keys
+- **+** Streaming supported via createStreamed and retrieveStreamed methods
+- **+** Factory accepts custom base URI, headers, query params and any PSR-18 HTTP client
+- **+** Response objects expose typed properties and a toArray() method
+- **−** Targets the OpenAI API; other providers only via a custom base URI or the Azure service
+- **−** Requires PHP 8.2+ and a PSR-18 HTTP client such as Guzzle
+- **−** Hosted shell and containers run on OpenAI; local command execution is left to your app
+- **−** Several resources (Assistants, Threads, FineTunes, Edits, Completions) are deprecated or legacy
+
+<sub>no GPU · Needs PHP 8.2+, Composer, PSR-18 HTTP client (e.g. guzzlehttp/guzzle), OpenAI API key · Models: OpenAI API models · [Repo](https://github.com/openai-php/client) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/client/)</sub>
 
 <a name="rust-sdk"></a>
-### #&#8288;88 [rust-sdk](https://github.com/modelcontextprotocol/rust-sdk) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: known (49) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.2k · custom license · Dec 2026</sub>
+### #&#8288;91 [rust-sdk](https://github.com/modelcontextprotocol/rust-sdk) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: known (49) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.3k · custom license · Dec 2026</sub>
 
 **Official Rust SDK for building MCP servers and clients on tokio.**
 
@@ -1578,26 +1632,8 @@ RMCP is the official Rust implementation of the Model Context Protocol, built on
 
 <sub>no GPU · Needs tokio, serde, schemars · [Repo](https://github.com/modelcontextprotocol/rust-sdk) · [📖 Docs ↗](https://docs.rs/rmcp/latest/rmcp) · [🌐 Site ↗](https://modelcontextprotocol.io/specification/2026-07-28) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/rust-sdk/)</sub>
 
-<a name="fast-agent"></a>
-### #&#8288;89 [fast-agent](https://github.com/evalstate/fast-agent) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: known (47) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · Apache-2.0 · Dec 2026</sub>
-
-**Python framework and CLI for building MCP-enabled agents and workflows.**
-
-fast-agent is a Python framework and CLI for defining agents with decorators and connecting them to MCP servers. It provides chain, parallel, router, orchestrator, evaluator-optimizer and MAKER workflows. It also runs as an interactive shell-enabled coding agent or as an ACP-compatible agent. Native providers are Anthropic, OpenAI and Google, plus Azure, Ollama and others via TensorZero.
-
-- **+** Covers MCP features: sampling, elicitations, OAuth with keyring storage, Streamable HTTP diagnostics
-- **+** Agents defined with short decorators; prompts and config live in plain files for version control
-- **+** Built-in workflows: chain, parallel, router, orchestrator, evaluator-optimizer, MAKER, agents-as-tools
-- **+** Passthrough and Playback LLMs let you test glue code without calling a real model
-- **−** CLI-first; no web UI or visual workflow builder
-- **−** Python only; setup instructions assume the uv package manager
-- **−** No Docker or compose files provided
-- **−** Providers beyond the native ones depend on TensorZero as an intermediary
-
-<sub>no GPU · Needs uv, MCP servers, LLM provider API or local model server (Ollama, llama.cpp) · Models: Anthropic, OpenAI, Google, Azure, Ollama · [Repo](https://github.com/evalstate/fast-agent) · [📖 Docs ↗](https://fast-agent.ai) · [🌐 Site ↗](https://fast-agent.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/fast-agent/)</sub>
-
 <a name="agentsociety"></a>
-### #&#8288;90 [agentsociety](https://github.com/tsinghua-fib-lab/agentsociety) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;92 [agentsociety](https://github.com/tsinghua-fib-lab/agentsociety) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · Apache-2.0 · Dec 2026</sub>
 
 **Python framework for simulating LLM agent societies in social science research.**
 
@@ -1614,26 +1650,26 @@ AgentSociety is a Python framework for running social science experiments with L
 
 <sub>no GPU · Docker · Needs Ray, DuckDB, LLM API key (OpenAI, Anthropic or litellm provider), VS Code (for the extension) · Models: OpenAI, Anthropic, litellm-supported providers · [Repo](https://github.com/tsinghua-fib-lab/agentsociety) · [📖 Docs ↗](https://agentsociety2.readthedocs.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agentsociety/)</sub>
 
-<a name="smolagents"></a>
-### #&#8288;91 [smolagents](https://github.com/huggingface/smolagents) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: widely used (92) · Freshness: active (99) · Maintenance: patchy (37) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 31k · Apache-2.0 · Dec 2026</sub>
+<a name="evolver"></a>
+### #&#8288;93 [evolver](https://github.com/evomap/evolver) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.7k · GPL-3.0 · Dec 2026</sub>
 
-**Python library for agents that write their actions as code.**
+**CLI that turns agent logs into reusable Gene and Capsule evolution prompts.**
 
-smolagents is a Python library from Hugging Face for building agents. Its CodeAgent writes tool calls as Python snippets inside a ReAct loop, and a ToolCallingAgent using JSON actions is also included. Core logic in agents.py is under 1,000 lines. Models can be local (transformers, Ollama, llama.cpp), Hub providers, LiteLLM or OpenAI-compatible APIs.
+Evolver is a Node.js CLI that scans a project's memory/ logs, selects a matching Gene or Capsule from a local asset store, and prints a protocol-bound GEP prompt to stdout. It records an EvolutionEvent for audit and does not edit source code itself. Hooks exist for Cursor, Claude Code, Codex, Kiro and opencode; connecting to the EvoMap Hub is optional.
 
-- **+** Core agent logic is under 1,000 lines, so it is easy to read and modify
-- **+** Works with transformers, llama.cpp, LiteLLM, OpenAI-compatible, Azure and Bedrock models
-- **+** Imports tools from MCP servers, LangChain and Hub Spaces; agents can be pushed to the Hub
-- **+** Sandboxed code execution via E2B, Blaxel, Modal or Docker
-- **−** Built-in LocalPythonExecutor is not a security boundary; a sandbox is needed for untrusted code
-- **−** Managed sandbox options (E2B, Blaxel, Modal) are third-party cloud services
-- **−** Code-action advantage over JSON tool calls rests on the project's own cited papers
-- **−** Python only; no bundled web UI or server for deployment
+- **+** Core features run fully offline; the EvoMap Hub connection is optional
+- **+** setup-hooks wires into Cursor, Claude Code, Codex, Kiro and opencode
+- **+** Every cycle writes an auditable EvolutionEvent, with a --review confirmation mode
+- **+** Strategy presets (balanced, innovate, harden, repair-only) set the intent mix
+- **−** Only generates prompts; it does not patch code or run changes itself
+- **−** Requires a git repository; fails in non-git directories
+- **−** Maintainers say future releases move from GPL-3.0 to source-available
+- **−** Loop mode output is not picked up by a live host agent session
 
-<sub>GPU optional · Docker · Needs E2B, Blaxel, Modal or Docker (sandboxed execution), LLM provider or local model · Models: transformers, Ollama, llama.cpp, Hugging Face Inference Providers, LiteLLM · [Repo](https://github.com/huggingface/smolagents) · [📖 Docs ↗](https://huggingface.co/docs/smolagents) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/smolagents/)</sub>
+<sub>no GPU · Needs Node.js >= 18, Git · [Repo](https://github.com/evomap/evolver) · [📖 Docs ↗](https://evomap.ai/wiki) · [🌐 Site ↗](https://evomap.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/evolver/)</sub>
 
 <a name="marvin"></a>
-### #&#8288;92 [marvin](https://github.com/prefecthq/marvin) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: fair (64) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.2k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;94 [marvin](https://github.com/prefecthq/marvin) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: fair (64) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.2k · Apache-2.0 · Dec 2026</sub>
 
 **Python framework for structured LLM outputs and task-based agent workflows.**
 
@@ -1650,8 +1686,26 @@ Marvin is a Python library that turns LLM calls into typed results (extract, cas
 
 <sub>no GPU · Needs LLM provider API key (OpenAI by default), SQLite (thread history) · Models: OpenAI, Anthropic, All Pydantic AI models · [Repo](https://github.com/prefecthq/marvin) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/marvin/)</sub>
 
+<a name="fast-agent"></a>
+### #&#8288;95 [fast-agent](https://github.com/evalstate/fast-agent) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (47) · Freshness: active (100) · Maintenance: healthy (80) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · Apache-2.0 · Dec 2026</sub>
+
+**Python framework and CLI for building MCP-enabled agents and workflows.**
+
+fast-agent is a Python framework and CLI for defining agents with decorators and connecting them to MCP servers. It provides chain, parallel, router, orchestrator, evaluator-optimizer and MAKER workflows. It also runs as an interactive shell-enabled coding agent or as an ACP-compatible agent. Native providers are Anthropic, OpenAI and Google, plus Azure, Ollama and others via TensorZero.
+
+- **+** Covers MCP features: sampling, elicitations, OAuth with keyring storage, Streamable HTTP diagnostics
+- **+** Agents defined with short decorators; prompts and config live in plain files for version control
+- **+** Built-in workflows: chain, parallel, router, orchestrator, evaluator-optimizer, MAKER, agents-as-tools
+- **+** Passthrough and Playback LLMs let you test glue code without calling a real model
+- **−** CLI-first; no web UI or visual workflow builder
+- **−** Python only; setup instructions assume the uv package manager
+- **−** No Docker or compose files provided
+- **−** Providers beyond the native ones depend on TensorZero as an intermediary
+
+<sub>no GPU · Needs uv, MCP servers, LLM provider API or local model server (Ollama, llama.cpp) · Models: Anthropic, OpenAI, Google, Azure, Ollama · [Repo](https://github.com/evalstate/fast-agent) · [📖 Docs ↗](https://fast-agent.ai) · [🌐 Site ↗](https://fast-agent.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/fast-agent/)</sub>
+
 <a name="java-sdk"></a>
-### #&#8288;93 [java-sdk](https://github.com/modelcontextprotocol/java-sdk) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (46) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · MIT · Dec 2026</sub>
+### #&#8288;96 [java-sdk](https://github.com/modelcontextprotocol/java-sdk) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (45) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · MIT · Dec 2026</sub>
 
 **Official Java SDK for building MCP clients and servers.**
 
@@ -1669,7 +1723,7 @@ Java implementation of the Model Context Protocol, covering both client and serv
 <sub>no GPU · Needs Java 17+, Maven, Project Reactor, Jackson, SLF4J · [Repo](https://github.com/modelcontextprotocol/java-sdk) · [📖 Docs ↗](https://java.sdk.modelcontextprotocol.io/latest/quickstart/) · [🌐 Site ↗](https://modelcontextprotocol.io/docs/concepts/architecture) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/java-sdk/)</sub>
 
 <a name="a2a"></a>
-### #&#8288;94 [a2a](https://github.com/a2aproject/a2a) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: widely used (89) · Freshness: active (99) · Maintenance: patchy (45) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 27k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;97 [a2a](https://github.com/a2aproject/a2a) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: widely used (89) · Freshness: active (98) · Maintenance: patchy (45) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 27k · Apache-2.0 · Dec 2026</sub>
 
 **Open protocol for agent-to-agent communication over JSON-RPC and HTTP.**
 
@@ -1686,44 +1740,44 @@ A2A is a specification, not an application, for letting agents built on differen
 
 <sub>no GPU · [Repo](https://github.com/a2aproject/a2a) · [📖 Docs ↗](https://a2a-protocol.org/latest/specification/) · [🌐 Site ↗](https://a2a-protocol.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/a2a/)</sub>
 
-<a name="evolver"></a>
-### #&#8288;95 [evolver](https://github.com/evomap/evolver) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: fair (65) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.8k · GPL-3.0 · Dec 2026</sub>
+<a name="csharp-sdk"></a>
+### #&#8288;98 [csharp-sdk](https://github.com/modelcontextprotocol/csharp-sdk) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.7k · custom license · Dec 2026</sub>
 
-**CLI that turns agent logs into reusable Gene and Capsule evolution prompts.**
+**Official C# SDK for building MCP clients and servers on .NET.**
 
-Evolver is a Node.js CLI that scans a project's memory/ logs, selects a matching Gene or Capsule from a local asset store, and prints a protocol-bound GEP prompt to stdout. It records an EvolutionEvent for audit and does not edit source code itself. Hooks exist for Cursor, Claude Code, Codex, Kiro and opencode; connecting to the EvoMap Hub is optional.
+Official .NET implementation of the Model Context Protocol, split into NuGet packages: Core for client and low-level server APIs, a hosting/DI package, and an ASP.NET Core package for HTTP-based servers. Extension packages cover MCP Apps, Skills and Tasks. It also supports the Identity Assertion Authorization Grant flow via IdentityAssertionGrantProvider.
 
-- **+** Core features run fully offline; the EvoMap Hub connection is optional
-- **+** setup-hooks wires into Cursor, Claude Code, Codex, Kiro and opencode
-- **+** Every cycle writes an auditable EvolutionEvent, with a --review confirmation mode
-- **+** Strategy presets (balanced, innovate, harden, repair-only) set the intent mix
-- **−** Only generates prompts; it does not patch code or run changes itself
-- **−** Requires a git repository; fails in non-git directories
-- **−** Maintainers say future releases move from GPL-3.0 to source-available
-- **−** Loop mode output is not picked up by a live host agent session
+- **+** Maintained under the modelcontextprotocol organization as the official C# SDK
+- **+** Modular packages: Core has minimal dependencies, separate hosting and ASP.NET Core packages
+- **+** Extension packages for MCP Apps, Skills and long-running Tasks
+- **+** Covers both client and server roles, including HTTP servers via ASP.NET Core
+- **−** Choosing among six NuGet packages requires reading the docs first
+- **−** Limited to .NET; no other language bindings
+- **−** Repository license is detected as NOASSERTION although README cites Apache 2.0
+- **−** README has no code examples; usage lives in external docs and samples
 
-<sub>no GPU · Needs Node.js >= 18, Git · [Repo](https://github.com/evomap/evolver) · [📖 Docs ↗](https://evomap.ai/wiki) · [🌐 Site ↗](https://evomap.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/evolver/)</sub>
+<sub>no GPU · Needs .NET, NuGet, ASP.NET Core (HTTP servers) · [Repo](https://github.com/modelcontextprotocol/csharp-sdk) · [📖 Docs ↗](https://csharp.sdk.modelcontextprotocol.io/) · [🌐 Site ↗](https://modelcontextprotocol.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/csharp-sdk/)</sub>
 
-<a name="agent-squad"></a>
-### #&#8288;96 [agent-squad](https://github.com/2fastlabs/agent-squad) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: popular (66) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.8k · Apache-2.0 · Oct 2026</sub>
+<a name="llamasharp"></a>
+### #&#8288;99 [llamasharp](https://github.com/scisharp/llamasharp) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (46) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · MIT · Dec 2026</sub>
 
-**Routes queries to specialized agents in Python, TypeScript and Swift.**
+**C# library for running GGUF models locally via llama.cpp bindings.**
 
-Agent Squad classifies each user query, picks the most suitable agent from those you register, and keeps conversation context across agents and sessions. It ships pre-built agents (Bedrock, Anthropic, OpenAI, Lex, Lambda), classifiers, storage, a SupervisorAgent for parallel team coordination, and a GroundedAgent that separates tool calling from answer writing. Python and TypeScript have feature parity; a Swift runtime targets iOS 16+ and macOS 14+.
+LLamaSharp is a .NET library that wraps llama.cpp so C# applications can load GGUF models and run inference on CPU or GPU. It ships NuGet backend packages for CPU, CUDA 12, CUDA 13 and Vulkan, with Metal on Mac through the CPU package. Higher-level APIs cover chat sessions, executors and RAG, and the repo includes console and ASP.NET examples.
 
-- **+** Same orchestration model in Python 3.11+, TypeScript and on-device Swift
-- **+** Classifier routing, streaming and non-streaming responses, pluggable storage and retrievers
-- **+** SupervisorAgent queries sub-agents in parallel; GroundedAgent limits replies to fetched tool output
-- **+** Swift runtime supports MCP tools, realtime voice and OTLP tracing
-- **−** Pre-built agents and examples lean toward AWS (Bedrock, Lex, Lambda)
-- **−** JevClassifier needs a TypeSafe AI API key and a paid external service
-- **−** Swift quick start pins the main branch, not a tagged version
-- **−** Moved from awslabs and renamed from multi-agent-orchestrator; old links and dependencies break
+- **+** Prebuilt NuGet backends for CPU, CUDA 12/13, Vulkan and Metal; no C++ build needed
+- **+** Native C# API with streaming chat sessions, executors and GPU layer offload
+- **+** Includes LLaVA multimodal examples and RAG support
+- **+** MIT license; releases are mapped to specific llama.cpp commits
+- **−** Each release is tied to one llama.cpp commit; mismatched backends or old GGUF files crash
+- **−** Only loads GGUF; PyTorch or Hugging Face weights need manual conversion
+- **−** Bundled ASP.NET project is a demo, not a documented production server
+- **−** Integrations such as BotSharp and LangChain live in separate repositories
 
-<sub>no GPU · Needs LLM provider API (Bedrock, Anthropic or OpenAI), TypeSafe AI API key (JevClassifier only) · Models: Amazon Bedrock, Anthropic, OpenAI, Amazon Lex, AWS Lambda · [Repo](https://github.com/2fastlabs/agent-squad) · [📖 Docs ↗](https://2fastlabs.github.io/agent-squad/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agent-squad/)</sub>
+<sub>GPU optional · Needs llama.cpp native backend NuGet packages, .NET · Models: GGUF, LLaMA, Mixtral, Phi-2, LLaVA · [Repo](https://github.com/scisharp/llamasharp) · [📖 Docs ↗](https://scisharp.github.io/LLamaSharp/latest/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/llamasharp/)</sub>
 
 <a name="spectrum-ts"></a>
-### #&#8288;97 [spectrum-ts](https://github.com/photon-hq/spectrum-ts) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (31) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;100 [spectrum-ts](https://github.com/photon-hq/spectrum-ts) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (31) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · Apache-2.0 · Dec 2026</sub>
 
 **TypeScript SDK for connecting agents to iMessage, Slack, Telegram and WhatsApp.**
 
@@ -1741,7 +1795,7 @@ Spectrum is a TypeScript framework that exposes an agent as an async stream of (
 <sub>no GPU · Needs Spectrum Cloud (app.photon.codes) for hosted providers, Bun or npm · [Repo](https://github.com/photon-hq/spectrum-ts) · [📖 Docs ↗](https://docs.photon.codes) · [🌐 Site ↗](https://photon.codes) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/spectrum-ts/)</sub>
 
 <a name="adk-java"></a>
-### #&#8288;98 [adk-java](https://github.com/google/adk-java) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (25) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;101 [adk-java](https://github.com/google/adk-java) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (25) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · Apache-2.0 · Dec 2026</sub>
 
 **Java library for building and orchestrating LLM agents in code.**
 
@@ -1758,76 +1812,23 @@ Google's Agent Development Kit for Java lets you define agents, tools and multi-
 
 <sub>Needs Maven, Java · Models: Gemini · [Repo](https://github.com/google/adk-java) · [📖 Docs ↗](https://google.github.io/adk-docs/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/adk-java/)</sub>
 
-<a name="bub"></a>
-### #&#8288;99 [bub](https://github.com/bubbuild/bub) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Dec 2026</sub>
+<a name="rlm"></a>
+### #&#8288;102 [rlm](https://github.com/alexzhang13/rlm) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: popular (58) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.8k · MIT · Dec 2026</sub>
 
-**Python agent kernel and app with plugins, skills, and channel integrations.**
+**Python library that lets an LLM recursively call itself from a REPL.**
 
-Bub is a Python agent kernel (`bub.core.Agent`) where you choose the model, tools, instructions, and conversation storage, plus an application built on that kernel. The app adds configuration, plugins, skills, and channel integration, and starts with `bub chat`. The kernel can be embedded in your own service, for example behind FastAPI.
+rlms replaces a plain llm.completion call with rlm.completion. The prompt is loaded as a variable in a REPL, and the model writes code to inspect it and launch sub-LM calls. It supports OpenAI, Anthropic, OpenRouter and Portkey clients, plus local models through vLLM's OpenAI interface. The repo also includes a verifiers/prime-rl training environment and a trajectory visualizer.
 
-- **+** Same kernel serves both SDK use and the packaged app
-- **+** Model, tools, instructions and conversation storage are all selectable
-- **+** Install scripts for macOS, Linux and Windows; `uv add bub` for the SDK
-- **+** Documented FastAPI path for serving an agent over HTTP
-- **−** SDK use requires Python 3.12+
-- **−** App features need the `bub[app]` extra, separate from the base package
-- **−** README has no code sample; setup detail lives in external docs
+- **+** Handles long contexts by keeping the prompt as a REPL variable with recursive sub-calls
+- **+** REPL backends: local, ipython, docker, modal, prime, daytona, e2b
+- **+** Includes a prime-rl/verifiers training setup with an OOLONG example
+- **+** JSONL trajectory logging with a local visualizer for inspecting sub-calls
+- **−** Default local REPL runs Python exec in the host process; README says not for production
+- **−** Prime Sandboxes are beta, with slow runtimes noted as an open issue
+- **−** Cloud sandbox environments need separate accounts and API keys (Modal, Prime, Daytona, E2B)
+- **−** Training harness uses unsandboxed local REPL, which the README says is not ideal for safety
 
-<sub>Docker + Compose · Needs Python 3.12+, uv · [Repo](https://github.com/bubbuild/bub) · [📖 Docs ↗](https://bub.build/docs/getting-started/) · [🌐 Site ↗](https://bub.build) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/bub/)</sub>
-
-<a name="agent-governance-toolkit"></a>
-### #&#8288;100 [agent-governance-toolkit](https://github.com/microsoft/agent-governance-toolkit) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: fair (57) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.7k · MIT · Dec 2026</sub>
-
-**Policy enforcement, identity and audit for AI agent tool calls.**
-
-Intercepts agent tool calls, messages and delegations in application code and checks them against YAML, OPA or Cedar policies before they execute. Adds agent identity (SPIFFE/DID/mTLS), tamper-evident audit logs, privilege-ring sandboxing, SRE controls such as a kill switch, and an OWASP compliance CLI. SDKs exist for Python, TypeScript, .NET, Rust and Go, with adapters for LangGraph, CrewAI, AutoGen and others.
-
-- **+** Deterministic deny at tool-call level, not prompt-level; two-line `govern()` wrapper to start
-- **+** SDKs in Python, TypeScript, .NET, Rust and Go, plus Claude Code and Copilot CLI plugins
-- **+** Adapters for Semantic Kernel, LangGraph, CrewAI, OpenAI Agents SDK, LlamaIndex, Haystack and others
-- **+** RFC 2119 specs with conformance tests; `agt verify` checks OWASP compliance in CI
-- **−** Public preview; README warns of breaking changes before GA
-- **−** Python has the full stack; other language SDKs cover only core governance
-- **−** Packaging is in flux: 45 packages consolidated into 5, old names deprecated or stubbed
-- **−** Only governs actions routed through its hooks; unwrapped tools are not covered
-
-<sub>no GPU · Docker + Compose · Needs Python 3.11+ (quick start), Optional Azure credentials for Azure features · Models: Model-agnostic; governs tool calls for any agent framework · [Repo](https://github.com/microsoft/agent-governance-toolkit) · [📖 Docs ↗](https://microsoft.github.io/agent-governance-toolkit) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agent-governance-toolkit/)</sub>
-
-<a name="skill-recorder"></a>
-### #&#8288;101 [skill-recorder](https://github.com/microsoft/skill-recorder) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: popular (59) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.0k · MIT · Nov 2026</sub>
-
-**Electron app that turns a screen recording into an agent skill.**
-
-Skill Recorder captures a screen session (window switches, browser URLs, clipboard previews, optional recorded terminal and narration), or imports an MP4/WebM file. GitHub Copilot CLI then reconstructs an intent and ordered steps, from which it generates a SKILL.md or a scheduled automation that prefers native tools over UI replay. Capture and Whisper transcription run locally; analysis sends data to GitHub's cloud.
-
-- **+** Generates SKILL.md files or scheduled automations from a single recorded demonstration
-- **+** Narration is transcribed on-device with Whisper, covering 99 languages
-- **+** Imports MP4/WebM recordings, so no live capture or screen permission is needed
-- **+** Fixture-based eval suite for the describer and builders (npm run eval)
-- **−** Analysis requires a GitHub account with Copilot access; no other model provider is documented
-- **−** Analyze uploads frames, URLs, clipboard previews and terminal output to GitHub's cloud
-- **−** Source release only: installer builds the app locally and takes several minutes
-- **−** Import limited to 512 MiB, 15 minutes and 4K; peak memory about 4.6 GB measured
-
-<sub>no GPU · Needs GitHub Copilot CLI 1.0.78 (bundled), GitHub account with Copilot access, Node.js 24 (development only) · Models: GitHub Copilot, Whisper (local transcription) · [Repo](https://github.com/microsoft/skill-recorder) · [📖 Docs ↗](https://github.com/microsoft/skill-recorder/blob/main/INSTALL.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/skill-recorder/)</sub>
-
-<a name="csharp-sdk"></a>
-### #&#8288;102 [csharp-sdk](https://github.com/modelcontextprotocol/csharp-sdk) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.7k · custom license · Dec 2026</sub>
-
-**Official C# SDK for building MCP clients and servers on .NET.**
-
-Official .NET implementation of the Model Context Protocol, split into NuGet packages: Core for client and low-level server APIs, a hosting/DI package, and an ASP.NET Core package for HTTP-based servers. Extension packages cover MCP Apps, Skills and Tasks. It also supports the Identity Assertion Authorization Grant flow via IdentityAssertionGrantProvider.
-
-- **+** Maintained under the modelcontextprotocol organization as the official C# SDK
-- **+** Modular packages: Core has minimal dependencies, separate hosting and ASP.NET Core packages
-- **+** Extension packages for MCP Apps, Skills and long-running Tasks
-- **+** Covers both client and server roles, including HTTP servers via ASP.NET Core
-- **−** Choosing among six NuGet packages requires reading the docs first
-- **−** Limited to .NET; no other language bindings
-- **−** Repository license is detected as NOASSERTION although README cites Apache 2.0
-- **−** README has no code examples; usage lives in external docs and samples
-
-<sub>no GPU · Needs .NET, NuGet, ASP.NET Core (HTTP servers) · [Repo](https://github.com/modelcontextprotocol/csharp-sdk) · [📖 Docs ↗](https://csharp.sdk.modelcontextprotocol.io/) · [🌐 Site ↗](https://modelcontextprotocol.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/csharp-sdk/)</sub>
+<sub>no GPU · Needs Python 3.11+, LLM API or vLLM server, Docker (optional), Modal/Prime/Daytona/E2B (optional), Node.js (visualizer) · Models: OpenAI, Anthropic, OpenRouter, Portkey, vLLM · port 3001 · [Repo](https://github.com/alexzhang13/rlm) · [📖 Docs ↗](https://alexzhang13.github.io/rlm/) · [🌐 Site ↗](https://alexzhang13.github.io/blog/2025/rlm/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/rlm/)</sub>
 
 <a name="open-ai"></a>
 ### #&#8288;103 [open-ai](https://github.com/orhanerday/open-ai) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (33) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Oct 2026</sub>
@@ -1847,80 +1848,8 @@ A community-maintained PHP library that wraps the OpenAI REST API: chat completi
 
 <sub>no GPU · Needs PHP 7.4+, cURL extension, JSON extension, OpenAI API key · Models: OpenAI API models, OpenAI-compatible APIs · [Repo](https://github.com/orhanerday/open-ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/open-ai/)</sub>
 
-<a name="brainlid-langchain"></a>
-### #&#8288;104 [brainlid/langchain](https://github.com/brainlid/langchain) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · custom license · Dec 2026</sub>
-
-**Elixir library for calling LLMs, tools and chains from Elixir apps.**
-
-Elixir LangChain is a library that lets Elixir applications call LLM providers through one interface, centered on LangChain.Chains.LLMChain. It has chat model modules for Anthropic, OpenAI, Gemini, Vertex AI, xAI, Ollama, Mistral, Bumblebee and any OpenAI-compatible endpoint. Elixir functions can be exposed to the model as tools, and LangChain.Trajectory records tool-call sequences for evaluation.
-
-- **+** Many providers behind one LLMChain API, including Anthropic, OpenAI, Gemini, xAI, Ollama and Bedrock Mantle
-- **+** ChatOpenAICompatible targets vLLM, SGLang, LM Studio, Groq and OpenRouter endpoints
-- **+** LangChain.Function exposes app functions to the model with a per-call context for permissions
-- **+** Trajectory module captures tool-call sequences for regression tests of agent behavior
-- **−** Elixir only; does not aim for parity with the Python or JS LangChain libraries
-- **−** Bumblebee function calling works only with Llama 3.1; Llama 2, Mistral and Zephyr lack it
-- **−** Gemini context caching needs a separate call that the library does not support
-- **−** Live-call tests use real API keys and create billable events
-
-<sub>GPU optional · Needs Elixir 1.17+, Req, LLM provider API keys or a self-hosted model server · Models: Anthropic Claude, OpenAI, xAI Grok, Google Gemini, Vertex AI · [Repo](https://github.com/brainlid/langchain) · [▶️ Demo ↗](https://github.com/brainlid/langchain_demo) · [📖 Docs ↗](https://hexdocs.pm/langchain) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/brainlid-langchain/)</sub>
-
-<a name="dexter"></a>
-### #&#8288;105 [dexter](https://github.com/virattt/dexter) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: widely used (90) · Freshness: active (100) · Maintenance: fair (57) · Agent-ready: minimal (30) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 28k · no license · Sep 2026</sub>
-
-**Terminal agent that plans and runs financial research using live market data.**
-
-Dexter is a TypeScript agent that runs on Bun. It breaks a financial question into research steps, calls tools for income statements, balance sheets and cash flow data from Financial Datasets, and checks its own results before answering. It supports OpenAI, Anthropic, Google, xAI, OpenRouter and Ollama models, and can also be reached through a WhatsApp gateway.
-
-- **+** Logs every tool call and agent step to JSONL scratchpad files for inspection
-- **+** Includes loop detection and step limits against runaway execution
-- **+** Eval suite with LangSmith tracking and LLM-as-judge scoring
-- **+** Multiple model providers, including local Ollama
-- **−** Needs a Financial Datasets API key, a third-party data service
-- **−** Setup lists an OpenAI key as a prerequisite; fully local use is not documented
-- **−** Focused on financial research, not a general-purpose agent library
-- **−** README says it is not intended for real trading or investment
-
-<sub>no GPU · Needs Bun, Financial Datasets API, Exa or Tavily (optional, web search), LangSmith (evals) · Models: OpenAI, Anthropic, Google, xAI, OpenRouter · [Repo](https://github.com/virattt/dexter) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/dexter/)</sub>
-
-<a name="webbrain"></a>
-### #&#8288;106 [webbrain](https://github.com/webbrain-one/webbrain) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (27) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · custom license · Dec 2026</sub>
-
-**Browser extension with a side-panel agent that reads and acts on web pages.**
-
-WebBrain is a Chrome, Firefox and Edge extension that adds an agent to a side panel. It answers questions about the current page, or clicks, types and navigates through multi-step tasks in Ask, Act or Dev mode. It connects to local OpenAI-compatible servers (llama.cpp, Ollama, vLLM, LM Studio), cloud APIs, or a managed default model.
-
-- **+** Works with local servers (llama.cpp, Ollama, vLLM) or 129 built-in cloud provider cards on Chromium
-- **+** Ask, Act and Dev modes limit what the agent may do; plans can be approved first
-- **+** Saved workflows, /schedule and /watch let successful runs be repeated or polled
-- **+** Ships an MCP server to delegate browser tasks from Claude Code, Codex and Cursor
-- **−** Firefox build lacks shadow-DOM piercing, trusted mouse events and CDP screenshots
-- **−** Small local models need large context; 16k is a fallback and Compact may not fit 8k
-- **−** Default WebBrain Compass model is managed, so page content may go to a hosted service
-- **−** README states GPL-3.0-or-later, but the detected license is NOASSERTION
-
-<sub>GPU optional · Needs Chrome, Firefox or Edge browser, LLM provider (local server or cloud API) · Models: llama.cpp, Ollama, vLLM, SGLang, LM Studio · [Repo](https://github.com/webbrain-one/webbrain) · [📖 Docs ↗](https://github.com/webbrain-one/webbrain/tree/main/docs) · [🌐 Site ↗](https://webbrain.one) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/webbrain/)</sub>
-
-<a name="opengui"></a>
-### #&#8288;107 [opengui](https://github.com/core-mate/opengui) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (25) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · custom license · Nov 2026</sub>
-
-**Android GUI agent framework that operates real phones via screenshots.**
-
-OpenGUI lets a vision-capable model see Android screens and perform taps, swipes, typing and navigation on real devices or emulators, for phone tasks and app testing. It ships as a WorkBuddy plugin (macOS), a DeepSeek Harness plugin, or a full self-hosted stack with a backend, Android client, CLI and IM dispatch via Feishu, Telegram and Discord. The source is under BUSL-1.1, so production use needs a commercial license.
-
-- **+** Plugin install for WorkBuddy or DeepSeek Harness avoids deploying the full backend
-- **+** Full stack adds CLI, REST API, and Feishu, Telegram and Discord task dispatch
-- **+** Works on real devices over USB debugging, or on a local Android emulator
-- **+** Routes to Claude, GPT, Gemini, Kimi, MiniMax or compatible models
-- **−** BUSL-1.1 license: production and commercial use require a paid license; not OSI open source
-- **−** WorkBuddy plugin is macOS only and is a public-testing prerelease
-- **−** OpenGUI SMS sign-in currently requires a mainland-China phone number
-- **−** Android only; needs a model with image input and tool calling
-
-<sub>no GPU · Needs Android device with USB debugging or emulator, ADB / scrcpy, Node.js 22.19+ or 24+ (DSH plugin), WorkBuddy 5.5.3+ or DeepSeek Harness, Redis and PostgreSQL (full stack) · Models: Claude, GPT, Gemini, Kimi, MiniMax · [Repo](https://github.com/core-mate/opengui) · [📖 Docs ↗](https://github.com/core-mate/opengui/blob/main/docs/get-started.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/opengui/)</sub>
-
 <a name="react-native-executorch"></a>
-### #&#8288;108 [react-native-executorch](https://github.com/software-mansion/react-native-executorch) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (25) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · custom license · Dec 2026</sub>
+### #&#8288;104 [react-native-executorch](https://github.com/software-mansion/react-native-executorch) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · custom license · Dec 2026</sub>
 
 **On-device model inference library for React Native apps, built on ExecuTorch.**
 
@@ -1937,8 +1866,62 @@ React Native ExecuTorch runs ExecuTorch `.pte` models directly on iOS and Androi
 
 <sub>GPU optional · Needs react-native-worklets, react-native-blob-util, React Native 0.83+ or Expo SDK 55+ · Models: ExecuTorch .pte, LLMs, computer vision, text-to-speech, transcription · [Repo](https://github.com/software-mansion/react-native-executorch) · [📖 Docs ↗](https://docs.swmansion.com/react-native-executorch/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/react-native-executorch/)</sub>
 
+<a name="brainlid-langchain"></a>
+### #&#8288;105 [brainlid/langchain](https://github.com/brainlid/langchain) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · custom license · Dec 2026</sub>
+
+**Elixir library for calling LLMs, tools and chains from Elixir apps.**
+
+Elixir LangChain is a library that lets Elixir applications call LLM providers through one interface, centered on LangChain.Chains.LLMChain. It has chat model modules for Anthropic, OpenAI, Gemini, Vertex AI, xAI, Ollama, Mistral, Bumblebee and any OpenAI-compatible endpoint. Elixir functions can be exposed to the model as tools, and LangChain.Trajectory records tool-call sequences for evaluation.
+
+- **+** Many providers behind one LLMChain API, including Anthropic, OpenAI, Gemini, xAI, Ollama and Bedrock Mantle
+- **+** ChatOpenAICompatible targets vLLM, SGLang, LM Studio, Groq and OpenRouter endpoints
+- **+** LangChain.Function exposes app functions to the model with a per-call context for permissions
+- **+** Trajectory module captures tool-call sequences for regression tests of agent behavior
+- **−** Elixir only; does not aim for parity with the Python or JS LangChain libraries
+- **−** Bumblebee function calling works only with Llama 3.1; Llama 2, Mistral and Zephyr lack it
+- **−** Gemini context caching needs a separate call that the library does not support
+- **−** Live-call tests use real API keys and create billable events
+
+<sub>GPU optional · Needs Elixir 1.17+, Req, LLM provider API keys or a self-hosted model server · Models: Anthropic Claude, OpenAI, xAI Grok, Google Gemini, Vertex AI · [Repo](https://github.com/brainlid/langchain) · [▶️ Demo ↗](https://github.com/brainlid/langchain_demo) · [📖 Docs ↗](https://hexdocs.pm/langchain) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/brainlid-langchain/)</sub>
+
+<a name="agent-governance-toolkit"></a>
+### #&#8288;106 [agent-governance-toolkit](https://github.com/microsoft/agent-governance-toolkit) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: popular (62) · Freshness: active (99) · Maintenance: fair (53) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.7k · MIT · Dec 2026</sub>
+
+**Policy enforcement, identity and audit for AI agent tool calls.**
+
+Intercepts agent tool calls, messages and delegations in application code and checks them against YAML, OPA or Cedar policies before they execute. Adds agent identity (SPIFFE/DID/mTLS), tamper-evident audit logs, privilege-ring sandboxing, SRE controls such as a kill switch, and an OWASP compliance CLI. SDKs exist for Python, TypeScript, .NET, Rust and Go, with adapters for LangGraph, CrewAI, AutoGen and others.
+
+- **+** Deterministic deny at tool-call level, not prompt-level; two-line `govern()` wrapper to start
+- **+** SDKs in Python, TypeScript, .NET, Rust and Go, plus Claude Code and Copilot CLI plugins
+- **+** Adapters for Semantic Kernel, LangGraph, CrewAI, OpenAI Agents SDK, LlamaIndex, Haystack and others
+- **+** RFC 2119 specs with conformance tests; `agt verify` checks OWASP compliance in CI
+- **−** Public preview; README warns of breaking changes before GA
+- **−** Python has the full stack; other language SDKs cover only core governance
+- **−** Packaging is in flux: 45 packages consolidated into 5, old names deprecated or stubbed
+- **−** Only governs actions routed through its hooks; unwrapped tools are not covered
+
+<sub>no GPU · Docker + Compose · Needs Python 3.11+ (quick start), Optional Azure credentials for Azure features · Models: Model-agnostic; governs tool calls for any agent framework · [Repo](https://github.com/microsoft/agent-governance-toolkit) · [📖 Docs ↗](https://microsoft.github.io/agent-governance-toolkit) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agent-governance-toolkit/)</sub>
+
+<a name="webbrain"></a>
+### #&#8288;107 [webbrain](https://github.com/webbrain-one/webbrain) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (27) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · custom license · Dec 2026</sub>
+
+**Browser extension with a side-panel agent that reads and acts on web pages.**
+
+WebBrain is a Chrome, Firefox and Edge extension that adds an agent to a side panel. It answers questions about the current page, or clicks, types and navigates through multi-step tasks in Ask, Act or Dev mode. It connects to local OpenAI-compatible servers (llama.cpp, Ollama, vLLM, LM Studio), cloud APIs, or a managed default model.
+
+- **+** Works with local servers (llama.cpp, Ollama, vLLM) or 129 built-in cloud provider cards on Chromium
+- **+** Ask, Act and Dev modes limit what the agent may do; plans can be approved first
+- **+** Saved workflows, /schedule and /watch let successful runs be repeated or polled
+- **+** Ships an MCP server to delegate browser tasks from Claude Code, Codex and Cursor
+- **−** Firefox build lacks shadow-DOM piercing, trusted mouse events and CDP screenshots
+- **−** Small local models need large context; 16k is a fallback and Compact may not fit 8k
+- **−** Default WebBrain Compass model is managed, so page content may go to a hosted service
+- **−** README states GPL-3.0-or-later, but the detected license is NOASSERTION
+
+<sub>GPU optional · Needs Chrome, Firefox or Edge browser, LLM provider (local server or cloud API) · Models: llama.cpp, Ollama, vLLM, SGLang, LM Studio · [Repo](https://github.com/webbrain-one/webbrain) · [📖 Docs ↗](https://github.com/webbrain-one/webbrain/tree/main/docs) · [🌐 Site ↗](https://webbrain.one) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/webbrain/)</sub>
+
 <a name="mirascope"></a>
-### #&#8288;109 [mirascope](https://github.com/mirascope/mirascope) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (18) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Dec 2026</sub>
+### #&#8288;108 [mirascope](https://github.com/mirascope/mirascope) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (18) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Dec 2026</sub>
 
 **Python and TypeScript library for calling LLMs through one interface.**
 
@@ -1954,26 +1937,26 @@ Mirascope is a library that calls LLMs through a single decorator-based interfac
 
 <sub>no GPU · Needs LLM provider API key · Models: Anthropic · [Repo](https://github.com/mirascope/mirascope) · [📖 Docs ↗](https://mirascope.com/docs) · [🌐 Site ↗](https://mirascope.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mirascope/)</sub>
 
-<a name="jev-ultrafast"></a>
-### #&#8288;110 [jev-ultrafast](https://github.com/browser-use/jev-ultrafast) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: weak (21) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 25k · MIT · Nov 2026</sub>
+<a name="ollamasharp"></a>
+### #&#8288;109 [ollamasharp](https://github.com/awaescher/ollamasharp) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Dec 2026</sub>
 
-**Browser agent that picks an operation and numbered page element per request.**
+**.NET client library for the Ollama API with streaming and tool support.**
 
-Jev Ultrafast is an experimental Python browser agent that reads a numbered table of page elements and asks TypeSafe's Jev model for an operation (CLICK, TYPE_TEXT, SELECT, SCROLL, WAIT, DONE, BLOCKED) and a target in one request. A small LLM writes text only for TYPE_TEXT. The README reports a 7.1 s Zürich to London Google Flights search; the project is now built into Browser Use as ultrafast mode.
+OllamaSharp wraps every Ollama API endpoint in awaitable C# methods, covering chat, generate, embeddings, and model listing, pulling and creation, with response streaming and progress reporting. It also implements Microsoft.Extensions.AI's IChatClient and IEmbeddingGenerator, so Ollama can sit behind that abstraction. A Chat class tracks message history, and tool calling uses source generators.
 
-- **+** One network round trip per decision, with operation and target heads sharing state
-- **+** Default loop uses structured DOM state, not screenshots
-- **+** Executor rechecks page freshness and click occlusion; model output never becomes selectors or JS
-- **+** Small codebase with a file-by-file guide and offline tests
-- **−** Superseded by ultrafast mode in Browser Use; this repo is kept as an experiment
-- **−** Needs TypeSafe and text-model API keys; live examples make paid calls
-- **−** Shadow roots, frames, canvas, uploads and pop-up tabs are unsupported
-- **−** Benchmark is three repeats of one task on one browser profile
+- **+** Covers every Ollama API endpoint, including model pull, create and embeddings
+- **+** Implements IChatClient and IEmbeddingGenerator from Microsoft.Extensions.AI
+- **+** Streaming responses and pull progress reporting via IAsyncEnumerable
+- **+** Opt-in Native AOT support and source-generated tool calling
+- **−** Ollama only; other providers need Microsoft.Extensions.AI or Semantic Kernel
+- **−** Not an agent framework: no planning, memory or multi-agent orchestration
+- **−** Requires a running Ollama server, local or remote
+- **−** C#/.NET only
 
-<sub>no GPU · Needs TypeSafe API, OpenRouter or other OpenAI-compatible text model, Chrome, Browser Harness, uv · Models: TypeSafe Jev, inception/mercury-2.5, Gemini, GLM, DeepSeek · port 8766 · [Repo](https://github.com/browser-use/jev-ultrafast) · [📖 Docs ↗](https://docs.typesafe.ai/introduction) · [🌐 Site ↗](https://browser-use.com/ultrafast) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/jev-ultrafast/)</sub>
+<sub>Needs Ollama server, .NET · Models: Ollama models, vision models, Ollama cloud models · [Repo](https://github.com/awaescher/ollamasharp) · [📖 Docs ↗](https://awaescher.github.io/OllamaSharp) · [🌐 Site ↗](https://www.nuget.org/packages/OllamaSharp) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ollamasharp/)</sub>
 
 <a name="pinchtab"></a>
-### #&#8288;111 [pinchtab](https://github.com/pinchtab/pinchtab) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: patchy (46) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Sep 2026</sub>
+### #&#8288;110 [pinchtab](https://github.com/pinchtab/pinchtab) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: patchy (47) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Sep 2026</sub>
 
 **HTTP server and CLI that lets AI agents drive Chrome with compact snapshots.**
 
@@ -1990,8 +1973,44 @@ PinchTab is a single Go binary (about 30 MB) that runs a control-plane HTTP serv
 
 <sub>no GPU · Docker + Compose · Needs Chrome or Chromium, Docker (optional) · port 9867 · [Repo](https://github.com/pinchtab/pinchtab) · [📖 Docs ↗](https://pinchtab.com/docs) · [🌐 Site ↗](https://pinchtab.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pinchtab/)</sub>
 
+<a name="skill-recorder"></a>
+### #&#8288;111 [skill-recorder](https://github.com/microsoft/skill-recorder) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (59) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.0k · MIT · Nov 2026</sub>
+
+**Electron app that turns a screen recording into an agent skill.**
+
+Skill Recorder captures a screen session (window switches, browser URLs, clipboard previews, optional recorded terminal and narration), or imports an MP4/WebM file. GitHub Copilot CLI then reconstructs an intent and ordered steps, from which it generates a SKILL.md or a scheduled automation that prefers native tools over UI replay. Capture and Whisper transcription run locally; analysis sends data to GitHub's cloud.
+
+- **+** Generates SKILL.md files or scheduled automations from a single recorded demonstration
+- **+** Narration is transcribed on-device with Whisper, covering 99 languages
+- **+** Imports MP4/WebM recordings, so no live capture or screen permission is needed
+- **+** Fixture-based eval suite for the describer and builders (npm run eval)
+- **−** Analysis requires a GitHub account with Copilot access; no other model provider is documented
+- **−** Analyze uploads frames, URLs, clipboard previews and terminal output to GitHub's cloud
+- **−** Source release only: installer builds the app locally and takes several minutes
+- **−** Import limited to 512 MiB, 15 minutes and 4K; peak memory about 4.6 GB measured
+
+<sub>no GPU · Needs GitHub Copilot CLI 1.0.78 (bundled), GitHub account with Copilot access, Node.js 24 (development only) · Models: GitHub Copilot, Whisper (local transcription) · [Repo](https://github.com/microsoft/skill-recorder) · [📖 Docs ↗](https://github.com/microsoft/skill-recorder/blob/main/INSTALL.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/skill-recorder/)</sub>
+
+<a name="opengui"></a>
+### #&#8288;112 [opengui](https://github.com/core-mate/opengui) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (25) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · custom license · Nov 2026</sub>
+
+**Android GUI agent framework that operates real phones via screenshots.**
+
+OpenGUI lets a vision-capable model see Android screens and perform taps, swipes, typing and navigation on real devices or emulators, for phone tasks and app testing. It ships as a WorkBuddy plugin (macOS), a DeepSeek Harness plugin, or a full self-hosted stack with a backend, Android client, CLI and IM dispatch via Feishu, Telegram and Discord. The source is under BUSL-1.1, so production use needs a commercial license.
+
+- **+** Plugin install for WorkBuddy or DeepSeek Harness avoids deploying the full backend
+- **+** Full stack adds CLI, REST API, and Feishu, Telegram and Discord task dispatch
+- **+** Works on real devices over USB debugging, or on a local Android emulator
+- **+** Routes to Claude, GPT, Gemini, Kimi, MiniMax or compatible models
+- **−** BUSL-1.1 license: production and commercial use require a paid license; not OSI open source
+- **−** WorkBuddy plugin is macOS only and is a public-testing prerelease
+- **−** OpenGUI SMS sign-in currently requires a mainland-China phone number
+- **−** Android only; needs a model with image input and tool calling
+
+<sub>no GPU · Needs Android device with USB debugging or emulator, ADB / scrcpy, Node.js 22.19+ or 24+ (DSH plugin), WorkBuddy 5.5.3+ or DeepSeek Harness, Redis and PostgreSQL (full stack) · Models: Claude, GPT, Gemini, Kimi, MiniMax · [Repo](https://github.com/core-mate/opengui) · [📖 Docs ↗](https://github.com/core-mate/opengui/blob/main/docs/get-started.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/opengui/)</sub>
+
 <a name="jeff"></a>
-### #&#8288;112 [jeff](https://github.com/firelex/jeff) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Nov 2026</sub>
+### #&#8288;113 [jeff](https://github.com/firelex/jeff) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Nov 2026</sub>
 
 **Typed decision functions with calibrated confidence, run locally or via hosted API.**
 
@@ -2008,7 +2027,7 @@ Jeff is a library of narrow decision functions, such as detecting prompt injecti
 <sub>GPU optional · Needs uv (for local mode in non-Python SDKs), Hugging Face (model download), jeffhub.ai API (remote mode) · Models: Jeff adapters on a base model (Hugging Face), Apple silicon, NVIDIA CUDA · [Repo](https://github.com/firelex/jeff) · [📖 Docs ↗](https://jeffhub.ai/docs/guides/introduction) · [🌐 Site ↗](https://jeffhub.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/jeff/)</sub>
 
 <a name="x"></a>
-### #&#8288;113 [x](https://github.com/ant-design/x) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: fair (62) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.9k · MIT · Dec 2026</sub>
+### #&#8288;114 [x](https://github.com/ant-design/x) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.9k · MIT · Dec 2026</sub>
 
 **React component library for building LLM chat and agent interfaces.**
 
@@ -2025,7 +2044,7 @@ Ant Design X is a set of npm packages for building AI front-ends in React on top
 <sub>no GPU · Needs React, Ant Design, npm · [Repo](https://github.com/ant-design/x) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/x/)</sub>
 
 <a name="lazyllm"></a>
-### #&#8288;114 [lazyllm](https://github.com/lazyagi/lazyllm) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: known (47) · Freshness: active (100) · Maintenance: fair (70) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;115 [lazyllm](https://github.com/lazyagi/lazyllm) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: known (47) · Freshness: active (100) · Maintenance: fair (70) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · Apache-2.0 · Dec 2026</sub>
 
 **Python framework for building multi-agent and RAG apps with local or hosted models.**
 
@@ -2042,116 +2061,8 @@ LazyLLM is a Python library for assembling multi-agent LLM applications from mod
 
 <sub>GPU optional · Needs lightllm or vllm (local inference), collie or peft (fine-tuning), online provider API key (e.g. OpenAI) · Models: internlm2-chat-7b, OpenAI, SenseNova, Kimi, Zhipu GLM · [Repo](https://github.com/lazyagi/lazyllm) · [📖 Docs ↗](https://docs.lazyllm.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/lazyllm/)</sub>
 
-<a name="osworld"></a>
-### #&#8288;115 [osworld](https://github.com/xlang-ai/osworld) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: known (42) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · Apache-2.0 · Dec 2026</sub>
-
-**Benchmark and VM environment for testing computer-use agents on desktop tasks.**
-
-OSWorld is a benchmark and execution environment for multimodal agents that operate a full Ubuntu or Windows desktop. Its Python DesktopEnv launches VMs through VMware, VirtualBox, Docker, AWS, Modal or Daytona, runs tasks with per-task evaluators, and reports success by domain. A baseline agent and a parallel runner are included, and the environment can be installed alone with pip install desktop-env.
-
-- **+** Many VM providers: VMware, VirtualBox, Docker with KVM, AWS, Modal, Daytona
-- **+** Parallel runs via run_multienv.py; AWS can cut a full evaluation to about an hour
-- **+** Saves screenshots, actions and video per task; show_result.py scores by domain
-- **+** Environment installable on its own as the desktop-env pip package
-- **−** Some tasks need Google OAuth setup and proxies, or scores drop
-- **−** Published Ubuntu qcow2 guest image may lag the repo, per README notice
-- **−** Verified leaderboard needs a meeting with maintainers and disclosing agent code
-- **−** Docker path needs KVM, which macOS hosts generally lack
-
-<sub>no GPU · Needs Python >= 3.10, VMware Workstation Pro/Fusion, VirtualBox, Docker, AWS, Modal or Daytona, OpenAI API key for the baseline agent · Models: GPT-4o baseline (OpenAI-compatible endpoint via OPENAI_BASE_URL) · [Repo](https://github.com/xlang-ai/osworld) · [▶️ Demo ↗](https://os-world.github.io/explorer.html) · [📖 Docs ↗](https://timothyxxx.github.io/OSWorld/) · [🌐 Site ↗](https://os-world.github.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/osworld/)</sub>
-
-<a name="trpc-agent-go"></a>
-### #&#8288;116 [trpc-agent-go](https://github.com/trpc-group/trpc-agent-go) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (28) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · Apache-2.0 · Dec 2026</sub>
-
-**Go framework for LLM agents, graph workflows, tools, memory and evaluation.**
-
-tRPC-Agent-Go is a Go library for building agent services. It provides LLM agents, chain, parallel and cycle multi-agent runners, a typed graph workflow engine (GraphAgent), in-memory and Redis memory services, knowledge retrieval, MCP tools, SKILL.md skills, evaluation sets, and OpenTelemetry tracing. It also integrates with the AG-UI and A2A protocols.
-
-- **+** Go-native runner with streaming events and context cancellation of runs
-- **+** GraphAgent offers typed state and multi-conditional fan-out routing, modeled on LangGraph
-- **+** Built-in evaluation sets and OpenTelemetry tracing, with Langfuse examples
-- **+** Supports AG-UI, A2A and MCP for frontends, agent interop and tools
-- **−** Go only; no Python or TypeScript SDK
-- **−** No visual builder or hosted UI; agents are defined in code
-- **−** Needs an external LLM provider API key such as OpenAI or DeepSeek
-- **−** Wide feature surface means docs are spread across many examples
-
-<sub>no GPU · Needs LLM provider API key (OpenAI, DeepSeek, etc.), Redis (optional, for memory service) · Models: OpenAI-compatible APIs, DeepSeek · [Repo](https://github.com/trpc-group/trpc-agent-go) · [📖 Docs ↗](https://trpc-group.github.io/trpc-agent-go/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/trpc-agent-go/)</sub>
-
-<a name="llphant"></a>
-### #&#8288;117 [llphant](https://github.com/llphant/llphant) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Nov 2026</sub>
-
-**PHP library for LLM calls, RAG and vector stores, for Symfony and Laravel.**
-
-LLPhant is a Composer package that gives PHP 8.1+ applications a client layer for LLM providers including OpenAI, Anthropic, Mistral, Ollama, LM Studio and OpenAI-compatible servers such as LocalAI. It also covers vector database integrations for retrieval-augmented generation and works with Symfony and Laravel. Recent additions include JevClassifier for typed classification and prompt-injection detection in QuestionAnswering.
-
-- **+** Native PHP 8.1+ library installed with one Composer command
-- **+** Supports hosted providers and local backends such as Ollama, LM Studio and LocalAI
-- **+** Works with Symfony and Laravel
-- **+** MIT license, with docs on Read the Docs
-- **−** PHP only, so it does not fit Python or JavaScript stacks
-- **−** Prompt-injection detection relies on the external Jev API and needs an API key
-- **−** Uses the OpenAI PHP SDK as its main client
-- **−** Needs the GD extension, or install with --ignore-platform-req=ext-gd
-
-<sub>no GPU · Docker + Compose · Needs PHP 8.1+, Composer, OpenAI PHP SDK · Models: OpenAI, Anthropic, Mistral, Ollama, LM Studio · [Repo](https://github.com/llphant/llphant) · [📖 Docs ↗](https://llphant.readthedocs.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/llphant/)</sub>
-
-<a name="swarms"></a>
-### #&#8288;118 [swarms](https://github.com/kyegomez/swarms) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: popular (65) · Freshness: recent (70) · Maintenance: fair (55) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.4k · Apache-2.0 · Dec 2026</sub>
-
-**Python framework for orchestrating multi-agent workflows with MCP support.**
-
-Swarms is a Python library for building LLM agents and combining them into multi-agent structures such as sequential, concurrent, DAG-based, hierarchical and mixture-of-agents workflows. Agents can use MCP servers via mcp_url, and MCPDeployer can serve an agent or swarm as an authenticated MCP server. The README claims 60+ multi-agent structures and a SwarmRouter that switches between them.
-
-- **+** Prebuilt structures: Sequential, Concurrent, GraphWorkflow (DAG), Hierarchical, MixtureOfAgents, GroupChat
-- **+** SwarmRouter switches swarm type through one swarm_type parameter
-- **+** MCP client via mcp_url, plus MCPDeployer to serve agents as MCP servers with auth
-- **+** Official Docker image for linux/amd64 and linux/arm64 on Python 3.13
-- **−** Last tagged release is 2024-12-27, so the PyPI package may lag master
-- **−** README examples use hosted model APIs; local model setup is not shown
-- **−** Environment config lists a SWARMS_TELEMETRY_ON variable
-- **−** Enterprise-grade and production-ready claims come with no benchmarks in the README
-
-<sub>no GPU · Docker · Needs LLM provider API key (OpenAI, Anthropic or Groq), RouteHub or litellm (optional, swarms[fast]), rustworkx (optional) · Models: OpenAI, Anthropic, Groq · [Repo](https://github.com/kyegomez/swarms) · [📖 Docs ↗](https://docs.swarms.world) · [🌐 Site ↗](https://swarms.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/swarms/)</sub>
-
-<a name="sensenova-skills"></a>
-### #&#8288;119 [sensenova-skills](https://github.com/opensensenova/sensenova-skills) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: fair (53) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.1k · MIT · Dec 2026</sub>
-
-**Agent Skills for office tasks: infographics, PPT, Excel analysis, deep research.**
-
-A collection of SKILL.md-based skills that extend agent runtimes such as OpenClaw and hermes-agent with office workflows: image and infographic generation, HTML/PPTX slide decks, Excel analysis, multi-source deep research, code-driven video, and project tracking. They are designed to pair with the SenseNova Platform API and are installed by copying skill directories into the agent's skills folder.
-
-- **+** Follows the Agent Skills convention; each skill is a self-contained directory with SKILL.md
-- **+** Covers a full chain: Excel analysis, deep research, then PPT generation, with an end-to-end example
-- **+** Install is a plain copy into ~/.openclaw/skills/ or ~/.hermes/skills/
-- **+** Search skills aggregate ArXiv, Semantic Scholar, PubMed, GitHub, Stack Overflow, Reddit and YouTube
-- **−** Needs a separate agent runtime (OpenClaw or hermes-agent); not usable standalone
-- **−** Recommended LLM is the SenseNova Platform API, which needs a regional API key
-- **−** Proactive agent still requires a model-configured Hermes CLI for background processing
-- **−** Per-category Python dependencies and keys are scattered across separate docs pages
-
-<sub>Needs OpenClaw or hermes-agent, SenseNova Platform API key, Python, Node Playwright and Chromium (PPT export) · Models: SenseNova Platform API, SenseNova U1.5 Lite, SenseNova 6.7 Flash · [Repo](https://github.com/opensensenova/sensenova-skills) · [▶️ Demo ↗](https://office.xiaohuanxiong.com/home) · [📖 Docs ↗](https://platform.sensenova.ai/docs) · [🌐 Site ↗](https://sensenova.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/sensenova-skills/)</sub>
-
-<a name="rlm"></a>
-### #&#8288;120 [rlm](https://github.com/alexzhang13/rlm) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: popular (58) · Freshness: active (100) · Maintenance: patchy (44) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.8k · MIT · Dec 2026</sub>
-
-**Python library that lets an LLM recursively call itself from a REPL.**
-
-rlms replaces a plain llm.completion call with rlm.completion. The prompt is loaded as a variable in a REPL, and the model writes code to inspect it and launch sub-LM calls. It supports OpenAI, Anthropic, OpenRouter and Portkey clients, plus local models through vLLM's OpenAI interface. The repo also includes a verifiers/prime-rl training environment and a trajectory visualizer.
-
-- **+** Handles long contexts by keeping the prompt as a REPL variable with recursive sub-calls
-- **+** REPL backends: local, ipython, docker, modal, prime, daytona, e2b
-- **+** Includes a prime-rl/verifiers training setup with an OOLONG example
-- **+** JSONL trajectory logging with a local visualizer for inspecting sub-calls
-- **−** Default local REPL runs Python exec in the host process; README says not for production
-- **−** Prime Sandboxes are beta, with slow runtimes noted as an open issue
-- **−** Cloud sandbox environments need separate accounts and API keys (Modal, Prime, Daytona, E2B)
-- **−** Training harness uses unsandboxed local REPL, which the README says is not ideal for safety
-
-<sub>no GPU · Needs Python 3.11+, LLM API or vLLM server, Docker (optional), Modal/Prime/Daytona/E2B (optional), Node.js (visualizer) · Models: OpenAI, Anthropic, OpenRouter, Portkey, vLLM · port 3001 · [Repo](https://github.com/alexzhang13/rlm) · [📖 Docs ↗](https://alexzhang13.github.io/rlm/) · [🌐 Site ↗](https://alexzhang13.github.io/blog/2025/rlm/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/rlm/)</sub>
-
 <a name="forge"></a>
-### #&#8288;121 [forge](https://github.com/antoinezambelli/forge) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: known (32) · Freshness: active (100) · Maintenance: healthy (80) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · MIT · Dec 2026</sub>
+### #&#8288;116 [forge](https://github.com/antoinezambelli/forge) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: known (32) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · MIT · Dec 2026</sub>
 
 **Guardrails proxy and library that make local LLM tool-calling more reliable.**
 
@@ -2168,26 +2079,167 @@ Forge validates tool calls from self-hosted models, rescues malformed ones (JSON
 
 <sub>GPU optional · Docker · Needs A running LLM backend (llama-server, Ollama, Llamafile, vLLM, or Anthropic API), Python 3.12+ for the library · Models: GGUF, OpenAI-compatible endpoints, Ollama, vLLM AWQ/GPTQ, Anthropic · port 8081 · [Repo](https://github.com/antoinezambelli/forge) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/forge/)</sub>
 
-<a name="llamasharp"></a>
-### #&#8288;122 [llamasharp](https://github.com/scisharp/llamasharp) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: known (46) · Freshness: active (100) · Maintenance: fair (64) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · MIT · Dec 2026</sub>
+<a name="trpc-agent-go"></a>
+### #&#8288;117 [trpc-agent-go](https://github.com/trpc-group/trpc-agent-go) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (28) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · Apache-2.0 · Dec 2026</sub>
 
-**C# library for running GGUF models locally via llama.cpp bindings.**
+**Go framework for LLM agents, graph workflows, tools, memory and evaluation.**
 
-LLamaSharp is a .NET library that wraps llama.cpp so C# applications can load GGUF models and run inference on CPU or GPU. It ships NuGet backend packages for CPU, CUDA 12, CUDA 13 and Vulkan, with Metal on Mac through the CPU package. Higher-level APIs cover chat sessions, executors and RAG, and the repo includes console and ASP.NET examples.
+tRPC-Agent-Go is a Go library for building agent services. It provides LLM agents, chain, parallel and cycle multi-agent runners, a typed graph workflow engine (GraphAgent), in-memory and Redis memory services, knowledge retrieval, MCP tools, SKILL.md skills, evaluation sets, and OpenTelemetry tracing. It also integrates with the AG-UI and A2A protocols.
 
-- **+** Prebuilt NuGet backends for CPU, CUDA 12/13, Vulkan and Metal; no C++ build needed
-- **+** Native C# API with streaming chat sessions, executors and GPU layer offload
-- **+** Includes LLaVA multimodal examples and RAG support
-- **+** MIT license; releases are mapped to specific llama.cpp commits
-- **−** Each release is tied to one llama.cpp commit; mismatched backends or old GGUF files crash
-- **−** Only loads GGUF; PyTorch or Hugging Face weights need manual conversion
-- **−** Bundled ASP.NET project is a demo, not a documented production server
-- **−** Integrations such as BotSharp and LangChain live in separate repositories
+- **+** Go-native runner with streaming events and context cancellation of runs
+- **+** GraphAgent offers typed state and multi-conditional fan-out routing, modeled on LangGraph
+- **+** Built-in evaluation sets and OpenTelemetry tracing, with Langfuse examples
+- **+** Supports AG-UI, A2A and MCP for frontends, agent interop and tools
+- **−** Go only; no Python or TypeScript SDK
+- **−** No visual builder or hosted UI; agents are defined in code
+- **−** Needs an external LLM provider API key such as OpenAI or DeepSeek
+- **−** Wide feature surface means docs are spread across many examples
 
-<sub>GPU optional · Needs llama.cpp native backend NuGet packages, .NET · Models: GGUF, LLaMA, Mixtral, Phi-2, LLaVA · [Repo](https://github.com/scisharp/llamasharp) · [📖 Docs ↗](https://scisharp.github.io/LLamaSharp/latest/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/llamasharp/)</sub>
+<sub>no GPU · Needs LLM provider API key (OpenAI, DeepSeek, etc.), Redis (optional, for memory service) · Models: OpenAI-compatible APIs, DeepSeek · [Repo](https://github.com/trpc-group/trpc-agent-go) · [📖 Docs ↗](https://trpc-group.github.io/trpc-agent-go/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/trpc-agent-go/)</sub>
+
+<a name="bub"></a>
+### #&#8288;118 [bub](https://github.com/bubbuild/bub) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Dec 2026</sub>
+
+**Python agent kernel and app with plugins, skills, and channel integrations.**
+
+Bub is a Python agent kernel (`bub.core.Agent`) where you choose the model, tools, instructions, and conversation storage, plus an application built on that kernel. The app adds configuration, plugins, skills, and channel integration, and starts with `bub chat`. The kernel can be embedded in your own service, for example behind FastAPI.
+
+- **+** Same kernel serves both SDK use and the packaged app
+- **+** Model, tools, instructions and conversation storage are all selectable
+- **+** Install scripts for macOS, Linux and Windows; `uv add bub` for the SDK
+- **+** Documented FastAPI path for serving an agent over HTTP
+- **−** SDK use requires Python 3.12+
+- **−** App features need the `bub[app]` extra, separate from the base package
+- **−** README has no code sample; setup detail lives in external docs
+
+<sub>Docker + Compose · Needs Python 3.12+, uv · [Repo](https://github.com/bubbuild/bub) · [📖 Docs ↗](https://bub.build/docs/getting-started/) · [🌐 Site ↗](https://bub.build) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/bub/)</sub>
+
+<a name="jev-ultrafast"></a>
+### #&#8288;119 [jev-ultrafast](https://github.com/browser-use/jev-ultrafast) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 25k · MIT · Nov 2026</sub>
+
+**Browser agent that picks an operation and numbered page element per request.**
+
+Jev Ultrafast is an experimental Python browser agent that reads a numbered table of page elements and asks TypeSafe's Jev model for an operation (CLICK, TYPE_TEXT, SELECT, SCROLL, WAIT, DONE, BLOCKED) and a target in one request. A small LLM writes text only for TYPE_TEXT. The README reports a 7.1 s Zürich to London Google Flights search; the project is now built into Browser Use as ultrafast mode.
+
+- **+** One network round trip per decision, with operation and target heads sharing state
+- **+** Default loop uses structured DOM state, not screenshots
+- **+** Executor rechecks page freshness and click occlusion; model output never becomes selectors or JS
+- **+** Small codebase with a file-by-file guide and offline tests
+- **−** Superseded by ultrafast mode in Browser Use; this repo is kept as an experiment
+- **−** Needs TypeSafe and text-model API keys; live examples make paid calls
+- **−** Shadow roots, frames, canvas, uploads and pop-up tabs are unsupported
+- **−** Benchmark is three repeats of one task on one browser profile
+
+<sub>no GPU · Needs TypeSafe API, OpenRouter or other OpenAI-compatible text model, Chrome, Browser Harness, uv · Models: TypeSafe Jev, inception/mercury-2.5, Gemini, GLM, DeepSeek · port 8766 · [Repo](https://github.com/browser-use/jev-ultrafast) · [📖 Docs ↗](https://docs.typesafe.ai/introduction) · [🌐 Site ↗](https://browser-use.com/ultrafast) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/jev-ultrafast/)</sub>
+
+<a name="mobileagent"></a>
+### #&#8288;120 [mobileagent](https://github.com/x-plug/mobileagent) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: patchy (42) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.5k · MIT · Dec 2026</sub>
+
+**GUI agents and GUI-Owl models that operate phones and PCs from screenshots.**
+
+Research monorepo from Alibaba Tongyi Lab holding the Mobile-Agent series (v1 to v3.5), PC-Agent, UI-S1 and GUI-Critic-R1. The agents use vision-language models, including the GUI-Owl family built on Qwen3-VL, to read screens and act on Android, desktop and browser tasks. Each subproject has its own code, paper and evaluation setup, including OSWorld and AndroidWorld.
+
+- **+** Open GUI-Owl weights from 2B to 235B, Instruct and Thinking variants
+- **+** Covers mobile, PC and browser automation in one repository
+- **+** Includes evaluation code for OSWorld and AndroidWorld
+- **+** Every version has a paper and code under an MIT license
+- **−** Research monorepo: setup differs per subproject, root README has no install steps
+- **−** Hosted demos and API run on Alibaba Cloud ModelScope and Bailian
+- **−** No tagged releases, so versions are tracked by subfolder
+
+<sub>Needs Android device or emulator, Alibaba Cloud Bailian API (optional) · Models: GUI-Owl-1.5 (2B/4B/8B/32B/235B), GUI-Owl-7B, GUI-Owl-32B, Qwen3-VL · [Repo](https://github.com/x-plug/mobileagent) · [▶️ Demo ↗](http://modelscope.cn/studios/MobileAgentTest/computer_use) · [📖 Docs ↗](https://github.com/X-PLUG/MobileAgent/tree/main/Mobile-Agent-v3.5) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mobileagent/)</sub>
+
+<a name="swarms"></a>
+### #&#8288;121 [swarms](https://github.com/kyegomez/swarms) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: popular (65) · Freshness: recent (70) · Maintenance: fair (54) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.5k · Apache-2.0 · Dec 2026</sub>
+
+**Python framework for orchestrating multi-agent workflows with MCP support.**
+
+Swarms is a Python library for building LLM agents and combining them into multi-agent structures such as sequential, concurrent, DAG-based, hierarchical and mixture-of-agents workflows. Agents can use MCP servers via mcp_url, and MCPDeployer can serve an agent or swarm as an authenticated MCP server. The README claims 60+ multi-agent structures and a SwarmRouter that switches between them.
+
+- **+** Prebuilt structures: Sequential, Concurrent, GraphWorkflow (DAG), Hierarchical, MixtureOfAgents, GroupChat
+- **+** SwarmRouter switches swarm type through one swarm_type parameter
+- **+** MCP client via mcp_url, plus MCPDeployer to serve agents as MCP servers with auth
+- **+** Official Docker image for linux/amd64 and linux/arm64 on Python 3.13
+- **−** Last tagged release is 2024-12-27, so the PyPI package may lag master
+- **−** README examples use hosted model APIs; local model setup is not shown
+- **−** Environment config lists a SWARMS_TELEMETRY_ON variable
+- **−** Enterprise-grade and production-ready claims come with no benchmarks in the README
+
+<sub>no GPU · Docker · Needs LLM provider API key (OpenAI, Anthropic or Groq), RouteHub or litellm (optional, swarms[fast]), rustworkx (optional) · Models: OpenAI, Anthropic, Groq · [Repo](https://github.com/kyegomez/swarms) · [📖 Docs ↗](https://docs.swarms.world) · [🌐 Site ↗](https://swarms.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/swarms/)</sub>
+
+<a name="llphant"></a>
+### #&#8288;122 [llphant](https://github.com/llphant/llphant) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Nov 2026</sub>
+
+**PHP library for LLM calls, RAG and vector stores, for Symfony and Laravel.**
+
+LLPhant is a Composer package that gives PHP 8.1+ applications a client layer for LLM providers including OpenAI, Anthropic, Mistral, Ollama, LM Studio and OpenAI-compatible servers such as LocalAI. It also covers vector database integrations for retrieval-augmented generation and works with Symfony and Laravel. Recent additions include JevClassifier for typed classification and prompt-injection detection in QuestionAnswering.
+
+- **+** Native PHP 8.1+ library installed with one Composer command
+- **+** Supports hosted providers and local backends such as Ollama, LM Studio and LocalAI
+- **+** Works with Symfony and Laravel
+- **+** MIT license, with docs on Read the Docs
+- **−** PHP only, so it does not fit Python or JavaScript stacks
+- **−** Prompt-injection detection relies on the external Jev API and needs an API key
+- **−** Uses the OpenAI PHP SDK as its main client
+- **−** Needs the GD extension, or install with --ignore-platform-req=ext-gd
+
+<sub>no GPU · Docker + Compose · Needs PHP 8.1+, Composer, OpenAI PHP SDK · Models: OpenAI, Anthropic, Mistral, Ollama, LM Studio · [Repo](https://github.com/llphant/llphant) · [📖 Docs ↗](https://llphant.readthedocs.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/llphant/)</sub>
+
+<a name="sensenova-skills"></a>
+### #&#8288;123 [sensenova-skills](https://github.com/opensensenova/sensenova-skills) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: popular (59) · Freshness: active (100) · Maintenance: patchy (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.1k · MIT · Dec 2026</sub>
+
+**Agent Skills for office tasks: infographics, PPT, Excel analysis, deep research.**
+
+A collection of SKILL.md-based skills that extend agent runtimes such as OpenClaw and hermes-agent with office workflows: image and infographic generation, HTML/PPTX slide decks, Excel analysis, multi-source deep research, code-driven video, and project tracking. They are designed to pair with the SenseNova Platform API and are installed by copying skill directories into the agent's skills folder.
+
+- **+** Follows the Agent Skills convention; each skill is a self-contained directory with SKILL.md
+- **+** Covers a full chain: Excel analysis, deep research, then PPT generation, with an end-to-end example
+- **+** Install is a plain copy into ~/.openclaw/skills/ or ~/.hermes/skills/
+- **+** Search skills aggregate ArXiv, Semantic Scholar, PubMed, GitHub, Stack Overflow, Reddit and YouTube
+- **−** Needs a separate agent runtime (OpenClaw or hermes-agent); not usable standalone
+- **−** Recommended LLM is the SenseNova Platform API, which needs a regional API key
+- **−** Proactive agent still requires a model-configured Hermes CLI for background processing
+- **−** Per-category Python dependencies and keys are scattered across separate docs pages
+
+<sub>Needs OpenClaw or hermes-agent, SenseNova Platform API key, Python, Node Playwright and Chromium (PPT export) · Models: SenseNova Platform API, SenseNova U1.5 Lite, SenseNova 6.7 Flash · [Repo](https://github.com/opensensenova/sensenova-skills) · [▶️ Demo ↗](https://office.xiaohuanxiong.com/home) · [📖 Docs ↗](https://platform.sensenova.ai/docs) · [🌐 Site ↗](https://sensenova.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/sensenova-skills/)</sub>
+
+<a name="osworld"></a>
+### #&#8288;124 [osworld](https://github.com/xlang-ai/osworld) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: known (42) · Freshness: active (100) · Maintenance: fair (66) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · Apache-2.0 · Dec 2026</sub>
+
+**Benchmark and VM environment for testing computer-use agents on desktop tasks.**
+
+OSWorld is a benchmark and execution environment for multimodal agents that operate a full Ubuntu or Windows desktop. Its Python DesktopEnv launches VMs through VMware, VirtualBox, Docker, AWS, Modal or Daytona, runs tasks with per-task evaluators, and reports success by domain. A baseline agent and a parallel runner are included, and the environment can be installed alone with pip install desktop-env.
+
+- **+** Many VM providers: VMware, VirtualBox, Docker with KVM, AWS, Modal, Daytona
+- **+** Parallel runs via run_multienv.py; AWS can cut a full evaluation to about an hour
+- **+** Saves screenshots, actions and video per task; show_result.py scores by domain
+- **+** Environment installable on its own as the desktop-env pip package
+- **−** Some tasks need Google OAuth setup and proxies, or scores drop
+- **−** Published Ubuntu qcow2 guest image may lag the repo, per README notice
+- **−** Verified leaderboard needs a meeting with maintainers and disclosing agent code
+- **−** Docker path needs KVM, which macOS hosts generally lack
+
+<sub>no GPU · Needs Python >= 3.10, VMware Workstation Pro/Fusion, VirtualBox, Docker, AWS, Modal or Daytona, OpenAI API key for the baseline agent · Models: GPT-4o baseline (OpenAI-compatible endpoint via OPENAI_BASE_URL) · [Repo](https://github.com/xlang-ai/osworld) · [▶️ Demo ↗](https://os-world.github.io/explorer.html) · [📖 Docs ↗](https://timothyxxx.github.io/OSWorld/) · [🌐 Site ↗](https://os-world.github.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/osworld/)</sub>
+
+<a name="griptape"></a>
+### #&#8288;125 [griptape](https://github.com/griptape-ai/griptape) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: known (35) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · Apache-2.0 · Dec 2026</sub>
+
+**Python framework for building LLM agents, pipelines, workflows and RAG apps.**
+
+Griptape is a Python library that structures LLM applications around Agents, Pipelines and Workflows made of Tasks. Provider-specific behavior sits behind swappable Drivers for prompts, embeddings, vector stores, web search, image generation and observability. It also ships built-in Tools, a modular RAG Engine, and conversation and task memory that keeps large outputs out of the prompt.
+
+- **+** Driver abstraction lets you swap LLM, vector store or search providers with little code change
+- **+** Pipelines (sequential) and Workflows (parallel) are separate structures with child task wiring
+- **+** Task Memory keeps large or sensitive tool outputs out of the LLM prompt
+- **+** Built-in RAG, extraction, summary and eval engines, plus pydantic output schemas
+- **−** Python only; no server, UI or deployment tooling in this repo
+- **−** No-code builder is a separate product (Griptape Nodes), not part of this library
+- **−** Examples default to OpenAI, so a hosted API key is the assumed path
+
+<sub>no GPU · Needs LLM provider API (e.g. OpenAI) · Models: OpenAI chat models, pluggable prompt drivers · [Repo](https://github.com/griptape-ai/griptape) · [📖 Docs ↗](https://docs.griptape.ai/) · [🌐 Site ↗](https://www.griptapenodes.com/griptape-nodes-desktop) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/griptape/)</sub>
 
 <a name="anyjev"></a>
-### #&#8288;123 [anyjev](https://github.com/nokia-applied-research/anyjev) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Oct 2026</sub>
+### #&#8288;126 [anyjev](https://github.com/nokia-applied-research/anyjev) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Oct 2026</sub>
 
 **Typed decisions with real probabilities from any open LLM's logits.**
 
@@ -2205,7 +2257,7 @@ AnyJev reads choice, yes/no and score questions from a model's next-token distri
 <sub>GPU optional · Needs transformers, vLLM, SGLang or llama.cpp, Hugging Face Tacit checkpoints · Models: Hugging Face transformers causal LMs, vLLM, SGLang, llama.cpp GGUF, Tacit 1.7B/2B/4B/8B/9B · port 8100 · [Repo](https://github.com/nokia-applied-research/anyjev) · [📖 Docs ↗](https://github.com/nokia-applied-research/AnyJev/blob/main/docs/levels.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/anyjev/)</sub>
 
 <a name="langchain-rust"></a>
-### #&#8288;124 [langchain-rust](https://github.com/abraxas-365/langchain-rust) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Nov 2026</sub>
+### #&#8288;127 [langchain-rust](https://github.com/abraxas-365/langchain-rust) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Dec 2026</sub>
 
 **Rust port of LangChain with chains, agents, vector stores and loaders.**
 
@@ -2222,79 +2274,8 @@ A Rust crate implementing LangChain concepts: LLM chains, conversational and ret
 
 <sub>no GPU · Needs serde_json, OpenAI, Azure OpenAI or Anthropic API key, or Ollama, optional vector store backend, Pandoc (for PandocLoader) · Models: OpenAI, Azure OpenAI, Ollama, Anthropic Claude · [Repo](https://github.com/abraxas-365/langchain-rust) · [📖 Docs ↗](https://docs.rs/langchain-rust) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/langchain-rust/)</sub>
 
-<a name="unreal-agent"></a>
-### #&#8288;125 [unreal-agent](https://github.com/unreallabsai/unreal-agent) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: known (32) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · MIT · Oct 2026</sub>
-
-**Go library for async, crash-recoverable LLM agents, with a TUI and runner.**
-
-Unreal Agent is a Go agent harness built around an append-only, forkable session store and idempotent inputs. A coordinator runs LLM turns and dispatches serializable operations to a swappable operation manager. The repo also ships a cloud agent runner and a terminal UI built on the library, plus benchmark runners.
-
-- **+** Sessions are append-only, versioned, forkable, and recoverable after a crash
-- **+** Inputs carry caller-supplied IDs, so redelivered events are deduplicated
-- **+** Serializable operations let tools run in a remote sandbox via a proxy manager
-- **+** Context builder, LLM adapter and operation manager are swappable interfaces
-- **−** Built-in tool set is fixed to Bash, ViewImage and skill-use
-- **−** Inbox deduplication is in-memory only and does not persist across restarts
-- **−** No install steps, usage examples or provider list in the README
-- **−** Session compatibility across versions is a stated goal, not a firm commitment
-
-<sub>Docker · [Repo](https://github.com/unreallabsai/unreal-agent) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/unreal-agent/)</sub>
-
-<a name="node-llama-cpp"></a>
-### #&#8288;126 [node-llama-cpp](https://github.com/withcatai/node-llama-cpp) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: known (30) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · MIT · Nov 2026</sub>
-
-**Node.js bindings for llama.cpp to run GGUF models locally from TypeScript.**
-
-node-llama-cpp is an npm package that wraps llama.cpp so Node.js apps can load GGUF models and run chat sessions in-process. It supports Metal, CUDA and Vulkan, JSON-schema constrained output, function calling, embedding and reranking. It also ships a CLI, run with `npx -y node-llama-cpp chat`, for chatting with a model without writing code.
-
-- **+** Pre-built binaries for macOS, Linux and Windows; source fallback needs cmake, not node-gyp or Python
-- **+** Metal, CUDA and Vulkan backends, with hardware detected automatically
-- **+** Can force output to valid JSON or a given JSON schema
-- **+** Full TypeScript types, plus function calling, embedding and reranking APIs
-- **−** Library for embedding in Node.js apps; the README describes no built-in HTTP server
-- **−** Models are loaded from local file paths; the README example uses a GGUF file
-- **−** Tied to llama.cpp, so limited to the models and formats it supports
-
-<sub>GPU optional · Needs Node.js, cmake (only when building from source) · Models: GGUF · [Repo](https://github.com/withcatai/node-llama-cpp) · [📖 Docs ↗](https://node-llama-cpp.withcat.ai/guide/) · [🌐 Site ↗](https://node-llama-cpp.withcat.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/node-llama-cpp/)</sub>
-
-<a name="symbolicai"></a>
-### #&#8288;127 [symbolicai](https://github.com/extensityai/symbolicai) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · BSD-3-Clause · Oct 2026</sub>
-
-**Python framework mixing LLM calls with operators and contract-validated outputs.**
-
-SymbolicAI is a Python library that wraps values in `Symbol` objects whose operators (`==`, `+`, `&`, `.map()`, `.choice()`) run either as plain Python or through an LLM. It adds a `@contract` decorator that validates LLM input and output against Pydantic-compatible data models, with automatic retries and remedies. Engines for LLMs, embeddings, search, drawing, OCR and speech are set in `symai.config.json`.
-
-- **+** Symbols switch between syntactic and semantic modes with .sem and .syn, so LLM calls are opt-in
-- **+** @contract validates LLM output with retry, backoff and error accumulation on Pydantic-style models
-- **+** Provider-prefixed model names (openai:, anthropic:, gemini:) over plain httpx, no provider SDKs needed
-- **+** Engine tests run against a mock transport, so no API keys are needed to run them
-- **−** A neurosymbolic engine must be configured before use; README examples show hosted providers
-- **−** Some optional extras are described as experimental and may not work as expected
-- **−** Overloaded Python operators with semantic meaning can surprise readers of the code
-- **−** Config is a JSON file resolved across three locations with priority rules
-
-<sub>Needs LLM provider API key (OpenAI, Anthropic or Gemini), Qdrant (optional indexing engine), WolframAlpha (optional symbolic engine) · Models: openai, anthropic, gemini · [Repo](https://github.com/extensityai/symbolicai) · [📖 Docs ↗](https://extensityai.gitbook.io/symbolicai) · [🌐 Site ↗](https://extensity.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/symbolicai/)</sub>
-
-<a name="leancopilot"></a>
-### #&#8288;128 [leancopilot](https://github.com/lean-dojo/leancopilot) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Nov 2026</sub>
-
-**Lean 4 package for LLM tactic suggestion, proof search and premise selection.**
-
-Lean Copilot is a Lean 4 package that runs LLMs inside the prover. It adds the tactics `suggest_tactics`, `search_proof` (LLM tactics combined with aesop) and `select_premises` (LeanDojo retriever over a fixed mathlib4 snapshot). Built-in ByT5-small models run locally through CTranslate2 via FFI, and external models can be plugged in through an HTTP API spec.
-
-- **+** Native Lean tactics; suggestions are clickable in the editor
-- **+** Built-in models run locally via CTranslate2, with or without a GPU
-- **+** Bring-your-own models via external API spec or Lean interfaces
-- **+** Integrates with aesop for multi-tactic proof search
-- **−** Requires Lean 4.3.0-rc2 or newer, and a version matching mathlib
-- **−** Premise selection uses a fixed mathlib4 snapshot, not your current version
-- **−** search_proof can emit proofs failing termination checks; rename theorem as workaround
-- **−** Linux lean_exe targets need extra libstdc++ linker flags
-
-<sub>GPU optional · Docker · Needs Lean 4, Git LFS, CTranslate2, OpenBLAS, CMake >= 3.7 (source builds), CUDA/cuDNN (optional) · Models: ByT5-small (CTranslate2), External models via HTTP API, Hugging Face downloads · [Repo](https://github.com/lean-dojo/leancopilot) · [🌐 Site ↗](https://leandojo.org/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/leancopilot/)</sub>
-
 <a name="video-use"></a>
-### #&#8288;129 [video-use](https://github.com/browser-use/video-use) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: weak (12) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 32k · MIT · Oct 2026</sub>
+### #&#8288;128 [video-use](https://github.com/browser-use/video-use) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: weak (12) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 33k · MIT · Oct 2026</sub>
 
 **Agent skill that edits raw video footage into a finished cut via ffmpeg.**
 
@@ -2311,8 +2292,26 @@ A skill for Claude Code, Codex and similar shell-capable agents that turns a fol
 
 <sub>no GPU · Needs ffmpeg, ElevenLabs API (Scribe), Claude Code or Codex, uv or pip, yt-dlp (optional) · Models: Claude Code, Codex, Hermes, Openclaw · [Repo](https://github.com/browser-use/video-use) · [🌐 Site ↗](https://video-use.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/video-use/)</sub>
 
+<a name="unreal-agent"></a>
+### #&#8288;129 [unreal-agent](https://github.com/unreallabsai/unreal-agent) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: known (32) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · MIT · Oct 2026</sub>
+
+**Go library for async, crash-recoverable LLM agents, with a TUI and runner.**
+
+Unreal Agent is a Go agent harness built around an append-only, forkable session store and idempotent inputs. A coordinator runs LLM turns and dispatches serializable operations to a swappable operation manager. The repo also ships a cloud agent runner and a terminal UI built on the library, plus benchmark runners.
+
+- **+** Sessions are append-only, versioned, forkable, and recoverable after a crash
+- **+** Inputs carry caller-supplied IDs, so redelivered events are deduplicated
+- **+** Serializable operations let tools run in a remote sandbox via a proxy manager
+- **+** Context builder, LLM adapter and operation manager are swappable interfaces
+- **−** Built-in tool set is fixed to Bash, ViewImage and skill-use
+- **−** Inbox deduplication is in-memory only and does not persist across restarts
+- **−** No install steps, usage examples or provider list in the README
+- **−** Session compatibility across versions is a stated goal, not a firm commitment
+
+<sub>Docker · [Repo](https://github.com/unreallabsai/unreal-agent) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/unreal-agent/)</sub>
+
 <a name="camel"></a>
-### #&#8288;130 [camel-ai/camel](https://github.com/camel-ai/camel) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: widely used (84) · Freshness: active (93) · Maintenance: weak (26) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;130 [camel-ai/camel](https://github.com/camel-ai/camel) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: widely used (84) · Freshness: active (92) · Maintenance: weak (26) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · Apache-2.0 · Dec 2026</sub>
 
 **Python framework for multi-agent systems, role-playing and synthetic data generation.**
 
@@ -2329,22 +2328,23 @@ CAMEL is a Python library, installed with pip install camel-ai, for building LLM
 
 <sub>no GPU · Needs Python, LLM provider API key (e.g. OpenAI) · Models: OpenAI, multiple LLM backends via ModelFactory · [Repo](https://github.com/camel-ai/camel) · [▶️ Demo ↗](https://colab.research.google.com/drive/1AzP33O8rnMW__7ocWJhVBXjKziJXPtim?usp=sharing) · [📖 Docs ↗](https://docs.camel-ai.org) · [🌐 Site ↗](https://www.camel-ai.org/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/camel/)</sub>
 
-<a name="mobileagent"></a>
-### #&#8288;131 [mobileagent](https://github.com/x-plug/mobileagent) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: patchy (34) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.4k · MIT · Nov 2026</sub>
+<a name="ai-scientist"></a>
+### #&#8288;131 [ai-scientist](https://github.com/sakanaai/ai-scientist) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: weak (22) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · custom license · Dec 2026</sub>
 
-**GUI agents and GUI-Owl models that operate phones and PCs from screenshots.**
+**Pipeline where LLMs propose ideas, run experiments and write LaTeX papers.**
 
-Research monorepo from Alibaba Tongyi Lab holding the Mobile-Agent series (v1 to v3.5), PC-Agent, UI-S1 and GUI-Critic-R1. The agents use vision-language models, including the GUI-Owl family built on Qwen3-VL, to read screens and act on Android, desktop and browser tasks. Each subproject has its own code, paper and evaluation setup, including OSWorld and AndroidWorld.
+Runs an end-to-end loop in which an LLM generates research ideas, checks novelty via Semantic Scholar or OpenAlex, edits and runs experiment code, and writes a LaTeX paper. It also includes an LLM-based paper reviewer. Three templates ship (NanoGPT, 2D diffusion, grokking), plus community-contributed ones.
 
-- **+** Open GUI-Owl weights from 2B to 235B, Instruct and Thinking variants
-- **+** Covers mobile, PC and browser automation in one repository
-- **+** Includes evaluation code for OSWorld and AndroidWorld
-- **+** Every version has a paper and code under an MIT license
-- **−** Research monorepo: setup differs per subproject, root README has no install steps
-- **−** Hosted demos and API run on Alibaba Cloud ModelScope and Bailian
-- **−** No tagged releases, so versions are tracked by subfolder
+- **+** Covers idea generation, experiments, paper write-up and automated review in one pipeline
+- **+** Supports OpenAI, Anthropic (including Bedrock and Vertex), DeepSeek, OpenRouter and Gemini
+- **+** README cites typical cost under $15 per paper with Claude Sonnet 3.5
+- **+** Custom templates follow a documented file layout (experiment.py, plot.py, prompt.json)
+- **−** Executes LLM-written code; README says to containerize and restrict web access yourself
+- **−** Needs Linux, NVIDIA GPU with CUDA and a full texlive install; CPU-only is impractical
+- **−** Ideas limited to those expressible in code; only three templates are maintained
+- **−** Custom license requires disclosing AI use in resulting manuscripts
 
-<sub>Needs Android device or emulator, Alibaba Cloud Bailian API (optional) · Models: GUI-Owl-1.5 (2B/4B/8B/32B/235B), GUI-Owl-7B, GUI-Owl-32B, Qwen3-VL · [Repo](https://github.com/x-plug/mobileagent) · [▶️ Demo ↗](http://modelscope.cn/studios/MobileAgentTest/computer_use) · [📖 Docs ↗](https://github.com/X-PLUG/MobileAgent/tree/main/Mobile-Agent-v3.5) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mobileagent/)</sub>
+<sub>GPU required · Needs PyTorch, CUDA, texlive-full, conda, Semantic Scholar API (optional), OpenAlex (optional) · Models: OpenAI GPT-4o, OpenAI o1, Claude Sonnet 3.5, DeepSeek, Llama 3.1 via OpenRouter · [Repo](https://github.com/sakanaai/ai-scientist) · [🌐 Site ↗](https://sakana.ai/ai-scientist/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ai-scientist/)</sub>
 
 <a name="oasis"></a>
 ### #&#8288;132 [oasis](https://github.com/camel-ai/oasis) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: patchy (46) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.5k · Apache-2.0 · Dec 2026</sub>
@@ -2364,8 +2364,25 @@ OASIS is a Python library that simulates Twitter and Reddit-like platforms popul
 
 <sub>no GPU · Needs camel-ai, LLM API key (OpenAI in quick start) · Models: OpenAI GPT-4o-mini, Qwen (via CAMEL), OpenAI embeddings for Twhin-Bert recommender · [Repo](https://github.com/camel-ai/oasis) · [▶️ Demo ↗](https://www.youtube.com/watch?v=lprGHqkApus&t=2s) · [📖 Docs ↗](https://docs.oasis.camel-ai.org/) · [🌐 Site ↗](https://www.camel-ai.org/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/oasis/)</sub>
 
+<a name="node-llama-cpp"></a>
+### #&#8288;133 [node-llama-cpp](https://github.com/withcatai/node-llama-cpp) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: known (31) · Freshness: active (100) · Maintenance: fair (74) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · MIT · Nov 2026</sub>
+
+**Node.js bindings for llama.cpp to run GGUF models locally from TypeScript.**
+
+node-llama-cpp is an npm package that wraps llama.cpp so Node.js apps can load GGUF models and run chat sessions in-process. It supports Metal, CUDA and Vulkan, JSON-schema constrained output, function calling, embedding and reranking. It also ships a CLI, run with `npx -y node-llama-cpp chat`, for chatting with a model without writing code.
+
+- **+** Pre-built binaries for macOS, Linux and Windows; source fallback needs cmake, not node-gyp or Python
+- **+** Metal, CUDA and Vulkan backends, with hardware detected automatically
+- **+** Can force output to valid JSON or a given JSON schema
+- **+** Full TypeScript types, plus function calling, embedding and reranking APIs
+- **−** Library for embedding in Node.js apps; the README describes no built-in HTTP server
+- **−** Models are loaded from local file paths; the README example uses a GGUF file
+- **−** Tied to llama.cpp, so limited to the models and formats it supports
+
+<sub>GPU optional · Needs Node.js, cmake (only when building from source) · Models: GGUF · [Repo](https://github.com/withcatai/node-llama-cpp) · [📖 Docs ↗](https://node-llama-cpp.withcat.ai/guide/) · [🌐 Site ↗](https://node-llama-cpp.withcat.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/node-llama-cpp/)</sub>
+
 <a name="uagents"></a>
-### #&#8288;133 [uagents](https://github.com/fetchai/uagents) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;134 [uagents](https://github.com/fetchai/uagents) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · Apache-2.0 · Dec 2026</sub>
 
 **Python library for agents that run on schedules and message each other.**
 
@@ -2382,44 +2399,44 @@ uAgents is a Python library from Fetch.ai for building agents with decorators su
 
 <sub>no GPU · Needs Fetch.ai blockchain (Almanac contract), Agentverse (optional) · [Repo](https://github.com/fetchai/uagents) · [📖 Docs ↗](https://uagents.fetch.ai/docs) · [🌐 Site ↗](https://fetch.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/uagents/)</sub>
 
-<a name="ollamasharp"></a>
-### #&#8288;134 [ollamasharp](https://github.com/awaescher/ollamasharp) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Nov 2026</sub>
+<a name="shinkaevolve"></a>
+### #&#8288;135 [shinkaevolve](https://github.com/sakanaai/shinkaevolve) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · Apache-2.0 · Dec 2026</sub>
 
-**.NET client library for the Ollama API with streaming and tool support.**
+**LLM-driven evolutionary search that improves programs against a verifier.**
 
-OllamaSharp wraps every Ollama API endpoint in awaitable C# methods, covering chat, generate, embeddings, and model listing, pulling and creation, with response streaming and progress reporting. It also implements Microsoft.Extensions.AI's IChatClient and IEmbeddingGenerator, so Ollama can sit behind that abstraction. A Chat class tracks message history, and tool calling uses source generators.
+ShinkaEvolve keeps a population of programs and uses an ensemble of LLMs as mutation operators (diff, full rewrite and crossover patches). Each candidate is scored by a user-supplied evaluate.py. Evaluations run locally or on Slurm (Conda or Docker), models are picked by a UCB bandit, and runs log to SQLite with a WebUI. Installed with pip as shinka-evolve.
 
-- **+** Covers every Ollama API endpoint, including model pull, create and embeddings
-- **+** Implements IChatClient and IEmbeddingGenerator from Microsoft.Extensions.AI
-- **+** Streaming responses and pull progress reporting via IAsyncEnumerable
-- **+** Opt-in Native AOT support and source-generated tool calling
-- **−** Ollama only; other providers need Microsoft.Extensions.AI or Semantic Kernel
-- **−** Not an agent framework: no planning, memory or multi-agent orchestration
-- **−** Requires a running Ollama server, local or remote
-- **−** C#/.NET only
+- **+** Parallel async evaluation locally or on Slurm via Conda or Docker jobs
+- **+** UCB bandit picks among multiple LLMs with cost weighting and a max_api_costs cap
+- **+** Examples in Python, Julia, Fortran, Wolfram and Verilog, plus a Colab tutorial
+- **+** Results go to SQLite and a WebUI, with optional Weights & Biases logging
+- **−** Every task needs a programmatic verifier or score function
+- **−** Default models are hosted APIs (OpenAI, Gemini); local models need extra setup
+- **−** Some examples need extra toolchains, e.g. iverilog, yosys and OpenSTA for RTLLM
+- **−** Run cost scales with LLM calls; no budget cap unless max_api_costs is set
 
-<sub>Needs Ollama server, .NET · Models: Ollama models, vision models, Ollama cloud models · [Repo](https://github.com/awaescher/ollamasharp) · [📖 Docs ↗](https://awaescher.github.io/OllamaSharp) · [🌐 Site ↗](https://www.nuget.org/packages/OllamaSharp) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ollamasharp/)</sub>
+<sub>Needs Python >=3.10, LLM API provider or local OpenAI-compatible server, Slurm (optional), Weights & Biases (optional) · Models: OpenAI, Gemini, local OpenAI-compatible endpoints, Headless CLI agents (Codex, Claude) · [Repo](https://github.com/sakanaai/shinkaevolve) · [▶️ Demo ↗](https://colab.research.google.com/github/SakanaAI/ShinkaEvolve/blob/main/examples/shinka_tutorial.ipynb) · [📖 Docs ↗](https://sakanaai.github.io/ShinkaEvolve/) · [🌐 Site ↗](https://sakana.ai/shinka-evolve/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/shinkaevolve/)</sub>
 
-<a name="ai-scientist"></a>
-### #&#8288;135 [ai-scientist](https://github.com/sakanaai/ai-scientist) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: weak (20) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · custom license · Dec 2026</sub>
+<a name="leancopilot"></a>
+### #&#8288;136 [leancopilot](https://github.com/lean-dojo/leancopilot) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Dec 2026</sub>
 
-**Pipeline where LLMs propose ideas, run experiments and write LaTeX papers.**
+**Lean 4 package for LLM tactic suggestion, proof search and premise selection.**
 
-Runs an end-to-end loop in which an LLM generates research ideas, checks novelty via Semantic Scholar or OpenAlex, edits and runs experiment code, and writes a LaTeX paper. It also includes an LLM-based paper reviewer. Three templates ship (NanoGPT, 2D diffusion, grokking), plus community-contributed ones.
+Lean Copilot is a Lean 4 package that runs LLMs inside the prover. It adds the tactics `suggest_tactics`, `search_proof` (LLM tactics combined with aesop) and `select_premises` (LeanDojo retriever over a fixed mathlib4 snapshot). Built-in ByT5-small models run locally through CTranslate2 via FFI, and external models can be plugged in through an HTTP API spec.
 
-- **+** Covers idea generation, experiments, paper write-up and automated review in one pipeline
-- **+** Supports OpenAI, Anthropic (including Bedrock and Vertex), DeepSeek, OpenRouter and Gemini
-- **+** README cites typical cost under $15 per paper with Claude Sonnet 3.5
-- **+** Custom templates follow a documented file layout (experiment.py, plot.py, prompt.json)
-- **−** Executes LLM-written code; README says to containerize and restrict web access yourself
-- **−** Needs Linux, NVIDIA GPU with CUDA and a full texlive install; CPU-only is impractical
-- **−** Ideas limited to those expressible in code; only three templates are maintained
-- **−** Custom license requires disclosing AI use in resulting manuscripts
+- **+** Native Lean tactics; suggestions are clickable in the editor
+- **+** Built-in models run locally via CTranslate2, with or without a GPU
+- **+** Bring-your-own models via external API spec or Lean interfaces
+- **+** Integrates with aesop for multi-tactic proof search
+- **−** Requires Lean 4.3.0-rc2 or newer, and a version matching mathlib
+- **−** Premise selection uses a fixed mathlib4 snapshot, not your current version
+- **−** search_proof can emit proofs failing termination checks; rename theorem as workaround
+- **−** Linux lean_exe targets need extra libstdc++ linker flags
 
-<sub>GPU required · Needs PyTorch, CUDA, texlive-full, conda, Semantic Scholar API (optional), OpenAlex (optional) · Models: OpenAI GPT-4o, OpenAI o1, Claude Sonnet 3.5, DeepSeek, Llama 3.1 via OpenRouter · [Repo](https://github.com/sakanaai/ai-scientist) · [🌐 Site ↗](https://sakana.ai/ai-scientist/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ai-scientist/)</sub>
+<sub>GPU optional · Docker · Needs Lean 4, Git LFS, CTranslate2, OpenBLAS, CMake >= 3.7 (source builds), CUDA/cuDNN (optional) · Models: ByT5-small (CTranslate2), External models via HTTP API, Hugging Face downloads · [Repo](https://github.com/lean-dojo/leancopilot) · [🌐 Site ↗](https://leandojo.org/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/leancopilot/)</sub>
 
 <a name="seedance-2-0"></a>
-### #&#8288;136 [seedance-2.0](https://github.com/emily2040/seedance-2.0) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: patchy (32) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.6k · MIT · Sep 2026</sub>
+### #&#8288;137 [seedance-2.0](https://github.com/emily2040/seedance-2.0) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: patchy (32) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.7k · MIT · Sep 2026</sub>
 
 **Agent skill that turns ideas into shot-by-shot Seedance 2.0 video prompts.**
 
@@ -2437,7 +2454,7 @@ Seedance 2.0 Skill OS is an agent skill that plans shots, binds reference assets
 <sub>no GPU · Needs Seedance 2.0 video provider account · Models: Seedance 2.0 · [Repo](https://github.com/emily2040/seedance-2.0) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/seedance-2-0/)</sub>
 
 <a name="adalflow"></a>
-### #&#8288;137 [adalflow](https://github.com/sylphai-inc/adalflow) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: known (50) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.2k · MIT · Nov 2026</sub>
+### #&#8288;138 [adalflow](https://github.com/sylphai-inc/adalflow) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: known (49) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.2k · MIT · Nov 2026</sub>
 
 **PyTorch-style Python library for building and auto-optimizing LLM pipelines and agents.**
 
@@ -2454,26 +2471,8 @@ AdalFlow is a Python library for building LLM task pipelines (chatbots, RAG, age
 
 <sub>no GPU · Needs LLM provider API key (OPENAI_API_KEY in the quickstart) · Models: OpenAI, other providers via model clients · [Repo](https://github.com/sylphai-inc/adalflow) · [▶️ Demo ↗](https://colab.research.google.com/drive/1_YnD4HshzPRARvishoU4IA-qQuX9jHrT?usp=sharing) · [📖 Docs ↗](https://adalflow.sylph.ai/) · [🌐 Site ↗](https://sylph.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/adalflow/)</sub>
 
-<a name="shinkaevolve"></a>
-### #&#8288;138 [shinkaevolve](https://github.com/sakanaai/shinkaevolve) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · Apache-2.0 · Dec 2026</sub>
-
-**LLM-driven evolutionary search that improves programs against a verifier.**
-
-ShinkaEvolve keeps a population of programs and uses an ensemble of LLMs as mutation operators (diff, full rewrite and crossover patches). Each candidate is scored by a user-supplied evaluate.py. Evaluations run locally or on Slurm (Conda or Docker), models are picked by a UCB bandit, and runs log to SQLite with a WebUI. Installed with pip as shinka-evolve.
-
-- **+** Parallel async evaluation locally or on Slurm via Conda or Docker jobs
-- **+** UCB bandit picks among multiple LLMs with cost weighting and a max_api_costs cap
-- **+** Examples in Python, Julia, Fortran, Wolfram and Verilog, plus a Colab tutorial
-- **+** Results go to SQLite and a WebUI, with optional Weights & Biases logging
-- **−** Every task needs a programmatic verifier or score function
-- **−** Default models are hosted APIs (OpenAI, Gemini); local models need extra setup
-- **−** Some examples need extra toolchains, e.g. iverilog, yosys and OpenSTA for RTLLM
-- **−** Run cost scales with LLM calls; no budget cap unless max_api_costs is set
-
-<sub>Needs Python >=3.10, LLM API provider or local OpenAI-compatible server, Slurm (optional), Weights & Biases (optional) · Models: OpenAI, Gemini, local OpenAI-compatible endpoints, Headless CLI agents (Codex, Claude) · [Repo](https://github.com/sakanaai/shinkaevolve) · [▶️ Demo ↗](https://colab.research.google.com/github/SakanaAI/ShinkaEvolve/blob/main/examples/shinka_tutorial.ipynb) · [📖 Docs ↗](https://sakanaai.github.io/ShinkaEvolve/) · [🌐 Site ↗](https://sakana.ai/shinka-evolve/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/shinkaevolve/)</sub>
-
 <a name="adk-js"></a>
-### #&#8288;139 [adk-js](https://github.com/google/adk-js) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (18) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;139 [adk-js](https://github.com/google/adk-js) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (18) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · Apache-2.0 · Dec 2026</sub>
 
 **Code-first TypeScript SDK for building multi-agent LLM workflows.**
 
@@ -2491,7 +2490,7 @@ Google's Agent Development Kit for TypeScript lets you define agents, tools and 
 <sub>no GPU · Needs Node.js 20.19+, Google AI Studio API key or Vertex AI · Models: Gemini · [Repo](https://github.com/google/adk-js) · [📖 Docs ↗](https://adk.dev/get-started/typescript) · [🌐 Site ↗](https://adk.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/adk-js/)</sub>
 
 <a name="clearai-dsh"></a>
-### #&#8288;140 [clearai-dsh](https://github.com/clearailhc/clearai-dsh) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (2) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 702 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;140 [clearai-dsh](https://github.com/clearailhc/clearai-dsh) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (2) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 643 · Apache-2.0 · Nov 2026</sub>
 
 **DSH plugin that builds a domain ontology from agent research sessions.**
 
@@ -2509,7 +2508,7 @@ ClearAI is a plugin for the DSH agent host that adds an "epistemic loop" preset:
 <sub>Needs DSH >= 0.2.2-rc.1, pnpm, Node.js · [Repo](https://github.com/clearailhc/clearai-dsh) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/clearai-dsh/)</sub>
 
 <a name="risk-aware-trading-agents"></a>
-### #&#8288;141 [risk-aware-trading-agents](https://github.com/jackson-cmd/risk-aware-trading-agents) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 550 · MIT · Dec 2026</sub>
+### #&#8288;141 [risk-aware-trading-agents](https://github.com/jackson-cmd/risk-aware-trading-agents) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 570 · MIT · Dec 2026</sub>
 
 **Benchmark and paper-trading agents for US stocks, with news replayed by minute.**
 
@@ -2526,62 +2525,8 @@ Python package that benchmarks LLM trading agents (Llama, GPT, Claude, Gemini) o
 
 <sub>no GPU · Docker + Compose · Needs Python 3.10+, Tailscale (optional, phone access), Broker account (optional) · Models: OpenAI GPT, Claude, Gemini, Ollama local models, OpenAI-compatible APIs (DeepSeek, Qwen) · port 8501 · [Repo](https://github.com/jackson-cmd/risk-aware-trading-agents) · [🌐 Site ↗](https://jackson-cmd.github.io/risk-aware-trading-agents/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/risk-aware-trading-agents/)</sub>
 
-<a name="guardrails"></a>
-### #&#8288;142 [guardrails-ai/guardrails](https://github.com/guardrails-ai/guardrails) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: popular (66) · Freshness: active (96) · Maintenance: weak (20) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.7k · Apache-2.0 · Aug 2026</sub>
-
-**Python framework for validating LLM inputs and outputs and generating structured data.**
-
-Guardrails is a Python library that wraps LLM calls with input and output guards built from validators, such as regex match, competitor check and toxic language. It also produces structured output from Pydantic models, using function calling or a schema added to the prompt. Guards run in-process or behind a Flask REST server started with `guardrails start`, which exposes an OpenAI SDK-compatible endpoint.
-
-- **+** Several validators combine in one Guard, each with its own on_fail action
-- **+** Structured output from Pydantic models via function calling or prompt schema
-- **+** Guard server exposes an OpenAI SDK-compatible base URL for existing clients
-- **+** Custom validators supported; works with proprietary and open-source LLMs
-- **−** Hosted remote inferencing is being discontinued, planned cutoff August 25, 2026
-- **−** Validators are moving to separate PyPI packages, so existing installs need migration
-- **−** Hub validators need separate installs and `guardrails configure` setup
-- **−** README examples use the legacy OpenAI completions API; one sample output is malformed
-
-<sub>Needs Guardrails Hub validators (pip packages), LLM provider API (e.g. OpenAI) · Models: OpenAI, any LLM, proprietary or open-source · port 8000 · [Repo](https://github.com/guardrails-ai/guardrails) · [🌐 Site ↗](https://www.guardrailsai.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/guardrails/)</sub>
-
-<a name="semif-openjev"></a>
-### #&#8288;143 [semif-openjev](https://github.com/theoleecj/semif-openjev) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.0k · MIT · Sep 2026</sub>
-
-**Reads typed option probabilities from a local LLM instead of generating text.**
-
-SemIf scores runtime-defined decisions (routing, retry, evidence checks) by reading the logits of declared options in one forward pass, with no sampled answer or JSON parsing. It runs on CUDA, Apple Silicon (MLX or PyTorch/MPS) and CPU through llama.cpp GGUF, and can reuse a shared state across many criteria. It reproduces the interface pattern of TypeSafe's closed Jev service, not its model.
-
-- **+** Direct logits took 1.023 s versus 5.332 s for a JSON array on 21 criteria
-- **+** Shared-state mode reached 20.03 decisions/s on a 37x21 workload versus 2.33 fresh
-- **+** Backends for CUDA, MLX, PyTorch/MPS and CPU-only llama.cpp GGUF
-- **+** Fixtures, row-level outputs, prompt hashes and model revisions are committed, plus per-workload calibration
-- **−** Prefix-reuse paths are experimental; BF16 changed 5-6 of 777 argmaxes
-- **−** 4B baseline reaches 0.845 agreement on the TypeSafe subset versus 0.883 for Jev
-- **−** Probabilities are conditional on the supplied options and need calibration per workload
-- **−** Research baseline with no release and no server or API
-
-<sub>GPU optional · Needs PyTorch, Hugging Face model weights, llama.cpp (CPU backend), MLX (Apple Silicon backend) · Models: Qwen3.5-4B, MiniCPM5-2B, Qwen3-0.6B, Qwen3.8-27B EXL3, GGUF (llama.cpp) · [Repo](https://github.com/theoleecj/semif-openjev) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/semif-openjev/)</sub>
-
-<a name="agenui"></a>
-### #&#8288;144 [agenui](https://github.com/agenui/agenui) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · Apache-2.0 · Dec 2026</sub>
-
-**Native iOS, Android and HarmonyOS renderer for streamed A2UI generative UI.**
-
-AGenUI is a mobile SDK that implements Google's A2UI v0.9 protocol. A shared C++ core parses streamed LLM output, keeps a virtual component tree and diffs changes, and native renderers on iOS, Android and HarmonyOS draw 22 built-in components. It also ships a catalog JSON schema, an agent skill for generating A2UI messages, and a local bring-your-own-key studio.
-
-- **+** One C++ core shared across iOS, Android and HarmonyOS renderers
-- **+** Implements A2UI v0.9 with 18 protocol components plus 4 SDK extensions
-- **+** Custom component and function-call APIs let the LLM emit app-specific components
-- **+** Ships a freestanding catalog schema and an installable A2UI generation skill
-- **−** Mobile only; no web or desktop renderer is mentioned
-- **−** Building from source needs Android Studio with NDK, Xcode with CocoaPods, or DevEco Studio
-- **−** Output quality depends on the LLM chosen; README only advises testing several models
-- **−** Chart, Markdown and Lottie components exist only in the playground, not the SDK
-
-<sub>no GPU · Needs Android Studio Hedgehog+, NDK 27.3.13750724, Xcode 15+, CocoaPods, CMake, DevEco Studio 4.0+, ohpm · Models: DeepSeek, Qwen, GLM, OpenAI, Gemini · [Repo](https://github.com/agenui/agenui) · [📖 Docs ↗](https://github.com/AGenUI/AGenUI/blob/main/docs/QuickStart.md) · [🌐 Site ↗](https://genui.amap.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agenui/)</sub>
-
 <a name="aisuite"></a>
-### #&#8288;145 [aisuite](https://github.com/andrewyng/aisuite) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · MIT · Sep 2026</sub>
+### #&#8288;142 [aisuite](https://github.com/andrewyng/aisuite) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: widely used (82) · Freshness: active (99) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · MIT · Sep 2026</sub>
 
 **Python library with one chat API across LLM providers, plus an agents layer.**
 
@@ -2599,7 +2544,7 @@ aisuite is a Python library that exposes an OpenAI-style Chat Completions interf
 <sub>no GPU · Needs Provider API keys, Provider SDKs (optional extras), Node/npx for some MCP servers · Models: OpenAI, Anthropic, Google, Mistral, Hugging Face · [Repo](https://github.com/andrewyng/aisuite) · [📖 Docs ↗](https://github.com/andrewyng/aisuite/blob/main/docs/chat-completions-quickstart.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/aisuite/)</sub>
 
 <a name="cuawright"></a>
-### #&#8288;146 [cuawright](https://github.com/microsoft/cuawright) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (59) · Freshness: active (100) · Maintenance: weak (26) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.1k · MIT · Oct 2026</sub>
+### #&#8288;143 [cuawright](https://github.com/microsoft/cuawright) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: popular (59) · Freshness: active (100) · Maintenance: weak (26) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.1k · MIT · Oct 2026</sub>
 
 **Coding-model agent that writes Playwright scripts and runs desktop tasks in a VM.**
 
@@ -2616,25 +2561,44 @@ CUAWright gives a coding model a terminal to automate browsers and desktop appli
 
 <sub>no GPU · Needs Python 3.10+ (3.12+ for desktop), Playwright Chromium, Docker (desktop), Hugging Face gated datasets (desktop), Browserbase (live-browser config) · Models: OpenAI, Anthropic, OpenRouter, Responses-compatible APIs · [Repo](https://github.com/microsoft/cuawright) · [📖 Docs ↗](https://arxiv.org/abs/2610.04116) · [🌐 Site ↗](https://microsoft.github.io/CUAWright/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/cuawright/)</sub>
 
-<a name="griptape"></a>
-### #&#8288;147 [griptape](https://github.com/griptape-ai/griptape) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: known (35) · Freshness: active (100) · Maintenance: fair (58) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · Apache-2.0 · Dec 2026</sub>
+<a name="agently"></a>
+### #&#8288;144 [agently](https://github.com/agentera/agently) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Dec 2026</sub>
 
-**Python framework for building LLM agents, pipelines, workflows and RAG apps.**
+**Python framework for structured LLM output, actions, and event-driven workflows.**
 
-Griptape is a Python library that structures LLM applications around Agents, Pipelines and Workflows made of Tasks. Provider-specific behavior sits behind swappable Drivers for prompts, embeddings, vector stores, web search, image generation and observability. It also ships built-in Tools, a modular RAG Engine, and conversation and task memory that keeps large outputs out of the prompt.
+Agently is a Python library for building AI service backends. It provides schema-based structured output with retries and key validation, streaming of partial structured fields, an Action runtime for local functions and MCP servers, and TriggerFlow, a signal-driven workflow engine with pause/resume. Models are reached through OpenAI-compatible endpoints, including hosted APIs and local Ollama.
 
-- **+** Driver abstraction lets you swap LLM, vector store or search providers with little code change
-- **+** Pipelines (sequential) and Workflows (parallel) are separate structures with child task wiring
-- **+** Task Memory keeps large or sensitive tool outputs out of the LLM prompt
-- **+** Built-in RAG, extraction, summary and eval engines, plus pydantic output schemas
-- **−** Python only; no server, UI or deployment tooling in this repo
-- **−** No-code builder is a separate product (Griptape Nodes), not part of this library
-- **−** Examples default to OpenAI, so a hosted API key is the assumed path
+- **+** Output schemas with required keys, parser feedback, retries and validation, not only provider JSON mode
+- **+** Instant streaming mode exposes structured fields while the model is still generating
+- **+** TriggerFlow workflows support pause/resume, save/load, sub-flows and close snapshots
+- **+** Model pool with API key pools, round-robin selection and failover on 401/403/429
+- **−** Python only; 4.2 will raise the minimum from Python 3.10 to 3.11
+- **−** README is dense with release notes and states conflicting versions (4.1.4.8 and 4.1.4.11)
+- **−** Sandbox providers (gVisor, Seatbelt, Landlock) stay inactive until selected and need external mechanisms
+- **−** Content accuracy and business completion still need application-level review, per the README
 
-<sub>no GPU · Needs LLM provider API (e.g. OpenAI) · Models: OpenAI chat models, pluggable prompt drivers · [Repo](https://github.com/griptape-ai/griptape) · [📖 Docs ↗](https://docs.griptape.ai/) · [🌐 Site ↗](https://www.griptapenodes.com/griptape-nodes-desktop) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/griptape/)</sub>
+<sub>no GPU · Needs Python >=3.10, OpenAI-compatible model endpoint (e.g. DeepSeek, Ollama) · Models: OpenAI-compatible chat endpoints, DeepSeek, Ollama · [Repo](https://github.com/agentera/agently) · [📖 Docs ↗](https://agently.tech/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agently/)</sub>
+
+<a name="guardrails"></a>
+### #&#8288;145 [guardrails-ai/guardrails](https://github.com/guardrails-ai/guardrails) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (66) · Freshness: active (93) · Maintenance: weak (20) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.7k · Apache-2.0 · Aug 2026</sub>
+
+**Python framework for validating LLM inputs and outputs and generating structured data.**
+
+Guardrails is a Python library that wraps LLM calls with input and output guards built from validators, such as regex match, competitor check and toxic language. It also produces structured output from Pydantic models, using function calling or a schema added to the prompt. Guards run in-process or behind a Flask REST server started with `guardrails start`, which exposes an OpenAI SDK-compatible endpoint.
+
+- **+** Several validators combine in one Guard, each with its own on_fail action
+- **+** Structured output from Pydantic models via function calling or prompt schema
+- **+** Guard server exposes an OpenAI SDK-compatible base URL for existing clients
+- **+** Custom validators supported; works with proprietary and open-source LLMs
+- **−** Hosted remote inferencing is being discontinued, planned cutoff August 25, 2026
+- **−** Validators are moving to separate PyPI packages, so existing installs need migration
+- **−** Hub validators need separate installs and `guardrails configure` setup
+- **−** README examples use the legacy OpenAI completions API; one sample output is malformed
+
+<sub>Needs Guardrails Hub validators (pip packages), LLM provider API (e.g. OpenAI) · Models: OpenAI, any LLM, proprietary or open-source · port 8000 · [Repo](https://github.com/guardrails-ai/guardrails) · [🌐 Site ↗](https://www.guardrailsai.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/guardrails/)</sub>
 
 <a name="tuyaopen"></a>
-### #&#8288;148 [tuyaopen](https://github.com/tuya/tuyaopen) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (28) · Freshness: active (100) · Maintenance: fair (53) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · custom license · Dec 2026</sub>
+### #&#8288;146 [tuyaopen](https://github.com/tuya/tuyaopen) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: fair (53) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · custom license · Dec 2026</sub>
 
 **C/C++ SDK for building AI voice and agent hardware on Tuya, ESP32 and others.**
 
@@ -2652,7 +2616,7 @@ TuyaOpen is a cross-platform C/C++ SDK for firmware on Tuya T2/T3/T5 modules, ES
 <sub>Docker · Needs Tuya Cloud · Models: ChatGPT, Gemini, Claude, Qwen, Doubao · [Repo](https://github.com/tuya/tuyaopen) · [📖 Docs ↗](https://tuyaopen.ai/docs/about-tuyaopen) · [🌐 Site ↗](https://tuyaopen.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/tuyaopen/)</sub>
 
 <a name="deepagentsjs"></a>
-### #&#8288;149 [deepagentsjs](https://github.com/langchain-ai/deepagentsjs) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Dec 2026</sub>
+### #&#8288;147 [deepagentsjs](https://github.com/langchain-ai/deepagentsjs) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: fair (71) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Dec 2026</sub>
 
 **TypeScript agent harness with planning, filesystem tools and sub-agents on LangGraph.**
 
@@ -2669,8 +2633,26 @@ Deep Agents is a TypeScript package whose createDeepAgent() returns a ready-to-r
 
 <sub>no GPU · Needs @langchain/core, @langchain/langgraph, @langchain/langgraph-checkpoint, @langchain/langgraph-sdk, langchain, langsmith · Models: Any tool-calling LangChain chat model (e.g. ChatOpenAI) · [Repo](https://github.com/langchain-ai/deepagentsjs) · [📖 Docs ↗](https://docs.langchain.com/oss/javascript/deepagents/overview) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deepagentsjs/)</sub>
 
+<a name="agenui"></a>
+### #&#8288;148 [agenui](https://github.com/agenui/agenui) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · Apache-2.0 · Dec 2026</sub>
+
+**Native iOS, Android and HarmonyOS renderer for streamed A2UI generative UI.**
+
+AGenUI is a mobile SDK that implements Google's A2UI v0.9 protocol. A shared C++ core parses streamed LLM output, keeps a virtual component tree and diffs changes, and native renderers on iOS, Android and HarmonyOS draw 22 built-in components. It also ships a catalog JSON schema, an agent skill for generating A2UI messages, and a local bring-your-own-key studio.
+
+- **+** One C++ core shared across iOS, Android and HarmonyOS renderers
+- **+** Implements A2UI v0.9 with 18 protocol components plus 4 SDK extensions
+- **+** Custom component and function-call APIs let the LLM emit app-specific components
+- **+** Ships a freestanding catalog schema and an installable A2UI generation skill
+- **−** Mobile only; no web or desktop renderer is mentioned
+- **−** Building from source needs Android Studio with NDK, Xcode with CocoaPods, or DevEco Studio
+- **−** Output quality depends on the LLM chosen; README only advises testing several models
+- **−** Chart, Markdown and Lottie components exist only in the playground, not the SDK
+
+<sub>no GPU · Needs Android Studio Hedgehog+, NDK 27.3.13750724, Xcode 15+, CocoaPods, CMake, DevEco Studio 4.0+, ohpm · Models: DeepSeek, Qwen, GLM, OpenAI, Gemini · [Repo](https://github.com/agenui/agenui) · [📖 Docs ↗](https://github.com/AGenUI/AGenUI/blob/main/docs/QuickStart.md) · [🌐 Site ↗](https://genui.amap.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agenui/)</sub>
+
 <a name="outlines"></a>
-### #&#8288;150 [outlines](https://github.com/dottxt-ai/outlines) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: weak (9) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;149 [outlines](https://github.com/dottxt-ai/outlines) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: weak (9) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · Apache-2.0 · Nov 2026</sub>
 
 **Python library that constrains LLM output to a type, schema or grammar.**
 
@@ -2687,44 +2669,8 @@ Outlines enforces structured output during generation: you pass a Python type (L
 
 <sub>GPU optional · Needs transformers, pydantic · Models: transformers, llama.cpp, vLLM, Ollama, OpenAI · [Repo](https://github.com/dottxt-ai/outlines) · [📖 Docs ↗](https://dottxt-ai.github.io/outlines/latest/features/models/) · [🌐 Site ↗](https://dottxt.co) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/outlines/)</sub>
 
-<a name="instagram-agent-skill"></a>
-### #&#8288;151 [instagram-agent-skill](https://github.com/jakeschincariol/instagram-agent-skill) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: weak (13) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · MIT · Sep 2026</sub>
-
-**Thirteen Claude skills for writing Instagram Reels, captions, carousels and DMs.**
-
-A set of thirteen Claude skills that draft Instagram content: Reel scripts from 26 hook formulas, captions, carousels, stories, profile rewrites, comments, replies and DMs. Five local Python scripts with no dependencies score hooks, time beat sheets, lint captions, strip AI tells from text and rank outlier reels. Nothing is posted; every skill ends with copy-ready text.
-
-- **+** Five Python tools run locally with no dependencies, no network and no uploads
-- **+** Author publishes measured results: hook scorer AUC 0.83 on bad hooks, 0.56 on winners
-- **+** Caption linter previews the 125-character feed cutoff and enforces the five-hashtag cap
-- **+** Humanizer lexicon in slop.json (154 terms) is editable; installs as skills or plugin
-- **−** Hook scorer barely separates a creator's hits from misses (AUC 0.56)
-- **−** Validated on 74 YouTube Shorts hooks, not Instagram Reels
-- **−** Does not post, comment or DM; you publish everything manually
-- **−** Full tooling needs Claude Code; pasted into plain chat it loses the Python tools
-
-<sub>no GPU · Needs Claude Code, Python 3 · Models: Claude · [Repo](https://github.com/jakeschincariol/instagram-agent-skill) · [🌐 Site ↗](https://opusjake.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/instagram-agent-skill/)</sub>
-
-<a name="deep-chat"></a>
-### #&#8288;152 [deep-chat](https://github.com/ovidijusparsiunas/deep-chat) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: known (45) · Freshness: active (100) · Maintenance: patchy (39) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · MIT · Dec 2026</sub>
-
-**Embeddable web component that adds a chat UI to any website.**
-
-Deep Chat is a front-end web component (<deep-chat>, installed via npm) that you embed in a page and point at your own backend or at one of 20+ AI APIs such as OpenAI and Claude. It handles file upload, webcam and microphone capture, speech-to-text, text-to-speech and Markdown rendering. It has examples for React, Vue, Svelte, Angular, Solid, Next and Nuxt, and can run a model in the browser through a separate web-llm module.
-
-- **+** One custom element works across React, Vue, Svelte, Angular, Solid and plain JS
-- **+** directConnection covers 20+ AI APIs, including OpenAI, Claude, Open WebUI, LiteLLM and Dify
-- **+** Built-in camera, microphone, speech-to-text, text-to-speech and file upload
-- **+** Server templates provided for Express, Nest, Flask, Spring, Go, SvelteKit and Next
-- **−** Front-end component only; no user accounts or server-side chat history included
-- **−** directConnection exposes the API key in the browser; README says prototyping only
-- **−** Custom backends must match Deep Chat's request and response format, or use interceptors
-- **−** In-browser model needs the separate deep-chat-web-llm module
-
-<sub>GPU optional · Needs npm · Models: OpenAI, Claude, Open WebUI, LiteLLM, Dify · [Repo](https://github.com/ovidijusparsiunas/deep-chat) · [▶️ Demo ↗](https://deepchat.dev/playground) · [📖 Docs ↗](https://deepchat.dev/docs/connect) · [🌐 Site ↗](https://deepchat.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deep-chat/)</sub>
-
 <a name="typesafe-computer-use"></a>
-### #&#8288;153 [typesafe-computer-use](https://github.com/awlevin/typesafe-computer-use) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: fair (54) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Sep 2026</sub>
+### #&#8288;150 [typesafe-computer-use](https://github.com/awlevin/typesafe-computer-use) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: fair (54) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Sep 2026</sub>
 
 **Computer-use agent that drives a Mac with a cheap decision classifier.**
 
@@ -2742,7 +2688,7 @@ Drives a Mac toward a plain-English goal by reading the screen with Vision OCR a
 <sub>no GPU · Compose · Needs TypeSafe API, uv, Python 3.12+, Anthropic API (optional) · Models: TypeSafe decision model, Anthropic, OpenAI-compatible endpoints (LM Studio, Ollama) · [Repo](https://github.com/awlevin/typesafe-computer-use) · [📖 Docs ↗](https://docs.typesafe.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/typesafe-computer-use/)</sub>
 
 <a name="agent-framework"></a>
-### #&#8288;154 [agent-framework](https://github.com/microsoft/agent-framework) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: niche (0) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 283 · MIT · Dec 2026</sub>
+### #&#8288;151 [agent-framework](https://github.com/microsoft/agent-framework) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: niche (0) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 433 · MIT · Dec 2026</sub>
 
 **Microsoft's Python and .NET framework for multi-agent workflows with checkpointing.**
 
@@ -2759,8 +2705,26 @@ Microsoft Agent Framework is a library for building agents and graph-based multi
 
 <sub>Needs Microsoft Foundry or other LLM provider credentials, Azure CLI (az login) for Azure auth · Models: Microsoft Foundry, Azure OpenAI, OpenAI, GitHub Copilot SDK · [Repo](https://github.com/microsoft/agent-framework) · [📖 Docs ↗](https://learn.microsoft.com/en-us/agent-framework/) · [🌐 Site ↗](https://devblogs.microsoft.com/agent-framework/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agent-framework/)</sub>
 
+<a name="semif-openjev"></a>
+### #&#8288;152 [semif-openjev](https://github.com/theoleecj/semif-openjev) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: weak (23) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.0k · MIT · Sep 2026</sub>
+
+**Reads typed option probabilities from a local LLM instead of generating text.**
+
+SemIf scores runtime-defined decisions (routing, retry, evidence checks) by reading the logits of declared options in one forward pass, with no sampled answer or JSON parsing. It runs on CUDA, Apple Silicon (MLX or PyTorch/MPS) and CPU through llama.cpp GGUF, and can reuse a shared state across many criteria. It reproduces the interface pattern of TypeSafe's closed Jev service, not its model.
+
+- **+** Direct logits took 1.023 s versus 5.332 s for a JSON array on 21 criteria
+- **+** Shared-state mode reached 20.03 decisions/s on a 37x21 workload versus 2.33 fresh
+- **+** Backends for CUDA, MLX, PyTorch/MPS and CPU-only llama.cpp GGUF
+- **+** Fixtures, row-level outputs, prompt hashes and model revisions are committed, plus per-workload calibration
+- **−** Prefix-reuse paths are experimental; BF16 changed 5-6 of 777 argmaxes
+- **−** 4B baseline reaches 0.845 agreement on the TypeSafe subset versus 0.883 for Jev
+- **−** Probabilities are conditional on the supplied options and need calibration per workload
+- **−** Research baseline with no release and no server or API
+
+<sub>GPU optional · Needs PyTorch, Hugging Face model weights, llama.cpp (CPU backend), MLX (Apple Silicon backend) · Models: Qwen3.5-4B, MiniCPM5-2B, Qwen3-0.6B, Qwen3.8-27B EXL3, GGUF (llama.cpp) · [Repo](https://github.com/theoleecj/semif-openjev) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/semif-openjev/)</sub>
+
 <a name="researchstudio"></a>
-### #&#8288;155 [researchstudio](https://github.com/microsoft/researchstudio) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: known (47) · Freshness: active (100) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · MIT · Dec 2026</sub>
+### #&#8288;153 [researchstudio](https://github.com/microsoft/researchstudio) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: known (47) · Freshness: active (100) · Maintenance: patchy (38) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · MIT · Dec 2026</sub>
 
 **Agent skills that take a research direction to idea card, poster, video and blog.**
 
@@ -2776,26 +2740,26 @@ ResearchStudio is a set of skills for Claude Code and Codex covering both ends o
 
 <sub>Needs Claude Code or Codex, Python 3.10+, conda or uv, npx (optional installer), API keys (written to .env) · Models: claude-opus-4.6 or newer, gpt-5.5 · [Repo](https://github.com/microsoft/researchstudio) · [▶️ Demo ↗](https://microsoft.github.io/ResearchStudio/reel-page/) · [🌐 Site ↗](https://aka.ms/ResearchStudio) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/researchstudio/)</sub>
 
-<a name="agently"></a>
-### #&#8288;156 [agently](https://github.com/agentera/agently) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Nov 2026</sub>
+<a name="deep-chat"></a>
+### #&#8288;154 [deep-chat](https://github.com/ovidijusparsiunas/deep-chat) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: known (45) · Freshness: active (100) · Maintenance: patchy (38) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · MIT · Dec 2026</sub>
 
-**Python framework for structured LLM output, actions, and event-driven workflows.**
+**Embeddable web component that adds a chat UI to any website.**
 
-Agently is a Python library for building AI service backends. It provides schema-based structured output with retries and key validation, streaming of partial structured fields, an Action runtime for local functions and MCP servers, and TriggerFlow, a signal-driven workflow engine with pause/resume. Models are reached through OpenAI-compatible endpoints, including hosted APIs and local Ollama.
+Deep Chat is a front-end web component (<deep-chat>, installed via npm) that you embed in a page and point at your own backend or at one of 20+ AI APIs such as OpenAI and Claude. It handles file upload, webcam and microphone capture, speech-to-text, text-to-speech and Markdown rendering. It has examples for React, Vue, Svelte, Angular, Solid, Next and Nuxt, and can run a model in the browser through a separate web-llm module.
 
-- **+** Output schemas with required keys, parser feedback, retries and validation, not only provider JSON mode
-- **+** Instant streaming mode exposes structured fields while the model is still generating
-- **+** TriggerFlow workflows support pause/resume, save/load, sub-flows and close snapshots
-- **+** Model pool with API key pools, round-robin selection and failover on 401/403/429
-- **−** Python only; 4.2 will raise the minimum from Python 3.10 to 3.11
-- **−** README is dense with release notes and states conflicting versions (4.1.4.8 and 4.1.4.11)
-- **−** Sandbox providers (gVisor, Seatbelt, Landlock) stay inactive until selected and need external mechanisms
-- **−** Content accuracy and business completion still need application-level review, per the README
+- **+** One custom element works across React, Vue, Svelte, Angular, Solid and plain JS
+- **+** directConnection covers 20+ AI APIs, including OpenAI, Claude, Open WebUI, LiteLLM and Dify
+- **+** Built-in camera, microphone, speech-to-text, text-to-speech and file upload
+- **+** Server templates provided for Express, Nest, Flask, Spring, Go, SvelteKit and Next
+- **−** Front-end component only; no user accounts or server-side chat history included
+- **−** directConnection exposes the API key in the browser; README says prototyping only
+- **−** Custom backends must match Deep Chat's request and response format, or use interceptors
+- **−** In-browser model needs the separate deep-chat-web-llm module
 
-<sub>no GPU · Needs Python >=3.10, OpenAI-compatible model endpoint (e.g. DeepSeek, Ollama) · Models: OpenAI-compatible chat endpoints, DeepSeek, Ollama · [Repo](https://github.com/agentera/agently) · [📖 Docs ↗](https://agently.tech/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agently/)</sub>
+<sub>GPU optional · Needs npm · Models: OpenAI, Claude, Open WebUI, LiteLLM, Dify · [Repo](https://github.com/ovidijusparsiunas/deep-chat) · [▶️ Demo ↗](https://deepchat.dev/playground) · [📖 Docs ↗](https://deepchat.dev/docs/connect) · [🌐 Site ↗](https://deepchat.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deep-chat/)</sub>
 
 <a name="openmanus"></a>
-### #&#8288;157 [openmanus](https://github.com/foundationagents/openmanus) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: widely used (97) · Freshness: recent (63) · Maintenance: weak (25) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 59k · MIT · Aug 2026</sub>
+### #&#8288;155 [openmanus](https://github.com/foundationagents/openmanus) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: widely used (97) · Freshness: recent (61) · Maintenance: weak (24) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 59k · MIT · Aug 2026</sub>
 
 **Python agent that carries out terminal-entered tasks with LLM tools and a browser.**
 
@@ -2812,26 +2776,8 @@ OpenManus is a Python agent framework, an open reimplementation of Manus, that t
 
 <sub>no GPU · Docker · Needs Python 3.12, uv or conda, LLM API key, Browser Use CLI (uvx), Chrome or Chromium, Playwright (BrowserGym) · Models: OpenAI-compatible API (gpt-4o in example config) · [Repo](https://github.com/foundationagents/openmanus) · [▶️ Demo ↗](https://huggingface.co/spaces/lyh-917/OpenManusDemo) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openmanus/)</sub>
 
-<a name="youtube-agent-skill"></a>
-### #&#8288;158 [youtube-agent-skill](https://github.com/jakeschincariol/youtube-agent-skill) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.5k · MIT · Sep 2026</sub>
-
-**Eleven Claude skills for scripting, packaging and analyzing YouTube videos.**
-
-A set of eleven Claude skills (/yt-script, /yt-package, /yt-edit, /yt-retention, /yt-viral and others) that draft scripts, lint title and thumbnail pairs, build edit decision lists and read retention exports. Six of them are backed by dependency-free Python 3 scripts, such as a hook scorer built on 21 hook formulas. Nothing is published; each skill outputs text for the creator to upload.
-
-- **+** Six Python tools run on plain Python 3 with no dependencies
-- **+** No API key or account connection needed; MIT licensed
-- **+** Installs via git copy, Claude Code plugin, or pasted SKILL.md
-- **+** README states hookscore.py limits: calibrated on 74 hooks, a heuristic only
-- **−** Built for Claude; without Claude Code the Python tools are lost
-- **−** Does not upload or publish; every output is copy-and-paste
-- **−** Hook score separates bad hooks from real ones, not a creator's hits from misses
-- **−** Needs a hand-written voice.md for good output
-
-<sub>no GPU · Needs Claude, Claude Code, Python 3 · Models: Claude · [Repo](https://github.com/jakeschincariol/youtube-agent-skill) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/youtube-agent-skill/)</sub>
-
 <a name="roast-room"></a>
-### #&#8288;159 [roast-room](https://github.com/nateherkai/roast-room) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: known (34) · Freshness: active (100) · Maintenance: patchy (32) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · custom license · Oct 2026</sub>
+### #&#8288;156 [roast-room](https://github.com/nateherkai/roast-room) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: known (35) · Freshness: active (100) · Maintenance: patchy (32) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · custom license · Oct 2026</sub>
 
 **Claude Code skill that runs a council of AI advisors on business decisions.**
 
@@ -2849,7 +2795,7 @@ Roast Room is a set of Claude Code skills and sub-agents that debate a business 
 <sub>no GPU · Needs Claude Code, Node.js 20+, kie.ai API key (optional, portraits), yt-dlp (optional), pdftotext (optional), Anthropic API key (optional, api mode) · Models: Claude (via Claude Code), Anthropic API (optional) · port 4730 · [Repo](https://github.com/nateherkai/roast-room) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/roast-room/)</sub>
 
 <a name="openai-kotlin"></a>
-### #&#8288;160 [openai-kotlin](https://github.com/aallam/openai-kotlin) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: fair (57) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Oct 2026</sub>
+### #&#8288;157 [openai-kotlin](https://github.com/aallam/openai-kotlin) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: fair (57) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Oct 2026</sub>
 
 **Unofficial Kotlin Multiplatform client for the OpenAI API with coroutines.**
 
@@ -2866,80 +2812,26 @@ A Kotlin library that wraps OpenAI's REST API (responses, chat, embeddings, imag
 
 <sub>no GPU · Needs OpenAI API key, Ktor client engine, Gradle · Models: OpenAI API models · [Repo](https://github.com/aallam/openai-kotlin) · [📖 Docs ↗](https://mouaad.aallam.com/openai-kotlin/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openai-kotlin/)</sub>
 
-<a name="skillnet"></a>
-### #&#8288;161 [skillnet](https://github.com/zjunlp/skillnet) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Nov 2026</sub>
+<a name="symbolicai"></a>
+### #&#8288;158 [symbolicai](https://github.com/extensityai/symbolicai) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: fair (59) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · BSD-3-Clause · Oct 2026</sub>
 
-**Search, create, evaluate and route reusable agent skills.**
+**Python framework mixing LLM calls with operators and contract-validated outputs.**
 
-SkillNet is a Python SDK and CLI (skillnet-ai) for managing agent skill folders containing SKILL.md. It searches a hosted catalog of 500K+ GitHub skills, downloads them, generates new ones from prompts, repos, documents or traces, and rates them on five quality dimensions. It also builds a relationship graph over local skills, routes tasks to a subset, and includes a local browser UI.
+SymbolicAI is a Python library that wraps values in `Symbol` objects whose operators (`==`, `+`, `&`, `.map()`, `.choice()`) run either as plain Python or through an LLM. It adds a `@contract` decorator that validates LLM input and output against Pydantic-compatible data models, with automatic retries and remedies. Engines for LLMs, embeddings, search, drawing, OCR and speech are set in `symai.config.json`.
 
-- **+** Search and public downloads need no API key; the REST search endpoint is public
-- **+** Evaluation rates safety, completeness, executability, maintainability and cost without running skill scripts
-- **+** Same six operations in SDK, CLI with --json output, and an installable agent skill
-- **+** Create, evaluate and analyze accept any OpenAI-compatible Chat Completions endpoint
-- **−** Routing needs an embedding endpoint plus a separate Claude, Codex or DeepSeek Harness SDK
-- **−** Hosted search service defaults to a plain HTTP URL on openkg.cn
-- **−** MCP server is a separate community repo needing Node.js and the Python package
-- **−** Scientific demo notebook uses a predefined plan and simulated data in parts
+- **+** Symbols switch between syntactic and semantic modes with .sem and .syn, so LLM calls are opt-in
+- **+** @contract validates LLM output with retry, backoff and error accumulation on Pydantic-style models
+- **+** Provider-prefixed model names (openai:, anthropic:, gemini:) over plain httpx, no provider SDKs needed
+- **+** Engine tests run against a mock transport, so no API keys are needed to run them
+- **−** A neurosymbolic engine must be configured before use; README examples show hosted providers
+- **−** Some optional extras are described as experimental and may not work as expected
+- **−** Overloaded Python operators with semantic meaning can surprise readers of the code
+- **−** Config is a JSON file resolved across three locations with priority rules
 
-<sub>no GPU · Needs Python 3.10+, OpenAI-compatible Chat Completions endpoint, Embedding endpoint (analyze, route), Claude, Codex or DeepSeek Harness SDK (route), GitHub (downloads) · Models: OpenAI-compatible chat API (default gpt-4o), Claude, Codex, DeepSeek Harness · port 8765 · [Repo](https://github.com/zjunlp/skillnet) · [📖 Docs ↗](https://github.com/zjunlp/skillnet/blob/main/skillnet-ai/README.md) · [🌐 Site ↗](http://skillnet.openkg.cn/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/skillnet/)</sub>
-
-<a name="clawbench"></a>
-### #&#8288;162 [clawbench](https://github.com/tiger-ai-lab/clawbench) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: fair (52) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Dec 2026</sub>
-
-**Benchmark for AI browser agents on everyday tasks across live websites.**
-
-ClawBench runs AI browser agents in isolated Docker or Podman containers with Chromium and records each run in five layers: video, requests, actions, screenshots and agent messages. Scoring is two-stage: a deterministic check that the final HTTP request matched the task, then an LLM judge (default deepseek-v4-pro). It covers 281 tasks across 163 live sites in V1 and V2, plus a 20-task Lite subset.
-
-- **+** Five-layer recording per run, with public trace datasets on Hugging Face
-- **+** Two-stage scoring: deterministic request interception, then lenient or strict LLM judge
-- **+** Reproduce command checks published rows; README claims agreement within ±2 pp on V2
-- **+** 20-task ClawBench-Lite subset allows a cheaper first run
-- **−** Tasks run against live websites, so results can drift as sites change
-- **−** Default judge needs an external API model; running without scoring is possible
-- **−** Needs a running Docker or Podman engine plus API keys for each evaluated model
-- **−** Codex and Claude Code runs on V2 are not yet in the published results
-
-<sub>no GPU · Needs Docker or Podman, uv, Python 3.11+, LLM provider API keys, Chromium (in container) · Models: claude-opus-4-7, gpt-5.5, glm-5.1, deepseek-v4-pro, OpenRouter models · [Repo](https://github.com/tiger-ai-lab/clawbench) · [▶️ Demo ↗](https://claw-bench.com/leaderboard) · [📖 Docs ↗](https://github.com/TIGER-AI-Lab/ClawBench/blob/main/docs/README.md) · [🌐 Site ↗](https://claw-bench.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/clawbench/)</sub>
-
-<a name="lightagent"></a>
-### #&#8288;163 [lightagent](https://github.com/wanxingai/lightagent) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · Apache-2.0 · Nov 2026</sub>
-
-**Python agent framework with tools, memory, swarm routing and DAG workflows.**
-
-LightAgent is a Python library for building agents with custom tools, MCP (stdio, SSE, Streamable HTTP), optional mem0-based user memory and OpenAI-compatible streaming. It adds LightSwarm for role-based delegation, LightFlow for deterministic multi-step workflows, and LightDAG for verified dynamic task graphs. An optional event-sourced runtime provides durable SQLite-backed sessions, approvals and recovery.
-
-- **+** Covers routing, fixed workflows and dynamic verified DAGs in one library
-- **+** Human approval hooks, guardrail templates and deterministic LightEvaluator regression cases
-- **+** Works with any OpenAI-compatible endpoint, including vLLM and llama.cpp
-- **+** Offline examples run without a model, API key or network
-- **−** Many docs for the newest features are only in Chinese
-- **−** Core ships no production UI; research panel is a separate extension
-- **−** Arbitrary Python execution tools are blocked; a custom sandbox tool is needed
-- **−** Large API surface across many layers; SharedMemoryPool is still a prototype
-
-<sub>no GPU · Needs Python, mem0 (optional), MCP (optional), Langfuse (optional), LiteLLM (optional) · Models: OpenAI, OpenRouter, DeepSeek, Qwen, Zhipu ChatGLM · [Repo](https://github.com/wanxingai/lightagent) · [📖 Docs ↗](https://sufe-aiflm-lab.github.io/LightAgent/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/lightagent/)</sub>
-
-<a name="tree-of-thoughts"></a>
-### #&#8288;164 [tree-of-thoughts](https://github.com/kyegomez/tree-of-thoughts) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: popular (52) · Freshness: recent (70) · Maintenance: fair (58) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · Apache-2.0 · Sep 2026</sub>
-
-**Tree-search reasoning for LLMs with BFS/DFS, pruning and backtracking.**
-
-Implements Tree of Thoughts, now shipped as `TreeOfThoughts` in the Swarms framework. The model proposes candidate steps, scores them by value or vote, prunes below a threshold, and searches breadth-first with a beam or depth-first with backtracking. Outputs are validated function calls against Pydantic schemas, and any LiteLLM model with function calling works. The repo holds examples in Game of 24, physics, logic and math, plus four copy-paste prompts.
-
-- **+** BFS and DFS search, propose or sample generation, value or vote scoring, all configurable
-- **+** Structured function-call outputs validated by Pydantic, so search never parses prose
-- **+** Works with any LiteLLM provider that supports function calling
-- **+** `max_expansions` caps cost; result object exposes steps, LLM calls and token usage
-- **−** Standalone code now lives in Swarms; install requires the full `swarms` package
-- **−** Monte Carlo tree search and tree visualization are unchecked on the roadmap
-- **−** Cost grows with thoughts, breadth, depth and evaluator samples; many model calls per task
-- **−** No tagged release since 2023-07-29
-
-<sub>no GPU · Needs swarms, LiteLLM, Pydantic, LLM provider API key · Models: OpenAI, Anthropic, Groq, any LiteLLM function-calling model · [Repo](https://github.com/kyegomez/tree-of-thoughts) · [📖 Docs ↗](https://docs.swarms.world) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/tree-of-thoughts/)</sub>
+<sub>Needs LLM provider API key (OpenAI, Anthropic or Gemini), Qdrant (optional indexing engine), WolframAlpha (optional symbolic engine) · Models: openai, anthropic, gemini · [Repo](https://github.com/extensityai/symbolicai) · [📖 Docs ↗](https://extensityai.gitbook.io/symbolicai) · [🌐 Site ↗](https://extensity.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/symbolicai/)</sub>
 
 <a name="octotools"></a>
-### #&#8288;165 [octotools](https://github.com/octotools/octotools) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: niche (18) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Dec 2026</sub>
+### #&#8288;159 [octotools](https://github.com/octotools/octotools) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: fair (64) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Dec 2026</sub>
 
 **Python agent framework with a planner, executor and pluggable tool cards.**
 
@@ -2956,62 +2848,80 @@ OctoTools is a training-free Python framework in which a planner chooses steps a
 
 <sub>GPU optional · Needs Python 3.11, LLM provider API key or local vLLM/Ollama server, Google Custom Search API (optional) · Models: OpenAI, Azure OpenAI, Anthropic, Gemini, Grok · [Repo](https://github.com/octotools/octotools) · [▶️ Demo ↗](https://huggingface.co/spaces/OctoTools/octotools) · [📖 Docs ↗](https://github.com/octotools/octotools/tree/main/tutorials) · [🌐 Site ↗](https://octotools.github.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/octotools/)</sub>
 
-<a name="emilia-protocol"></a>
-### #&#8288;166 [emilia-protocol](https://github.com/emiliaprotocol/emilia-protocol) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: niche (1) · Freshness: active (93) · Maintenance: fair (64) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 518 · Apache-2.0 · Nov 2026</sub>
+<a name="skillnet"></a>
+### #&#8288;160 [skillnet](https://github.com/zjunlp/skillnet) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Dec 2026</sub>
 
-**Authorization gate that binds agent tool calls to exact, approved actions.**
+**Search, create, evaluate and route reusable agent skills.**
 
-EMILIA Gate sits in front of a protected tool, such as an MCP payment tool, and refuses calls unless signed evidence matches the exact action (amount, vendor, destination). Approvals are consumed once, so changed details, replay and forged receipts are rejected. The open protocol is published as IETF Internet-Drafts, with offline receipt verification, an MCP server, a scanner and LangChain and smolagents wrappers.
+SkillNet is a Python SDK and CLI (skillnet-ai) for managing agent skill folders containing SKILL.md. It searches a hosted catalog of 500K+ GitHub skills, downloads them, generates new ones from prompts, repos, documents or traces, and rates them on five quality dimensions. It also builds a relationship graph over local skills, routes tasks to a subset, and includes a local browser UI.
 
-- **+** Binds approval to exact action fields; changed amount or destination is refused
-- **+** Receipts verify offline; browser verifier uploads nothing
-- **+** Ships runnable local demos, a conformance pack and a Tamarin formal model
-- **+** Wrappers for MCP, LangChain, smolagents and a GitHub merge check
-- **−** Demos use generated keys, in-memory state and mock tools; production needs durable shared state
-- **−** Protects only fully mediated paths; bypass routes to the provider credential are not covered
-- **−** Standards are individual Internet-Drafts, not adopted by any IETF working group
-- **−** Managed Gate and Assurance Plane are a separate commercial offering
+- **+** Search and public downloads need no API key; the REST search endpoint is public
+- **+** Evaluation rates safety, completeness, executability, maintainability and cost without running skill scripts
+- **+** Same six operations in SDK, CLI with --json output, and an installable agent skill
+- **+** Create, evaluate and analyze accept any OpenAI-compatible Chat Completions endpoint
+- **−** Routing needs an embedding endpoint plus a separate Claude, Codex or DeepSeek Harness SDK
+- **−** Hosted search service defaults to a plain HTTP URL on openkg.cn
+- **−** MCP server is a separate community repo needing Node.js and the Python package
+- **−** Scientific demo notebook uses a predefined plan and simulated data in parts
 
-<sub>no GPU · Docker + Compose · Needs Node.js 20.19+, npm · [Repo](https://github.com/emiliaprotocol/emilia-protocol) · [▶️ Demo ↗](https://www.emiliaprotocol.ai/try) · [📖 Docs ↗](https://www.emiliaprotocol.ai/proof) · [🌐 Site ↗](https://www.emiliaprotocol.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/emilia-protocol/)</sub>
+<sub>no GPU · Needs Python 3.10+, OpenAI-compatible Chat Completions endpoint, Embedding endpoint (analyze, route), Claude, Codex or DeepSeek Harness SDK (route), GitHub (downloads) · Models: OpenAI-compatible chat API (default gpt-4o), Claude, Codex, DeepSeek Harness · port 8765 · [Repo](https://github.com/zjunlp/skillnet) · [📖 Docs ↗](https://github.com/zjunlp/skillnet/blob/main/skillnet-ai/README.md) · [🌐 Site ↗](http://skillnet.openkg.cn/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/skillnet/)</sub>
 
-<a name="owl"></a>
-### #&#8288;167 [owl](https://github.com/camel-ai/owl) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: weak (25) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 20k · no license · Dec 2026</sub>
+<a name="lightagent"></a>
+### #&#8288;161 [lightagent](https://github.com/wanxingai/lightagent) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · Apache-2.0 · Nov 2026</sub>
 
-**Multi-agent framework on CAMEL for browser, search, code and document tasks.**
+**Python agent framework with tools, memory, swarm routing and DAG workflows.**
 
-OWL is a Python multi-agent framework built on CAMEL-AI that runs a society of agents with toolkits for Playwright browser control, web search, document parsing, code execution and MCP servers. It reports a 69.09 average on the GAIA benchmark and ships example scripts for OpenAI, Claude, Gemini, Qwen, Deepseek and Ollama, plus a web UI. The README recommends OpenAI models and says other models score lower on complex tasks.
+LightAgent is a Python library for building agents with custom tools, MCP (stdio, SSE, Streamable HTTP), optional mem0-based user memory and OpenAI-compatible streaming. It adds LightSwarm for role-based delegation, LightFlow for deterministic multi-step workflows, and LightDAG for verified dynamic task graphs. An optional event-sourced runtime provides durable SQLite-backed sessions, approvals and recovery.
 
-- **+** Reports 69.09 average on GAIA, with a separate branch for reproducing benchmark runs
-- **+** Many built-in toolkits: Playwright browser, search engines, Office/PDF parsing, code execution, MCP
-- **+** Example scripts for OpenAI, Claude, Gemini, Qwen, Deepseek, Azure and Ollama
-- **+** Training dataset and model checkpoints released on Hugging Face
-- **−** No license detected in the repository metadata
-- **−** README says non-OpenAI models perform significantly worse on complex tasks
-- **−** Needs models with strong tool calling; multimodal toolkits also need multimodal models
-- **−** Training code is listed as coming soon; GAIA runs need separate branches
+- **+** Covers routing, fixed workflows and dynamic verified DAGs in one library
+- **+** Human approval hooks, guardrail templates and deterministic LightEvaluator regression cases
+- **+** Works with any OpenAI-compatible endpoint, including vLLM and llama.cpp
+- **+** Offline examples run without a model, API key or network
+- **−** Many docs for the newest features are only in Chinese
+- **−** Core ships no production UI; research panel is a separate extension
+- **−** Arbitrary Python execution tools are blocked; a custom sandbox tool is needed
+- **−** Large API surface across many layers; SharedMemoryPool is still a prototype
 
-<sub>no GPU · Needs Python 3.10-3.12, CAMEL-AI, Playwright, Node.js (for MCP), LLM API key (e.g. OPENAI_API_KEY) · Models: OpenAI, Claude, Gemini, Qwen, Deepseek · [Repo](https://github.com/camel-ai/owl) · [🌐 Site ↗](https://www.camel-ai.org/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/owl/)</sub>
+<sub>no GPU · Needs Python, mem0 (optional), MCP (optional), Langfuse (optional), LiteLLM (optional) · Models: OpenAI, OpenRouter, DeepSeek, Qwen, Zhipu ChatGLM · [Repo](https://github.com/wanxingai/lightagent) · [📖 Docs ↗](https://sufe-aiflm-lab.github.io/LightAgent/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/lightagent/)</sub>
 
-<a name="skills"></a>
-### #&#8288;168 [browser-act/skills](https://github.com/browser-act/skills) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: weak (13) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.5k · MIT · Nov 2026</sub>
+<a name="instagram-agent-skill"></a>
+### #&#8288;162 [instagram-agent-skill](https://github.com/jakeschincariol/instagram-agent-skill) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: popular (79) · Freshness: active (97) · Maintenance: weak (2) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · MIT · Sep 2026</sub>
 
-**Browser automation skill that gives coding agents stealth and local Chrome control.**
+**Thirteen Claude skills for writing Instagram Reels, captions, carousels and DMs.**
 
-BrowserAct Skills adds a `browser-act` CLI and Skill that agents such as Claude Code, Cursor and Codex load to drive a real browser. It supports local Chrome profile reuse and stealth browsers with fingerprint and proxy handling, and exposes indexed page state (`state`, `click 3`, `input 2`). It also offers CAPTCHA solving, human handoff via `remote-assist`, and Skill Forge, which generates site-specific scraping Skills.
+A set of thirteen Claude skills that draft Instagram content: Reel scripts from 26 hook formulas, captions, carousels, stories, profile rewrites, comments, replies and DMs. Five local Python scripts with no dependencies score hooks, time beat sheets, lint captions, strip AI tells from text and rank outlier reels. Nothing is posted; every skill ends with copy-ready text.
 
-- **+** Indexed text page state lets agents click and type by number, without parsing the DOM
-- **+** Three browser modes: local Chrome, stealth privacy, and stealth fixed identity
-- **+** Sensitive actions like browser creation and proxy changes need fresh user approval, enforced in the Skill
-- **+** Works with any agent that can run shell commands and load Skills; Windows, macOS, Linux
-- **−** Stealth browsers, solve-captcha and remote-assist require a BrowserAct login
-- **−** Managed proxies and more than 5 stealth browsers are paid
-- **−** Anti-bot and CAPTCHA features depend on BrowserAct's hosted services, not only local code
-- **−** Cloud scraping-Bot mode is a commercial product, separate from the MIT-licensed Skills
+- **+** Five Python tools run locally with no dependencies, no network and no uploads
+- **+** Author publishes measured results: hook scorer AUC 0.83 on bad hooks, 0.56 on winners
+- **+** Caption linter previews the 125-character feed cutoff and enforces the five-hashtag cap
+- **+** Humanizer lexicon in slop.json (154 terms) is editable; installs as skills or plugin
+- **−** Hook scorer barely separates a creator's hits from misses (AUC 0.56)
+- **−** Validated on 74 YouTube Shorts hooks, not Instagram Reels
+- **−** Does not post, comment or DM; you publish everything manually
+- **−** Full tooling needs Claude Code; pasted into plain chat it loses the Python tools
 
-<sub>no GPU · Needs Chrome, BrowserAct account (for stealth features), AI agent that can run shell commands · [Repo](https://github.com/browser-act/skills) · [▶️ Demo ↗](https://www.youtube.com/watch?v=sTUD4drYYrk) · [📖 Docs ↗](https://docs.browseract.com) · [🌐 Site ↗](https://www.browseract.com/?co-from=github) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/skills/)</sub>
+<sub>no GPU · Needs Claude Code, Python 3 · Models: Claude · [Repo](https://github.com/jakeschincariol/instagram-agent-skill) · [🌐 Site ↗](https://opusjake.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/instagram-agent-skill/)</sub>
+
+<a name="tree-of-thoughts"></a>
+### #&#8288;163 [tree-of-thoughts](https://github.com/kyegomez/tree-of-thoughts) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: popular (52) · Freshness: recent (70) · Maintenance: fair (58) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · Apache-2.0 · Sep 2026</sub>
+
+**Tree-search reasoning for LLMs with BFS/DFS, pruning and backtracking.**
+
+Implements Tree of Thoughts, now shipped as `TreeOfThoughts` in the Swarms framework. The model proposes candidate steps, scores them by value or vote, prunes below a threshold, and searches breadth-first with a beam or depth-first with backtracking. Outputs are validated function calls against Pydantic schemas, and any LiteLLM model with function calling works. The repo holds examples in Game of 24, physics, logic and math, plus four copy-paste prompts.
+
+- **+** BFS and DFS search, propose or sample generation, value or vote scoring, all configurable
+- **+** Structured function-call outputs validated by Pydantic, so search never parses prose
+- **+** Works with any LiteLLM provider that supports function calling
+- **+** `max_expansions` caps cost; result object exposes steps, LLM calls and token usage
+- **−** Standalone code now lives in Swarms; install requires the full `swarms` package
+- **−** Monte Carlo tree search and tree visualization are unchecked on the roadmap
+- **−** Cost grows with thoughts, breadth, depth and evaluator samples; many model calls per task
+- **−** No tagged release since 2023-07-29
+
+<sub>no GPU · Needs swarms, LiteLLM, Pydantic, LLM provider API key · Models: OpenAI, Anthropic, Groq, any LiteLLM function-calling model · [Repo](https://github.com/kyegomez/tree-of-thoughts) · [📖 Docs ↗](https://docs.swarms.world) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/tree-of-thoughts/)</sub>
 
 <a name="burr"></a>
-### #&#8288;169 [burr](https://github.com/apache/burr) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: known (35) · Freshness: active (100) · Maintenance: patchy (41) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;164 [burr](https://github.com/apache/burr) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: known (36) · Freshness: active (100) · Maintenance: patchy (44) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · Apache-2.0 · Dec 2026</sub>
 
 **Python state-machine library for stateful agents and chatbots, with a tracing UI.**
 
@@ -3028,44 +2938,62 @@ Apache Burr (incubating) lets you write LLM apps, agents and simulations as stat
 
 <sub>no GPU · Needs OpenAI API key (optional, for the demo chatbot) · Models: Any LLM via user code, OpenAI (demo chatbot) · [Repo](https://github.com/apache/burr) · [📖 Docs ↗](https://burr.apache.org/) · [🌐 Site ↗](https://burr.apache.org/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/burr/)</sub>
 
-<a name="clawbio"></a>
-### #&#8288;170 [clawbio](https://github.com/clawbio/clawbio) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: fair (52) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · custom license · Dec 2026</sub>
+<a name="clawbench"></a>
+### #&#8288;165 [clawbench](https://github.com/tiger-ai-lab/clawbench) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: fair (51) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Dec 2026</sub>
 
-**Bioinformatics skill library for AI agents, with demo data and replay bundles.**
+**Benchmark for AI browser agents on everyday tasks across live websites.**
 
-ClawBio packages genomics analyses (pharmacogenomics, GWAS lookup, polygenic risk scores, fine-mapping, ancestry PCA, single-cell, nf-core wrappers) as skills. Each skill is a SKILL.md spec plus Python code and demo data. Skills run through a `clawbio` CLI or Python API, or as Agent Skills folders in editors such as Cursor, VS Code, Codex and Zed. Many write a `reproducibility/` bundle with replay commands, environment.yml and SHA-256 checksums.
+ClawBench runs AI browser agents in isolated Docker or Podman containers with Chromium and records each run in five layers: video, requests, actions, screenshots and agent messages. Scoring is two-stage: a deterministic check that the final HTTP request matched the task, then an LLM judge (default deepseek-v4-pro). It covers 281 tasks across 163 live sites in V1 and V2, plus a 20-task Lite subset.
 
-- **+** Skills ship demo data; many export commands.sh, environment.yml and SHA-256 checksums
-- **+** Installs with pip or conda; skills also work as plain Agent Skills folders
-- **+** Benchmark suite with ground truth and mock APIs; leaderboard reports 161/182 tests passing
-- **+** Networked skills are listed in docs/data-handling.md, and a test enforces the list
-- **−** Some skills send variants or sequences to public APIs or hosted models
-- **−** MCP server was deprecated in 0.7.0 and is removed in 0.8.0
-- **−** Reproducibility bundles vary by skill; some replays need the original external inputs
-- **−** Genomic Intelligence skills depend on a hosted API and a shared hackathon key
+- **+** Five-layer recording per run, with public trace datasets on Hugging Face
+- **+** Two-stage scoring: deterministic request interception, then lenient or strict LLM judge
+- **+** Reproduce command checks published rows; README claims agreement within ±2 pp on V2
+- **+** 20-task ClawBench-Lite subset allows a cheaper first run
+- **−** Tasks run against live websites, so results can drift as sites change
+- **−** Default judge needs an external API model; running without scoring is possible
+- **−** Needs a running Docker or Podman engine plus API keys for each evaluated model
+- **−** Codex and Claude Code runs on V2 are not yet in the published results
 
-<sub>Needs Python 3.12+, Galaxy, Ensembl VEP REST, Genomic Intelligence API · Models: Claude, ChatGPT, Ollama · [Repo](https://github.com/clawbio/clawbio) · [📖 Docs ↗](https://docs.clawbio.ai) · [🌐 Site ↗](https://clawbio.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/clawbio/)</sub>
+<sub>no GPU · Needs Docker or Podman, uv, Python 3.11+, LLM provider API keys, Chromium (in container) · Models: claude-opus-4-7, gpt-5.5, glm-5.1, deepseek-v4-pro, OpenRouter models · [Repo](https://github.com/tiger-ai-lab/clawbench) · [▶️ Demo ↗](https://claw-bench.com/leaderboard) · [📖 Docs ↗](https://github.com/TIGER-AI-Lab/ClawBench/blob/main/docs/README.md) · [🌐 Site ↗](https://claw-bench.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/clawbench/)</sub>
 
-<a name="promptflow"></a>
-### #&#8288;171 [promptflow](https://github.com/microsoft/promptflow) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: popular (77) · Freshness: recent (70) · Maintenance: weak (26) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Oct 2026</sub>
+<a name="owl"></a>
+### #&#8288;166 [owl](https://github.com/camel-ai/owl) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: weak (25) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 20k · no license · Dec 2026</sub>
 
-**Python toolkit for building, tracing and evaluating LLM flows from a CLI.**
+**Multi-agent framework on CAMEL for browser, search, code and document tasks.**
 
-Prompt flow defines LLM apps as executable flows in a flow.dag.yaml that link LLM calls, prompts and Python code. It provides a pf CLI for testing flows, managing OpenAI and Azure OpenAI connections, tracing LLM calls and batch-evaluating against datasets, plus a VS Code flow designer. Microsoft has announced retirement on April 20, 2027 and no longer recommends it for new development.
+OWL is a Python multi-agent framework built on CAMEL-AI that runs a society of agents with toolkits for Playwright browser control, web search, document parsing, code execution and MCP servers. It reports a 69.09 average on the GAIA benchmark and ships example scripts for OpenAI, Claude, Gemini, Qwen, Deepseek and Ollama, plus a web UI. The README recommends OpenAI models and says other models score lower on complex tasks.
 
-- **+** Flows are YAML DAGs linking LLM, prompt and Python nodes, runnable with `pf flow test`
-- **+** Batch runs and evaluation over datasets can be wired into CI/CD
-- **+** Built-in tracing of LLM interactions for debugging flows
-- **+** VS Code extension offers a visual flow designer
-- **−** Retirement announced for April 20, 2027; not recommended for new development
-- **−** Runtime container images no longer receive security or package updates
-- **−** Last release was 2025-01-09; migration to Microsoft Agent Framework is advised
-- **−** Telemetry is on by default; opt out with `pf config set telemetry.enabled=false`
+- **+** Reports 69.09 average on GAIA, with a separate branch for reproducing benchmark runs
+- **+** Many built-in toolkits: Playwright browser, search engines, Office/PDF parsing, code execution, MCP
+- **+** Example scripts for OpenAI, Claude, Gemini, Qwen, Deepseek, Azure and Ollama
+- **+** Training dataset and model checkpoints released on Hugging Face
+- **−** No license detected in the repository metadata
+- **−** README says non-OpenAI models perform significantly worse on complex tasks
+- **−** Needs models with strong tool calling; multimodal toolkits also need multimodal models
+- **−** Training code is listed as coming soon; GAIA runs need separate branches
 
-<sub>no GPU · Needs Python 3.9-3.11 recommended, OpenAI or Azure OpenAI API key · Models: OpenAI, Azure OpenAI · [Repo](https://github.com/microsoft/promptflow) · [📖 Docs ↗](https://microsoft.github.io/promptflow/index.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/promptflow/)</sub>
+<sub>no GPU · Needs Python 3.10-3.12, CAMEL-AI, Playwright, Node.js (for MCP), LLM API key (e.g. OPENAI_API_KEY) · Models: OpenAI, Claude, Gemini, Qwen, Deepseek · [Repo](https://github.com/camel-ai/owl) · [🌐 Site ↗](https://www.camel-ai.org/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/owl/)</sub>
+
+<a name="youtube-agent-skill"></a>
+### #&#8288;167 [youtube-agent-skill](https://github.com/jakeschincariol/youtube-agent-skill) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: popular (74) · Freshness: active (98) · Maintenance: weak (4) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Sep 2026</sub>
+
+**Eleven Claude skills for scripting, packaging and analyzing YouTube videos.**
+
+A set of eleven Claude skills (/yt-script, /yt-package, /yt-edit, /yt-retention, /yt-viral and others) that draft scripts, lint title and thumbnail pairs, build edit decision lists and read retention exports. Six of them are backed by dependency-free Python 3 scripts, such as a hook scorer built on 21 hook formulas. Nothing is published; each skill outputs text for the creator to upload.
+
+- **+** Six Python tools run on plain Python 3 with no dependencies
+- **+** No API key or account connection needed; MIT licensed
+- **+** Installs via git copy, Claude Code plugin, or pasted SKILL.md
+- **+** README states hookscore.py limits: calibrated on 74 hooks, a heuristic only
+- **−** Built for Claude; without Claude Code the Python tools are lost
+- **−** Does not upload or publish; every output is copy-and-paste
+- **−** Hook score separates bad hooks from real ones, not a creator's hits from misses
+- **−** Needs a hand-written voice.md for good output
+
+<sub>no GPU · Needs Claude, Claude Code, Python 3 · Models: Claude · [Repo](https://github.com/jakeschincariol/youtube-agent-skill) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/youtube-agent-skill/)</sub>
 
 <a name="founder-skill"></a>
-### #&#8288;172 [founder-skill](https://github.com/jakeschincariol/founder-skill) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: popular (61) · Freshness: active (100) · Maintenance: weak (13) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.4k · MIT · Oct 2026</sub>
+### #&#8288;168 [founder-skill](https://github.com/jakeschincariol/founder-skill) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: weak (12) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.9k · MIT · Oct 2026</sub>
 
 **Eleven Claude skills that test a business idea before launch.**
 
@@ -3082,8 +3010,80 @@ A set of eleven Claude skills (board, competitors, consumer panel, pricing, offe
 
 <sub>no GPU · Needs Claude (Claude Code for sub-agents), Python 3.8+ · Models: Claude · [Repo](https://github.com/jakeschincariol/founder-skill) · [🌐 Site ↗](https://opusjake.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/founder-skill/)</sub>
 
+<a name="clawbio"></a>
+### #&#8288;169 [clawbio](https://github.com/clawbio/clawbio) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: fair (52) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · custom license · Dec 2026</sub>
+
+**Bioinformatics skill library for AI agents, with demo data and replay bundles.**
+
+ClawBio packages genomics analyses (pharmacogenomics, GWAS lookup, polygenic risk scores, fine-mapping, ancestry PCA, single-cell, nf-core wrappers) as skills. Each skill is a SKILL.md spec plus Python code and demo data. Skills run through a `clawbio` CLI or Python API, or as Agent Skills folders in editors such as Cursor, VS Code, Codex and Zed. Many write a `reproducibility/` bundle with replay commands, environment.yml and SHA-256 checksums.
+
+- **+** Skills ship demo data; many export commands.sh, environment.yml and SHA-256 checksums
+- **+** Installs with pip or conda; skills also work as plain Agent Skills folders
+- **+** Benchmark suite with ground truth and mock APIs; leaderboard reports 161/182 tests passing
+- **+** Networked skills are listed in docs/data-handling.md, and a test enforces the list
+- **−** Some skills send variants or sequences to public APIs or hosted models
+- **−** MCP server was deprecated in 0.7.0 and is removed in 0.8.0
+- **−** Reproducibility bundles vary by skill; some replays need the original external inputs
+- **−** Genomic Intelligence skills depend on a hosted API and a shared hackathon key
+
+<sub>Needs Python 3.12+, Galaxy, Ensembl VEP REST, Genomic Intelligence API · Models: Claude, ChatGPT, Ollama · [Repo](https://github.com/clawbio/clawbio) · [📖 Docs ↗](https://docs.clawbio.ai) · [🌐 Site ↗](https://clawbio.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/clawbio/)</sub>
+
+<a name="skills"></a>
+### #&#8288;170 [browser-act/skills](https://github.com/browser-act/skills) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: popular (61) · Freshness: active (100) · Maintenance: weak (13) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.5k · MIT · Nov 2026</sub>
+
+**Browser automation skill that gives coding agents stealth and local Chrome control.**
+
+BrowserAct Skills adds a `browser-act` CLI and Skill that agents such as Claude Code, Cursor and Codex load to drive a real browser. It supports local Chrome profile reuse and stealth browsers with fingerprint and proxy handling, and exposes indexed page state (`state`, `click 3`, `input 2`). It also offers CAPTCHA solving, human handoff via `remote-assist`, and Skill Forge, which generates site-specific scraping Skills.
+
+- **+** Indexed text page state lets agents click and type by number, without parsing the DOM
+- **+** Three browser modes: local Chrome, stealth privacy, and stealth fixed identity
+- **+** Sensitive actions like browser creation and proxy changes need fresh user approval, enforced in the Skill
+- **+** Works with any agent that can run shell commands and load Skills; Windows, macOS, Linux
+- **−** Stealth browsers, solve-captcha and remote-assist require a BrowserAct login
+- **−** Managed proxies and more than 5 stealth browsers are paid
+- **−** Anti-bot and CAPTCHA features depend on BrowserAct's hosted services, not only local code
+- **−** Cloud scraping-Bot mode is a commercial product, separate from the MIT-licensed Skills
+
+<sub>no GPU · Needs Chrome, BrowserAct account (for stealth features), AI agent that can run shell commands · [Repo](https://github.com/browser-act/skills) · [▶️ Demo ↗](https://www.youtube.com/watch?v=sTUD4drYYrk) · [📖 Docs ↗](https://docs.browseract.com) · [🌐 Site ↗](https://www.browseract.com/?co-from=github) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/skills/)</sub>
+
+<a name="emilia-protocol"></a>
+### #&#8288;171 [emilia-protocol](https://github.com/emiliaprotocol/emilia-protocol) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: niche (1) · Freshness: active (93) · Maintenance: fair (56) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 516 · Apache-2.0 · Nov 2026</sub>
+
+**Authorization gate that binds agent tool calls to exact, approved actions.**
+
+EMILIA Gate sits in front of a protected tool, such as an MCP payment tool, and refuses calls unless signed evidence matches the exact action (amount, vendor, destination). Approvals are consumed once, so changed details, replay and forged receipts are rejected. The open protocol is published as IETF Internet-Drafts, with offline receipt verification, an MCP server, a scanner and LangChain and smolagents wrappers.
+
+- **+** Binds approval to exact action fields; changed amount or destination is refused
+- **+** Receipts verify offline; browser verifier uploads nothing
+- **+** Ships runnable local demos, a conformance pack and a Tamarin formal model
+- **+** Wrappers for MCP, LangChain, smolagents and a GitHub merge check
+- **−** Demos use generated keys, in-memory state and mock tools; production needs durable shared state
+- **−** Protects only fully mediated paths; bypass routes to the provider credential are not covered
+- **−** Standards are individual Internet-Drafts, not adopted by any IETF working group
+- **−** Managed Gate and Assurance Plane are a separate commercial offering
+
+<sub>no GPU · Docker + Compose · Needs Node.js 20.19+, npm · [Repo](https://github.com/emiliaprotocol/emilia-protocol) · [▶️ Demo ↗](https://www.emiliaprotocol.ai/try) · [📖 Docs ↗](https://www.emiliaprotocol.ai/proof) · [🌐 Site ↗](https://www.emiliaprotocol.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/emilia-protocol/)</sub>
+
+<a name="promptflow"></a>
+### #&#8288;172 [promptflow](https://github.com/microsoft/promptflow) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: popular (76) · Freshness: recent (70) · Maintenance: weak (25) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Oct 2026</sub>
+
+**Python toolkit for building, tracing and evaluating LLM flows from a CLI.**
+
+Prompt flow defines LLM apps as executable flows in a flow.dag.yaml that link LLM calls, prompts and Python code. It provides a pf CLI for testing flows, managing OpenAI and Azure OpenAI connections, tracing LLM calls and batch-evaluating against datasets, plus a VS Code flow designer. Microsoft has announced retirement on April 20, 2027 and no longer recommends it for new development.
+
+- **+** Flows are YAML DAGs linking LLM, prompt and Python nodes, runnable with `pf flow test`
+- **+** Batch runs and evaluation over datasets can be wired into CI/CD
+- **+** Built-in tracing of LLM interactions for debugging flows
+- **+** VS Code extension offers a visual flow designer
+- **−** Retirement announced for April 20, 2027; not recommended for new development
+- **−** Runtime container images no longer receive security or package updates
+- **−** Last release was 2025-01-09; migration to Microsoft Agent Framework is advised
+- **−** Telemetry is on by default; opt out with `pf config set telemetry.enabled=false`
+
+<sub>no GPU · Needs Python 3.9-3.11 recommended, OpenAI or Azure OpenAI API key · Models: OpenAI, Azure OpenAI · [Repo](https://github.com/microsoft/promptflow) · [📖 Docs ↗](https://microsoft.github.io/promptflow/index.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/promptflow/)</sub>
+
 <a name="kungfu"></a>
-### #&#8288;173 [kungfu](https://github.com/kungfu-systems/kungfu) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: popular (51) · Freshness: active (99) · Maintenance: weak (0) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.5k · Apache-2.0 · Sep 2026</sub>
+### #&#8288;173 [kungfu](https://github.com/kungfu-systems/kungfu) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: popular (51) · Freshness: active (97) · Maintenance: weak (0) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.5k · Apache-2.0 · Sep 2026</sub>
 
 **Durable Work layer that keeps tasks intact across coding agents and failures.**
 
@@ -3100,62 +3100,8 @@ Kungfu is a C++ CLI, TUI and GUI that stores a task (Work) outside any agent ses
 
 <sub>no GPU · Needs Codex, Claude, OpenCode or Amp (for real agent runs and review) · Models: Codex, Claude, OpenCode, Amp · [Repo](https://github.com/kungfu-systems/kungfu) · [📖 Docs ↗](https://libkungfu.dev) · [🌐 Site ↗](https://kungfu.tech) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/kungfu/)</sub>
 
-<a name="upsonic"></a>
-### #&#8288;174 [upsonic](https://github.com/upsonic/upsonic) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: popular (67) · Freshness: recent (76) · Maintenance: weak (13) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.0k · MIT · Jun 2026</sub>
-
-**Python framework for building autonomous and tool-calling AI agents.**
-
-Upsonic is a Python library with two agent types: an AutonomousAgent that works inside a restricted workspace directory (file and shell operations confined, path traversal and dangerous commands blocked), and a traditional Agent with custom tools via a @tool decorator and MCP support. It also ships a layered OCR pipeline supporting EasyOCR, RapidOCR, Tesseract, PaddleOCR and DeepSeek OCR.
-
-- **+** Autonomous agent confines file and shell operations to a configured workspace
-- **+** Plain Python tools via @tool decorator, plus MCP tool integration
-- **+** Built-in OCR with six engines, including local ones like Tesseract and EasyOCR
-- **+** Community-contributed prebuilt agents bundle a skill, system prompt and first message
-- **−** README examples only show Anthropic model strings; other provider support is not listed
-- **−** Isolated cloud execution needs an external sandbox provider (E2B)
-- **−** No hardware requirements or deployment guidance in the README
-- **−** Workspace restriction is described briefly; no detail on how dangerous commands are detected
-
-<sub>Needs E2B (optional sandbox), LLM provider API (e.g. Anthropic) · Models: anthropic/claude-sonnet-4-5, DeepSeek OCR via Ollama · [Repo](https://github.com/upsonic/upsonic) · [📖 Docs ↗](https://docs.upsonic.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/upsonic/)</sub>
-
-<a name="self-operating-computer"></a>
-### #&#8288;175 [self-operating-computer](https://github.com/othersideai/self-operating-computer) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: popular (74) · Freshness: recent (70) · Maintenance: weak (23) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · MIT · Oct 2026</sub>
-
-**CLI that lets multimodal models control a computer through screenshots, mouse and keyboard.**
-
-Python framework, installed with pip and run as `operate`, that sends screenshots to a multimodal model and executes the mouse and keyboard actions it returns until an objective is met. It supports GPT-4o, GPT-4.1, o1, Gemini Pro Vision, Claude 3, Qwen-VL and LLaVA via Ollama, with OCR and Set-of-Mark modes for locating click targets. Runs on macOS, Windows and Linux with X server.
-
-- **+** Works with hosted models and a local LLaVA via Ollama, selected with the `-m` flag
-- **+** OCR and Set-of-Mark modes ground clicks in on-screen text or detected buttons
-- **+** Installs with `pip install self-operating-computer`; runs on macOS, Windows and Linux with X server
-- **+** Optional voice input for the objective via `--voice`
-- **−** README says LLaVA error rates are very high; local use is only a base to build on
-- **−** Last release was 2025-02-28, and the README still lists older models like Claude 3
-- **−** README says gpt-4o is required and needs $5 of OpenAI API spend to unlock
-- **−** Needs Screen Recording and Accessibility permissions; no sandbox, actions run on the host
-
-<sub>GPU optional · Needs OpenAI API key (default gpt-4o), Ollama (for LLaVA), portaudio (voice mode) · Models: GPT-4o, GPT-4.1, o1, Gemini Pro Vision, Claude 3 · [Repo](https://github.com/othersideai/self-operating-computer) · [▶️ Demo ↗](https://github.com/OthersideAI/self-operating-computer/assets/42594239/9e8abc96-c76a-46fb-9b13-03678b3c67e0) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/self-operating-computer/)</sub>
-
-<a name="mobile-use"></a>
-### #&#8288;176 [mobile-use](https://github.com/minitap-ai/mobile-use) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: known (43) · Freshness: active (87) · Maintenance: patchy (37) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · Apache-2.0 · Dec 2026</sub>
-
-**LLM agent that operates Android and iOS devices from natural-language commands.**
-
-Python agent that drives an Android device, emulator or iOS simulator through ADB or idb. It reads the UI accessibility tree and acts on a plain-language task. It can return scraped app data in a format you describe, such as a JSON list. It works with OpenAI, Google, xAI, OpenRouter, MiniMax and Anthropic, or any OpenAI-compatible endpoint.
-
-- **+** Reports 100% on AndroidWorld, with a paper describing the multi-agent task decomposition
-- **+** --output-description returns scraped app data in a shape you specify
-- **+** LLM set per agent node in llm-config.override.jsonc, including OpenAI-compatible local models
-- **+** Docker quick-launch script for Android; manual setup uses uv
-- **−** Physical iOS devices are not supported; iOS works only on simulators on macOS
-- **−** Limited effectiveness with games, which expose no accessibility tree data
-- **−** Docker quickstart is Android-only and needs the device on the same Wi-Fi network
-- **−** Last release is January 2026, while commits continue through November 2026
-
-<sub>no GPU · Docker + Compose · Needs Android Debug Bridge (ADB), Xcode and fb-idb idb_companion (iOS, macOS only), uv, Python 3.12+, LLM provider API key · Models: OpenAI, Google, Google Vertex AI, xAI, OpenRouter · [Repo](https://github.com/minitap-ai/mobile-use) · [🌐 Site ↗](https://minitap.ai/benchmark) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mobile-use/)</sub>
-
 <a name="webcmd"></a>
-### #&#8288;177 [webcmd](https://github.com/agentrhq/webcmd) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: known (37) · Freshness: active (100) · Maintenance: weak (30) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · Apache-2.0 · Oct 2026</sub>
+### #&#8288;174 [webcmd](https://github.com/agentrhq/webcmd) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: known (37) · Freshness: active (100) · Maintenance: patchy (32) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · Apache-2.0 · Oct 2026</sub>
 
 **Browser CLI for agents that remembers how sites work.**
 
@@ -3172,44 +3118,44 @@ Webcmd is a Node.js CLI that lets coding agents drive a real browser (inspect, c
 
 <sub>no GPU · Needs Node.js 20.6+, Agent harness (Claude, Codex or other) · [Repo](https://github.com/agentrhq/webcmd) · [▶️ Demo ↗](https://github.com/user-attachments/assets/bdb65307-9e2a-4d58-9175-45d59528ae37) · [📖 Docs ↗](https://webcmd.dev/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/webcmd/)</sub>
 
-<a name="evoagentx"></a>
-### #&#8288;178 [evoagentx](https://github.com/anative-lab/evoagentx) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: known (43) · Freshness: active (100) · Maintenance: weak (20) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · custom license · Oct 2026</sub>
+<a name="upsonic"></a>
+### #&#8288;175 [upsonic](https://github.com/upsonic/upsonic) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: popular (67) · Freshness: recent (73) · Maintenance: weak (13) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.0k · MIT · Jun 2026</sub>
 
-**Python framework that generates, evaluates and optimizes multi-agent LLM workflows.**
+**Python framework for building autonomous and tool-calling AI agents.**
 
-EvoAgentX is a Python library that builds multi-agent workflows from a natural-language goal using WorkFlowGenerator, then runs them with AgentManager and WorkFlow. It includes evaluators and self-evolution algorithms that tune workflows against a dataset. It also ships toolkits (Python/Docker interpreters, search, databases, browser), short- and long-term memory, human-in-the-loop checkpoints and MCP tool support.
+Upsonic is a Python library with two agent types: an AutonomousAgent that works inside a restricted workspace directory (file and shell operations confined, path traversal and dangerous commands blocked), and a traditional Agent with custom tools via a @tool decorator and MCP support. It also ships a layered OCR pipeline supporting EasyOCR, RapidOCR, Tesseract, PaddleOCR and DeepSeek OCR.
 
-- **+** Generates a multi-agent workflow graph from one prompt; graphs can be saved and reloaded
-- **+** Built-in evaluators and evolution algorithms optimize workflows against your dataset
-- **+** Toolkits for Python/Docker interpreters, search, MongoDB, PostgreSQL, FAISS and browser automation
-- **+** Human-in-the-loop approval gating via HITLManager; MCP tools supported
-- **−** Library only; no web UI or server mentioned in the README
-- **−** Local models only through LiteLLM; no native local runtime
-- **−** Detected license is NOASSERTION while the README badge says MIT
-- **−** Several toolkits need third-party API keys (Google, SerpAPI, Serper, OpenAI image)
+- **+** Autonomous agent confines file and shell operations to a configured workspace
+- **+** Plain Python tools via @tool decorator, plus MCP tool integration
+- **+** Built-in OCR with six engines, including local ones like Tesseract and EasyOCR
+- **+** Community-contributed prebuilt agents bundle a skill, system prompt and first message
+- **−** README examples only show Anthropic model strings; other provider support is not listed
+- **−** Isolated cloud execution needs an external sandbox provider (E2B)
+- **−** No hardware requirements or deployment guidance in the README
+- **−** Workspace restriction is described briefly; no detail on how dangerous commands are detected
 
-<sub>no GPU · Needs Python 3.11, LLM API key (e.g. OPENAI_API_KEY) · Models: OpenAI, Qwen (Aliyun), LiteLLM, SiliconFlow, OpenRouter · [Repo](https://github.com/anative-lab/evoagentx) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/evoagentx/)</sub>
+<sub>Needs E2B (optional sandbox), LLM provider API (e.g. Anthropic) · Models: anthropic/claude-sonnet-4-5, DeepSeek OCR via Ollama · [Repo](https://github.com/upsonic/upsonic) · [📖 Docs ↗](https://docs.upsonic.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/upsonic/)</sub>
 
-<a name="mini-agi"></a>
-### #&#8288;179 [muellerberndt/mini-agi](https://github.com/muellerberndt/mini-agi) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: known (38) · Freshness: active (100) · Maintenance: weak (23) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · MIT · Nov 2026</sub>
+<a name="mobile-use"></a>
+### #&#8288;176 [mobile-use](https://github.com/minitap-ai/mobile-use) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: known (44) · Freshness: active (87) · Maintenance: patchy (37) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · Apache-2.0 · Dec 2026</sub>
 
-**Minimal autonomous agent that runs shell and Python to reach a goal.**
+**LLM agent that operates Android and iOS devices from natural-language commands.**
 
-MiniAGI is a Python command-line agent for GPT-3.5-Turbo and GPT-4. Given an objective, it loops through chain-of-thought steps, runs shell commands or Python code, searches the web and reads files, keeping short-term memory with summarization. An optional critic step adds self-review at the cost of extra API requests.
+Python agent that drives an Android device, emulator or iOS simulator through ADB or idb. It reads the UI accessibility tree and acts on a plain-language task. It can return scraped app data in a format you describe, such as a JSON list. It works with OpenAI, Google, xAI, OpenRouter, MiniMax and Anthropic, or any OpenAI-compatible endpoint.
 
-- **+** Small codebase: one script, installed with pip and a .env file
-- **+** Optional critic step trades extra API calls for accuracy
-- **+** Selectable web search: DuckDuckGo, Parallel (no key), Outcrawl, or none
-- **+** PROMPT_USER confirmation lets you approve or redirect each action
-- **−** Executes arbitrary shell and Python on the host; no sandbox described
-- **−** Documented models are only GPT-3.5-Turbo and GPT-4; no local models mentioned
-- **−** Sends data to third-party API providers such as OpenAI
-- **−** No release published; some examples show the agent simulating tasks it could not do
+- **+** Reports 100% on AndroidWorld, with a paper describing the multi-agent task decomposition
+- **+** --output-description returns scraped app data in a shape you specify
+- **+** LLM set per agent node in llm-config.override.jsonc, including OpenAI-compatible local models
+- **+** Docker quick-launch script for Android; manual setup uses uv
+- **−** Physical iOS devices are not supported; iOS works only on simulators on macOS
+- **−** Limited effectiveness with games, which expose no accessibility tree data
+- **−** Docker quickstart is Android-only and needs the device on the same Wi-Fi network
+- **−** Last release is January 2026, while commits continue through November 2026
 
-<sub>no GPU · Docker · Needs Python 3.10+, OpenAI API · Models: GPT-3.5-Turbo, GPT-4 · [Repo](https://github.com/muellerberndt/mini-agi) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mini-agi/)</sub>
+<sub>no GPU · Docker + Compose · Needs Android Debug Bridge (ADB), Xcode and fb-idb idb_companion (iOS, macOS only), uv, Python 3.12+, LLM provider API key · Models: OpenAI, Google, Google Vertex AI, xAI, OpenRouter · [Repo](https://github.com/minitap-ai/mobile-use) · [🌐 Site ↗](https://minitap.ai/benchmark) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mobile-use/)</sub>
 
 <a name="antomnievo"></a>
-### #&#8288;180 [antomnievo](https://github.com/ant-research/antomnievo) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: fair (56) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;177 [antomnievo](https://github.com/ant-research/antomnievo) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: fair (58) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · Apache-2.0 · Dec 2026</sub>
 
 **Evolution loop where a coding agent rewrites skills, prompts and pipelines.**
 
@@ -3227,7 +3173,7 @@ AntOmniEvo optimizes a system's tunable artifacts, such as agent skills, prompts
 <sub>Needs coding-agent Proposer · [Repo](https://github.com/ant-research/antomnievo) · [📖 Docs ↗](https://github.com/ant-research/antomnievo/blob/main/docs/quickstart.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/antomnievo/)</sub>
 
 <a name="open-intelligent-ui"></a>
-### #&#8288;181 [open-intelligent-ui](https://github.com/thesysdev/open-intelligent-ui) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: niche (6) · Freshness: active (100) · Maintenance: patchy (48) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Nov 2026</sub>
+### #&#8288;178 [open-intelligent-ui](https://github.com/thesysdev/open-intelligent-ui) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: niche (7) · Freshness: active (100) · Maintenance: patchy (48) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Nov 2026</sub>
 
 **Next.js demo that renders LLM-generated interactive UI from OpenUI Lang.**
 
@@ -3244,8 +3190,44 @@ Open-source recreation of ChatGPT's Intelligent UI. The model streams OpenUI Lan
 
 <sub>GPU optional · Needs Node 24, OpenUI Cloud (Gateway) API key, or an OpenAI-compatible API, Ollama (optional), OSRM public demo server, Wikipedia and Wikimedia Commons · Models: OpenUI Cloud Gateway, OpenAI-compatible Chat Completions, OpenRouter, Ollama, LM Studio · port 3000 · [Repo](https://github.com/thesysdev/open-intelligent-ui) · [▶️ Demo ↗](https://www.openui.com/demo/intelligent-ui) · [🌐 Site ↗](https://openui.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/open-intelligent-ui/)</sub>
 
+<a name="evoagentx"></a>
+### #&#8288;179 [evoagentx](https://github.com/anative-lab/evoagentx) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: known (43) · Freshness: active (100) · Maintenance: weak (20) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · custom license · Oct 2026</sub>
+
+**Python framework that generates, evaluates and optimizes multi-agent LLM workflows.**
+
+EvoAgentX is a Python library that builds multi-agent workflows from a natural-language goal using WorkFlowGenerator, then runs them with AgentManager and WorkFlow. It includes evaluators and self-evolution algorithms that tune workflows against a dataset. It also ships toolkits (Python/Docker interpreters, search, databases, browser), short- and long-term memory, human-in-the-loop checkpoints and MCP tool support.
+
+- **+** Generates a multi-agent workflow graph from one prompt; graphs can be saved and reloaded
+- **+** Built-in evaluators and evolution algorithms optimize workflows against your dataset
+- **+** Toolkits for Python/Docker interpreters, search, MongoDB, PostgreSQL, FAISS and browser automation
+- **+** Human-in-the-loop approval gating via HITLManager; MCP tools supported
+- **−** Library only; no web UI or server mentioned in the README
+- **−** Local models only through LiteLLM; no native local runtime
+- **−** Detected license is NOASSERTION while the README badge says MIT
+- **−** Several toolkits need third-party API keys (Google, SerpAPI, Serper, OpenAI image)
+
+<sub>no GPU · Needs Python 3.11, LLM API key (e.g. OPENAI_API_KEY) · Models: OpenAI, Qwen (Aliyun), LiteLLM, SiliconFlow, OpenRouter · [Repo](https://github.com/anative-lab/evoagentx) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/evoagentx/)</sub>
+
+<a name="mini-agi"></a>
+### #&#8288;180 [muellerberndt/mini-agi](https://github.com/muellerberndt/mini-agi) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: known (38) · Freshness: active (100) · Maintenance: weak (23) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · MIT · Nov 2026</sub>
+
+**Minimal autonomous agent that runs shell and Python to reach a goal.**
+
+MiniAGI is a Python command-line agent for GPT-3.5-Turbo and GPT-4. Given an objective, it loops through chain-of-thought steps, runs shell commands or Python code, searches the web and reads files, keeping short-term memory with summarization. An optional critic step adds self-review at the cost of extra API requests.
+
+- **+** Small codebase: one script, installed with pip and a .env file
+- **+** Optional critic step trades extra API calls for accuracy
+- **+** Selectable web search: DuckDuckGo, Parallel (no key), Outcrawl, or none
+- **+** PROMPT_USER confirmation lets you approve or redirect each action
+- **−** Executes arbitrary shell and Python on the host; no sandbox described
+- **−** Documented models are only GPT-3.5-Turbo and GPT-4; no local models mentioned
+- **−** Sends data to third-party API providers such as OpenAI
+- **−** No release published; some examples show the agent simulating tasks it could not do
+
+<sub>no GPU · Docker · Needs Python 3.10+, OpenAI API · Models: GPT-3.5-Turbo, GPT-4 · [Repo](https://github.com/muellerberndt/mini-agi) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mini-agi/)</sub>
+
 <a name="arcade-mcp"></a>
-### #&#8288;182 [arcade-mcp](https://github.com/arcadeai/arcade-mcp) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: niche (5) · Freshness: active (100) · Maintenance: patchy (40) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Dec 2026</sub>
+### #&#8288;181 [arcade-mcp](https://github.com/arcadeai/arcade-mcp) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: niche (5) · Freshness: active (100) · Maintenance: patchy (40) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Dec 2026</sub>
 
 **Python framework for building MCP servers and tools with OAuth handling.**
 
@@ -3262,8 +3244,44 @@ arcade-mcp is a Python framework with a decorator API for writing MCP servers, c
 
 <sub>no GPU · Needs Python 3.10+, uv, Arcade Cloud (optional, for managed OAuth and deploy) · Models: Any LLM via MCP clients · port 8000 · [Repo](https://github.com/arcadeai/arcade-mcp) · [📖 Docs ↗](https://docs.arcade.dev) · [🌐 Site ↗](https://arcade.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/arcade-mcp/)</sub>
 
+<a name="self-operating-computer"></a>
+### #&#8288;182 [self-operating-computer](https://github.com/othersideai/self-operating-computer) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: popular (73) · Freshness: recent (70) · Maintenance: weak (18) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · MIT · Oct 2026</sub>
+
+**CLI that lets multimodal models control a computer through screenshots, mouse and keyboard.**
+
+Python framework, installed with pip and run as `operate`, that sends screenshots to a multimodal model and executes the mouse and keyboard actions it returns until an objective is met. It supports GPT-4o, GPT-4.1, o1, Gemini Pro Vision, Claude 3, Qwen-VL and LLaVA via Ollama, with OCR and Set-of-Mark modes for locating click targets. Runs on macOS, Windows and Linux with X server.
+
+- **+** Works with hosted models and a local LLaVA via Ollama, selected with the `-m` flag
+- **+** OCR and Set-of-Mark modes ground clicks in on-screen text or detected buttons
+- **+** Installs with `pip install self-operating-computer`; runs on macOS, Windows and Linux with X server
+- **+** Optional voice input for the objective via `--voice`
+- **−** README says LLaVA error rates are very high; local use is only a base to build on
+- **−** Last release was 2025-02-28, and the README still lists older models like Claude 3
+- **−** README says gpt-4o is required and needs $5 of OpenAI API spend to unlock
+- **−** Needs Screen Recording and Accessibility permissions; no sandbox, actions run on the host
+
+<sub>GPU optional · Needs OpenAI API key (default gpt-4o), Ollama (for LLaVA), portaudio (voice mode) · Models: GPT-4o, GPT-4.1, o1, Gemini Pro Vision, Claude 3 · [Repo](https://github.com/othersideai/self-operating-computer) · [▶️ Demo ↗](https://github.com/OthersideAI/self-operating-computer/assets/42594239/9e8abc96-c76a-46fb-9b13-03678b3c67e0) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/self-operating-computer/)</sub>
+
+<a name="core"></a>
+### #&#8288;183 [cheshire-cat-ai/core](https://github.com/cheshire-cat-ai/core) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: known (40) · Freshness: active (86) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · GPL-3.0 · Jul 2026</sub>
+
+**Python agent framework with a web UI and REST API, built for learning.**
+
+Cheshire Cat AI (Stregatto) is a Python framework for building and studying AI agents, installed with uv and started with the `ccat` command. It serves a web UI on port 1865 and a REST API playground at /docs. The README says it is meant to be easy to understand and extend, mainly for education and research. Version 2 is marked unstable alpha.
+
+- **+** Three-command install with uv, no Docker needed to start
+- **+** Ships a web UI and REST API playground out of the box
+- **+** Documentation site and contributor guide are published
+- **+** Small, readable codebase is the stated design goal
+- **−** Version 2 is unstable alpha with breaking changes expected
+- **−** README advises against production use
+- **−** GPL-3.0 license restricts embedding in closed-source products
+- **−** README lists no supported models, providers or hardware needs
+
+<sub>Needs uv · port 1865 · [Repo](https://github.com/cheshire-cat-ai/core) · [📖 Docs ↗](https://cheshire-cat-ai.github.io/docs/) · [🌐 Site ↗](https://cheshirecat.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/core/)</sub>
+
 <a name="pocketflow"></a>
-### #&#8288;183 [pocketflow](https://github.com/the-pocket/pocketflow) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: popular (77) · Freshness: active (83) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Jul 2026</sub>
+### #&#8288;184 [pocketflow](https://github.com/the-pocket/pocketflow) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: popular (77) · Freshness: recent (79) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Jul 2026</sub>
 
 **Python LLM framework built on a 100-line graph abstraction.**
 
@@ -3281,7 +3299,7 @@ Pocket Flow is a Python library whose core is a single 100-line file implementin
 <sub>no GPU · Models: any (user-written LLM calls) · [Repo](https://github.com/the-pocket/pocketflow) · [📖 Docs ↗](https://the-pocket.github.io/PocketFlow/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pocketflow/)</sub>
 
 <a name="atlas-gic"></a>
-### #&#8288;184 [atlas-gic](https://github.com/chrisworsey55/atlas-gic) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: known (34) · Freshness: active (100) · Maintenance: weak (23) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · custom license · Sep 2026</sub>
+### #&#8288;185 [atlas-gic](https://github.com/chrisworsey55/atlas-gic) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: known (34) · Freshness: active (100) · Maintenance: weak (23) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · custom license · Sep 2026</sub>
 
 **Multi-agent LLM trading framework that rewrites its worst agent's prompt.**
 
@@ -3298,62 +3316,8 @@ ATLAS runs 25+ Claude-based agents in four layers (macro, sector, superinvestor,
 
 <sub>no GPU · Needs Anthropic API, FMP, Finnhub, Polygon, FRED, MiroFish · Models: Claude Sonnet · [Repo](https://github.com/chrisworsey55/atlas-gic) · [🌐 Site ↗](https://generalintelligencecapital.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/atlas-gic/)</sub>
 
-<a name="microsoft-agents"></a>
-### #&#8288;185 [microsoft/agents](https://github.com/microsoft/agents) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: niche (5) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Dec 2026</sub>
-
-**Entry repo for the Microsoft 365 Agents SDK in C#, JavaScript and Python.**
-
-Landing repository for the Microsoft 365 Agents SDK, which provides an agent container with state, storage and activity/event handling that can be deployed to channels such as Microsoft 365 Copilot and Teams. The SDK does not tie you to a model or AI service. Library source lives in separate per-language repos; this repo holds samples, a config schema preview and coding-assistant plugins.
-
-- **+** Same SDK available for C#/.NET, JavaScript and Python
-- **+** Not tied to a specific model or AI service
-- **+** Deploys to Teams, Microsoft 365 Copilot, web and custom apps via channel handling
-- **+** Ships Claude Code and Copilot CLI plugins covering SDK APIs and Azure setup
-- **−** This repo holds no library source; code is in three separate repos
-- **−** No tagged release in this repo
-- **−** Python plugin covers only observability, not building agents
-- **−** Centered on Microsoft channels; some channels need a separate subscription
-
-<sub>no GPU · Needs Azure (optional, for provisioning and identity), Microsoft Teams or Microsoft 365 Copilot (channel-dependent) · Models: Any model or AI service (SDK is AI-agnostic) · [Repo](https://github.com/microsoft/agents) · [📖 Docs ↗](https://aka.ms/M365-Agents-SDK-Docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/microsoft-agents/)</sub>
-
-<a name="core"></a>
-### #&#8288;186 [cheshire-cat-ai/core](https://github.com/cheshire-cat-ai/core) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: known (41) · Freshness: active (89) · Maintenance: weak (25) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · GPL-3.0 · Jul 2026</sub>
-
-**Python agent framework with a web UI and REST API, built for learning.**
-
-Cheshire Cat AI (Stregatto) is a Python framework for building and studying AI agents, installed with uv and started with the `ccat` command. It serves a web UI on port 1865 and a REST API playground at /docs. The README says it is meant to be easy to understand and extend, mainly for education and research. Version 2 is marked unstable alpha.
-
-- **+** Three-command install with uv, no Docker needed to start
-- **+** Ships a web UI and REST API playground out of the box
-- **+** Documentation site and contributor guide are published
-- **+** Small, readable codebase is the stated design goal
-- **−** Version 2 is unstable alpha with breaking changes expected
-- **−** README advises against production use
-- **−** GPL-3.0 license restricts embedding in closed-source products
-- **−** README lists no supported models, providers or hardware needs
-
-<sub>Needs uv · port 1865 · [Repo](https://github.com/cheshire-cat-ai/core) · [📖 Docs ↗](https://cheshire-cat-ai.github.io/docs/) · [🌐 Site ↗](https://cheshirecat.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/core/)</sub>
-
-<a name="sentry"></a>
-### #&#8288;187 [sentry](https://github.com/nuglifeleoji/sentry) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: patchy (37) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Nov 2026</sub>
-
-**Runtime layer that detects and repairs LLM agent failures and learns lessons.**
-
-Sentry runs beside an agent loop in Python. You submit each action-observation step, and it detects invalid actions, loops, drift and unsupported assumptions. It then issues a hard repair (retry in the required format) or a soft repair (guidance from playbook lessons), and saves verified soft recoveries as lessons for later tasks. The paper reports an 81.7% recovery rate across 939 detected failures.
-
-- **+** Separates hard repair of invalid actions from playbook-guided soft repair of reasoning failures
-- **+** Verifies recovery over following steps before saving a lesson to the playbook
-- **+** Paper reports 1.54x base-agent token usage, versus 2.44x for AgentForesight
-- **+** Model-agnostic via YAML provider templates, including OpenAI and local endpoints
-- **−** Benchmark runner covers only AppWorld dev tasks; other paper benchmarks have no runners
-- **−** You write the integration: action generation, execution and completion stay in your code
-- **−** No tagged release; install is from a git clone with pip install -e
-- **−** Quick start needs a live model API call, so even the demo costs tokens
-
-<sub>no GPU · Needs Python 3.10+, LLM provider API or compatible endpoint · Models: OpenAI, local endpoint · [Repo](https://github.com/nuglifeleoji/sentry) · [🌐 Site ↗](https://arxiv.org/abs/2610.02994) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/sentry/)</sub>
-
 <a name="zetta-embodiment"></a>
-### #&#8288;188 [zetta-embodiment](https://github.com/air-embodied-brain/zetta-embodiment) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: patchy (42) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · Apache-2.0 · Oct 2026</sub>
+### #&#8288;186 [zetta-embodiment](https://github.com/air-embodied-brain/zetta-embodiment) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: patchy (44) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · Apache-2.0 · Oct 2026</sub>
 
 **Closed-loop harness that evolves critics and recovery code for frozen robot policies.**
 
@@ -3370,116 +3334,26 @@ Zetta wraps a frozen VLA policy (Pi0.5, Pi0, GR00T) in a campaign loop that clus
 
 <sub>GPU required · Docker · Needs Ray, Codex-compatible LLM API, LIBERO-Pro, RoboCasa, RoboTwin, Isaac Sim 5.1, OmniGibson, FlashRT · Models: Pi0.5, Pi0, GR00T, Cosmos-Lite, Genie Sim G2 VLA · port 18730 · [Repo](https://github.com/air-embodied-brain/zetta-embodiment) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/zetta-embodiment/)</sub>
 
-<a name="medrax"></a>
-### #&#8288;189 [medrax](https://github.com/bowang-lab/medrax) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: patchy (42) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · Apache-2.0 · Nov 2026</sub>
+<a name="microsoft-agents"></a>
+### #&#8288;187 [microsoft/agents](https://github.com/microsoft/agents) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: niche (5) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Dec 2026</sub>
 
-**LangGraph agent that routes chest X-ray questions to medical imaging models.**
+**Entry repo for the Microsoft 365 Agents SDK in C#, JavaScript and Python.**
 
-MedRAX is a research agent built on LangChain and LangGraph that uses GPT-4o with vision to call chest X-ray tools: CheXagent and LLaVA-Med for VQA, PSPNet segmentation, Maira-2 grounding, report generation, TorchXRayVision classification and RoentGen synthesis. It ships a Gradio interface and ChestAgentBench, a 2,500-query benchmark built from 675 cases. Tools can be enabled selectively, and OpenAI-compatible endpoints such as Ollama can replace the backbone LLM.
+Landing repository for the Microsoft 365 Agents SDK, which provides an agent container with state, storage and activity/event handling that can be deployed to channels such as Microsoft 365 Copilot and Teams. The SDK does not tie you to a model or AI service. Library source lives in separate per-language repos; this repo holds samples, a config schema preview and coding-assistant plugins.
 
-- **+** Bundles CheXagent, LLaVA-Med, Maira-2, PSPNet and TorchXRayVision behind one agent
-- **+** Tools can be enabled or disabled individually in main.py
-- **+** Includes ChestAgentBench: 2,500 queries across 7 categories, on Hugging Face
-- **+** Backbone LLM swappable via OPENAI_BASE_URL (Ollama, LM Studio, DashScope)
-- **−** Default backbone is GPT-4o, so it needs an OpenAI API key unless reconfigured
-- **−** RoentGen weights require contacting the authors; MedSAM support is not yet added
-- **−** Limited to chest X-rays; no stated clinical validation or deployment guidance
-- **−** No Docker setup or tagged releases; model_dir must be edited in main.py
+- **+** Same SDK available for C#/.NET, JavaScript and Python
+- **+** Not tied to a specific model or AI service
+- **+** Deploys to Teams, Microsoft 365 Copilot, web and custom apps via channel handling
+- **+** Ships Claude Code and Copilot CLI plugins covering SDK APIs and Azure setup
+- **−** This repo holds no library source; code is in three separate repos
+- **−** No tagged release in this repo
+- **−** Python plugin covers only observability, not building agents
+- **−** Centered on Microsoft channels; some channels need a separate subscription
 
-<sub>GPU optional · Needs OpenAI API key or OpenAI-compatible endpoint, Hugging Face model weights, LangChain, LangGraph, Gradio · Models: GPT-4o, Qwen3-VL via DashScope, Ollama and LM Studio via OpenAI-compatible API, CheXagent, LLaVA-Med · [Repo](https://github.com/bowang-lab/medrax) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/medrax/)</sub>
-
-<a name="guidance"></a>
-### #&#8288;190 [guidance](https://github.com/guidance-ai/guidance) <sub>score [45](../README.md#-how-we-rank "Score 45/100. Adoption: widely used (86) · Freshness: recent (64) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 22k · MIT · May 2026</sub>
-
-**Python library for constrained generation and control flow with LLMs.**
-
-Guidance is a Python library that constrains language model output with regex, select lists, JSON schemas (including Pydantic models) and context-free grammars. It interleaves Python control flow with generation and works with backends such as Transformers, llama.cpp and OpenAI. When a grammar fixes upcoming tokens, it inserts them without a model forward pass.
-
-- **+** Regex, select, JSON schema and CFG constraints guarantee output syntax
-- **+** Token fast-forwarding skips forward passes when the grammar fixes the next tokens
-- **+** Mock model and grammar.match() allow offline grammar debugging without API calls
-- **+** @guidance functions compose into larger grammars; model objects are immutable
-- **−** Full CFG support depends on the backend; README does not list which qualify
-- **−** Not a full agent framework: no orchestration, memory or deployment tooling
-- **−** README gives no hardware requirements or benchmarks
-- **−** Jupyter widget gives the richer view; command line output is plain text
-
-<sub>GPU optional · Needs Python, pip, Transformers, llama.cpp or OpenAI backend · Models: Transformers, llama.cpp, OpenAI · [Repo](https://github.com/guidance-ai/guidance) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/guidance/)</sub>
-
-<a name="underthesea"></a>
-### #&#8288;191 [underthesea](https://github.com/undertheseanlp/underthesea) <sub>score [45](../README.md#-how-we-rank "Score 45/100. Adoption: niche (26) · Freshness: active (98) · Maintenance: weak (28) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · Apache-2.0 · Nov 2026</sub>
-
-**Python toolkit for Vietnamese NLP plus a stdlib-only multi-provider LLM agent.**
-
-Underthesea is a Python library with two parts: Vietnamese NLP pipelines (word segmentation, POS tagging, NER, sentiment, dependency parsing, translation, TTS) and, since v9.3.0, an agent module. The agent calls OpenAI, Azure OpenAI, Anthropic and Gemini using only urllib and json, supports tool calling and tracing, and can be served over A2A.
-
-- **+** Agent module needs no openai, anthropic or google-genai packages; uses Python stdlib only
-- **+** Covers many Vietnamese NLP tasks: tokenization, POS, NER, sentiment, diacritics restoration, translation
-- **+** Local JSON tracing by default, with optional Langfuse tracer
-- **+** Agents can be served over A2A as a raw ASGI app with a bundled chat UI
-- **−** Agent providers are hosted APIs only; no local model backend is listed
-- **−** Agent features are a recent addition beside an NLP library, so focus is split
-- **−** Default tools include shell and Python exec; sandboxing is not described
-- **−** NLP details live in a separate NLP.md rather than the main README
-
-<sub>Needs OpenAI, Azure OpenAI, Anthropic or Gemini API key (for agent), Optional: uvicorn, starlette, httpx (agent-server extra), Optional: langfuse · Models: OpenAI, Azure OpenAI, Anthropic Claude, Google Gemini · port 8000 · [Repo](https://github.com/undertheseanlp/underthesea) · [▶️ Demo ↗](http://undertheseanlp.com/) · [📖 Docs ↗](https://undertheseanlp.github.io/underthesea/) · [🌐 Site ↗](http://undertheseanlp.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/underthesea/)</sub>
-
-<a name="julep"></a>
-### #&#8288;192 [julep](https://github.com/julep-ai/julep) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: popular (62) · Freshness: active (84) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.6k · Apache-2.0 · Jul 2026</sub>
-
-**Python library for durable agent flows that compile to a frozen IR.**
-
-Julep 3 lets you write agents in Python with a define-by-construction `@flow` decorator. Tools, pure functions, reasoners, branches, fan-out, retries and timeouts compile to a frozen wire-format IR. Flows run locally with fake reasoners via `dry_run`, or durably on Temporal or DBOS/Postgres. A `julep` CLI handles lint, run, trace, plan and deploy.
-
-- **+** Flows can crash and resume, with retries and timeouts declared per step
-- **+** Tools are allow-listed: the model cannot call a tool not registered at deploy
-- **+** dry_run executes locally with fake reasoners, so no API key is needed to test
-- **+** Temporal and DBOS backends are optional; the base install needs only PyYAML
-- **−** Ships as a release candidate; `--pre` is required until 3.0.0 is final
-- **−** No migration path from Julep v1; the two are different products
-- **−** Production deploy needs Temporal, Helm, kubectl and S3, which adds operational load
-- **−** No Docker or compose setup in the repo
-
-<sub>no GPU · Needs Temporal (optional), DBOS/Postgres (optional), Kubernetes, Helm, S3 (production deploy), Langfuse (optional) · Models: Anthropic (example), multi-provider via any-llm · [Repo](https://github.com/julep-ai/julep) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/julep/)</sub>
-
-<a name="agentdock"></a>
-### #&#8288;193 [agentdock/agentdock](https://github.com/agentdock/agentdock) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: niche (24) · Freshness: active (85) · Maintenance: weak (25) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Jul 2026</sub>
-
-**TypeScript node-based framework for agents with a Next.js reference client.**
-
-AgentDock Core is a backend-first TypeScript framework where agents, tools and custom logic are nodes, with session management, orchestration and pluggable storage. The repo also ships a Next.js client with example agents (research, reasoning, vision) that uses your own LLM provider keys. Workflows can mix LLM-driven tool choice with fixed execution paths.
-
-- **+** Node-based design: tools and custom logic extend a single BaseNode class
-- **+** Orchestration controls tool availability by context; fixed sub-workflows can run under an LLM agent
-- **+** Core library usable independently of the bundled Next.js client
-- **+** Key-value storage via Memory, Redis or Vercel KV; BYOK for five LLM providers
-- **−** Vector storage and further storage backends are still in development
-- **−** Visual workflow builder is in AgentDock Pro, which is not yet released
-- **−** Requires pnpm; npm and yarn are not supported
-- **−** Labeled Beta; sandboxed code playground is only planned
-
-<sub>no GPU · Compose · Needs Node.js >= 20.11.0, pnpm >= 9.15.0, LLM provider API key, Serper API key (search tool), Firecrawl API key (deeper web search) · Models: Anthropic, OpenAI, Google Gemini, DeepSeek, Groq · [Repo](https://github.com/agentdock/agentdock) · [▶️ Demo ↗](https://hub.agentdock.ai) · [📖 Docs ↗](https://hub.agentdock.ai/docs) · [🌐 Site ↗](https://agentdock.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agentdock/)</sub>
-
-<a name="spacy-llm"></a>
-### #&#8288;194 [spacy-llm](https://github.com/explosion/spacy-llm) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: niche (14) · Freshness: active (93) · Maintenance: patchy (32) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Oct 2026</sub>
-
-**spaCy component that runs LLM prompts for NER, text classification and more.**
-
-spacy-llm adds an `llm` component to spaCy pipelines that prompts a hosted or Hugging Face model and parses the reply into structured spaCy annotations. Built-in tasks include NER, text classification, relation extraction, sentiment, summarization, entity linking and translation, configured through spaCy's config system. It targets prototyping without training data, with the option to swap in supervised components later.
-
-- **+** Mixes LLM components with rule-based and supervised spaCy components in one pipeline
-- **+** Ships tasks for NER, textcat, relation extraction, summarization, entity linking and translation
-- **+** Custom tasks, parsers and models plug in through spaCy's registry
-- **+** Map-reduce sharding splits prompts that exceed the model's context window
-- **−** README calls the package experimental; interface changes may break in minor versions
-- **−** Requires an existing spaCy install and familiarity with its config system
-- **−** README says supervised models usually beat LLM prompting on accuracy and efficiency in production
-- **−** Listed hosted-model providers include Google PaLM, which may be outdated
-
-<sub>GPU optional · Needs spaCy, OpenAI/Cohere/Anthropic API key (for hosted models) · Models: OpenAI, Cohere, Anthropic, Google PaLM, Microsoft Azure AI · [Repo](https://github.com/explosion/spacy-llm) · [📖 Docs ↗](https://spacy.io/api/large-language-models) · [🌐 Site ↗](https://spacy.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/spacy-llm/)</sub>
+<sub>no GPU · Needs Azure (optional, for provisioning and identity), Microsoft Teams or Microsoft 365 Copilot (channel-dependent) · Models: Any model or AI service (SDK is AI-agnostic) · [Repo](https://github.com/microsoft/agents) · [📖 Docs ↗](https://aka.ms/M365-Agents-SDK-Docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/microsoft-agents/)</sub>
 
 <a name="browsergym"></a>
-### #&#8288;195 [browsergym](https://github.com/servicenow/browsergym) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: niche (16) · Freshness: active (88) · Maintenance: patchy (34) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · custom license · Nov 2026</sub>
+### #&#8288;188 [browsergym](https://github.com/servicenow/browsergym) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: niche (16) · Freshness: active (87) · Maintenance: patchy (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · custom license · Dec 2026</sub>
 
 **Gymnasium environments for web agents, with ten browser benchmarks.**
 
@@ -3496,8 +3370,170 @@ BrowserGym wraps a Playwright-driven Chromium browser as a Gymnasium environment
 
 <sub>Needs Playwright Chromium, OpenAI API key (demo agent only) · Models: OpenAI (demo agent, default gpt-4o-mini) · [Repo](https://github.com/servicenow/browsergym) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/browsergym/)</sub>
 
+<a name="underthesea"></a>
+### #&#8288;189 [underthesea](https://github.com/undertheseanlp/underthesea) <sub>score [45](../README.md#-how-we-rank "Score 45/100. Adoption: niche (26) · Freshness: active (97) · Maintenance: weak (28) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · Apache-2.0 · Nov 2026</sub>
+
+**Python toolkit for Vietnamese NLP plus a stdlib-only multi-provider LLM agent.**
+
+Underthesea is a Python library with two parts: Vietnamese NLP pipelines (word segmentation, POS tagging, NER, sentiment, dependency parsing, translation, TTS) and, since v9.3.0, an agent module. The agent calls OpenAI, Azure OpenAI, Anthropic and Gemini using only urllib and json, supports tool calling and tracing, and can be served over A2A.
+
+- **+** Agent module needs no openai, anthropic or google-genai packages; uses Python stdlib only
+- **+** Covers many Vietnamese NLP tasks: tokenization, POS, NER, sentiment, diacritics restoration, translation
+- **+** Local JSON tracing by default, with optional Langfuse tracer
+- **+** Agents can be served over A2A as a raw ASGI app with a bundled chat UI
+- **−** Agent providers are hosted APIs only; no local model backend is listed
+- **−** Agent features are a recent addition beside an NLP library, so focus is split
+- **−** Default tools include shell and Python exec; sandboxing is not described
+- **−** NLP details live in a separate NLP.md rather than the main README
+
+<sub>Needs OpenAI, Azure OpenAI, Anthropic or Gemini API key (for agent), Optional: uvicorn, starlette, httpx (agent-server extra), Optional: langfuse · Models: OpenAI, Azure OpenAI, Anthropic Claude, Google Gemini · port 8000 · [Repo](https://github.com/undertheseanlp/underthesea) · [▶️ Demo ↗](http://undertheseanlp.com/) · [📖 Docs ↗](https://undertheseanlp.github.io/underthesea/) · [🌐 Site ↗](http://undertheseanlp.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/underthesea/)</sub>
+
+<a name="guidance"></a>
+### #&#8288;190 [guidance](https://github.com/guidance-ai/guidance) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: widely used (86) · Freshness: recent (61) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 22k · MIT · May 2026</sub>
+
+**Python library for constrained generation and control flow with LLMs.**
+
+Guidance is a Python library that constrains language model output with regex, select lists, JSON schemas (including Pydantic models) and context-free grammars. It interleaves Python control flow with generation and works with backends such as Transformers, llama.cpp and OpenAI. When a grammar fixes upcoming tokens, it inserts them without a model forward pass.
+
+- **+** Regex, select, JSON schema and CFG constraints guarantee output syntax
+- **+** Token fast-forwarding skips forward passes when the grammar fixes the next tokens
+- **+** Mock model and grammar.match() allow offline grammar debugging without API calls
+- **+** @guidance functions compose into larger grammars; model objects are immutable
+- **−** Full CFG support depends on the backend; README does not list which qualify
+- **−** Not a full agent framework: no orchestration, memory or deployment tooling
+- **−** README gives no hardware requirements or benchmarks
+- **−** Jupyter widget gives the richer view; command line output is plain text
+
+<sub>GPU optional · Needs Python, pip, Transformers, llama.cpp or OpenAI backend · Models: Transformers, llama.cpp, OpenAI · [Repo](https://github.com/guidance-ai/guidance) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/guidance/)</sub>
+
+<a name="demogpt"></a>
+### #&#8288;191 [demogpt](https://github.com/melih-unsal/demogpt) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: niche (27) · Freshness: recent (70) · Maintenance: patchy (49) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Dec 2026</sub>
+
+**Python library of agents, tools and RAG, plus a Streamlit app generator.**
+
+DemoGPT has two parts: an app generator that turns an instruction into a plan, tasks and LangChain code wrapped in a Streamlit app, and AgentHub, a Python library with ToolCallingAgent and ReactAgent. AgentHub ships built-in tools (Tavily, Wikipedia, Bash, Python, Arxiv, YOLO and others) and a BaseRAG class over Chroma, Pinecone or FAISS. Installs with pip install demogpt.
+
+- **+** Built-in tools: Tavily, Wikipedia, Bash, Python, Arxiv, PubMed, YouTube, YOLO
+- **+** BaseRAG supports Chroma, Pinecone and FAISS; ingests PDF, TXT, CSV, JSON
+- **+** Custom tools only need a BaseTool subclass with a run method
+- **+** MIT license, installable with pip
+- **−** Last release was 2023-09-28, though commits continue
+- **−** README examples use OpenAI models only; other providers are not shown
+- **−** Generator relies on GPT-3.5-turbo to produce LangChain code
+- **−** No Docker or compose files provided
+
+<sub>Needs OpenAI API, Tavily API, Streamlit, LangChain, Chroma, Pinecone, FAISS · Models: OpenAI gpt-4o-mini, GPT-3.5-turbo, sentence-transformers/all-mpnet-base-v2 · [Repo](https://github.com/melih-unsal/demogpt) · [▶️ Demo ↗](https://demogpt.streamlit.app) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/demogpt/)</sub>
+
+<a name="sentry"></a>
+### #&#8288;192 [sentry](https://github.com/nuglifeleoji/sentry) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: niche (11) · Freshness: active (100) · Maintenance: patchy (37) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Nov 2026</sub>
+
+**Runtime layer that detects and repairs LLM agent failures and learns lessons.**
+
+Sentry runs beside an agent loop in Python. You submit each action-observation step, and it detects invalid actions, loops, drift and unsupported assumptions. It then issues a hard repair (retry in the required format) or a soft repair (guidance from playbook lessons), and saves verified soft recoveries as lessons for later tasks. The paper reports an 81.7% recovery rate across 939 detected failures.
+
+- **+** Separates hard repair of invalid actions from playbook-guided soft repair of reasoning failures
+- **+** Verifies recovery over following steps before saving a lesson to the playbook
+- **+** Paper reports 1.54x base-agent token usage, versus 2.44x for AgentForesight
+- **+** Model-agnostic via YAML provider templates, including OpenAI and local endpoints
+- **−** Benchmark runner covers only AppWorld dev tasks; other paper benchmarks have no runners
+- **−** You write the integration: action generation, execution and completion stay in your code
+- **−** No tagged release; install is from a git clone with pip install -e
+- **−** Quick start needs a live model API call, so even the demo costs tokens
+
+<sub>no GPU · Needs Python 3.10+, LLM provider API or compatible endpoint · Models: OpenAI, local endpoint · [Repo](https://github.com/nuglifeleoji/sentry) · [🌐 Site ↗](https://arxiv.org/abs/2610.02994) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/sentry/)</sub>
+
+<a name="medrax"></a>
+### #&#8288;193 [medrax](https://github.com/bowang-lab/medrax) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: patchy (37) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · Apache-2.0 · Nov 2026</sub>
+
+**LangGraph agent that routes chest X-ray questions to medical imaging models.**
+
+MedRAX is a research agent built on LangChain and LangGraph that uses GPT-4o with vision to call chest X-ray tools: CheXagent and LLaVA-Med for VQA, PSPNet segmentation, Maira-2 grounding, report generation, TorchXRayVision classification and RoentGen synthesis. It ships a Gradio interface and ChestAgentBench, a 2,500-query benchmark built from 675 cases. Tools can be enabled selectively, and OpenAI-compatible endpoints such as Ollama can replace the backbone LLM.
+
+- **+** Bundles CheXagent, LLaVA-Med, Maira-2, PSPNet and TorchXRayVision behind one agent
+- **+** Tools can be enabled or disabled individually in main.py
+- **+** Includes ChestAgentBench: 2,500 queries across 7 categories, on Hugging Face
+- **+** Backbone LLM swappable via OPENAI_BASE_URL (Ollama, LM Studio, DashScope)
+- **−** Default backbone is GPT-4o, so it needs an OpenAI API key unless reconfigured
+- **−** RoentGen weights require contacting the authors; MedSAM support is not yet added
+- **−** Limited to chest X-rays; no stated clinical validation or deployment guidance
+- **−** No Docker setup or tagged releases; model_dir must be edited in main.py
+
+<sub>GPU optional · Needs OpenAI API key or OpenAI-compatible endpoint, Hugging Face model weights, LangChain, LangGraph, Gradio · Models: GPT-4o, Qwen3-VL via DashScope, Ollama and LM Studio via OpenAI-compatible API, CheXagent, LLaVA-Med · [Repo](https://github.com/bowang-lab/medrax) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/medrax/)</sub>
+
+<a name="julep"></a>
+### #&#8288;194 [julep](https://github.com/julep-ai/julep) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: popular (62) · Freshness: active (80) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.6k · Apache-2.0 · Jul 2026</sub>
+
+**Python library for durable agent flows that compile to a frozen IR.**
+
+Julep 3 lets you write agents in Python with a define-by-construction `@flow` decorator. Tools, pure functions, reasoners, branches, fan-out, retries and timeouts compile to a frozen wire-format IR. Flows run locally with fake reasoners via `dry_run`, or durably on Temporal or DBOS/Postgres. A `julep` CLI handles lint, run, trace, plan and deploy.
+
+- **+** Flows can crash and resume, with retries and timeouts declared per step
+- **+** Tools are allow-listed: the model cannot call a tool not registered at deploy
+- **+** dry_run executes locally with fake reasoners, so no API key is needed to test
+- **+** Temporal and DBOS backends are optional; the base install needs only PyYAML
+- **−** Ships as a release candidate; `--pre` is required until 3.0.0 is final
+- **−** No migration path from Julep v1; the two are different products
+- **−** Production deploy needs Temporal, Helm, kubectl and S3, which adds operational load
+- **−** No Docker or compose setup in the repo
+
+<sub>no GPU · Needs Temporal (optional), DBOS/Postgres (optional), Kubernetes, Helm, S3 (production deploy), Langfuse (optional) · Models: Anthropic (example), multi-provider via any-llm · [Repo](https://github.com/julep-ai/julep) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/julep/)</sub>
+
+<a name="spacy-llm"></a>
+### #&#8288;195 [spacy-llm](https://github.com/explosion/spacy-llm) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: niche (14) · Freshness: active (92) · Maintenance: patchy (32) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Oct 2026</sub>
+
+**spaCy component that runs LLM prompts for NER, text classification and more.**
+
+spacy-llm adds an `llm` component to spaCy pipelines that prompts a hosted or Hugging Face model and parses the reply into structured spaCy annotations. Built-in tasks include NER, text classification, relation extraction, sentiment, summarization, entity linking and translation, configured through spaCy's config system. It targets prototyping without training data, with the option to swap in supervised components later.
+
+- **+** Mixes LLM components with rule-based and supervised spaCy components in one pipeline
+- **+** Ships tasks for NER, textcat, relation extraction, summarization, entity linking and translation
+- **+** Custom tasks, parsers and models plug in through spaCy's registry
+- **+** Map-reduce sharding splits prompts that exceed the model's context window
+- **−** README calls the package experimental; interface changes may break in minor versions
+- **−** Requires an existing spaCy install and familiarity with its config system
+- **−** README says supervised models usually beat LLM prompting on accuracy and efficiency in production
+- **−** Listed hosted-model providers include Google PaLM, which may be outdated
+
+<sub>GPU optional · Needs spaCy, OpenAI/Cohere/Anthropic API key (for hosted models) · Models: OpenAI, Cohere, Anthropic, Google PaLM, Microsoft Azure AI · [Repo](https://github.com/explosion/spacy-llm) · [📖 Docs ↗](https://spacy.io/api/large-language-models) · [🌐 Site ↗](https://spacy.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/spacy-llm/)</sub>
+
+<a name="kalosm"></a>
+### #&#8288;196 [kalosm](https://github.com/floneum/kalosm) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: known (31) · Freshness: recent (70) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · Apache-2.0 · Oct 2026</sub>
+
+**Rust library for running local language, audio and image models.**
+
+Kalosm is a set of Rust crates for running pre-trained models in-process: Llama, Mistral and Phi chat models, Whisper transcription, Segment Anything and Bert embeddings. It adds constrained structured generation via `#[derive(Parse, Schema)]`, document context extraction, and vector database search. The repo also contains Fusor, an early-stage CPU and WebGPU runtime for GGUF models that backs Kalosm's model crates.
+
+- **+** Typed structured generation from Rust structs, with regex and range constraints or custom grammars
+- **+** Runs Llama, Mistral, Phi, Whisper, Segment Anything and Bert from one crate
+- **+** Includes document extraction (txt/html/docx/md/pdf), chunking, and semantic search helpers
+- **+** Quantized models with GPU acceleration listed for every supported model
+- **−** Rust only; no bindings for other languages are mentioned
+- **−** Last release is 2025-02-09, well behind recent commits
+- **−** Fusor backend is labeled not ready for production use
+- **−** Library, not a server; no HTTP API is described
+
+<sub>GPU optional · Needs Rust toolchain · Models: Llama, Mistral, Phi, Whisper, Segment Anything · [Repo](https://github.com/floneum/kalosm) · [📖 Docs ↗](https://docs.rs/kalosm) · [🌐 Site ↗](https://floneum.com/kalosm/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/kalosm/)</sub>
+
+<a name="mle-bench"></a>
+### #&#8288;197 [mle-bench](https://github.com/openai/mle-bench) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: niche (25) · Freshness: active (100) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · custom license · Dec 2026</sub>
+
+**Benchmark of 75 Kaggle competitions for scoring ML engineering agents.**
+
+MLE-bench is the code behind the paper evaluating AI agents on ML engineering. It includes scripts that rebuild train/test splits for 75 Kaggle competitions, per-competition grading, a base Docker environment, and the agents the authors evaluated. A leaderboard reports Any Medal percentage across Low (lite, 22 competitions), Medium, High and All splits.
+
+- **+** Grading CLI (mlebench grade, grade-sample) works with any agent that outputs CSV submissions
+- **+** Lite split of 22 competitions (158GB) cuts cost versus the full 3.3TB set
+- **+** Includes rule-violation and plagiarism detectors plus a public leaderboard with grading reports
+- **+** Recommends a canonical setup: 3+ seeds, 24h runtime, 36 vCPU, 440GB RAM, one 24GB A10
+- **−** Full dataset preparation takes about two days and needs Kaggle credentials
+- **−** Leaderboard closed to new submissions since 2026-04-24
+- **−** Several competitions have known leaks or prepare bugs, with fixes deferred to a v2
+- **−** License is not identified (NOASSERTION), so terms need manual checking
+
+<sub>RAM ≥ 440 GB · GPU optional · Needs Kaggle API credentials, Git-LFS, Docker · [Repo](https://github.com/openai/mle-bench) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mle-bench/)</sub>
+
 <a name="swarm"></a>
-### #&#8288;196 [swarm](https://github.com/openai/swarm) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: widely used (87) · Freshness: slowing (45) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 22k · MIT · Apr 2026</sub>
+### #&#8288;198 [swarm](https://github.com/openai/swarm) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: widely used (87) · Freshness: slowing (42) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 22k · MIT · Apr 2026</sub>
 
 **Educational Python library for multi-agent handoffs on Chat Completions.**
 
@@ -3515,7 +3551,7 @@ Swarm is a small Python library built around two primitives: Agents (instruction
 <sub>no GPU · Needs OpenAI API, Python 3.10+ · Models: OpenAI Chat Completions models (default gpt-4o) · [Repo](https://github.com/openai/swarm) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/swarm/)</sub>
 
 <a name="sprix-sage-router"></a>
-### #&#8288;197 [sprix-sage-router](https://github.com/wang2122/sprix-sage-router) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: known (37) · Freshness: active (96) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · MIT · Aug 2026</sub>
+### #&#8288;199 [sprix-sage-router](https://github.com/wang2122/sprix-sage-router) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Dec 2026</sub>
 
 **Python router that picks continue, collaborate or hand off for in-flight A2A tasks.**
 
@@ -3532,62 +3568,8 @@ SAGE is a Python reference implementation of a routing layer between A2A agent d
 
 <sub>no GPU · [Repo](https://github.com/wang2122/sprix-sage-router) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/sprix-sage-router/)</sub>
 
-<a name="kalosm"></a>
-### #&#8288;198 [kalosm](https://github.com/floneum/kalosm) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: known (31) · Freshness: recent (70) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · Apache-2.0 · Oct 2026</sub>
-
-**Rust library for running local language, audio and image models.**
-
-Kalosm is a set of Rust crates for running pre-trained models in-process: Llama, Mistral and Phi chat models, Whisper transcription, Segment Anything and Bert embeddings. It adds constrained structured generation via `#[derive(Parse, Schema)]`, document context extraction, and vector database search. The repo also contains Fusor, an early-stage CPU and WebGPU runtime for GGUF models that backs Kalosm's model crates.
-
-- **+** Typed structured generation from Rust structs, with regex and range constraints or custom grammars
-- **+** Runs Llama, Mistral, Phi, Whisper, Segment Anything and Bert from one crate
-- **+** Includes document extraction (txt/html/docx/md/pdf), chunking, and semantic search helpers
-- **+** Quantized models with GPU acceleration listed for every supported model
-- **−** Rust only; no bindings for other languages are mentioned
-- **−** Last release is 2025-02-09, well behind recent commits
-- **−** Fusor backend is labeled not ready for production use
-- **−** Library, not a server; no HTTP API is described
-
-<sub>GPU optional · Needs Rust toolchain · Models: Llama, Mistral, Phi, Whisper, Segment Anything · [Repo](https://github.com/floneum/kalosm) · [📖 Docs ↗](https://docs.rs/kalosm) · [🌐 Site ↗](https://floneum.com/kalosm/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/kalosm/)</sub>
-
-<a name="sgr-agent-core"></a>
-### #&#8288;199 [sgr-agent-core](https://github.com/vamplabai/sgr-agent-core) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: niche (6) · Freshness: active (100) · Maintenance: weak (26) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Sep 2026</sub>
-
-**Python framework for research agents using Schema-Guided Reasoning.**
-
-SGR Agent Core is a Python library with a BaseAgent interface and a two-phase design that has the LLM produce structured reasoning against a schema before picking a tool. It ships SGRAgent, ToolCallingAgent and SGRToolCallingAgent, plus search, reasoning and clarification tools. Agents can be served through an OpenAI-compatible REST API with SSE streaming, a sgrsh CLI, or an ACP stdio server.
-
-- **+** Works with any OpenAI-compatible LLM, including local models
-- **+** Core install is small: pydantic, PyYAML, openai, httpx; integrations are opt-in extras
-- **+** Three entry points: OpenAI-compatible HTTP API, sgrsh CLI, and ACP over stdio
-- **+** Reports 86.08% on SimpleQA with gpt-4.1-mini
-- **−** Ready-made agents focus on research; other workflows need custom agents and tools
-- **−** Web search and page extraction tools depend on Tavily
-- **−** Docker quick start asks for chmod 777 on logs and reports directories
-- **−** Benchmark covers only gpt-4.1-mini; no local-model results listed
-
-<sub>no GPU · Docker + Compose · Needs Tavily (optional, for search), OpenAI-compatible LLM endpoint · Models: OpenAI-compatible APIs, local OpenAI-compatible servers · port 8010 · [Repo](https://github.com/vamplabai/sgr-agent-core) · [📖 Docs ↗](https://vamplabai.github.io/sgr-agent-core/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/sgr-agent-core/)</sub>
-
-<a name="mle-bench"></a>
-### #&#8288;200 [mle-bench](https://github.com/openai/mle-bench) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: niche (25) · Freshness: active (100) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · custom license · Dec 2026</sub>
-
-**Benchmark of 75 Kaggle competitions for scoring ML engineering agents.**
-
-MLE-bench is the code behind the paper evaluating AI agents on ML engineering. It includes scripts that rebuild train/test splits for 75 Kaggle competitions, per-competition grading, a base Docker environment, and the agents the authors evaluated. A leaderboard reports Any Medal percentage across Low (lite, 22 competitions), Medium, High and All splits.
-
-- **+** Grading CLI (mlebench grade, grade-sample) works with any agent that outputs CSV submissions
-- **+** Lite split of 22 competitions (158GB) cuts cost versus the full 3.3TB set
-- **+** Includes rule-violation and plagiarism detectors plus a public leaderboard with grading reports
-- **+** Recommends a canonical setup: 3+ seeds, 24h runtime, 36 vCPU, 440GB RAM, one 24GB A10
-- **−** Full dataset preparation takes about two days and needs Kaggle credentials
-- **−** Leaderboard closed to new submissions since 2026-04-24
-- **−** Several competitions have known leaks or prepare bugs, with fixes deferred to a v2
-- **−** License is not identified (NOASSERTION), so terms need manual checking
-
-<sub>RAM ≥ 440 GB · GPU optional · Needs Kaggle API credentials, Git-LFS, Docker · [Repo](https://github.com/openai/mle-bench) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mle-bench/)</sub>
-
 <a name="metagpt"></a>
-### #&#8288;201 [metagpt](https://github.com/foundationagents/metagpt) <sub>score [38](../README.md#-how-we-rank "Score 38/100. Adoption: widely used (98) · Freshness: quiet (10) · Maintenance: weak (18) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 72k · MIT · Jan 2026</sub>
+### #&#8288;200 [metagpt](https://github.com/foundationagents/metagpt) <sub>score [38](../README.md#-how-we-rank "Score 38/100. Adoption: widely used (98) · Freshness: quiet (8) · Maintenance: weak (21) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 72k · MIT · Jan 2026</sub>
 
 **Python multi-agent framework that turns one-line requirements into a software repo.**
 
@@ -3605,7 +3587,7 @@ MetaGPT assigns LLM-backed roles (product manager, architect, project manager, e
 <sub>no GPU · Docker · Needs Python 3.9-3.11, Node.js, pnpm, LLM API key or local LLM endpoint · Models: OpenAI, Azure, Ollama, Groq · [Repo](https://github.com/foundationagents/metagpt) · [▶️ Demo ↗](https://huggingface.co/spaces/deepwisdom/MetaGPT-SoftwareCompany) · [📖 Docs ↗](https://docs.deepwisdom.ai/main/en/) · [🌐 Site ↗](https://mgx.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/metagpt/)</sub>
 
 <a name="xagent"></a>
-### #&#8288;202 [xagent](https://github.com/openbmb/xagent) <sub>score [38](../README.md#-how-we-rank "Score 38/100. Adoption: popular (68) · Freshness: recent (59) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.5k · Apache-2.0 · Jul 2026</sub>
+### #&#8288;201 [xagent](https://github.com/openbmb/xagent) <sub>score [37](../README.md#-how-we-rank "Score 37/100. Adoption: popular (68) · Freshness: recent (57) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.5k · Apache-2.0 · Jul 2026</sub>
 
 **Autonomous LLM agent that plans subtasks and runs tools in a sandbox.**
 
@@ -3622,8 +3604,26 @@ XAgent is an experimental autonomous agent from OpenBMB. A Dispatcher, Planner a
 
 <sub>no GPU · Docker + Compose · Needs Docker, docker-compose, OpenAI API key, Python 3.10+ · Models: gpt-4-32k, gpt-4, gpt-3.5-turbo-16k (backup) · port 5173 · [Repo](https://github.com/openbmb/xagent) · [📖 Docs ↗](https://xagent-doc.readthedocs.io/en/latest/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/xagent/)</sub>
 
+<a name="open-autoglm"></a>
+### #&#8288;202 [open-autoglm](https://github.com/zai-org/open-autoglm) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: widely used (89) · Freshness: quiet (28) · Maintenance: weak (3) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 27k · Apache-2.0 · Mar 2026</sub>
+
+**Phone-control agent for Android, HarmonyOS and iOS using ADB and a vision model.**
+
+Open-AutoGLM is a Python framework that takes a natural-language task, screenshots the phone, sends it to the AutoGLM-Phone-9B vision-language model, and executes the returned actions (Launch, Tap, Type, Swipe, Take_over and others) over ADB or HDC. The model is reached through an OpenAI-compatible endpoint, either self-hosted with vLLM or SGLang or via Zhipu BigModel and ModelScope. It has a CLI, a Python API, and callbacks for sensitive-action confirmation and human takeover.
+
+- **+** Supports Android via ADB and HarmonyOS NEXT via HDC, with iOS setup docs
+- **+** Works with any OpenAI-compatible endpoint; hosted BigModel and ModelScope options avoid a local GPU
+- **+** Built-in confirmation and Take_over callbacks for payments, logins and captchas
+- **+** Remote debugging over WiFi, with per-device selection via --device-id
+- **−** Tuned for Chinese apps; the README lists 50+ Android and 60+ HarmonyOS apps
+- **−** Self-hosting needs a strict vLLM/SGLang flag set and an NVIDIA GPU (24GB+ suggested)
+- **−** Android text input requires installing and enabling ADB Keyboard
+- **−** No Docker setup for the agent itself, and no tagged releases
+
+<sub>GPU optional · Needs Python 3.10+, ADB or HDC, ADB Keyboard (Android), vLLM or SGLang (self-hosted model), WebDriverAgent (iOS) · Models: AutoGLM-Phone-9B, AutoGLM-Phone-9B-Multilingual, OpenAI-compatible API, Zhipu BigModel, ModelScope · [Repo](https://github.com/zai-org/open-autoglm) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/open-autoglm/)</sub>
+
 <a name="clawteam"></a>
-### #&#8288;203 [clawteam](https://github.com/hkuds/clawteam) <sub>score [37](../README.md#-how-we-rank "Score 37/100. Adoption: popular (57) · Freshness: recent (61) · Maintenance: weak (0) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.6k · MIT · May 2026</sub>
+### #&#8288;203 [clawteam](https://github.com/hkuds/clawteam) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: popular (57) · Freshness: recent (58) · Maintenance: weak (0) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.6k · MIT · May 2026</sub>
 
 **CLI that lets a leader agent spawn and coordinate CLI coding agents.**
 
@@ -3641,7 +3641,7 @@ ClawTeam is a Python CLI (Typer) that lets a leader agent spawn worker agents su
 <sub>no GPU · Needs Python 3.10+, tmux, git, a CLI coding agent (claude, codex, nanobot), ZeroMQ (optional, P2P) · Models: Claude Code, Codex, nanobot, OpenClaw, Cursor · port 8080 · [Repo](https://github.com/hkuds/clawteam) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/clawteam/)</sub>
 
 <a name="sia"></a>
-### #&#8288;204 [sia](https://github.com/hexo-ai/sia) <sub>score [37](../README.md#-how-we-rank "Score 37/100. Adoption: known (30) · Freshness: active (94) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · MIT · Aug 2026</sub>
+### #&#8288;204 [sia](https://github.com/hexo-ai/sia) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: known (30) · Freshness: active (91) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · MIT · Aug 2026</sub>
 
 **Loop that rewrites a task agent's harness and weights against a benchmark.**
 
@@ -3658,23 +3658,23 @@ Official implementation of the SIA paper. A meta-agent generates a task-specific
 
 <sub>Needs Python 3.11+, Anthropic, OpenAI, Gemini or OpenRouter API key, Docker (optional, for sandbox), Kaggle API (optional, for MLE-Bench tasks) · Models: Claude, OpenAI, Gemini, OpenRouter models, OpenAI-compatible endpoints · port 8000 · [Repo](https://github.com/hexo-ai/sia) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/sia/)</sub>
 
-<a name="open-autoglm"></a>
-### #&#8288;205 [open-autoglm](https://github.com/zai-org/open-autoglm) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: widely used (89) · Freshness: slowing (31) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 27k · Apache-2.0 · Mar 2026</sub>
+<a name="agentdock"></a>
+### #&#8288;205 [agentdock/agentdock](https://github.com/agentdock/agentdock) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: niche (24) · Freshness: active (82) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Jul 2026</sub>
 
-**Phone-control agent for Android, HarmonyOS and iOS using ADB and a vision model.**
+**TypeScript node-based framework for agents with a Next.js reference client.**
 
-Open-AutoGLM is a Python framework that takes a natural-language task, screenshots the phone, sends it to the AutoGLM-Phone-9B vision-language model, and executes the returned actions (Launch, Tap, Type, Swipe, Take_over and others) over ADB or HDC. The model is reached through an OpenAI-compatible endpoint, either self-hosted with vLLM or SGLang or via Zhipu BigModel and ModelScope. It has a CLI, a Python API, and callbacks for sensitive-action confirmation and human takeover.
+AgentDock Core is a backend-first TypeScript framework where agents, tools and custom logic are nodes, with session management, orchestration and pluggable storage. The repo also ships a Next.js client with example agents (research, reasoning, vision) that uses your own LLM provider keys. Workflows can mix LLM-driven tool choice with fixed execution paths.
 
-- **+** Supports Android via ADB and HarmonyOS NEXT via HDC, with iOS setup docs
-- **+** Works with any OpenAI-compatible endpoint; hosted BigModel and ModelScope options avoid a local GPU
-- **+** Built-in confirmation and Take_over callbacks for payments, logins and captchas
-- **+** Remote debugging over WiFi, with per-device selection via --device-id
-- **−** Tuned for Chinese apps; the README lists 50+ Android and 60+ HarmonyOS apps
-- **−** Self-hosting needs a strict vLLM/SGLang flag set and an NVIDIA GPU (24GB+ suggested)
-- **−** Android text input requires installing and enabling ADB Keyboard
-- **−** No Docker setup for the agent itself, and no tagged releases
+- **+** Node-based design: tools and custom logic extend a single BaseNode class
+- **+** Orchestration controls tool availability by context; fixed sub-workflows can run under an LLM agent
+- **+** Core library usable independently of the bundled Next.js client
+- **+** Key-value storage via Memory, Redis or Vercel KV; BYOK for five LLM providers
+- **−** Vector storage and further storage backends are still in development
+- **−** Visual workflow builder is in AgentDock Pro, which is not yet released
+- **−** Requires pnpm; npm and yarn are not supported
+- **−** Labeled Beta; sandboxed code playground is only planned
 
-<sub>GPU optional · Needs Python 3.10+, ADB or HDC, ADB Keyboard (Android), vLLM or SGLang (self-hosted model), WebDriverAgent (iOS) · Models: AutoGLM-Phone-9B, AutoGLM-Phone-9B-Multilingual, OpenAI-compatible API, Zhipu BigModel, ModelScope · [Repo](https://github.com/zai-org/open-autoglm) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/open-autoglm/)</sub>
+<sub>no GPU · Compose · Needs Node.js >= 20.11.0, pnpm >= 9.15.0, LLM provider API key, Serper API key (search tool), Firecrawl API key (deeper web search) · Models: Anthropic, OpenAI, Google Gemini, DeepSeek, Groq · [Repo](https://github.com/agentdock/agentdock) · [▶️ Demo ↗](https://hub.agentdock.ai) · [📖 Docs ↗](https://hub.agentdock.ai/docs) · [🌐 Site ↗](https://agentdock.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agentdock/)</sub>
 
 <a name="adala"></a>
 ### #&#8288;206 [adala](https://github.com/humansignal/adala) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: niche (21) · Freshness: recent (70) · Maintenance: weak (27) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Dec 2026</sub>
@@ -3694,26 +3694,8 @@ Adala is a Python library for building agents that label and process data. You s
 
 <sub>no GPU · Docker + Compose · Needs OpenAI API key or OpenRouter API key, pandas · Models: OpenAI (gpt-4o), OpenRouter (Claude, Gemini, other OpenAI-compatible models) · [Repo](https://github.com/humansignal/adala) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/adala/)</sub>
 
-<a name="skydiscover"></a>
-### #&#8288;207 [skydiscover](https://github.com/skydiscover-ai/skydiscover) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: niche (2) · Freshness: active (100) · Maintenance: weak (13) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 787 · Apache-2.0 · Sep 2026</sub>
-
-**Evolutionary program search and coding-agent system synthesis from UC Berkeley.**
-
-SkyDiscover has two parts. Optimize evolves programs against a scoring function you supply, using search algorithms such as AdaEvolve and EvoX with an LLM API key. Synthesize installs a /skysynth skill into coding agents (Claude Code, Codex, Cursor, Pi) to build systems like key-value stores from a text description or a formal spec.
-
-- **+** Optimize accepts any scoring function; AdaEvolve and EvoX are selected with a CLI flag
-- **+** Synthesize has formal-proof (Rocq) and test-driven modes; an auditor adds tests for reward hacks
-- **+** Checked-in runnable examples: key-value stores, LLM inference engines, model routers
-- **+** Works with OpenAI, Anthropic and Gemini keys and several coding agents
-- **−** Optimize requires you to write an evaluator; results depend on that scoring function
-- **−** Benchmark and speedup claims come from the authors' papers, not independent runs
-- **−** Requires Python 3.10 to 3.13 and uv; no Docker image or release tags
-- **−** Synthesize needs a separate coding agent, so API or agent costs apply
-
-<sub>Needs Python 3.10-3.13, uv, LLM API key (OpenAI, Anthropic or Gemini), Coding agent for Synthesize (Claude Code, Codex, Cursor, Pi) · Models: OpenAI-compatible models, OpenAI, Anthropic, Gemini · [Repo](https://github.com/skydiscover-ai/skydiscover) · [🌐 Site ↗](https://skydiscover-ai.github.io/blogs.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/skydiscover/)</sub>
-
 <a name="omagent"></a>
-### #&#8288;208 [omagent](https://github.com/om-ai-lab/omagent) <sub>score [34](../README.md#-how-we-rank "Score 34/100. Adoption: known (36) · Freshness: recent (70) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · Apache-2.0 · Oct 2026</sub>
+### #&#8288;207 [omagent](https://github.com/om-ai-lab/omagent) <sub>score [34](../README.md#-how-we-rank "Score 34/100. Adoption: known (36) · Freshness: recent (70) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · Apache-2.0 · Oct 2026</sub>
 
 **Python library for building multimodal agents with graph workflows and VLM support.**
 
@@ -3731,7 +3713,7 @@ OmAgent is a Python library for defining agents as graph-based workflows, with w
 <sub>Compose · Needs Python >= 3.10, OpenAI-compatible LLM endpoint or Ollama/LocalAI · Models: OpenAI-compatible APIs, Ollama, LocalAI, VLMs · port 7860 · [Repo](https://github.com/om-ai-lab/omagent) · [📖 Docs ↗](https://om-ai-lab.github.io/OmAgentDocs/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/omagent/)</sub>
 
 <a name="openbrowser"></a>
-### #&#8288;209 [openbrowser](https://github.com/ntegrals/openbrowser) <sub>score [33](../README.md#-how-we-rank "Score 33/100. Adoption: popular (72) · Freshness: slowing (40) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.6k · MIT · Mar 2026</sub>
+### #&#8288;208 [openbrowser](https://github.com/ntegrals/openbrowser) <sub>score [32](../README.md#-how-we-rank "Score 32/100. Adoption: popular (71) · Freshness: slowing (36) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.6k · MIT · Mar 2026</sub>
 
 **TypeScript library and CLI that lets an LLM drive a Playwright browser.**
 
@@ -3749,7 +3731,7 @@ Open Browser is a Bun/TypeScript monorepo where an agent sends page state to an 
 <sub>no GPU · Needs Bun, Playwright, OpenAI, Anthropic or Google API key · Models: OpenAI, Anthropic, Google · [Repo](https://github.com/ntegrals/openbrowser) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openbrowser/)</sub>
 
 <a name="qwen-agent"></a>
-### #&#8288;210 [qwen-agent](https://github.com/qwenlm/qwen-agent) <sub>score [32](../README.md#-how-we-rank "Score 32/100. Adoption: widely used (83) · Freshness: quiet (21) · Maintenance: weak (2) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · Apache-2.0 · Mar 2026</sub>
+### #&#8288;209 [qwen-agent](https://github.com/qwenlm/qwen-agent) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: widely used (83) · Freshness: quiet (19) · Maintenance: weak (1) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · Apache-2.0 · Mar 2026</sub>
 
 **Python framework for building tool-using LLM agents on Qwen models.**
 
@@ -3766,8 +3748,26 @@ Qwen-Agent is a Python library for building agents on Qwen models, with function
 
 <sub>GPU optional · Needs DashScope API or OpenAI-compatible model server (vLLM, Ollama), Docker (code interpreter), Node.js, uv (MCP examples) · Models: Qwen3.5, Qwen3, Qwen3-Coder, Qwen3-VL, Qwen2.5 · [Repo](https://github.com/qwenlm/qwen-agent) · [📖 Docs ↗](https://qwenlm.github.io/Qwen-Agent/en/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/qwen-agent/)</sub>
 
+<a name="sgr-agent-core"></a>
+### #&#8288;210 [sgr-agent-core](https://github.com/vamplabai/sgr-agent-core) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: niche (6) · Freshness: active (99) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Sep 2026</sub>
+
+**Python framework for research agents using Schema-Guided Reasoning.**
+
+SGR Agent Core is a Python library with a BaseAgent interface and a two-phase design that has the LLM produce structured reasoning against a schema before picking a tool. It ships SGRAgent, ToolCallingAgent and SGRToolCallingAgent, plus search, reasoning and clarification tools. Agents can be served through an OpenAI-compatible REST API with SSE streaming, a sgrsh CLI, or an ACP stdio server.
+
+- **+** Works with any OpenAI-compatible LLM, including local models
+- **+** Core install is small: pydantic, PyYAML, openai, httpx; integrations are opt-in extras
+- **+** Three entry points: OpenAI-compatible HTTP API, sgrsh CLI, and ACP over stdio
+- **+** Reports 86.08% on SimpleQA with gpt-4.1-mini
+- **−** Ready-made agents focus on research; other workflows need custom agents and tools
+- **−** Web search and page extraction tools depend on Tavily
+- **−** Docker quick start asks for chmod 777 on logs and reports directories
+- **−** Benchmark covers only gpt-4.1-mini; no local-model results listed
+
+<sub>no GPU · Docker + Compose · Needs Tavily (optional, for search), OpenAI-compatible LLM endpoint · Models: OpenAI-compatible APIs, local OpenAI-compatible servers · port 8010 · [Repo](https://github.com/vamplabai/sgr-agent-core) · [📖 Docs ↗](https://vamplabai.github.io/sgr-agent-core/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/sgr-agent-core/)</sub>
+
 <a name="deepresearchagent"></a>
-### #&#8288;211 [deepresearchagent](https://github.com/skyworkai/deepresearchagent) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: known (44) · Freshness: recent (57) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · MIT · May 2026</sub>
+### #&#8288;211 [deepresearchagent](https://github.com/skyworkai/deepresearchagent) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: known (44) · Freshness: recent (54) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · MIT · May 2026</sub>
 
 **Python runtime for agents that version resources and self-improve.**
 
@@ -3784,7 +3784,7 @@ Deep Research Agent defines two protocol layers: RSPL registers prompts, agents,
 <sub>Needs LLM provider API key (e.g. OpenRouter) · Models: openrouter/gpt-4o · [Repo](https://github.com/skyworkai/deepresearchagent) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deepresearchagent/)</sub>
 
 <a name="magentic"></a>
-### #&#8288;212 [magentic](https://github.com/jackmpcollins/magentic) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: known (34) · Freshness: slowing (45) · Maintenance: weak (25) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Mar 2026</sub>
+### #&#8288;212 [magentic](https://github.com/jackmpcollins/magentic) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: known (34) · Freshness: slowing (42) · Maintenance: weak (25) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Mar 2026</sub>
 
 **Python decorators that turn LLM prompts into typed, structured-output functions.**
 
@@ -3801,8 +3801,44 @@ Magentic is a Python library where `@prompt`, `@chatprompt` and `@prompt_chain` 
 
 <sub>no GPU · Needs OpenAI API key or other LLM provider, pydantic · Models: OpenAI, Anthropic, LiteLLM, Mistral, Ollama · [Repo](https://github.com/jackmpcollins/magentic) · [📖 Docs ↗](https://magentic.dev/configuration) · [🌐 Site ↗](https://magentic.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/magentic/)</sub>
 
+<a name="skydiscover"></a>
+### #&#8288;213 [skydiscover](https://github.com/skydiscover-ai/skydiscover) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: niche (2) · Freshness: active (97) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 795 · Apache-2.0 · Sep 2026</sub>
+
+**Evolutionary program search and coding-agent system synthesis from UC Berkeley.**
+
+SkyDiscover has two parts. Optimize evolves programs against a scoring function you supply, using search algorithms such as AdaEvolve and EvoX with an LLM API key. Synthesize installs a /skysynth skill into coding agents (Claude Code, Codex, Cursor, Pi) to build systems like key-value stores from a text description or a formal spec.
+
+- **+** Optimize accepts any scoring function; AdaEvolve and EvoX are selected with a CLI flag
+- **+** Synthesize has formal-proof (Rocq) and test-driven modes; an auditor adds tests for reward hacks
+- **+** Checked-in runnable examples: key-value stores, LLM inference engines, model routers
+- **+** Works with OpenAI, Anthropic and Gemini keys and several coding agents
+- **−** Optimize requires you to write an evaluator; results depend on that scoring function
+- **−** Benchmark and speedup claims come from the authors' papers, not independent runs
+- **−** Requires Python 3.10 to 3.13 and uv; no Docker image or release tags
+- **−** Synthesize needs a separate coding agent, so API or agent costs apply
+
+<sub>Needs Python 3.10-3.13, uv, LLM API key (OpenAI, Anthropic or Gemini), Coding agent for Synthesize (Claude Code, Codex, Cursor, Pi) · Models: OpenAI-compatible models, OpenAI, Anthropic, Gemini · [Repo](https://github.com/skydiscover-ai/skydiscover) · [🌐 Site ↗](https://skydiscover-ai.github.io/blogs.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/skydiscover/)</sub>
+
+<a name="pandas-ai"></a>
+### #&#8288;214 [pandas-ai](https://github.com/sinaptik-ai/pandas-ai) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: widely used (88) · Freshness: quiet (8) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 24k · custom license · Oct 2025</sub>
+
+**Python library for asking natural-language questions about DataFrames.**
+
+PandasAI adds a chat method to DataFrames. It sends questions to an LLM through LiteLLM, runs the generated code, and returns answers or charts, including across multiple DataFrames. An optional pandasai-docker package runs the generated code in a Docker sandbox. The repo is MIT except the pandasai/ee directory, which has a separate license.
+
+- **+** Two-line usage: read a CSV, then call df.chat() with a question
+- **+** Handles questions across several DataFrames and generates charts
+- **+** Optional Docker sandbox isolates execution of LLM-generated code
+- **+** LLM backend is swappable via the pandasai-litellm package
+- **−** Without the Docker sandbox, generated code runs in your own Python process
+- **−** Python 3.8 to 3.11 only, per the README
+- **−** pandasai/ee directory is under a separate license; managed and enterprise tiers are paid
+- **−** Needs an LLM API key or provider; local model setup is not covered in the README
+
+<sub>no GPU · Compose · Needs pandasai-litellm, LLM provider API key (e.g. OpenAI), Docker (optional, for sandbox via pandasai-docker) · Models: LiteLLM-supported providers, OpenAI gpt-4.1-mini (example) · [Repo](https://github.com/sinaptik-ai/pandas-ai) · [📖 Docs ↗](https://docs.pandas-ai.com/) · [🌐 Site ↗](https://pandas-ai.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pandas-ai/)</sub>
+
 <a name="autohedge"></a>
-### #&#8288;213 [autohedge](https://github.com/the-swarm-corporation/autohedge) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: popular (63) · Freshness: slowing (31) · Maintenance: weak (6) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.8k · MIT · Mar 2026</sub>
+### #&#8288;215 [autohedge](https://github.com/the-swarm-corporation/autohedge) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: popular (63) · Freshness: quiet (27) · Maintenance: weak (6) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.8k · MIT · Mar 2026</sub>
 
 **Multi-agent Python pipeline that analyzes markets and trades on Solana.**
 
@@ -3820,7 +3856,7 @@ AutoHedge chains four agents (Director, Quant, Risk Manager, Execution) built on
 <sub>no GPU · Needs Swarms, Jupiter API key, OpenAI API key, Anthropic API key, Solana wallet private key · Models: OpenAI, Anthropic · [Repo](https://github.com/the-swarm-corporation/autohedge) · [🌐 Site ↗](https://swarms.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/autohedge/)</sub>
 
 <a name="kaibanjs"></a>
-### #&#8288;214 [kaibanjs](https://github.com/kaiban-ai/kaibanjs) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: niche (17) · Freshness: recent (66) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · May 2026</sub>
+### #&#8288;216 [kaibanjs](https://github.com/kaiban-ai/kaibanjs) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: niche (17) · Freshness: recent (63) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · May 2026</sub>
 
 **JavaScript framework for multi-agent workflows with a Kanban-style task board.**
 
@@ -3838,7 +3874,7 @@ KaibanJS is a JavaScript/TypeScript library where you define Agents, Tasks and T
 <sub>no GPU · Needs Node.js, npm, LLM provider API key · Models: OpenAI, Anthropic, Google Gemini · [Repo](https://github.com/kaiban-ai/kaibanjs) · [▶️ Demo ↗](https://www.kaibanjs.com/playground) · [📖 Docs ↗](https://docs.kaibanjs.com/) · [🌐 Site ↗](https://www.kaibanjs.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/kaibanjs/)</sub>
 
 <a name="internagent"></a>
-### #&#8288;215 [internagent](https://github.com/internscience/internagent) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: niche (16) · Freshness: active (84) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · custom license · Jul 2026</sub>
+### #&#8288;217 [internagent](https://github.com/internscience/internagent) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: niche (17) · Freshness: active (80) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · custom license · Jul 2026</sub>
 
 **Agent framework for hypothesis-to-experiment loops and deep research in science.**
 
@@ -3855,44 +3891,8 @@ InternAgent-1.5 is a Python framework that generates research ideas and runs exp
 
 <sub>Needs Python 3.11, conda, OpenAI-compatible API, OpenRouter, Anthropic API, Claude Code · Models: OpenAI-compatible APIs, OpenRouter, Anthropic Claude · [Repo](https://github.com/internscience/internagent) · [🌐 Site ↗](https://discovery.intern-ai.org.cn) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/internagent/)</sub>
 
-<a name="pandas-ai"></a>
-### #&#8288;216 [pandas-ai](https://github.com/sinaptik-ai/pandas-ai) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: widely used (88) · Freshness: quiet (9) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 24k · custom license · Oct 2025</sub>
-
-**Python library for asking natural-language questions about DataFrames.**
-
-PandasAI adds a chat method to DataFrames. It sends questions to an LLM through LiteLLM, runs the generated code, and returns answers or charts, including across multiple DataFrames. An optional pandasai-docker package runs the generated code in a Docker sandbox. The repo is MIT except the pandasai/ee directory, which has a separate license.
-
-- **+** Two-line usage: read a CSV, then call df.chat() with a question
-- **+** Handles questions across several DataFrames and generates charts
-- **+** Optional Docker sandbox isolates execution of LLM-generated code
-- **+** LLM backend is swappable via the pandasai-litellm package
-- **−** Without the Docker sandbox, generated code runs in your own Python process
-- **−** Python 3.8 to 3.11 only, per the README
-- **−** pandasai/ee directory is under a separate license; managed and enterprise tiers are paid
-- **−** Needs an LLM API key or provider; local model setup is not covered in the README
-
-<sub>no GPU · Compose · Needs pandasai-litellm, LLM provider API key (e.g. OpenAI), Docker (optional, for sandbox via pandasai-docker) · Models: LiteLLM-supported providers, OpenAI gpt-4.1-mini (example) · [Repo](https://github.com/sinaptik-ai/pandas-ai) · [📖 Docs ↗](https://docs.pandas-ai.com/) · [🌐 Site ↗](https://pandas-ai.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pandas-ai/)</sub>
-
-<a name="rasa"></a>
-### #&#8288;217 [rasa](https://github.com/rasahq/rasa) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: widely used (86) · Freshness: quiet (2) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 21k · Apache-2.0 · Dec 2025</sub>
-
-**Python framework for building contextual text and voice assistants.**
-
-Rasa Open Source is a Python framework for building contextual text and voice assistants, with connectors for Slack, Telegram, Twilio, Facebook Messenger, Microsoft Bot Framework and others. The repository is in maintenance mode. The README points new work to Hello Rasa, a browser playground built on the CALM engine, where an LLM handles dialogue understanding and flows enforce business logic.
-
-- **+** Built-in connectors for Slack, Telegram, Twilio, Mattermost, Rocket.Chat, Webex and custom channels
-- **+** Apache-2.0 license, installable from PyPI, buildable from source with Poetry
-- **+** Handles layered multi-turn conversations with business logic kept in code
-- **+** Semantic Versioning with a published release and maintenance policy
-- **−** Maintenance mode; README directs new development to Hello Rasa and CALM
-- **−** Last release is 2025-01-14, so releases have slowed
-- **−** Hello Rasa is a hosted playground; scaling path leads to the Rasa Platform
-- **−** README gives no hardware requirements, ports or supported model list
-
-<sub>Docker + Compose · Needs Python, Poetry (for development) · [Repo](https://github.com/rasahq/rasa) · [▶️ Demo ↗](https://hello.rasa.ai/) · [📖 Docs ↗](https://rasa.com/docs/rasa/) · [🌐 Site ↗](https://rasa.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/rasa/)</sub>
-
 <a name="paper2code"></a>
-### #&#8288;218 [paper2code](https://github.com/going-doer/paper2code) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: popular (55) · Freshness: slowing (38) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.1k · Apache-2.0 · Mar 2026</sub>
+### #&#8288;218 [paper2code](https://github.com/going-doer/paper2code) <sub>score [27](../README.md#-how-we-rank "Score 27/100. Adoption: popular (55) · Freshness: slowing (35) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.1k · Apache-2.0 · Mar 2026</sub>
 
 **Multi-agent pipeline that turns ML papers into code repositories.**
 
@@ -3910,7 +3910,7 @@ PaperCoder is the reference implementation of the Paper2Code ICLR 2026 paper. It
 <sub>GPU optional · Needs OpenAI API, vLLM, s2orc-doc2json, GROBID, tiktoken · Models: OpenAI o3-mini, deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct, vLLM-served open models · [Repo](https://github.com/going-doer/paper2code) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/paper2code/)</sub>
 
 <a name="eko"></a>
-### #&#8288;219 [eko](https://github.com/fellouai/eko) <sub>score [27](../README.md#-how-we-rank "Score 27/100. Adoption: popular (55) · Freshness: slowing (37) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.0k · MIT · Mar 2026</sub>
+### #&#8288;219 [eko](https://github.com/fellouai/eko) <sub>score [27](../README.md#-how-we-rank "Score 27/100. Adoption: popular (55) · Freshness: slowing (34) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.0k · MIT · Mar 2026</sub>
 
 **JavaScript framework for natural-language agent workflows in browsers and Node.js.**
 
@@ -3927,8 +3927,26 @@ Eko is a TypeScript/JavaScript framework that turns a natural-language task into
 
 <sub>no GPU · Needs Node.js, pnpm, Playwright (Node.js example), LLM provider API key · Models: Anthropic, Google Gemini, OpenAI, OpenAI-compatible (Qwen, Doubao) · [Repo](https://github.com/fellouai/eko) · [📖 Docs ↗](https://eko.fellou.ai/docs) · [🌐 Site ↗](https://eko.fellou.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/eko/)</sub>
 
+<a name="rasa"></a>
+### #&#8288;220 [rasa](https://github.com/rasahq/rasa) <sub>score [26](../README.md#-how-we-rank "Score 26/100. Adoption: widely used (86) · Freshness: quiet (0) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 21k · Apache-2.0 · Dec 2025</sub>
+
+**Python framework for building contextual text and voice assistants.**
+
+Rasa Open Source is a Python framework for building contextual text and voice assistants, with connectors for Slack, Telegram, Twilio, Facebook Messenger, Microsoft Bot Framework and others. The repository is in maintenance mode. The README points new work to Hello Rasa, a browser playground built on the CALM engine, where an LLM handles dialogue understanding and flows enforce business logic.
+
+- **+** Built-in connectors for Slack, Telegram, Twilio, Mattermost, Rocket.Chat, Webex and custom channels
+- **+** Apache-2.0 license, installable from PyPI, buildable from source with Poetry
+- **+** Handles layered multi-turn conversations with business logic kept in code
+- **+** Semantic Versioning with a published release and maintenance policy
+- **−** Maintenance mode; README directs new development to Hello Rasa and CALM
+- **−** Last release is 2025-01-14, so releases have slowed
+- **−** Hello Rasa is a hosted playground; scaling path leads to the Rasa Platform
+- **−** README gives no hardware requirements, ports or supported model list
+
+<sub>Docker + Compose · Needs Python, Poetry (for development) · [Repo](https://github.com/rasahq/rasa) · [▶️ Demo ↗](https://hello.rasa.ai/) · [📖 Docs ↗](https://rasa.com/docs/rasa/) · [🌐 Site ↗](https://rasa.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/rasa/)</sub>
+
 <a name="promptify"></a>
-### #&#8288;220 [promptify](https://github.com/promptslab/promptify) <sub>score [27](../README.md#-how-we-rank "Score 27/100. Adoption: popular (52) · Freshness: slowing (39) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · Apache-2.0 · Mar 2026</sub>
+### #&#8288;221 [promptify](https://github.com/promptslab/promptify) <sub>score [26](../README.md#-how-we-rank "Score 26/100. Adoption: popular (52) · Freshness: slowing (35) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · Apache-2.0 · Mar 2026</sub>
 
 **Python library for typed NLP tasks like NER and classification via LLMs.**
 
@@ -3946,7 +3964,7 @@ Promptify is a Python library that wraps LLM calls into task classes (NER, Class
 <sub>no GPU · Needs LiteLLM, Pydantic, LLM provider API key or local Ollama · Models: OpenAI, Anthropic, Google, Azure, Ollama · [Repo](https://github.com/promptslab/promptify) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/promptify/)</sub>
 
 <a name="solana-agent-kit"></a>
-### #&#8288;221 [solana-agent-kit](https://github.com/sendaifun/solana-agent-kit) <sub>score [26](../README.md#-how-we-rank "Score 26/100. Adoption: niche (24) · Freshness: slowing (42) · Maintenance: weak (8) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · Apache-2.0 · May 2026</sub>
+### #&#8288;222 [solana-agent-kit](https://github.com/sendaifun/solana-agent-kit) <sub>score [26](../README.md#-how-we-rank "Score 26/100. Adoption: niche (24) · Freshness: slowing (39) · Maintenance: weak (9) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · Apache-2.0 · May 2026</sub>
 
 **TypeScript toolkit that lets LLM agents execute Solana transactions and DeFi actions.**
 
@@ -3964,7 +3982,7 @@ Solana Agent Kit is an npm library that exposes 60+ Solana actions (token deploy
 <sub>no GPU · Needs Solana RPC URL, Solana wallet or keypair, OpenAI API key (for the examples) · Models: OpenAI, Vercel AI SDK models, LangChain models · [Repo](https://github.com/sendaifun/solana-agent-kit) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/solana-agent-kit/)</sub>
 
 <a name="ai-data-science-team"></a>
-### #&#8288;222 [ai-data-science-team](https://github.com/business-science/ai-data-science-team) <sub>score [25](../README.md#-how-we-rank "Score 25/100. Adoption: popular (57) · Freshness: quiet (28) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.5k · MIT · Jan 2026</sub>
+### #&#8288;223 [ai-data-science-team](https://github.com/business-science/ai-data-science-team) <sub>score [25](../README.md#-how-we-rank "Score 25/100. Adoption: popular (57) · Freshness: quiet (25) · Maintenance: weak (2) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.5k · MIT · Jan 2026</sub>
 
 **Python library of data science agents with a Streamlit pipeline app.**
 
@@ -3982,7 +4000,7 @@ A Python library of LangChain-based agents for data loading, cleaning, wrangling
 <sub>GPU optional · Needs Python 3.10+, Streamlit, OpenAI API key or Ollama, H2O, MLflow · Models: OpenAI, Ollama · [Repo](https://github.com/business-science/ai-data-science-team) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ai-data-science-team/)</sub>
 
 <a name="ruby-openai"></a>
-### #&#8288;223 [ruby-openai](https://github.com/alexrudall/ruby-openai) <sub>score [25](../README.md#-how-we-rank "Score 25/100. Adoption: known (42) · Freshness: slowing (42) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · MIT · May 2026</sub>
+### #&#8288;224 [ruby-openai](https://github.com/alexrudall/ruby-openai) <sub>score [24](../README.md#-how-we-rank "Score 24/100. Adoption: known (42) · Freshness: slowing (39) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · MIT · May 2026</sub>
 
 **Ruby client gem for the OpenAI API and compatible providers.**
 
@@ -4000,7 +4018,7 @@ ruby-openai is a Ruby gem that wraps the OpenAI REST API: chat, Responses API, e
 <sub>no GPU · Needs OpenAI API key, Faraday · Models: OpenAI, Azure OpenAI, Deepseek, Groq, Gemini · [Repo](https://github.com/alexrudall/ruby-openai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ruby-openai/)</sub>
 
 <a name="llmunity"></a>
-### #&#8288;224 [llmunity](https://github.com/undreamai/llmunity) <sub>score [24](../README.md#-how-we-rank "Score 24/100. Adoption: niche (23) · Freshness: recent (57) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Apr 2026</sub>
+### #&#8288;225 [llmunity](https://github.com/undreamai/llmunity) <sub>score [23](../README.md#-how-we-rank "Score 23/100. Adoption: niche (23) · Freshness: recent (54) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Apr 2026</sub>
 
 **Unity package for running local llama.cpp LLM characters in games.**
 
@@ -4018,7 +4036,7 @@ LLM for Unity runs GGUF models inside the Unity engine through LlamaLib, a C++/C
 <sub>GPU optional · Needs Unity 2021 LTS or newer, LlamaLib, llama.cpp · Models: GGUF, LoRA (GGUF) · [Repo](https://github.com/undreamai/llmunity) · [📖 Docs ↗](https://undream.ai/LLMUnity) · [🌐 Site ↗](https://undream.ai/LLMUnity) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/llmunity/)</sub>
 
 <a name="latentmas"></a>
-### #&#8288;225 [latentmas](https://github.com/gen-verse/latentmas) <sub>score [23](../README.md#-how-we-rank "Score 23/100. Adoption: niche (8) · Freshness: recent (69) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · Apache-2.0 · Jun 2026</sub>
+### #&#8288;226 [latentmas](https://github.com/gen-verse/latentmas) <sub>score [22](../README.md#-how-we-rank "Score 22/100. Adoption: niche (8) · Freshness: recent (65) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · Apache-2.0 · Jun 2026</sub>
 
 **Multi-agent LLM reasoning that passes latent states between agents instead of text.**
 
@@ -4036,7 +4054,7 @@ LatentMAS is the reference code for an ICML 2026 paper on multi-agent systems in
 <sub>GPU required · Needs PyTorch, Hugging Face Transformers, vLLM (optional), conda · Models: Hugging Face models, Qwen3-4B, Qwen3-8B, Qwen3-14B, vLLM · [Repo](https://github.com/gen-verse/latentmas) · [📖 Docs ↗](https://arxiv.org/abs/2511.20639) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/latentmas/)</sub>
 
 <a name="browserai"></a>
-### #&#8288;226 [browserai](https://github.com/sauravpanda/browserai) <sub>score [22](../README.md#-how-we-rank "Score 22/100. Adoption: niche (16) · Freshness: recent (59) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Apr 2026</sub>
+### #&#8288;227 [browserai](https://github.com/sauravpanda/browserai) <sub>score [21](../README.md#-how-we-rank "Score 21/100. Adoption: niche (15) · Freshness: recent (56) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Apr 2026</sub>
 
 **TypeScript SDK for running LLMs, speech and audio models in the browser.**
 
@@ -4054,7 +4072,7 @@ BrowserAI is an npm package that loads and runs models client-side through WebGP
 <sub>GPU required · Needs WebGPU-capable browser · Models: MLC, Transformers.js, GGUF (Flare WASM), Demucs, Whisper · [Repo](https://github.com/sauravpanda/browserai) · [▶️ Demo ↗](https://chat.browserai.dev) · [📖 Docs ↗](https://docs.browserai.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/browserai/)</sub>
 
 <a name="openbiomed"></a>
-### #&#8288;227 [openbiomed](https://github.com/pharmolix/openbiomed) <sub>score [22](../README.md#-how-we-rank "Score 22/100. Adoption: niche (5) · Freshness: recent (56) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · May 2026</sub>
+### #&#8288;228 [openbiomed](https://github.com/pharmolix/openbiomed) <sub>score [21](../README.md#-how-we-rank "Score 21/100. Adoption: niche (5) · Freshness: recent (53) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · May 2026</sub>
 
 **Biomedical skill set and toolkit for drug discovery and protein work.**
 
@@ -4072,7 +4090,7 @@ OpenBioMed is a Python toolkit plus a collection of 45 Claude Code skills for bi
 <sub>Docker · Needs Claude Code, PubChem, UniProt, ChEMBL, KEGG, STRING · Models: PharmolixFM, BioMedGPT-R1, BioMedGPT-Mol, MutaPLM, CodeFP · [Repo](https://github.com/pharmolix/openbiomed) · [▶️ Demo ↗](http://openbiomed.pharmolix.com) · [🌐 Site ↗](http://openbiomed.pharmolix.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openbiomed/)</sub>
 
 <a name="agentbench"></a>
-### #&#8288;228 [agentbench](https://github.com/thudm/agentbench) <sub>score [20](../README.md#-how-we-rank "Score 20/100. Adoption: known (46) · Freshness: quiet (21) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · Apache-2.0 · Feb 2026</sub>
+### #&#8288;229 [agentbench](https://github.com/thudm/agentbench) <sub>score [19](../README.md#-how-we-rank "Score 19/100. Adoption: known (46) · Freshness: quiet (18) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · Apache-2.0 · Feb 2026</sub>
 
 **Benchmark suite for evaluating LLMs as agents across multi-turn environments.**
 
@@ -4090,7 +4108,7 @@ AgentBench evaluates LLMs acting as agents in environments such as OS, database,
 <sub>RAM ≥ 16 GB · no GPU · Needs Docker, Docker Compose, Redis 7+, MySQL 8, Freebase/Virtuoso data, Python 3.9 · Models: OpenAI API (gpt-3.5-turbo-0613 in quick start), function-calling LLMs · port 5000 · [Repo](https://github.com/thudm/agentbench) · [📖 Docs ↗](https://github.com/THUDM/AgentBench/blob/main/docs/Introduction_en.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agentbench/)</sub>
 
 <a name="baseai"></a>
-### #&#8288;229 [baseai](https://github.com/commandcodeai/baseai) <sub>score [20](../README.md#-how-we-rank "Score 20/100. Adoption: niche (11) · Freshness: recent (57) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · custom license · May 2026</sub>
+### #&#8288;230 [baseai](https://github.com/commandcodeai/baseai) <sub>score [19](../README.md#-how-we-rank "Score 19/100. Adoption: niche (11) · Freshness: recent (53) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · custom license · May 2026</sub>
 
 **Archived TypeScript framework for local AI agent pipes with memory and tools.**
 
@@ -4108,7 +4126,7 @@ BaseAI is a TypeScript-first framework for defining AI agents as "pipes" with me
 <sub>no GPU · Needs Node.js, Langbase API key, LLM provider API keys · Models: OpenAI, Anthropic, Cohere, Fireworks, Google · [Repo](https://github.com/commandcodeai/baseai) · [📖 Docs ↗](https://baseai.dev/docs) · [🌐 Site ↗](https://baseai.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/baseai/)</sub>
 
 <a name="yeagerai-agent"></a>
-### #&#8288;230 [yeagerai-agent](https://github.com/genlayerlabs/yeagerai-agent) <sub>score [20](../README.md#-how-we-rank "Score 20/100. Adoption: niche (1) · Freshness: recent (64) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 591 · MIT · Jun 2026</sub>
+### #&#8288;231 [yeagerai-agent](https://github.com/genlayerlabs/yeagerai-agent) <sub>score [19](../README.md#-how-we-rank "Score 19/100. Adoption: niche (1) · Freshness: recent (61) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 591 · MIT · Jun 2026</sub>
 
 **Discontinued CLI for building LangChain agents and tools interactively.**
 
@@ -4125,7 +4143,7 @@ Yeager.ai Agent is a Python command-line tool, installed with pip, for creating 
 <sub>no GPU · Needs OpenAI GPT-4 API, LangChain · Models: GPT-4 · [Repo](https://github.com/genlayerlabs/yeagerai-agent) · [📖 Docs ↗](https://yeagerai.gitbook.io/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/yeagerai-agent/)</sub>
 
 <a name="graph-of-thoughts"></a>
-### #&#8288;231 [graph-of-thoughts](https://github.com/spcl/graph-of-thoughts) <sub>score [19](../README.md#-how-we-rank "Score 19/100. Adoption: known (38) · Freshness: quiet (26) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · custom license · Mar 2026</sub>
+### #&#8288;232 [graph-of-thoughts](https://github.com/spcl/graph-of-thoughts) <sub>score [18](../README.md#-how-we-rank "Score 18/100. Adoption: known (38) · Freshness: quiet (24) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · custom license · Mar 2026</sub>
 
 **Python framework that runs LLM reasoning as an executable graph of operations.**
 
@@ -4143,7 +4161,7 @@ Official implementation of the Graph of Thoughts paper (AAAI 2024). You model a 
 <sub>no GPU · Needs Python 3.8+, LLM API access (OpenAI shown in quick start) · Models: OpenAI ChatGPT · [Repo](https://github.com/spcl/graph-of-thoughts) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/graph-of-thoughts/)</sub>
 
 <a name="openroom"></a>
-### #&#8288;232 [openroom](https://github.com/minimax-ai/openroom) <sub>score [19](../README.md#-how-we-rank "Score 19/100. Adoption: niche (10) · Freshness: slowing (39) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Mar 2026</sub>
+### #&#8288;233 [openroom](https://github.com/minimax-ai/openroom) <sub>score [18](../README.md#-how-we-rank "Score 18/100. Adoption: niche (10) · Freshness: slowing (36) · Maintenance: weak (0) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Mar 2026</sub>
 
 **Browser-based desktop of apps that an LLM agent can operate.**
 
@@ -4161,7 +4179,7 @@ OpenRoom (README title: VibeApps) is a React and TypeScript web desktop with dra
 <sub>no GPU · Needs Node.js 18+, pnpm 9+, LLM API key, Claude Code CLI (app generation) · port 3000 · [Repo](https://github.com/minimax-ai/openroom) · [🌐 Site ↗](https://www.openroom.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openroom/)</sub>
 
 <a name="miroflow"></a>
-### #&#8288;233 [miroflow](https://github.com/miromindai/miroflow) <sub>score [18](../README.md#-how-we-rank "Score 18/100. Adoption: known (41) · Freshness: quiet (18) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · Apache-2.0 · Jan 2026</sub>
+### #&#8288;234 [miroflow](https://github.com/miromindai/miroflow) <sub>score [17](../README.md#-how-we-rank "Score 17/100. Adoption: known (41) · Freshness: quiet (15) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · Apache-2.0 · Jan 2026</sub>
 
 **Python framework for multi-step web research agents with sub-agents and MCP tools.**
 
@@ -4178,26 +4196,8 @@ MiroFlow is a Python framework for building multi-step web research agents. It s
 
 <sub>GPU optional · Needs uv, Python 3.12+, OpenRouter API key, E2B, Google Search · Models: GPT, Claude, Gemini, Qwen, MiroThinker · [Repo](https://github.com/miromindai/miroflow) · [▶️ Demo ↗](https://dr.miromind.ai/) · [📖 Docs ↗](https://miromindai.github.io/MiroFlow/) · [🌐 Site ↗](https://miromind.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/miroflow/)</sub>
 
-<a name="demogpt"></a>
-### #&#8288;234 [demogpt](https://github.com/melih-unsal/demogpt) <sub>score [17](../README.md#-how-we-rank "Score 17/100. Adoption: niche (27) · Freshness: quiet (28) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Apr 2026</sub>
-
-**Python library of agents, tools and RAG, plus a Streamlit app generator.**
-
-DemoGPT has two parts: an app generator that turns an instruction into a plan, tasks and LangChain code wrapped in a Streamlit app, and AgentHub, a Python library with ToolCallingAgent and ReactAgent. AgentHub ships built-in tools (Tavily, Wikipedia, Bash, Python, Arxiv, YOLO and others) and a BaseRAG class over Chroma, Pinecone or FAISS. Installs with pip install demogpt.
-
-- **+** Built-in tools: Tavily, Wikipedia, Bash, Python, Arxiv, PubMed, YouTube, YOLO
-- **+** BaseRAG supports Chroma, Pinecone and FAISS; ingests PDF, TXT, CSV, JSON
-- **+** Custom tools only need a BaseTool subclass with a run method
-- **+** MIT license, installable with pip
-- **−** Last release was 2023-09-28, though commits continue
-- **−** README examples use OpenAI models only; other providers are not shown
-- **−** Generator relies on GPT-3.5-turbo to produce LangChain code
-- **−** No Docker or compose files provided
-
-<sub>Needs OpenAI API, Tavily API, Streamlit, LangChain, Chroma, Pinecone, FAISS · Models: OpenAI gpt-4o-mini, GPT-3.5-turbo, sentence-transformers/all-mpnet-base-v2 · [Repo](https://github.com/melih-unsal/demogpt) · [▶️ Demo ↗](https://demogpt.streamlit.app) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/demogpt/)</sub>
-
 <a name="deepagent"></a>
-### #&#8288;235 [deepagent](https://github.com/ruc-nlpir/deepagent) <sub>score [15](../README.md#-how-we-rank "Score 15/100. Adoption: niche (6) · Freshness: slowing (45) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Apr 2026</sub>
+### #&#8288;235 [deepagent](https://github.com/ruc-nlpir/deepagent) <sub>score [14](../README.md#-how-we-rank "Score 14/100. Adoption: niche (6) · Freshness: slowing (41) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Apr 2026</sub>
 
 **Research agent that finds and calls tools mid-reasoning, with memory folding.**
 
@@ -4215,7 +4215,7 @@ DeepAgent is the code for a WWW 2026 paper. A single reasoning model (QwQ, Qwen3
 <sub>Needs vLLM, Google Serper API, Jina Reader API, RapidAPI/ToolBench, bge-large-en-v1.5, conda · Models: QwQ-32B, DeepAgent-QwQ-32B, Qwen3-4B-Thinking, Qwen3-8B, Qwen3-30B-A3B-Thinking · [Repo](https://github.com/ruc-nlpir/deepagent) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deepagent/)</sub>
 
 <a name="sre"></a>
-### #&#8288;236 [sre](https://github.com/smythos/sre) <sub>score [14](../README.md#-how-we-rank "Score 14/100. Adoption: niche (12) · Freshness: slowing (35) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Mar 2026</sub>
+### #&#8288;236 [sre](https://github.com/smythos/sre) <sub>score [13](../README.md#-how-we-rank "Score 13/100. Adoption: niche (12) · Freshness: slowing (31) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Mar 2026</sub>
 
 **TypeScript agent runtime and SDK with swappable LLM, storage and vector DB connectors.**
 
@@ -4251,7 +4251,7 @@ AutoPrompt implements Intent-based Prompt Calibration. From an initial prompt an
 <sub>no GPU · Needs OpenAI API key (GPT-4 recommended, GPT-3.5 default predictor), Argilla V1 (optional annotator), Weights & Biases (optional) · Models: OpenAI GPT-4, OpenAI GPT-3.5, other providers and open-source models via config · [Repo](https://github.com/eladlev/autoprompt) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/autoprompt/)</sub>
 
 <a name="betalgo-openai"></a>
-### #&#8288;238 [betalgo/openai](https://github.com/betalgo/openai) <sub>score [12](../README.md#-how-we-rank "Score 12/100. Adoption: known (40) · Freshness: quiet (2) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · MIT · Dec 2025</sub>
+### #&#8288;238 [betalgo/openai](https://github.com/betalgo/openai) <sub>score [12](../README.md#-how-we-rank "Score 12/100. Adoption: known (40) · Freshness: quiet (1) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · MIT · Dec 2025</sub>
 
 **Community .NET client library for the OpenAI API.**
 
@@ -4269,7 +4269,7 @@ Betalgo.Ranul.OpenAI is a C# NuGet package that wraps OpenAI's HTTP API, includi
 <sub>no GPU · Needs OpenAI API key, .NET 9 · Models: OpenAI GPT-4o, OpenAI o1, OpenAI o3-mini · [Repo](https://github.com/betalgo/openai) · [📖 Docs ↗](https://github.com/betalgo/openai/wiki) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/betalgo-openai/)</sub>
 
 <a name="kg-gen"></a>
-### #&#8288;239 [kg-gen](https://github.com/stair-lab/kg-gen) <sub>score [8](../README.md#-how-we-rank "Score 8/100. Adoption: niche (11) · Freshness: slowing (39) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 1.3k · no license · Mar 2026</sub>
+### #&#8288;239 [kg-gen](https://github.com/stair-lab/kg-gen) <sub>score [9](../README.md#-how-we-rank "Score 9/100. Adoption: niche (12) · Freshness: slowing (36) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 1.3k · no license · Mar 2026</sub>
 
 **Python library that extracts knowledge graphs from text or chats using LLMs.**
 
@@ -4286,26 +4286,8 @@ kg-gen is a Python package that turns a string or a list of chat messages into a
 
 <sub>GPU optional · Docker · Needs LiteLLM, DSPy · Models: OpenAI, Anthropic, Gemini, Deepseek, Ollama · [Repo](https://github.com/stair-lab/kg-gen) · [📖 Docs ↗](https://github.com/stair-lab/kg-gen/tree/main/mcp/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/kg-gen/)</sub>
 
-<a name="gptswarm"></a>
-### #&#8288;240 [gptswarm](https://github.com/metauto-ai/gptswarm) <sub>score [7](../README.md#-how-we-rank "Score 7/100. Adoption: niche (4) · Freshness: quiet (20) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Feb 2026</sub>
-
-**Python library that builds LLM agents as graphs and optimizes their connections.**
-
-GPTSwarm is a Python library from an ICML 2024 paper (Language Agents as Optimizable Graphs). Agents are graph nodes, and an optimizer updates inter-agent edge probabilities against a benchmark score, pruning or creating connections. It has modules for environments, graphs, LLM backends with cost tracking, index-based memory and optimizers, and installs via pip or poetry.
-
-- **+** Edge optimization prunes or creates inter-agent connections against a benchmark score
-- **+** Backed by a peer-reviewed ICML 2024 paper, with an experiments directory
-- **+** Colab notebooks cover a minimal swarm and a custom agent
-- **+** Local inference through LM Studio via model_name='lmstudio'
-- **−** No tagged releases, although pip install gptswarm is documented
-- **−** README names OpenAI as the only hosted LLM backend
-- **−** Local models need the LM Studio desktop app (Mac or Windows)
-- **−** Web search tools need a separate Bing, Google or SearchAPI key
-
-<sub>Needs OpenAI API key, Bing, Google or SearchAPI key (web search), LM Studio (optional, local models), Poetry, Python 3.10 · Models: OpenAI, LM Studio (local models) · [Repo](https://github.com/metauto-ai/gptswarm) · [▶️ Demo ↗](https://colab.research.google.com/github/metauto-ai/GPTSwarm/blob/main/notebooks/demo_swarm.ipynb) · [🌐 Site ↗](https://gptswarm.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/gptswarm/)</sub>
-
 <a name="webarena"></a>
-### #&#8288;241 [webarena](https://github.com/web-arena-x/webarena) <sub>score [6](../README.md#-how-we-rank "Score 6/100. Adoption: niche (21) · Freshness: quiet (0) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Nov 2025</sub>
+### #&#8288;240 [webarena](https://github.com/web-arena-x/webarena) <sub>score [6](../README.md#-how-we-rank "Score 6/100. Adoption: niche (21) · Freshness: quiet (0) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Nov 2025</sub>
 
 **Self-hostable web environment and benchmark for evaluating browser-based agents.**
 
@@ -4322,8 +4304,26 @@ WebArena provides a Gym-style Playwright browser environment plus 812 test tasks
 
 <sub>Needs Playwright, OpenAI API key, Self-hosted WebArena websites, Python 3.10 · Models: OpenAI GPT models (gpt-3.5-turbo in example) · [Repo](https://github.com/web-arena-x/webarena) · [🌐 Site ↗](https://webarena.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/webarena/)</sub>
 
+<a name="gptswarm"></a>
+### #&#8288;241 [gptswarm](https://github.com/metauto-ai/gptswarm) <sub>score [6](../README.md#-how-we-rank "Score 6/100. Adoption: niche (4) · Freshness: quiet (17) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Feb 2026</sub>
+
+**Python library that builds LLM agents as graphs and optimizes their connections.**
+
+GPTSwarm is a Python library from an ICML 2024 paper (Language Agents as Optimizable Graphs). Agents are graph nodes, and an optimizer updates inter-agent edge probabilities against a benchmark score, pruning or creating connections. It has modules for environments, graphs, LLM backends with cost tracking, index-based memory and optimizers, and installs via pip or poetry.
+
+- **+** Edge optimization prunes or creates inter-agent connections against a benchmark score
+- **+** Backed by a peer-reviewed ICML 2024 paper, with an experiments directory
+- **+** Colab notebooks cover a minimal swarm and a custom agent
+- **+** Local inference through LM Studio via model_name='lmstudio'
+- **−** No tagged releases, although pip install gptswarm is documented
+- **−** README names OpenAI as the only hosted LLM backend
+- **−** Local models need the LM Studio desktop app (Mac or Windows)
+- **−** Web search tools need a separate Bing, Google or SearchAPI key
+
+<sub>Needs OpenAI API key, Bing, Google or SearchAPI key (web search), LM Studio (optional, local models), Poetry, Python 3.10 · Models: OpenAI, LM Studio (local models) · [Repo](https://github.com/metauto-ai/gptswarm) · [▶️ Demo ↗](https://colab.research.google.com/github/metauto-ai/GPTSwarm/blob/main/notebooks/demo_swarm.ipynb) · [🌐 Site ↗](https://gptswarm.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/gptswarm/)</sub>
+
 <a name="webthinker"></a>
-### #&#8288;242 [webthinker](https://github.com/ruc-nlpir/webthinker) <sub>score [5](../README.md#-how-we-rank "Score 5/100. Adoption: niche (17) · Freshness: quiet (0) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Dec 2025</sub>
+### #&#8288;242 [webthinker](https://github.com/ruc-nlpir/webthinker) <sub>score [5](../README.md#-how-we-rank "Score 5/100. Adoption: niche (16) · Freshness: quiet (0) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Dec 2025</sub>
 
 **Deep research agent where a reasoning model searches, browses and drafts reports.**
 
@@ -4341,7 +4341,7 @@ WebThinker lets a large reasoning model such as QwQ-32B run web searches, click 
 <sub>GPU required · Needs vLLM, Google Serper API or Bing Search API, Crawl4AI (recommended), Streamlit (demo) · Models: QwQ-32B, Qwen2.5-32B-Instruct, WebThinker-R1-7B/14B/32B, OpenAI-compatible APIs · [Repo](https://github.com/ruc-nlpir/webthinker) · [🌐 Site ↗](https://foremost-beechnut-8ed.notion.site/WebThinker-Empowering-Large-Reasoning-Models-with-Deep-Research-Capability-d13158a27d924a4b9df7f9ab94066b64) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/webthinker/)</sub>
 
 <a name="fastagency"></a>
-### #&#8288;243 [fastagency](https://github.com/ag2ai/fastagency) <sub>score [5](../README.md#-how-we-rank "Score 5/100. Adoption: niche (1) · Freshness: quiet (14) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 548 · Apache-2.0 · Dec 2025</sub>
+### #&#8288;243 [fastagency](https://github.com/ag2ai/fastagency) <sub>score [4](../README.md#-how-we-rank "Score 4/100. Adoption: niche (1) · Freshness: quiet (14) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 548 · Apache-2.0 · Dec 2025</sub>
 
 **Deploys AG2 multi-agent workflows as Mesop web apps, FastAPI services or NATS workers.**
 
@@ -4377,7 +4377,7 @@ Search-o1 is the code for an EMNLP 2025 paper that lets a large reasoning model 
 <sub>Needs Bing Search API, Jina API, conda, Python 3.9+ · Models: Local reasoning models loaded from a model path · [Repo](https://github.com/ruc-nlpir/search-o1) · [🌐 Site ↗](https://search-o1.github.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/search-o1/)</sub>
 
 <a name="labclaw"></a>
-### #&#8288;245 [labclaw](https://github.com/wu-yc/labclaw) <sub>score [2](../README.md#-how-we-rank "Score 2/100. Adoption: niche (4) · Freshness: slowing (36) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 1.1k · no license · Mar 2026</sub>
+### #&#8288;245 [labclaw](https://github.com/wu-yc/labclaw) <sub>score [1](../README.md#-how-we-rank "Score 1/100. Adoption: niche (4) · Freshness: slowing (32) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 1.1k · no license · Mar 2026</sub>
 
 **Library of 240 biomedical SKILL.md files for OpenClaw agents.**
 
