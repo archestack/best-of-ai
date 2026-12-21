@@ -131,7 +131,7 @@ BLA (npm package bla-agents) is a TypeScript CLI and MCP server that rewrites re
 <sub>no GPU · Needs Node.js ^22.23.4 or >=24, Wabt (optional, red-team suite), tshark (optional, red-team suite) · Models: Safetensors, GGUF · [Repo](https://github.com/qybaihe/bla) · [📖 Docs ↗](https://bla.tools/guides/) · [🌐 Site ↗](https://bla.tools/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/bla/)</sub>
 
 <a name="artex"></a>
-### #&#8288;8 [baarai/artex](https://github.com/baarai/artex) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (97) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 48k · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;8 [baarai/artex](https://github.com/baarai/artex) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (97) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 48k · AGPL-3.0 · Dec 2026</sub>
 
 **Self-hosted multi-agent pentest platform that ties findings to captured HTTP traffic.**
 
@@ -365,7 +365,7 @@ OpenAPPA sits between an agent and its tools and checks each tool call against t
 <sub>no GPU · Docker · [Repo](https://github.com/archestra-ai/openappa) · [📖 Docs ↗](https://openappa.com/how-it-works) · [🌐 Site ↗](https://openappa.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openappa/)</sub>
 
 <a name="pentest-swarm-ai"></a>
-### #&#8288;21 [pentest-swarm-ai](https://github.com/armur-ai/pentest-swarm-ai) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;21 [pentest-swarm-ai](https://github.com/armur-ai/pentest-swarm-ai) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · AGPL-3.0 · Dec 2026</sub>
 
 **Autonomous API and web-app pentester using concurrent agents on a shared blackboard.**
 
@@ -436,26 +436,8 @@ AttackGen is a Streamlit app that builds incident response exercise scenarios fr
 
 <sub>no GPU · Docker + Compose · Needs LLM provider API or OpenAI-compatible endpoint, LiteLLM, LangSmith (optional) · Models: OpenAI, Anthropic, Google, Mistral, Groq · [Repo](https://github.com/mrwadams/attackgen) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/attackgen/)</sub>
 
-<a name="agentic-security"></a>
-### #&#8288;25 [agentic_security](https://github.com/msoedov/agentic_security) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (40) · Freshness: active (100) · Maintenance: fair (77) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · Apache-2.0 · Dec 2026</sub>
-
-**Jailbreak and prompt-injection scanner for LLM apps, with a CI gate.**
-
-Agentic Security sends jailbreak, prompt-injection, multimodal and fuzzed attack prompts to any HTTP LLM endpoint and reports a failure rate per dataset. The `agentic_security ci` command exits 1 when a module exceeds a configured threshold, so it can fail a build. A separate `agesec` harness sends one attack at a time and takes decisions from a rule set, a CI job, Claude Code or Codex.
-
-- **+** `agentic_security ci` exits 1 when failure rate exceeds `max_th`
-- **+** Targets any HTTP API through a request template with a `<<PROMPT>>` placeholder
-- **+** Covers image and audio attacks, multi-step jailbreaks and base64/rot13 fuzzing
-- **+** Loads garak probes and any local CSV with a `prompt` column
-- **−** `scan` runs every dataset (hundreds of thousands of prompts), costly on paid APIs
-- **−** Built-in mock LLM refuses at random, so its scores are not meaningful
-- **−** Installs from git, not a release; README asks for Python 3.15+
-- **−** OWASP tags come from dataset names and do not prove coverage
-
-<sub>no GPU · Needs Python 3.15+, Hugging Face datasets · Models: Any HTTP endpoint, OpenAI, Claude, Gemini, Azure OpenAI · port 8718 · [Repo](https://github.com/msoedov/agentic_security) · [📖 Docs ↗](https://agentic-security.vercel.app) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agentic-security/)</sub>
-
 <a name="xalgorix"></a>
-### #&#8288;26 [xalgorix](https://github.com/xalgorix/xalgorix) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (32) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;25 [xalgorix](https://github.com/xalgorix/xalgorix) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (32) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Dec 2026</sub>
 
 **Autonomous AI pentest agent that re-exploits each finding before reporting it.**
 
@@ -471,6 +453,24 @@ Xalgorix is a Go and TypeScript agent that runs a 22-phase penetration testing m
 - **−** Single-operator dashboard; managed scheduling and sharing features sit in the paid Cloud product
 
 <sub>GPU optional · Docker + Compose · Needs LLM provider API key or Ollama, Interactsh server (public default), Docker (optional) · Models: OpenAI, Anthropic, DeepSeek, Gemini, Groq · port 9137 · [Repo](https://github.com/xalgorix/xalgorix) · [📖 Docs ↗](https://docs.xalgorix.com/) · [🌐 Site ↗](https://www.xalgorix.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/xalgorix/)</sub>
+
+<a name="agentic-security"></a>
+### #&#8288;26 [agentic_security](https://github.com/msoedov/agentic_security) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (40) · Freshness: active (100) · Maintenance: fair (77) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · Apache-2.0 · Dec 2026</sub>
+
+**Jailbreak and prompt-injection scanner for LLM apps, with a CI gate.**
+
+Agentic Security sends jailbreak, prompt-injection, multimodal and fuzzed attack prompts to any HTTP LLM endpoint and reports a failure rate per dataset. The `agentic_security ci` command exits 1 when a module exceeds a configured threshold, so it can fail a build. A separate `agesec` harness sends one attack at a time and takes decisions from a rule set, a CI job, Claude Code or Codex.
+
+- **+** `agentic_security ci` exits 1 when failure rate exceeds `max_th`
+- **+** Targets any HTTP API through a request template with a `<<PROMPT>>` placeholder
+- **+** Covers image and audio attacks, multi-step jailbreaks and base64/rot13 fuzzing
+- **+** Loads garak probes and any local CSV with a `prompt` column
+- **−** `scan` runs every dataset (hundreds of thousands of prompts), costly on paid APIs
+- **−** Built-in mock LLM refuses at random, so its scores are not meaningful
+- **−** Installs from git, not a release; README asks for Python 3.15+
+- **−** OWASP tags come from dataset names and do not prove coverage
+
+<sub>no GPU · Needs Python 3.15+, Hugging Face datasets · Models: Any HTTP endpoint, OpenAI, Claude, Gemini, Azure OpenAI · port 8718 · [Repo](https://github.com/msoedov/agentic_security) · [📖 Docs ↗](https://agentic-security.vercel.app) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agentic-security/)</sub>
 
 <a name="scopeweaver"></a>
 ### #&#8288;27 [scopeweaver](https://github.com/cskwork/scopeweaver) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · AGPL-3.0 · Dec 2026</sub>
@@ -849,26 +849,8 @@ PentestAgent is a Python TUI that drives an LLM through terminal, browser, notes
 
 <sub>no GPU · Docker + Compose · Needs Python 3.10+, LLM API key (OpenAI, Anthropic or other LiteLLM provider), Playwright Chromium, Docker (optional), Tavily API key (optional, web_search) · Models: OpenAI, Anthropic, LiteLLM-supported providers, OpenAI-compatible endpoints · port 8080 · [Repo](https://github.com/gh05tcrew/pentestagent) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pentestagent/)</sub>
 
-<a name="pentestgpt"></a>
-### #&#8288;48 [pentestgpt](https://github.com/greydgl/pentestgpt) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: widely used (89) · Freshness: recent (67) · Maintenance: weak (7) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · MIT · Jul 2026</sub>
-
-**Autonomous pentest agent that drives Claude Code or Codex against a target.**
-
-PentestGPT runs a staged pipeline against a target IP or URL, using Claude Code or Codex as the backend to run tools and reason. CTF mode goes recon, exploit, walkthrough; pentest mode goes asset discovery, vulnerability identification, report. A separate pentestgpt-legacy mode keeps the interactive three-session design from the USENIX Security 2024 paper and supports several providers plus Ollama.
-
-- **+** Staged pipelines for CTF and pentest modes, with saved and resumable sessions
-- **+** Legacy interactive mode supports OpenAI, Anthropic, Gemini, DeepSeek, xAI, Qwen, Kimi and Ollama
-- **+** Docker image bundles Claude Code and Codex CLIs, with logins persisted in volumes
-- **+** Backed by a USENIX Security 2024 paper; reports 90/104 on an XBOW suite run in Dec 2025
-- **−** Autonomous pipeline supports only Claude Code and Codex backends
-- **−** Needs an authenticated Claude Code or Codex CLI, so a paid account or API access
-- **−** Sends anonymous usage telemetry to Langfuse by default; opt out with a flag
-- **−** XBOW result is historical; the shipped CLI has no XBOW runner
-
-<sub>no GPU · Docker + Compose · Needs Python 3.12+, uv, Claude Code CLI, Codex CLI, Langfuse (telemetry, can be disabled) · Models: Claude, OpenAI, Google Gemini, DeepSeek, xAI Grok · [Repo](https://github.com/greydgl/pentestgpt) · [🌐 Site ↗](https://pentestgpt.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pentestgpt/)</sub>
-
 <a name="adversarial-robustness-toolbox"></a>
-### #&#8288;49 [adversarial-robustness-toolbox](https://github.com/trusted-ai/adversarial-robustness-toolbox) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: popular (69) · Freshness: recent (71) · Maintenance: patchy (38) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.4k · MIT · Dec 2026</sub>
+### #&#8288;48 [adversarial-robustness-toolbox](https://github.com/trusted-ai/adversarial-robustness-toolbox) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: popular (69) · Freshness: recent (71) · Maintenance: patchy (39) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.4k · MIT · Dec 2026</sub>
 
 **Python library for attacking and defending ML models against adversarial threats.**
 
@@ -884,6 +866,24 @@ ART is a Python library for evaluating and hardening machine learning models aga
 - **−** Main docs sit on a GitHub wiki, with API reference on Read the Docs
 
 <sub>GPU optional · Docker · Models: TensorFlow, Keras, PyTorch, scikit-learn, XGBoost · [Repo](https://github.com/trusted-ai/adversarial-robustness-toolbox) · [📖 Docs ↗](https://adversarial-robustness-toolbox.readthedocs.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/adversarial-robustness-toolbox/)</sub>
+
+<a name="pentestgpt"></a>
+### #&#8288;49 [pentestgpt](https://github.com/greydgl/pentestgpt) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: widely used (89) · Freshness: recent (67) · Maintenance: weak (7) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · MIT · Jul 2026</sub>
+
+**Autonomous pentest agent that drives Claude Code or Codex against a target.**
+
+PentestGPT runs a staged pipeline against a target IP or URL, using Claude Code or Codex as the backend to run tools and reason. CTF mode goes recon, exploit, walkthrough; pentest mode goes asset discovery, vulnerability identification, report. A separate pentestgpt-legacy mode keeps the interactive three-session design from the USENIX Security 2024 paper and supports several providers plus Ollama.
+
+- **+** Staged pipelines for CTF and pentest modes, with saved and resumable sessions
+- **+** Legacy interactive mode supports OpenAI, Anthropic, Gemini, DeepSeek, xAI, Qwen, Kimi and Ollama
+- **+** Docker image bundles Claude Code and Codex CLIs, with logins persisted in volumes
+- **+** Backed by a USENIX Security 2024 paper; reports 90/104 on an XBOW suite run in Dec 2025
+- **−** Autonomous pipeline supports only Claude Code and Codex backends
+- **−** Needs an authenticated Claude Code or Codex CLI, so a paid account or API access
+- **−** Sends anonymous usage telemetry to Langfuse by default; opt out with a flag
+- **−** XBOW result is historical; the shipped CLI has no XBOW runner
+
+<sub>no GPU · Docker + Compose · Needs Python 3.12+, uv, Claude Code CLI, Codex CLI, Langfuse (telemetry, can be disabled) · Models: Claude, OpenAI, Google Gemini, DeepSeek, xAI Grok · [Repo](https://github.com/greydgl/pentestgpt) · [🌐 Site ↗](https://pentestgpt.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pentestgpt/)</sub>
 
 <a name="modeltrace"></a>
 ### #&#8288;50 [modeltrace](https://github.com/xqy2006/modeltrace) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: known (44) · Freshness: active (100) · Maintenance: patchy (32) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Nov 2026</sub>
@@ -994,7 +994,7 @@ Cairn searches for a path from an origin to a goal by having agent workers read 
 <sub>no GPU · Docker + Compose · Needs Docker (not needed in local mode), Python >= 3.12, uv, Claude Code, Codex or Pi CLI/LLM endpoints · Models: Claude Code, Codex, Pi · port 8000 · [Repo](https://github.com/oritera/cairn) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/cairn/)</sub>
 
 <a name="openappsec"></a>
-### #&#8288;56 [openappsec](https://github.com/openappsec/openappsec) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: known (34) · Freshness: active (100) · Maintenance: patchy (34) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;56 [openappsec](https://github.com/openappsec/openappsec) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: known (34) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · Apache-2.0 · Dec 2026</sub>
 
 **ML-based web application firewall for NGINX, Kong, APISIX and Envoy.**
 
@@ -1012,7 +1012,7 @@ open-appsec is a C++ agent that inspects HTTP requests to web apps and APIs and 
 <sub>Compose · Needs NGINX, Kong, APISIX or Envoy, openappsec/attachment, Redis, Boost, OpenSSL, PCRE2, libxml2, MaxmindDB · Models: open-appsec basic ML model, open-appsec advanced ML model · [Repo](https://github.com/openappsec/openappsec) · [▶️ Demo ↗](https://www.openappsec.io/playground) · [📖 Docs ↗](https://docs.openappsec.io/) · [🌐 Site ↗](https://www.openappsec.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openappsec/)</sub>
 
 <a name="aibeat"></a>
-### #&#8288;57 [aibeat](https://github.com/tophant-ai/aibeat) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: healthy (80) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 1.3k · no license · Oct 2026</sub>
+### #&#8288;57 [aibeat](https://github.com/tophant-ai/aibeat) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 1.3k · no license · Dec 2026</sub>
 
 **Security evaluation of LLMs, RAG apps and agents, with trace evidence.**
 
