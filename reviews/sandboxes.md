@@ -256,7 +256,7 @@ Steel runs managed Chrome instances behind a REST API and exposes them over CDP,
 <sub>no GPU · Docker + Compose · Needs Chrome, Docker · port 3000 · [Repo](https://github.com/steel-dev/steel-browser) · [📖 Docs ↗](https://docs.steel.dev/) · [🌐 Site ↗](https://steel.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/steel-browser/)</sub>
 
 <a name="openenv"></a>
-### #&#8288;15 [openenv](https://github.com/openenv/openenv) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: known (34) · Momentum: steady (33) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · BSD-3-Clause · Dec 2026</sub>
+### #&#8288;15 [openenv](https://github.com/openenv/openenv) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: known (34) · Momentum: steady (33) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · BSD-3-Clause · Dec 2026</sub>
 
 **Gymnasium-style API for building and serving RL environments for agents.**
 
