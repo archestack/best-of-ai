@@ -41,7 +41,7 @@ Obscura is a headless browser written in Rust that runs JavaScript through embed
 <sub>no GPU · Docker · port 9222 · [Repo](https://github.com/h4ckf0r0day/obscura) · [📖 Docs ↗](https://github.com/h4ckf0r0day/obscura/tree/main/docs) · [🌐 Site ↗](https://obscura.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/obscura/)</sub>
 
 <a name="openshell"></a>
-### 🥉 [OpenShell](https://github.com/nvidia/openshell) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: widely used (88) · Momentum: surging (83) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 23k · Apache-2.0 · Dec 2026</sub>
+### 🥉 [OpenShell](https://github.com/nvidia/openshell) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: widely used (88) · Momentum: surging (83) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 23k · Apache-2.0 · Dec 2026</sub>
 
 **Policy-enforced sandbox runtime for autonomous AI agents.**
 
@@ -238,7 +238,7 @@ srt wraps any command in filesystem and network restrictions using sandbox-exec 
 <sub>no GPU · Needs bubblewrap (Linux), sandbox-exec (macOS), Node.js/npm · [Repo](https://github.com/anthropics/sandbox-runtime) · [📖 Docs ↗](https://docs.claude.com/en/docs/claude-code/sandboxing) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/sandbox-runtime/)</sub>
 
 <a name="steel-browser"></a>
-### #&#8288;14 [Steel Browser](https://github.com/steel-dev/steel-browser) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: popular (65) · Momentum: steady (42) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.1k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;14 [Steel Browser](https://github.com/steel-dev/steel-browser) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: popular (65) · Momentum: steady (38) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.1k · Apache-2.0 · Dec 2026</sub>
 
 **Self-hostable browser API that runs Chrome sessions for agents and scrapers.**
 
@@ -256,7 +256,7 @@ Steel runs managed Chrome instances behind a REST API and exposes them over CDP,
 <sub>no GPU · Docker + Compose · Needs Chrome, Docker · port 3000 · [Repo](https://github.com/steel-dev/steel-browser) · [📖 Docs ↗](https://docs.steel.dev/) · [🌐 Site ↗](https://steel.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/steel-browser/)</sub>
 
 <a name="openenv"></a>
-### #&#8288;15 [openenv](https://github.com/openenv/openenv) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (34) · Momentum: steady (38) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · BSD-3-Clause · Dec 2026</sub>
+### #&#8288;15 [openenv](https://github.com/openenv/openenv) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: known (34) · Momentum: steady (33) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · BSD-3-Clause · Dec 2026</sub>
 
 **Gymnasium-style API for building and serving RL environments for agents.**
 
@@ -274,7 +274,7 @@ OpenEnv is a Python framework for defining isolated agent execution environments
 <sub>GPU optional · Needs Docker, Hugging Face Spaces · [Repo](https://github.com/openenv/openenv) · [📖 Docs ↗](https://huggingface.co/docs/openenv) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openenv/)</sub>
 
 <a name="mxc"></a>
-### #&#8288;16 [mxc](https://github.com/microsoft/mxc) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: known (37) · Momentum: steady (33) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · MIT · Dec 2026</sub>
+### #&#8288;16 [mxc](https://github.com/microsoft/mxc) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: known (37) · Momentum: flat (29) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · MIT · Dec 2026</sub>
 
 **Cross-platform sandbox SDK for running untrusted code from models and plugins.**
 
@@ -309,26 +309,8 @@ BoxLite runs each sandbox ("Box") as a hardware-isolated micro-VM with its own k
 
 <sub>no GPU · Needs KVM (Linux), Hypervisor.framework (macOS), WSL2 (Windows) · port 8100 · [Repo](https://github.com/boxlite-ai/boxlite) · [🌐 Site ↗](https://boxlite.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/boxlite/)</sub>
 
-<a name="open-terminal"></a>
-### #&#8288;18 [Open Terminal](https://github.com/open-webui/open-terminal) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: known (42) · Momentum: steady (46) · Freshness: active (100) · Maintenance: healthy (80) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · MIT · Dec 2026</sub>
-
-**REST API shell and file server for AI agents to run commands and code.**
-
-Open Terminal is a Python server that exposes a shell, file management, search and code execution over a REST API, with interactive docs at /docs. It runs either in a Docker container (latest, slim, alpine and openshift images) or on bare metal via pip or uvx. It integrates with Open WebUI as a direct or admin-level connection, with a file sidebar.
-
-- **+** Runs via Docker or bare metal with `pip install open-terminal` or `uvx`
-- **+** Four image variants, from ~230 MB alpine to ~4 GB full toolkit image
-- **+** Configurable by CLI flags, environment variables or TOML config files
-- **+** Built-in OpenAPI docs at /docs and file browser endpoints
-- **−** Bare metal mode runs commands with your user's permissions, with no sandbox
-- **−** Multi-user mode shares one container and is not a security boundary
-- **−** Per-user container isolation needs Terminals, which requires an Open WebUI Enterprise License
-- **−** Mounting the Docker socket gives effective root on the host
-
-<sub>no GPU · Docker · Needs Docker (optional), Python (bare metal) · port 8000 · [Repo](https://github.com/open-webui/open-terminal) · [📖 Docs ↗](https://docs.openwebui.com/features/open-terminal/terminals/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/open-terminal/)</sub>
-
 <a name="sandstorm"></a>
-### #&#8288;19 [sandstorm](https://github.com/deeplethe/sandstorm) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: popular (55) · Momentum: flat (29) · Freshness: active (100) · Maintenance: fair (65) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.1k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;18 [sandstorm](https://github.com/deeplethe/sandstorm) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: popular (55) · Momentum: steady (46) · Freshness: active (100) · Maintenance: fair (65) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.1k · Apache-2.0 · Dec 2026</sub>
 
 **Sandbox host that pauses and snapshots idle gVisor or Firecracker sandboxes.**
 
@@ -344,6 +326,24 @@ Sandstorm is a Rust sandbox manager that runs gVisor containers or Firecracker m
 - **−** Master capacity reservation on placement is still unchecked on the roadmap
 
 <sub>no GPU · Docker · Needs runsc (gVisor), Firecracker (optional backend), Linux cgroup v2, Rust, Node 22.12+, SQLite · port 8080 · [Repo](https://github.com/deeplethe/sandstorm) · [📖 Docs ↗](https://github.com/deeplethe/sandstorm/blob/main/docs/API.md) · [🌐 Site ↗](https://deeplethe.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/sandstorm/)</sub>
+
+<a name="open-terminal"></a>
+### #&#8288;19 [Open Terminal](https://github.com/open-webui/open-terminal) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: known (42) · Momentum: steady (42) · Freshness: active (100) · Maintenance: healthy (80) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · MIT · Dec 2026</sub>
+
+**REST API shell and file server for AI agents to run commands and code.**
+
+Open Terminal is a Python server that exposes a shell, file management, search and code execution over a REST API, with interactive docs at /docs. It runs either in a Docker container (latest, slim, alpine and openshift images) or on bare metal via pip or uvx. It integrates with Open WebUI as a direct or admin-level connection, with a file sidebar.
+
+- **+** Runs via Docker or bare metal with `pip install open-terminal` or `uvx`
+- **+** Four image variants, from ~230 MB alpine to ~4 GB full toolkit image
+- **+** Configurable by CLI flags, environment variables or TOML config files
+- **+** Built-in OpenAPI docs at /docs and file browser endpoints
+- **−** Bare metal mode runs commands with your user's permissions, with no sandbox
+- **−** Multi-user mode shares one container and is not a security boundary
+- **−** Per-user container isolation needs Terminals, which requires an Open WebUI Enterprise License
+- **−** Mounting the Docker socket gives effective root on the host
+
+<sub>no GPU · Docker · Needs Docker (optional), Python (bare metal) · port 8000 · [Repo](https://github.com/open-webui/open-terminal) · [📖 Docs ↗](https://docs.openwebui.com/features/open-terminal/terminals/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/open-terminal/)</sub>
 
 <a name="notte"></a>
 ### #&#8288;20 [notte](https://github.com/nottelabs/notte) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (20) · Momentum: flat (21) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · custom license · Dec 2026</sub>
