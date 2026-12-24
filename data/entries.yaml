@@ -1,5 +1,5 @@
 # Generated. CC BY 4.0 (see LICENSE-DATA). Do not edit by hand; use the issue forms.
-updated_at: 2026-12-21
+updated_at: 2026-12-24
 entries:
   - id: exo
     repo: exo-explore/exo
@@ -1584,7 +1584,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 55
+    score: 54
   - id: nanochat
     repo: karpathy/nanochat
     name: nanochat
@@ -2344,7 +2344,7 @@ entries:
       has_compose: false
       is_template: false
       language: C++
-    score: 53
+    score: 52
   - id: chattts
     repo: 2noise/chattts
     name: chattts
@@ -3543,7 +3543,7 @@ entries:
       has_compose: false
       is_template: false
       language: Jupyter Notebook
-    score: 41
+    score: 40
   - id: opendataloader-pdf
     repo: opendataloader-project/opendataloader-pdf
     name: opendataloader-pdf
@@ -6860,7 +6860,7 @@ entries:
       has_compose: true
       is_template: false
       language: Jupyter Notebook
-    score: 43
+    score: 42
   - id: stagehand
     repo: browserbase/stagehand
     name: stagehand
@@ -7344,7 +7344,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 66
+    score: 65
   - id: ifixai
     repo: ifixai-ai/ifixai
     name: ifixai
@@ -8275,7 +8275,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 39
+    score: 38
   - id: datasets
     repo: huggingface/datasets
     name: huggingface/datasets
@@ -9766,7 +9766,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 36
+    score: 35
   - id: mamba
     repo: state-spaces/mamba
     name: mamba
@@ -10578,7 +10578,7 @@ entries:
       has_compose: false
       is_template: false
       language: Jupyter Notebook
-    score: 50
+    score: 49
   - id: cookbook
     repo: google-gemini/cookbook
     name: google-gemini/cookbook
@@ -11188,7 +11188,7 @@ entries:
       has_compose: true
       is_template: false
       language: Rust
-    score: 52
+    score: 51
   - id: trigger-dev
     repo: triggerdotdev/trigger.dev
     name: trigger.dev
@@ -11753,7 +11753,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 53
+    score: 52
   - id: ms-swift
     repo: modelscope/ms-swift
     name: ms-swift
@@ -11860,7 +11860,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 46
+    score: 45
   - id: banana-slides
     repo: anionex/banana-slides
     name: banana-slides
@@ -14972,7 +14972,7 @@ entries:
       has_compose: false
       is_template: false
       language: Java
-    score: 35
+    score: 34
   - id: hexstrike-ai
     repo: 0x4m4/hexstrike-ai
     name: hexstrike-ai
@@ -15775,7 +15775,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 30
+    score: 29
   - id: minicpm
     repo: openbmb/minicpm
     name: minicpm
@@ -16441,7 +16441,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 47
+    score: 46
   - id: moonshine
     repo: moonshine-ai/moonshine
     name: moonshine-ai/moonshine
@@ -16982,7 +16982,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 46
+    score: 45
   - id: wan2-2
     repo: wan-video/wan2.2
     name: wan2.2
@@ -17546,7 +17546,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 48
+    score: 47
   - id: yue
     repo: multimodal-art-projection/yue
     name: yue
@@ -18506,7 +18506,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 47
+    score: 46
   - id: realtimestt
     repo: koljab/realtimestt
     name: realtimestt
@@ -19178,7 +19178,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 42
+    score: 41
   - id: octop
     repo: tencentcloud/octop
     name: octop
@@ -19369,7 +19369,7 @@ entries:
       has_compose: false
       is_template: false
       language: Jupyter Notebook
-    score: 30
+    score: 29
   - id: mobilerun
     repo: droidrun/mobilerun
     name: mobilerun
@@ -20194,7 +20194,7 @@ entries:
       has_compose: false
       is_template: false
       language: null
-    score: 25
+    score: 24
   - id: pyro
     repo: pyro-ppl/pyro
     name: pyro
@@ -21256,7 +21256,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 51
+    score: 50
   - id: geniex
     repo: qualcomm/geniex
     name: geniex
@@ -21352,7 +21352,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 31
+    score: 30
   - id: asrt-speechrecognition
     repo: nl8590687/asrt_speechrecognition
     name: asrt_speechrecognition
@@ -21826,7 +21826,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 34
+    score: 33
   - id: utopia
     repo: deeplethe/utopia
     name: utopia
@@ -22251,7 +22251,7 @@ entries:
       has_compose: false
       is_template: false
       language: Jupyter Notebook
-    score: 52
+    score: 51
   - id: modly
     repo: lightningpixel/modly
     name: modly
@@ -24225,7 +24225,7 @@ entries:
       has_compose: false
       is_template: false
       language: Jupyter Notebook
-    score: 17
+    score: 16
   - id: alphafold
     repo: google-deepmind/alphafold
     name: alphafold
@@ -24863,7 +24863,7 @@ entries:
       has_compose: false
       is_template: false
       language: Jupyter Notebook
-    score: 39
+    score: 38
   - id: gptcache
     repo: zilliztech/gptcache
     name: gptcache
@@ -24915,7 +24915,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 46
+    score: 45
   - id: mlx-audio
     repo: blaizzy/mlx-audio
     name: mlx-audio
@@ -25444,7 +25444,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 44
+    score: 43
   - id: tensortrade
     repo: tensortrade-org/tensortrade
     name: tensortrade
@@ -25538,7 +25538,7 @@ entries:
       has_compose: false
       is_template: false
       language: Jupyter Notebook
-    score: 35
+    score: 34
   - id: flower
     repo: flwrlabs/flower
     name: flower
@@ -25644,7 +25644,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 43
+    score: 42
   - id: data-juicer
     repo: datajuicer/data-juicer
     name: data-juicer
@@ -26093,7 +26093,7 @@ entries:
       has_compose: false
       is_template: false
       language: C++
-    score: 64
+    score: 63
   - id: yolov5
     repo: ultralytics/yolov5
     name: yolov5
@@ -26484,7 +26484,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 39
+    score: 38
   - id: turbo-fieldfare
     repo: drumih/turbo-fieldfare
     name: turbo-fieldfare
@@ -27421,7 +27421,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 43
+    score: 42
   - id: genkit
     repo: genkit-ai/genkit
     name: genkit
@@ -28195,7 +28195,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 25
+    score: 24
   - id: deepo
     repo: ufoym/deepo
     name: deepo
@@ -28245,7 +28245,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 28
+    score: 27
   - id: adversarial-robustness-toolbox
     repo: trusted-ai/adversarial-robustness-toolbox
     name: adversarial-robustness-toolbox
@@ -28528,7 +28528,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 44
+    score: 43
   - id: pyvideotrans
     repo: jianchang512/pyvideotrans
     name: pyvideotrans
@@ -29006,7 +29006,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 51
+    score: 50
   - id: practicalai-cn
     repo: mleveryday/practicalai-cn
     name: practicalai-cn
@@ -29287,7 +29287,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 36
+    score: 35
   - id: skorch
     repo: skorch-dev/skorch
     name: skorch
@@ -29952,7 +29952,7 @@ entries:
       has_compose: false
       is_template: false
       language: Jupyter Notebook
-    score: 32
+    score: 31
   - id: enchanted
     repo: gluonfield/enchanted
     name: enchanted
@@ -29996,7 +29996,7 @@ entries:
       has_compose: false
       is_template: false
       language: Swift
-    score: 53
+    score: 52
   - id: shimmy
     repo: michael-a-kuykendall/shimmy
     name: shimmy
@@ -32449,7 +32449,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 48
+    score: 47
   - id: noi
     repo: lencx/noi
     name: noi
@@ -32533,7 +32533,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 43
+    score: 42
   - id: machine-learning-specialization-coursera
     repo: greyhatguy007/machine-learning-specialization-coursera
     name: machine-learning-specialization-coursera
@@ -33374,7 +33374,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 34
+    score: 33
   - id: flowgram-ai
     repo: bytedance/flowgram.ai
     name: flowgram.ai
@@ -33615,7 +33615,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 46
+    score: 45
   - id: basic-pitch
     repo: spotify/basic-pitch
     name: basic-pitch
@@ -33795,7 +33795,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 21
+    score: 20
   - id: sellbird
     repo: ethanplusai/sellbird
     name: sellbird
@@ -36106,7 +36106,7 @@ entries:
       has_compose: false
       is_template: false
       language: C++
-    score: 26
+    score: 25
   - id: d-fine
     repo: peterande/d-fine
     name: d-fine
@@ -36733,7 +36733,7 @@ entries:
       has_compose: true
       is_template: false
       language: TypeScript
-    score: 44
+    score: 43
   - id: jeelizfacefilter
     repo: jeeliz/jeelizfacefilter
     name: jeelizfacefilter
@@ -37146,7 +37146,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 33
+    score: 32
   - id: paperdebugger
     repo: paperdebugger/paperdebugger
     name: paperdebugger
@@ -37191,7 +37191,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 27
+    score: 26
   - id: py-motmetrics
     repo: cheind/py-motmetrics
     name: py-motmetrics
@@ -37451,7 +37451,7 @@ entries:
       has_compose: false
       is_template: false
       language: Shell
-    score: 70
+    score: 69
   - id: openwork
     repo: different-ai/openwork
     name: openwork
@@ -37832,7 +37832,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 40
+    score: 39
   - id: scriberr
     repo: rishikanthc/scriberr
     name: scriberr
@@ -37882,7 +37882,7 @@ entries:
       has_compose: true
       is_template: false
       language: Go
-    score: 40
+    score: 39
   - id: videopipe
     repo: sherlockchou86/videopipe
     name: videopipe
@@ -37939,7 +37939,7 @@ entries:
       has_compose: false
       is_template: false
       language: C++
-    score: 29
+    score: 28
   - id: papers-in-100-lines-of-code
     repo: maximevandegar/papers-in-100-lines-of-code
     name: papers-in-100-lines-of-code
@@ -40718,7 +40718,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 17
+    score: 16
   - id: cosmo-edge
     repo: cosmo-wander-ai/cosmo-edge
     name: cosmo-edge
@@ -40819,7 +40819,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 14
+    score: 13
   - id: show-o
     repo: showlab/show-o
     name: show-o
@@ -41470,7 +41470,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 50
+    score: 49
   - id: xiaozhi-esp32-server
     repo: xinnan-tech/xiaozhi-esp32-server
     name: xiaozhi-esp32-server
@@ -42197,7 +42197,7 @@ entries:
       has_compose: false
       is_template: false
       language: HTML
-    score: 45
+    score: 44
   - id: aihot
     repo: kkkkhazix/aihot
     name: aihot
@@ -42550,7 +42550,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 27
+    score: 26
   - id: tensorrt-yolo
     repo: laugh12321/tensorrt-yolo
     name: tensorrt-yolo
@@ -43288,7 +43288,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 17
+    score: 16
   - id: search-r1
     repo: petergriffinjin/search-r1
     name: search-r1
@@ -43581,7 +43581,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 34
+    score: 33
   - id: open-science
     repo: aipoch/open-science
     name: aipoch/open-science
@@ -44909,7 +44909,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 15
+    score: 14
   - id: sokuji
     repo: kizuna-ai-lab/sokuji
     name: sokuji
@@ -45304,7 +45304,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 31
+    score: 30
   - id: mish
     repo: digantamisra98/mish
     name: mish
@@ -45439,7 +45439,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 31
+    score: 30
   - id: json2yolo
     repo: ultralytics/json2yolo
     name: json2yolo
@@ -45789,7 +45789,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 41
+    score: 40
   - id: 5ire
     repo: nanbingxyz/5ire
     name: 5ire
@@ -47396,7 +47396,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 16
+    score: 15
   - id: yolo-ros
     repo: mgonzs13/yolo_ros
     name: yolo_ros
@@ -47742,7 +47742,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 13
+    score: 12
   - id: morph-net
     repo: google-research/morph-net
     name: morph-net
@@ -48846,7 +48846,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 27
+    score: 26
   - id: lossless-claw
     repo: martian-engineering/lossless-claw
     name: lossless-claw
@@ -49888,7 +49888,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 24
+    score: 23
   - id: synonyms
     repo: chatopera/synonyms
     name: synonyms
@@ -50683,7 +50683,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 49
+    score: 48
   - id: memory-lancedb-pro
     repo: cortexreach/memory-lancedb-pro
     name: memory-lancedb-pro
@@ -51694,7 +51694,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 39
+    score: 38
   - id: diffsinger
     repo: moonintheriver/diffsinger
     name: diffsinger
@@ -52067,7 +52067,7 @@ entries:
       has_compose: false
       is_template: false
       language: Go
-    score: 33
+    score: 32
   - id: deepanalyze
     repo: ruc-datalab/deepanalyze
     name: deepanalyze
@@ -52644,7 +52644,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 31
+    score: 30
   - id: u14app-deep-research
     repo: u14app/deep-research
     name: u14app/deep-research
@@ -52749,7 +52749,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 25
+    score: 24
   - id: nlpaug
     repo: makcedward/nlpaug
     name: nlpaug
@@ -53026,7 +53026,7 @@ entries:
       has_compose: true
       is_template: false
       language: Go
-    score: 50
+    score: 49
   - id: jionlp
     repo: dongrixinyu/jionlp
     name: jionlp
@@ -53115,7 +53115,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 44
+    score: 43
   - id: mcp
     repo: microsoft/mcp
     name: microsoft/mcp
@@ -53210,7 +53210,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 40
+    score: 39
   - id: blenderproc
     repo: dlr-rm/blenderproc
     name: blenderproc
@@ -54070,7 +54070,7 @@ entries:
       has_compose: true
       is_template: false
       language: TypeScript
-    score: 47
+    score: 46
   - id: all-agentic-architectures
     repo: fareedkhan-dev/all-agentic-architectures
     name: all-agentic-architectures
@@ -54314,7 +54314,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 30
+    score: 29
   - id: lingbot-world
     repo: robbyant/lingbot-world
     name: lingbot-world
@@ -54555,7 +54555,7 @@ entries:
       has_compose: false
       is_template: false
       language: Jupyter Notebook
-    score: 50
+    score: 49
   - id: logfire
     repo: pydantic/logfire
     name: logfire
@@ -55678,7 +55678,7 @@ entries:
       has_compose: false
       is_template: false
       language: JavaScript
-    score: 21
+    score: 20
   - id: dsha
     repo: dsh-app/dsha
     name: dsha
@@ -55820,7 +55820,7 @@ entries:
       has_compose: false
       is_template: false
       language: Go
-    score: 15
+    score: 14
   - id: chaterm
     repo: chaterm/chaterm
     name: chaterm
@@ -56049,7 +56049,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 61
+    score: 60
   - id: open-model-zoo
     repo: openvinotoolkit/open_model_zoo
     name: open_model_zoo
@@ -56717,7 +56717,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 29
+    score: 28
   - id: moss-tts
     repo: openmoss/moss-tts
     name: moss-tts
@@ -57016,7 +57016,7 @@ entries:
       has_compose: false
       is_template: false
       language: Jupyter Notebook
-    score: 40
+    score: 39
   - id: open-higgsfield
     repo: wide-trace/open-higgsfield
     name: open-higgsfield
@@ -58868,7 +58868,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 25
+    score: 24
   - id: gigatoken
     repo: marcelroed/gigatoken
     name: gigatoken
@@ -60056,7 +60056,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 26
+    score: 25
   - id: ai-engineering-academy
     repo: adithya-s-k/ai-engineering.academy
     name: ai-engineering.academy
@@ -60096,7 +60096,7 @@ entries:
       has_compose: false
       is_template: false
       language: Jupyter Notebook
-    score: 17
+    score: 16
   - id: objectron
     repo: google-research-datasets/objectron
     name: objectron
@@ -61364,7 +61364,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 38
+    score: 37
   - id: local-dream
     repo: xororz/local-dream
     name: local-dream
@@ -61556,7 +61556,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 29
+    score: 28
   - id: implicit
     repo: benfred/implicit
     name: implicit
@@ -61854,7 +61854,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 37
+    score: 36
   - id: promptenhancer
     repo: hunyuan-promptenhancer/promptenhancer
     name: promptenhancer
@@ -61992,7 +61992,7 @@ entries:
       has_compose: false
       is_template: false
       language: Cuda
-    score: 45
+    score: 44
   - id: openclawchinesetranslation
     repo: 1186258278/openclawchinesetranslation
     name: openclawchinesetranslation
@@ -62132,7 +62132,7 @@ entries:
       has_compose: false
       is_template: false
       language: JavaScript
-    score: 45
+    score: 44
   - id: sd-ppp
     repo: zombieyang/sd-ppp
     name: sd-ppp
@@ -62180,7 +62180,7 @@ entries:
       has_compose: false
       is_template: false
       language: JavaScript
-    score: 41
+    score: 40
   - id: founder-skill
     repo: jakeschincariol/founder-skill
     name: founder-skill
@@ -63140,7 +63140,7 @@ entries:
       has_compose: true
       is_template: false
       language: Shell
-    score: 28
+    score: 27
   - id: goclaw
     repo: nextlevelbuilder/goclaw
     name: goclaw
@@ -63635,7 +63635,7 @@ entries:
       has_compose: false
       is_template: false
       language: C++
-    score: 31
+    score: 30
   - id: sdv
     repo: sdv-dev/sdv
     name: sdv
@@ -64304,7 +64304,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 28
+    score: 27
   - id: openclaw-studio
     repo: grp06/openclaw-studio
     name: openclaw-studio
@@ -64818,7 +64818,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 24
+    score: 23
   - id: agentdock
     repo: agentdock/agentdock
     name: agentdock/agentdock
@@ -66235,7 +66235,7 @@ entries:
       has_compose: true
       is_template: false
       language: Go
-    score: 34
+    score: 33
   - id: was-node-suite-comfyui
     repo: wasasquatch/was-node-suite-comfyui
     name: was-node-suite-comfyui
@@ -66331,7 +66331,7 @@ entries:
       has_compose: false
       is_template: false
       language: Shell
-    score: 19
+    score: 18
   - id: easy-stock
     repo: jundizhou/easy-stock
     name: easy-stock
@@ -68183,7 +68183,7 @@ entries:
       has_compose: true
       is_template: false
       language: TypeScript
-    score: 30
+    score: 29
   - id: seep-reverse-lab
     repo: angusdevgo/seep-reverse-lab
     name: seep-reverse-lab
@@ -68752,7 +68752,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 45
+    score: 44
   - id: pmdarima
     repo: alkaline-ml/pmdarima
     name: pmdarima
@@ -69114,7 +69114,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 27
+    score: 26
   - id: fastembed
     repo: qdrant/fastembed
     name: fastembed
@@ -70943,7 +70943,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 43
+    score: 42
   - id: brave-search-mcp-server
     repo: brave/brave-search-mcp-server
     name: brave-search-mcp-server
@@ -71347,7 +71347,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 17
+    score: 16
   - id: totalsegmentator
     repo: wasserth/totalsegmentator
     name: totalsegmentator
@@ -71439,7 +71439,7 @@ entries:
       has_compose: false
       is_template: false
       language: Swift
-    score: 41
+    score: 40
   - id: distributed-llama
     repo: b4rtaz/distributed-llama
     name: distributed-llama
@@ -71624,7 +71624,7 @@ entries:
       has_compose: false
       is_template: false
       language: C
-    score: 40
+    score: 39
   - id: ai-knowledge-graph
     repo: robert-mcdermott/ai-knowledge-graph
     name: ai-knowledge-graph
@@ -71962,7 +71962,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 58
+    score: 57
   - id: deepopen
     repo: deepopen-com/deepopen
     name: deepopen
@@ -72102,7 +72102,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 50
+    score: 49
   - id: vllm-ascend
     repo: vllm-project/vllm-ascend
     name: vllm-ascend
@@ -72300,7 +72300,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 30
+    score: 29
   - id: heliosgen
     repo: segfault42/heliosgen
     name: heliosgen
@@ -72353,7 +72353,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 43
+    score: 42
   - id: prompttools
     repo: hegelai/prompttools
     name: prompttools
@@ -73351,7 +73351,7 @@ entries:
       has_compose: true
       is_template: false
       language: TypeScript
-    score: 22
+    score: 21
   - id: skillnet
     repo: zjunlp/skillnet
     name: skillnet
@@ -73545,7 +73545,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 36
+    score: 35
   - id: ao
     repo: pytorch/ao
     name: ao
@@ -73881,7 +73881,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 26
+    score: 25
   - id: chitu
     repo: thu-pacman/chitu
     name: chitu
@@ -74107,7 +74107,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 35
+    score: 34
   - id: hunyuanworld-1-0
     repo: tencent-hunyuan/hunyuanworld-1.0
     name: hunyuanworld-1.0
@@ -74159,7 +74159,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 28
+    score: 27
   - id: audio
     repo: pytorch/audio
     name: audio
@@ -74444,7 +74444,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 36
+    score: 35
   - id: easyedit
     repo: zjunlp/easyedit
     name: easyedit
@@ -75003,7 +75003,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 51
+    score: 50
   - id: leancopilot
     repo: lean-dojo/leancopilot
     name: leancopilot
@@ -75199,7 +75199,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 8
+    score: 7
   - id: alphagen
     repo: ict-find-lab/alphagen
     name: alphagen
@@ -75435,7 +75435,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 18
+    score: 17
   - id: bindcraft
     repo: martinpacesa/bindcraft
     name: bindcraft
@@ -75715,7 +75715,7 @@ entries:
       has_compose: false
       is_template: false
       language: Jupyter Notebook
-    score: 18
+    score: 17
   - id: whisper-webui
     repo: jhj0517/whisper-webui
     name: whisper-webui
@@ -76241,7 +76241,7 @@ entries:
       has_compose: false
       is_template: false
       language: Jupyter Notebook
-    score: 25
+    score: 24
   - id: longlive
     repo: nvlabs/longlive
     name: longlive
@@ -77149,7 +77149,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 33
+    score: 32
   - id: octopus
     repo: bestruirui/octopus
     name: octopus
@@ -78112,7 +78112,7 @@ entries:
       has_compose: true
       is_template: false
       language: Rust
-    score: 15
+    score: 14
   - id: open-interface
     repo: ambersahdev/open-interface
     name: open-interface
@@ -78488,7 +78488,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 41
+    score: 40
   - id: xturing
     repo: stochasticai/xturing
     name: xturing
@@ -78543,7 +78543,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 33
+    score: 32
   - id: omagent
     repo: om-ai-lab/omagent
     name: omagent
@@ -79250,7 +79250,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 36
+    score: 35
   - id: agentic-context-engine
     repo: kayba-ai/agentic-context-engine
     name: agentic-context-engine
@@ -80321,7 +80321,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 18
+    score: 17
   - id: deepdetect
     repo: jolibrain/deepdetect
     name: deepdetect
@@ -80423,7 +80423,7 @@ entries:
       has_compose: false
       is_template: false
       language: Jupyter Notebook
-    score: 13
+    score: 12
   - id: lycoris
     repo: kohakublueleaf/lycoris
     name: lycoris
@@ -80519,7 +80519,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 35
+    score: 34
   - id: chemprop
     repo: chemprop/chemprop
     name: chemprop
@@ -81607,7 +81607,7 @@ entries:
       has_compose: false
       is_template: false
       language: Jupyter Notebook
-    score: 22
+    score: 21
   - id: magentic
     repo: jackmpcollins/magentic
     name: magentic
@@ -81704,7 +81704,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 19
+    score: 18
   - id: internvideo
     repo: opengvlab/internvideo
     name: internvideo
@@ -81750,7 +81750,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 38
+    score: 37
   - id: the-little-book-of-ml-metrics
     repo: nannyml/the-little-book-of-ml-metrics
     name: the-little-book-of-ml-metrics
@@ -82195,7 +82195,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 30
+    score: 29
   - id: yutu
     repo: eat-pray-ai/yutu
     name: yutu
@@ -82414,7 +82414,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 19
+    score: 18
   - id: bionic-gpt
     repo: bionic-gpt/bionic-gpt
     name: bionic-gpt
@@ -82509,7 +82509,7 @@ entries:
       has_compose: true
       is_template: false
       language: TypeScript
-    score: 32
+    score: 31
   - id: code2video
     repo: showlab/code2video
     name: code2video
@@ -82762,7 +82762,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 43
+    score: 42
   - id: deepbi
     repo: deepinsight-ai/deepbi
     name: deepbi
@@ -83444,7 +83444,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 33
+    score: 32
   - id: mmaudio
     repo: hkchengrex/mmaudio
     name: mmaudio
@@ -83535,7 +83535,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 27
+    score: 26
   - id: dstack
     repo: dstackai/dstack
     name: dstack
@@ -85131,7 +85131,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 35
+    score: 34
   - id: trainer
     repo: kubeflow/trainer
     name: trainer
@@ -85339,7 +85339,7 @@ entries:
       has_compose: false
       is_template: false
       language: C#
-    score: 23
+    score: 22
   - id: kalosm
     repo: floneum/kalosm
     name: kalosm
@@ -86397,7 +86397,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 22
+    score: 21
   - id: ai-chatbot-framework
     repo: alfredfrancis/ai-chatbot-framework
     name: ai-chatbot-framework
@@ -86686,7 +86686,7 @@ entries:
       has_compose: false
       is_template: false
       language: Mojo
-    score: 38
+    score: 37
   - id: agentset
     repo: agentset-ai/agentset
     name: agentset
@@ -87277,7 +87277,7 @@ entries:
       has_compose: false
       is_template: false
       language: C
-    score: 18
+    score: 17
   - id: hunyuanocr
     repo: tencent-hunyuan/hunyuanocr
     name: hunyuanocr
@@ -87997,7 +87997,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 17
+    score: 16
   - id: chai-lab
     repo: chaidiscovery/chai-lab
     name: chai-lab
@@ -89400,7 +89400,7 @@ entries:
       has_compose: true
       is_template: false
       language: JavaScript
-    score: 19
+    score: 18
   - id: petastorm
     repo: uber/petastorm
     name: petastorm
@@ -89833,7 +89833,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 23
+    score: 22
   - id: chatgpt-web
     repo: chatgpt-web-dev/chatgpt-web
     name: chatgpt-web
@@ -89878,7 +89878,7 @@ entries:
       has_compose: true
       is_template: false
       language: Vue
-    score: 31
+    score: 30
   - id: audio8-tts
     repo: edge0-ai/audio8_tts
     name: audio8_tts
@@ -90591,7 +90591,7 @@ entries:
       has_compose: false
       is_template: false
       language: C++
-    score: 26
+    score: 25
   - id: index-translate
     repo: bilibili/index-translate
     name: index-translate
@@ -91742,7 +91742,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 30
+    score: 29
   - id: breeze-tts
     repo: breezeblue-ai/breeze-tts
     name: breeze-tts
@@ -92544,7 +92544,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 14
+    score: 13
   - id: auto-synced-translated-dubs
     repo: thiojoe/auto-synced-translated-dubs
     name: auto-synced-translated-dubs
@@ -92593,7 +92593,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 19
+    score: 18
   - id: pytorch-scatter
     repo: rusty1s/pytorch_scatter
     name: pytorch_scatter
@@ -93968,7 +93968,7 @@ entries:
       has_compose: false
       is_template: false
       language: Jupyter Notebook
-    score: 23
+    score: 22
   - id: portable-local-studio
     repo: techjarves/portable-local-studio
     name: portable-local-studio
@@ -94496,7 +94496,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 12
+    score: 11
   - id: chinese-xlnet
     repo: ymcui/chinese-xlnet
     name: chinese-xlnet
@@ -95573,7 +95573,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 10
+    score: 9
   - id: auk
     repo: tencent-hunyuan/auk
     name: auk
@@ -96057,7 +96057,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 22
+    score: 21
   - id: extractthinker
     repo: enoch3712/extractthinker
     name: extractthinker
@@ -96689,7 +96689,7 @@ entries:
       has_compose: true
       is_template: false
       language: TypeScript
-    score: 40
+    score: 39
   - id: vibevoice-comfyui
     repo: enemyx-net/vibevoice-comfyui
     name: vibevoice-comfyui
@@ -96875,7 +96875,7 @@ entries:
       has_compose: false
       is_template: false
       language: Jupyter Notebook
-    score: 9
+    score: 8
   - id: call-md
     repo: video-db/call.md
     name: call.md
@@ -97370,7 +97370,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 39
+    score: 38
   - id: anyjev
     repo: nokia-applied-research/anyjev
     name: anyjev
@@ -97947,7 +97947,7 @@ entries:
       has_compose: false
       is_template: false
       language: Swift
-    score: 18
+    score: 17
   - id: newelle
     repo: qwersyk/newelle
     name: newelle
@@ -99577,7 +99577,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 19
+    score: 18
   - id: hazm
     repo: roshan-research/hazm
     name: hazm
@@ -100546,7 +100546,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 28
+    score: 27
   - id: transfusion-pytorch
     repo: lucidrains/transfusion-pytorch
     name: transfusion-pytorch
@@ -101421,7 +101421,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 28
+    score: 27
   - id: slm-lab
     repo: kengz/slm-lab
     name: slm-lab
@@ -102303,7 +102303,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 26
+    score: 25
   - id: hackingbuddygpt
     repo: ipa-lab/hackingbuddygpt
     name: hackingbuddygpt
@@ -102400,7 +102400,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 12
+    score: 11
   - id: metascreener
     repo: chaokunhong/metascreener
     name: metascreener
@@ -103065,7 +103065,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 34
+    score: 33
   - id: frontier-evals
     repo: openai/frontier-evals
     name: frontier-evals
@@ -103850,7 +103850,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 14
+    score: 13
   - id: gptqmodel
     repo: modelcloud/gptqmodel
     name: gptqmodel
@@ -104004,7 +104004,7 @@ entries:
       has_compose: false
       is_template: false
       language: Jupyter Notebook
-    score: 13
+    score: 12
   - id: promptmap
     repo: utkusen/promptmap
     name: promptmap
@@ -104100,7 +104100,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 20
+    score: 19
   - id: specforge
     repo: sgl-project/specforge
     name: specforge
@@ -104352,7 +104352,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 26
+    score: 25
   - id: search2ai
     repo: fatwang2/search2ai
     name: search2ai
@@ -104861,7 +104861,7 @@ entries:
       has_compose: false
       is_template: false
       language: Cuda
-    score: 11
+    score: 10
   - id: openresearcher
     repo: tiger-ai-lab/openresearcher
     name: openresearcher
@@ -104912,7 +104912,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 13
+    score: 12
   - id: mirrai
     repo: ch1rpys/mirrai
     name: mirrai
@@ -105104,7 +105104,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 24
+    score: 23
   - id: dlpack
     repo: dmlc/dlpack
     name: dlpack
@@ -106045,7 +106045,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 22
+    score: 21
   - id: minference
     repo: microsoft/minference
     name: minference
@@ -106288,7 +106288,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 21
+    score: 20
   - id: audio-flamingo
     repo: nvidia/audio-flamingo
     name: audio-flamingo
@@ -106585,7 +106585,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 31
+    score: 30
   - id: raglite
     repo: superlinear-ai/raglite
     name: raglite
@@ -106867,7 +106867,7 @@ entries:
       has_compose: false
       is_template: false
       language: JavaScript
-    score: 34
+    score: 33
   - id: a-mem
     repo: agiresearch/a-mem
     name: a-mem
@@ -107046,7 +107046,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 33
+    score: 32
   - id: cuga-agent
     repo: cuga-project/cuga-agent
     name: cuga-agent
@@ -107188,7 +107188,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 47
+    score: 46
   - id: neuro-san-studio
     repo: cognizant-ai-lab/neuro-san-studio
     name: neuro-san-studio
@@ -107512,7 +107512,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 16
+    score: 15
   - id: intelligent-audit-system
     repo: ricky-7-yan/intelligent-audit-system
     name: intelligent-audit-system
@@ -107711,7 +107711,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 25
+    score: 24
   - id: agentrq
     repo: agentrq/agentrq
     name: agentrq
@@ -107902,7 +107902,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 29
+    score: 28
   - id: nvtabular
     repo: nvidia-merlin/nvtabular
     name: nvtabular
@@ -108461,7 +108461,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 8
+    score: 7
   - id: nativemindextension
     repo: nativemindbrowser/nativemindextension
     name: nativemindextension
@@ -109014,7 +109014,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 15
+    score: 14
   - id: base-llm
     repo: datawhalechina/base-llm
     name: base-llm
@@ -109453,7 +109453,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 20
+    score: 19
   - id: gabber
     repo: gabber-dev/gabber
     name: gabber
@@ -109982,7 +109982,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 8
+    score: 7
   - id: finn
     repo: xilinx/finn
     name: finn
@@ -110162,7 +110162,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 17
+    score: 16
   - id: soulx-singer
     repo: soul-ailab/soulx-singer
     name: soulx-singer
@@ -110209,7 +110209,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 23
+    score: 22
   - id: torchview
     repo: mert-kurttutan/torchview
     name: torchview
@@ -110253,7 +110253,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 7
+    score: 6
   - id: microsoft-agents
     repo: microsoft/agents
     name: microsoft/agents
@@ -110531,7 +110531,7 @@ entries:
       has_compose: false
       is_template: false
       language: C++
-    score: 25
+    score: 24
   - id: gptswarm
     repo: metauto-ai/gptswarm
     name: gptswarm
@@ -110626,7 +110626,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 14
+    score: 13
   - id: clawvault
     repo: tophant-ai/clawvault
     name: clawvault
@@ -110966,7 +110966,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 16
+    score: 15
   - id: scail
     repo: zai-org/scail
     name: scail
@@ -111015,7 +111015,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 16
+    score: 15
   - id: vosk-android-demo
     repo: alphacep/vosk-android-demo
     name: vosk-android-demo
@@ -111240,7 +111240,7 @@ entries:
       has_compose: false
       is_template: false
       language: Jupyter Notebook
-    score: 3
+    score: 2
   - id: minima
     repo: minima-ai-inc/minima
     name: minima
@@ -112707,7 +112707,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 11
+    score: 10
   - id: onnx2tf
     repo: pinto0309/onnx2tf
     name: onnx2tf
@@ -113181,7 +113181,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 9
+    score: 8
   - id: deepinv
     repo: deepinv/deepinv
     name: deepinv
@@ -113325,7 +113325,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 19
+    score: 18
   - id: academic-commercialization-agent
     repo: shuxiachai/academic-commercialization-agent
     name: academic-commercialization-agent
@@ -113462,7 +113462,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 8
+    score: 7
   - id: thoughtdag
     repo: chenxiachan/thoughtdag
     name: thoughtdag
@@ -113711,7 +113711,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 26
+    score: 25
   - id: llm-agents-ecosystem-handbook
     repo: oxbshw/llm-agents-ecosystem-handbook
     name: llm-agents-ecosystem-handbook
@@ -113762,7 +113762,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 33
+    score: 32
   - id: fastagency
     repo: ag2ai/fastagency
     name: fastagency
@@ -114295,7 +114295,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 16
+    score: 15
   - id: minicpm-ocr
     repo: openbmb/minicpm-ocr
     name: minicpm-ocr
@@ -116551,7 +116551,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 46
+    score: 45
   - id: chattts-ui
     repo: jianchang512/chattts-ui
     name: chattts-ui
@@ -116596,7 +116596,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 43
+    score: 42
   - id: reasoning-from-scratch
     repo: rasbt/reasoning-from-scratch
     name: reasoning-from-scratch
@@ -116690,7 +116690,7 @@ entries:
       has_compose: false
       is_template: false
       language: JavaScript
-    score: 30
+    score: 29
   - id: map-anything
     repo: facebookresearch/map-anything
     name: map-anything
@@ -116751,7 +116751,7 @@ entries:
   - id: openai-gemini
     repo: publicaffairs/openai-gemini
     name: openai-gemini
-    status: listed
+    status: stale
     tagline: OpenAI-compatible proxy that forwards requests to the Gemini API
     summary: Translates OpenAI-style chat/completions, embeddings and models requests into Gemini API calls, so tools that only speak the OpenAI API can use a Google API key and its free tier. It deploys as a serverless function on Vercel, Netlify or Cloudflare Workers, or runs locally with Node, Deno or Bun. Supports streaming, tool calls, JSON schema output, vision and audio input, and Gemini-specific options via extra_body.
     categories:
@@ -116953,7 +116953,7 @@ entries:
       has_compose: true
       is_template: false
       language: TypeScript
-    score: 44
+    score: 43
   - id: open-thoughts
     repo: open-thoughts/open-thoughts
     name: open-thoughts
@@ -118780,7 +118780,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 35
+    score: 34
   - id: openappsec
     repo: openappsec/openappsec
     name: openappsec
@@ -118970,7 +118970,7 @@ entries:
       has_compose: false
       is_template: false
       language: Cuda
-    score: 30
+    score: 29
   - id: ddddocr
     repo: sml2h3/ddddocr
     name: ddddocr
@@ -119011,7 +119011,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 33
+    score: 32
   - id: chineseocr-lite
     repo: daybreak-u/chineseocr_lite
     name: chineseocr_lite
@@ -119053,7 +119053,7 @@ entries:
       has_compose: false
       is_template: false
       language: C++
-    score: 40
+    score: 39
   - id: mlalgorithms
     repo: rushter/mlalgorithms
     name: mlalgorithms
@@ -119226,7 +119226,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 32
+    score: 31
   - id: rapidocr
     repo: rapidai/rapidocr
     name: rapidocr
@@ -120539,7 +120539,7 @@ entries:
       has_compose: false
       is_template: false
       language: TypeScript
-    score: 28
+    score: 27
   - id: xnnpack
     repo: google/xnnpack
     name: xnnpack
@@ -120927,7 +120927,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 28
+    score: 27
   - id: rave
     repo: acids-ircam/rave
     name: rave
@@ -122940,7 +122940,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 19
+    score: 18
   - id: cognitive-speech-tts
     repo: azure-samples/cognitive-speech-tts
     name: cognitive-speech-tts
@@ -123408,7 +123408,7 @@ entries:
       has_compose: true
       is_template: false
       language: Rust
-    score: 73
+    score: 72
   - id: moltis
     repo: moltis-org/moltis
     name: Moltis
@@ -124125,7 +124125,7 @@ entries:
       has_compose: true
       is_template: false
       language: TypeScript
-    score: 47
+    score: 46
   - id: chatgpt-ui
     repo: wongsaang/chatgpt-ui
     name: ChatGPT UI
@@ -125524,7 +125524,7 @@ entries:
       has_compose: false
       is_template: false
       language: Python
-    score: 48
+    score: 47
   - id: maxkb
     repo: 1panel-dev/maxkb
     name: MaxKB
@@ -127006,7 +127006,7 @@ entries:
       has_compose: true
       is_template: false
       language: TypeScript
-    score: 36
+    score: 35
   - id: bifrost
     repo: maximhq/bifrost
     name: Bifrost
@@ -128545,7 +128545,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 38
+    score: 37
   - id: biniou
     repo: woolverine94/biniou
     name: biniou
@@ -128644,7 +128644,7 @@ entries:
       has_compose: true
       is_template: false
       language: TypeScript
-    score: 79
+    score: 78
   - id: crawl4ai
     repo: unclecode/crawl4ai
     name: Crawl4AI
@@ -128975,7 +128975,7 @@ entries:
       has_compose: true
       is_template: false
       language: Python
-    score: 17
+    score: 16
   - id: langfuse
     repo: langfuse/langfuse
     name: Langfuse
