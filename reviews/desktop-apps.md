@@ -867,7 +867,7 @@ Desktop app for macOS 12+ and Windows 10/11 that captures system and microphone 
 <sub>GPU optional · Needs Ollama (optional, for local LLMs), Chrome (optional, for Browser Companion) · Models: OpenAI, Anthropic Claude, Google Gemini, Ollama local models, Sidrune AI · [Repo](https://github.com/natively-ai-assistant/natively-cluely-ai-assistant) · [🌐 Site ↗](https://heynatively.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/natively-cluely-ai-assistant/)</sub>
 
 <a name="translatebookswithllms"></a>
-### #&#8288;49 [translatebookswithllms](https://github.com/hydropix/translatebookswithllms) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: known (36) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;49 [translatebookswithllms](https://github.com/hydropix/translatebookswithllms) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: known (37) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · AGPL-3.0 · Dec 2026</sub>
 
 **Translates EPUB, SRT, DOCX, PDF, TXT and PGN files with local or cloud LLMs.**
 
@@ -1290,26 +1290,8 @@ Everroom is an Electron + React desktop app backed by a local Fastify gateway an
 
 <sub>no GPU · Needs Node.js 22+, pnpm 11, MemoryCore (optional), Knowledge service (optional), OpenConnector (optional), Nango (optional) · Models: OpenAI-compatible APIs via Pi runtime, OpenAI Responses API · [Repo](https://github.com/nxcoreai/everroom) · [🌐 Site ↗](https://r.nxcore.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/everroom/)</sub>
 
-<a name="opencluely"></a>
-### #&#8288;73 [opencluely](https://github.com/techycsr/opencluely) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Dec 2026</sub>
-
-**Electron overlay that answers interview questions by voice or screenshot via Gemini.**
-
-OpenCluely is an Electron desktop app that shows a floating overlay excluded from screen capture in Zoom, Meet, Teams, Discord and OBS on Windows and macOS. You ask by voice (local Whisper or Azure Speech) or by screenshot, and Gemini streams back answers with code highlighting and session memory. It requires a Gemini API key; no other model backends are supported yet.
-
-- **+** Uses Electron content protection to hide windows from capture on Windows and macOS
-- **+** Screenshots go directly to Gemini with no OCR step
-- **+** Optional local Whisper with VAD or manual capture, CUDA acceleration and idle GPU release
-- **+** Windows .exe, .deb and AppImage installers; setup.sh bootstraps source builds
-- **−** Gemini is the only model backend; OpenAI, Anthropic and local are only planned
-- **−** Overlay is visible to screen shares on Linux; Electron has no equivalent flag
-- **−** No prebuilt macOS download; the app is unsigned, so it must be run from source
-- **−** README says MIT while the detected license is Apache-2.0
-
-<sub>GPU optional · Needs Node.js 18+, Gemini API key, Python with openai-whisper (optional), Azure Speech (optional), ffmpeg and sox (optional) · Models: Gemini, OpenAI Whisper, Azure Speech · [Repo](https://github.com/techycsr/opencluely) · [▶️ Demo ↗](https://github.com/user-attachments/assets/896a7140-1e85-405d-bfbe-e05c9f3a816b) · [🌐 Site ↗](https://opencluely.techycsr.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/opencluely/)</sub>
-
 <a name="survival-llm"></a>
-### #&#8288;74 [survival-llm](https://github.com/anonnerdfrenzy/survival-llm) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · custom license · Oct 2026</sub>
+### #&#8288;73 [survival-llm](https://github.com/anonnerdfrenzy/survival-llm) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · custom license · Dec 2026</sub>
 
 **Offline desktop assistant that answers from a local survival and medical library.**
 
@@ -1325,6 +1307,24 @@ Desktop app (Mac and Windows) that runs a local model through Ollama and searche
 - **−** 8 GB computers get no recommended model, only library search
 
 <sub>RAM ≥ 16 GB · GPU optional · Needs Ollama, pywebview, pypdf, truststore, SQLite FTS5 · Models: Ollama models, Nemotron 3.5 Super, Qwen3.8 27B, Nemotron 3.5 Lightning, Granite 4.2 8B · [Repo](https://github.com/anonnerdfrenzy/survival-llm) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/survival-llm/)</sub>
+
+<a name="opencluely"></a>
+### #&#8288;74 [opencluely](https://github.com/techycsr/opencluely) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Dec 2026</sub>
+
+**Electron overlay that answers interview questions by voice or screenshot via Gemini.**
+
+OpenCluely is an Electron desktop app that shows a floating overlay excluded from screen capture in Zoom, Meet, Teams, Discord and OBS on Windows and macOS. You ask by voice (local Whisper or Azure Speech) or by screenshot, and Gemini streams back answers with code highlighting and session memory. It requires a Gemini API key; no other model backends are supported yet.
+
+- **+** Uses Electron content protection to hide windows from capture on Windows and macOS
+- **+** Screenshots go directly to Gemini with no OCR step
+- **+** Optional local Whisper with VAD or manual capture, CUDA acceleration and idle GPU release
+- **+** Windows .exe, .deb and AppImage installers; setup.sh bootstraps source builds
+- **−** Gemini is the only model backend; OpenAI, Anthropic and local are only planned
+- **−** Overlay is visible to screen shares on Linux; Electron has no equivalent flag
+- **−** No prebuilt macOS download; the app is unsigned, so it must be run from source
+- **−** README says MIT while the detected license is Apache-2.0
+
+<sub>GPU optional · Needs Node.js 18+, Gemini API key, Python with openai-whisper (optional), Azure Speech (optional), ffmpeg and sox (optional) · Models: Gemini, OpenAI Whisper, Azure Speech · [Repo](https://github.com/techycsr/opencluely) · [▶️ Demo ↗](https://github.com/user-attachments/assets/896a7140-1e85-405d-bfbe-e05c9f3a816b) · [🌐 Site ↗](https://opencluely.techycsr.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/opencluely/)</sub>
 
 <a name="openfic"></a>
 ### #&#8288;75 [openfic](https://github.com/syrizelink/openfic) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Dec 2026</sub>
@@ -1398,26 +1398,8 @@ JustHireMe is a Tauri desktop app with a Python FastAPI sidecar. It collects job
 
 <sub>GPU optional · Needs Ollama (optional), Claude Code CLI (optional), Codex CLI (optional), Playwright (experimental automation only) · Models: Ollama, Claude Code CLI, Codex CLI, OpenAI, Anthropic · [Repo](https://github.com/vasu-devs/justhireme) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/justhireme/)</sub>
 
-<a name="sidekick"></a>
-### #&#8288;79 [sidekick](https://github.com/johnbean393/sidekick) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: known (45) · Freshness: active (100) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · MIT · Sep 2026</sub>
-
-**macOS app for chatting with local GGUF models over your files and websites.**
-
-Sidekick is a native Swift macOS app that runs GGUF models through a built-in llama.cpp backend and answers from files, folders and websites grouped into "experts" using RAG. It also offers function calling, a Deep Research agent, memory across conversations, web search, and OpenAI-compatible APIs with provider presets. It requires Apple Silicon and at least 8 GB RAM.
-
-- **+** Built-in llama.cpp engine with speculative decoding; no separate model server to install
-- **+** Answers cite sources, and clicking a reference opens the original file
-- **+** Presets for OpenAI, Anthropic, Google AI Studio, DeepSeek, Groq, Mistral, xAI and others
-- **+** Deep Research agent reads 50-80 webpages to produce a report
-- **−** macOS on Apple Silicon only; no Windows or Linux builds
-- **−** Image generation needs macOS 15.2+ and Apple Intelligence
-- **−** No tagged releases; install is via Homebrew cask or manual download
-- **−** Building from source needs Xcode and a team name set through setup.sh
-
-<sub>RAM ≥ 8 GB · GPU optional · Models: GGUF (llama.cpp), OpenAI-compatible APIs · [Repo](https://github.com/johnbean393/sidekick) · [📖 Docs ↗](https://johnbean393.github.io/Sidekick/Markdown/gettingStarted/) · [🌐 Site ↗](https://johnbean393.github.io/Sidekick/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/sidekick/)</sub>
-
 <a name="knowledge"></a>
-### #&#8288;80 [knowledge](https://github.com/robroyce/knowledge) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · Apache-2.0 · Oct 2026</sub>
+### #&#8288;79 [knowledge](https://github.com/robroyce/knowledge) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · Apache-2.0 · Oct 2026</sub>
 
 **Desktop app for saving, organizing and chatting with websites and documents.**
 
@@ -1434,7 +1416,7 @@ Knowledge is a desktop app with a built-in Chromium browser for saving web pages
 <sub>[Repo](https://github.com/robroyce/knowledge) · [📖 Docs ↗](https://github.com/KnowledgeCanvas/knowledge/wiki/Getting-Started) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/knowledge/)</sub>
 
 <a name="tutti"></a>
-### #&#8288;81 [tutti](https://github.com/tutti-os/tutti) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: weak (22) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;80 [tutti](https://github.com/tutti-os/tutti) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: weak (22) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.0k · Apache-2.0 · Nov 2026</sub>
 
 **Desktop workspace where Claude Code, Codex and Hermes share context and files.**
 
@@ -1450,6 +1432,24 @@ Tutti is a GUI desktop app that connects existing coding agents (Claude Code, Co
 - **−** Desktop downloads for macOS and Windows only; no Docker or server deployment listed
 
 <sub>Needs Claude Code, Codex or Hermes subscription · Models: Claude Code, Codex, Hermes, Tutti Agent · [Repo](https://github.com/tutti-os/tutti) · [🌐 Site ↗](https://tutti.sh/en?tc=25q) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/tutti/)</sub>
+
+<a name="sidekick"></a>
+### #&#8288;81 [sidekick](https://github.com/johnbean393/sidekick) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: known (44) · Freshness: active (100) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · MIT · Sep 2026</sub>
+
+**macOS app for chatting with local GGUF models over your files and websites.**
+
+Sidekick is a native Swift macOS app that runs GGUF models through a built-in llama.cpp backend and answers from files, folders and websites grouped into "experts" using RAG. It also offers function calling, a Deep Research agent, memory across conversations, web search, and OpenAI-compatible APIs with provider presets. It requires Apple Silicon and at least 8 GB RAM.
+
+- **+** Built-in llama.cpp engine with speculative decoding; no separate model server to install
+- **+** Answers cite sources, and clicking a reference opens the original file
+- **+** Presets for OpenAI, Anthropic, Google AI Studio, DeepSeek, Groq, Mistral, xAI and others
+- **+** Deep Research agent reads 50-80 webpages to produce a report
+- **−** macOS on Apple Silicon only; no Windows or Linux builds
+- **−** Image generation needs macOS 15.2+ and Apple Intelligence
+- **−** No tagged releases; install is via Homebrew cask or manual download
+- **−** Building from source needs Xcode and a team name set through setup.sh
+
+<sub>RAM ≥ 8 GB · GPU optional · Models: GGUF (llama.cpp), OpenAI-compatible APIs · [Repo](https://github.com/johnbean393/sidekick) · [📖 Docs ↗](https://johnbean393.github.io/Sidekick/Markdown/gettingStarted/) · [🌐 Site ↗](https://johnbean393.github.io/Sidekick/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/sidekick/)</sub>
 
 <a name="translumo"></a>
 ### #&#8288;82 [translumo](https://github.com/ramjke/translumo) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: weak (18) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.0k · Apache-2.0 · Dec 2026</sub>
@@ -1810,7 +1810,7 @@ Tauri 2 desktop app that captures system audio or microphone input, transcribes 
 <sub>GPU optional · Needs Soniox API key, OpenAI API key, Alibaba DashScope API key, Edge TTS / Google Cloud TTS / ElevenLabs (optional) · Models: Soniox, OpenAI gpt-realtime-translate, qwen3-livetranslate-flash-realtime, MLX Whisper + Gemma · [Repo](https://github.com/phuc-nt/my-translator) · [📖 Docs ↗](https://github.com/phuc-nt/my-translator/blob/main/docs/installation_guide.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/my-translator/)</sub>
 
 <a name="uncensored-local-ai-multiplatform"></a>
-### #&#8288;102 [uncensored-local-ai-multiplatform](https://github.com/techjarves/uncensored-local-ai-multiplatform) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: niche (26) · Freshness: active (95) · Maintenance: weak (8) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 2.1k · no license · Nov 2026</sub>
+### #&#8288;102 [uncensored-local-ai-multiplatform](https://github.com/techjarves/uncensored-local-ai-multiplatform) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: niche (26) · Freshness: active (95) · Maintenance: weak (9) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 2.1k · no license · Nov 2026</sub>
 
 **Flutter phone app that runs GGUF models on-device with a local OpenAI API.**
 
