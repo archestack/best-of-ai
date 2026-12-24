@@ -131,7 +131,7 @@ AnythingLLM ingests documents (PDF, TXT, DOCX and others) into workspaces and an
 <sub>GPU optional · Docker + Compose · Needs Docker (for server install), LLM provider (local or API) · Models: llama.cpp-compatible models, OpenAI, Anthropic, Azure OpenAI, AWS Bedrock · [Repo](https://github.com/mintplex-labs/anything-llm) · [📖 Docs ↗](https://docs.anythingllm.com) · [🌐 Site ↗](https://anythingllm.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/anything-llm/)</sub>
 
 <a name="big-agi"></a>
-### #&#8288;8 [big-AGI](https://github.com/enricoros/big-agi) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.2k · MIT · Dec 2026</sub>
+### #&#8288;8 [big-AGI](https://github.com/enricoros/big-agi) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.2k · MIT · Dec 2026</sub>
 
 **Multi-model chat web app that sends one prompt to several LLMs.**
 
@@ -309,26 +309,8 @@ Risuai is a Svelte and Tauri chat application for character-based conversations,
 
 <sub>no GPU · Docker + Compose · Needs LLM API or backend (OpenAI, Claude, Gemini, Ooba, etc.) · Models: OpenAI, Claude, Gemini, DeepInfra, Ooba · port 6001 · [Repo](https://github.com/kwaroran/risuai) · [▶️ Demo ↗](https://risuai.net) · [📖 Docs ↗](https://github.com/kwaroran/Risuai/wiki) · [🌐 Site ↗](https://risuai.net) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/risuai/)</sub>
 
-<a name="synaplan"></a>
-### #&#8288;18 [synaplan](https://github.com/metadist/synaplan) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (18) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · Apache-2.0 · Dec 2026</sub>
-
-**Team AI platform that answers on web, WhatsApp, email and Outlook from your files.**
-
-Synaplan is a Symfony and Vue application for chat over your own documents, with the same assistant reachable through a site widget, WhatsApp, email, Outlook, Nextcloud and ownCloud. It mixes local Ollama models with OpenAI, Anthropic, Google, Mistral or EU providers, shows model and price on each answer, and requires human approval before mail or tickets are sent. It also ships an MCP server and client and a plugin system.
-
-- **+** Per-answer model and cost shown in chat
-- **+** Same assistant on widget, WhatsApp, email, Outlook and Nextcloud
-- **+** Mixes Ollama with OpenAI, Anthropic, Google, Mistral and EU providers
-- **+** Apache-2.0 self-hosted edition, said to be the same software as the cloud
-- **−** Multi-container stack needing 8 GB RAM; first start takes 5-15 minutes
-- **−** README says a plain chat window is faster with Open WebUI or LibreChat
-- **−** Desktop app has no installer yet; must be built from source
-- **−** Hosted version needs a paid plan or invitation code
-
-<sub>RAM ≥ 8 GB · GPU optional · Compose · Needs Docker Compose v2, MariaDB VECTOR or Qdrant, Redis, Ollama (optional) · Models: Ollama, OpenAI, Anthropic, Google, Mistral · port 5173 · [Repo](https://github.com/metadist/synaplan) · [▶️ Demo ↗](https://web.synaplan.com/) · [📖 Docs ↗](https://docs.synaplan.com/) · [🌐 Site ↗](https://www.synaplan.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/synaplan/)</sub>
-
 <a name="huggingface-chat-ui"></a>
-### #&#8288;19 [HuggingChat UI](https://github.com/huggingface/chat-ui) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: popular (73) · Freshness: active (96) · Maintenance: patchy (37) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;18 [HuggingChat UI](https://github.com/huggingface/chat-ui) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: popular (73) · Freshness: active (96) · Maintenance: patchy (37) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · Apache-2.0 · Dec 2026</sub>
 
 **SvelteKit chat front-end for OpenAI-compatible APIs, the code behind HuggingChat.**
 
@@ -344,6 +326,24 @@ Chat UI is a SvelteKit web app that talks to any OpenAI-compatible endpoint set 
 - **−** Older features live only on the legacy branch
 
 <sub>no GPU · Docker + Compose · Needs MongoDB 6/7 (embedded fallback for dev), OpenAI-compatible API endpoint · Models: OpenAI-compatible API, Hugging Face Inference Providers router, llama.cpp server, Ollama, OpenRouter · port 3000 · [Repo](https://github.com/huggingface/chat-ui) · [▶️ Demo ↗](https://huggingface.co/chat) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/huggingface-chat-ui/)</sub>
+
+<a name="synaplan"></a>
+### #&#8288;19 [synaplan](https://github.com/metadist/synaplan) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · Apache-2.0 · Dec 2026</sub>
+
+**Team AI platform that answers on web, WhatsApp, email and Outlook from your files.**
+
+Synaplan is a Symfony and Vue application for chat over your own documents, with the same assistant reachable through a site widget, WhatsApp, email, Outlook, Nextcloud and ownCloud. It mixes local Ollama models with OpenAI, Anthropic, Google, Mistral or EU providers, shows model and price on each answer, and requires human approval before mail or tickets are sent. It also ships an MCP server and client and a plugin system.
+
+- **+** Per-answer model and cost shown in chat
+- **+** Same assistant on widget, WhatsApp, email, Outlook and Nextcloud
+- **+** Mixes Ollama with OpenAI, Anthropic, Google, Mistral and EU providers
+- **+** Apache-2.0 self-hosted edition, said to be the same software as the cloud
+- **−** Multi-container stack needing 8 GB RAM; first start takes 5-15 minutes
+- **−** README says a plain chat window is faster with Open WebUI or LibreChat
+- **−** Desktop app has no installer yet; must be built from source
+- **−** Hosted version needs a paid plan or invitation code
+
+<sub>RAM ≥ 8 GB · GPU optional · Compose · Needs Docker Compose v2, MariaDB VECTOR or Qdrant, Redis, Ollama (optional) · Models: Ollama, OpenAI, Anthropic, Google, Mistral · port 5173 · [Repo](https://github.com/metadist/synaplan) · [▶️ Demo ↗](https://web.synaplan.com/) · [📖 Docs ↗](https://docs.synaplan.com/) · [🌐 Site ↗](https://www.synaplan.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/synaplan/)</sub>
 
 <a name="ollama-gui"></a>
 ### #&#8288;20 [ollama-gui](https://github.com/helgesverre/ollama-gui) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (11) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Dec 2026</sub>
@@ -382,7 +382,7 @@ DEEIX Chat is a Go backend serving a static Next.js chat UI and admin console fr
 <sub>no GPU · Docker + Compose · Needs PostgreSQL + pgvector (optional), Redis (optional), S3-compatible storage (optional), Apache Tika / Docling / OCR (optional) · Models: OpenAI, Anthropic, Google/Gemini, xAI, OpenRouter · port 8080 · [Repo](https://github.com/deeix-ai/deeix-chat) · [📖 Docs ↗](https://deeix.com/docs/deeix-chat/quickstart) · [🌐 Site ↗](https://deeix.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deeix-chat/)</sub>
 
 <a name="generative-ai-use-cases"></a>
-### #&#8288;22 [generative-ai-use-cases](https://github.com/aws-samples/generative-ai-use-cases) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT-0 · Dec 2026</sub>
+### #&#8288;22 [generative-ai-use-cases](https://github.com/aws-samples/generative-ai-use-cases) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: fair (77) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT-0 · Dec 2026</sub>
 
 **AWS CDK web app with business generative AI use cases on Amazon Bedrock.**
 
@@ -471,7 +471,7 @@ Bedrock Chat is a React and FastAPI chat application deployed to your AWS accoun
 <sub>no GPU · Needs AWS account, Amazon Bedrock, Amazon Cognito, DynamoDB, Lambda and API Gateway, CloudFront and S3, OpenSearch Serverless, Bedrock Knowledge Bases · Models: Claude, Amazon Nova, Mistral, DeepSeek R1, Meta Llama · [Repo](https://github.com/aws-samples/bedrock-chat) · [📖 Docs ↗](https://github.com/aws-samples/bedrock-chat/blob/v3/docs/ADMINISTRATOR.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/bedrock-chat/)</sub>
 
 <a name="sourceweft"></a>
-### #&#8288;27 [sourceweft](https://github.com/sourceweft/sourceweft) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 777 · custom license · Dec 2026</sub>
+### #&#8288;27 [sourceweft](https://github.com/sourceweft/sourceweft) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 779 · custom license · Dec 2026</sub>
 
 **Self-hosted AI workspace with sub-agents, cited knowledge sources and MCP tools.**
 
@@ -704,7 +704,7 @@ A Python Discord bot that routes slash commands to official provider APIs (OpenA
 <sub>no GPU · Docker + Compose · Needs Discord bot token, Python 3.12-3.14, SQLite, Docker (optional), Node.js 22+ (tests only) · Models: OpenAI, Anthropic Claude, Google Gemini, xAI Grok, DeepSeek · [Repo](https://github.com/zero6992/chatgpt-discord-bot) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/chatgpt-discord-bot/)</sub>
 
 <a name="gpt-academic"></a>
-### #&#8288;40 [gpt_academic](https://github.com/binary-husky/gpt_academic) <sub>score [38](../README.md#-how-we-rank "Score 38/100. Adoption: widely used (94) · Freshness: quiet (8) · Maintenance: weak (25) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 72k · GPL-3.0 · Jan 2026</sub>
+### #&#8288;40 [gpt_academic](https://github.com/binary-husky/gpt_academic) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: widely used (94) · Freshness: quiet (8) · Maintenance: weak (29) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 72k · GPL-3.0 · Jan 2026</sub>
 
 **Gradio web UI with plugins for translating and polishing papers and code.**
 
