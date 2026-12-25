@@ -23,7 +23,7 @@ OmniRoute exposes one endpoint that routes requests from tools such as Claude Co
 <sub>no GPU · Docker + Compose · Needs provider accounts or API keys · Models: 394 providers, Claude, GPT, Gemini · [Repo](https://github.com/cheaper-inference/omniroute) · [🌐 Site ↗](https://omniroute.online) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/omniroute/)</sub>
 
 <a name="mlflow"></a>
-### 🥈 [MLflow](https://github.com/mlflow/mlflow) <sub>score [94](../README.md#-how-we-rank "Score 94/100. Adoption: widely used (92) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 30k · Apache-2.0 · Dec 2026</sub>
+### 🥈 [MLflow](https://github.com/mlflow/mlflow) <sub>score [94](../README.md#-how-we-rank "Score 94/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 30k · Apache-2.0 · Dec 2026</sub>
 
 **Tracing, evaluation and prompt registry for LLM apps, plus ML tracking.**
 
@@ -41,7 +41,7 @@ MLflow is a Python platform that records OpenTelemetry-based traces of LLM and a
 <sub>no GPU · Docker + Compose · Models: OpenAI, Anthropic, Gemini, Amazon Bedrock, Databricks · port 5000 · [Repo](https://github.com/mlflow/mlflow) · [▶️ Demo ↗](https://demo.mlflow.org/) · [📖 Docs ↗](https://mlflow.org/docs/latest) · [🌐 Site ↗](https://mlflow.org/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mlflow/)</sub>
 
 <a name="opik"></a>
-### 🥉 [Opik](https://github.com/comet-ml/opik) <sub>score [93](../README.md#-how-we-rank "Score 93/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 24k · Apache-2.0 · Dec 2026</sub>
+### 🥉 [Opik](https://github.com/comet-ml/opik) <sub>score [93](../README.md#-how-we-rank "Score 93/100. Adoption: widely used (90) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 24k · Apache-2.0 · Dec 2026</sub>
 
 **LLM tracing, evaluation and prompt management platform for agents and LLM apps.**
 
@@ -149,7 +149,7 @@ Langfuse ingests OpenTelemetry traces from LLM apps and agents and shows them ne
 <sub>no GPU · Compose · Compose runs ClickHouse, MinIO, Redis, PostgreSQL · Models: OpenAI, Anthropic, Amazon Bedrock, Ollama, LiteLLM (100+ LLMs) · [Repo](https://github.com/langfuse/langfuse) · [▶️ Demo ↗](https://langfuse.com/docs/demo) · [📖 Docs ↗](https://langfuse.com/docs) · [🌐 Site ↗](https://langfuse.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/langfuse/)</sub>
 
 <a name="phoenix"></a>
-### #&#8288;9 [arize-ai/phoenix](https://github.com/arize-ai/phoenix) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · custom license · Dec 2026</sub>
+### #&#8288;9 [arize-ai/phoenix](https://github.com/arize-ai/phoenix) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · custom license · Dec 2026</sub>
 
 **LLM tracing, evals, datasets and prompt playground on OpenTelemetry.**
 
@@ -167,7 +167,7 @@ Arize Phoenix is a self-hosted observability server for LLM apps. It collects Op
 <sub>no GPU · Docker + Compose · Compose runs PostgreSQL · Models: OpenAI, Anthropic, Google GenAI, AWS Bedrock, OpenRouter · [Repo](https://github.com/arize-ai/phoenix) · [📖 Docs ↗](https://arize.com/docs/phoenix/) · [🌐 Site ↗](https://phoenix.arize.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/phoenix/)</sub>
 
 <a name="promptfoo"></a>
-### #&#8288;10 [promptfoo](https://github.com/promptfoo/promptfoo) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (92) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 29k · MIT · Dec 2026</sub>
+### #&#8288;10 [promptfoo](https://github.com/promptfoo/promptfoo) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (92) · Freshness: active (100) · Maintenance: healthy (80) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 29k · MIT · Dec 2026</sub>
 
 **CLI and library for evaluating and red-teaming LLM apps.**
 
@@ -203,7 +203,7 @@ Experiential is a pip-installed gateway that exposes hosted, BYOK and local mode
 <sub>Needs Python, Node.js 22.19+ (for exp code), Tinker (for model fine-tuning) · Models: OpenAI, Anthropic, Gemini, Azure, Bedrock · port 8000 · [Repo](https://github.com/experientiallabs/experiential) · [📖 Docs ↗](https://platform.experientiallabs.ai/docs) · [🌐 Site ↗](https://platform.experientiallabs.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/experiential/)</sub>
 
 <a name="treg"></a>
-### #&#8288;12 [treg](https://github.com/superdesigndev/treg) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · custom license · Dec 2026</sub>
+### #&#8288;12 [treg](https://github.com/superdesigndev/treg) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · custom license · Dec 2026</sub>
 
 **Tool registry proxy giving agents one token for a priced API catalog.**
 
@@ -257,7 +257,7 @@ ClawRouter runs a local proxy on port 8402 with an OpenAI-compatible endpoint. I
 <sub>no GPU · Needs Node.js, BlockRun gateway (blockrun.ai), USDC wallet (Solana or Base) or BlockRun API key · Models: OpenAI, Anthropic, Google, xAI, DeepSeek · port 8402 · [Repo](https://github.com/blockrunai/clawrouter) · [🌐 Site ↗](https://blockrun.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/clawrouter/)</sub>
 
 <a name="axonhub"></a>
-### #&#8288;15 [axonhub](https://github.com/looplj/axonhub) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.6k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;15 [axonhub](https://github.com/looplj/axonhub) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.6k · Apache-2.0 · Dec 2026</sub>
 
 **LLM gateway that translates between OpenAI, Anthropic and Gemini APIs.**
 
@@ -275,7 +275,7 @@ AxonHub is a Go gateway that accepts requests in OpenAI, Anthropic or Gemini for
 <sub>no GPU · Docker + Compose · Compose runs PostgreSQL · Models: OpenAI, Anthropic, Gemini, DeepSeek, Zhipu · port 8090 · [Repo](https://github.com/looplj/axonhub) · [▶️ Demo ↗](https://axonhub.reveric.app) · [📖 Docs ↗](https://deepwiki.com/looplj/axonhub) · [🌐 Site ↗](https://github.com/looplj/axonhub) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/axonhub/)</sub>
 
 <a name="ragas"></a>
-### #&#8288;16 [ragas](https://github.com/vibrantlabsai/ragas) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;16 [ragas](https://github.com/vibrantlabsai/ragas) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (86) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · Apache-2.0 · Nov 2026</sub>
 
 **Python library for scoring LLM and RAG application outputs with metrics.**
 
@@ -293,7 +293,7 @@ Ragas is a Python package for evaluating LLM applications. It ships pre-built an
 <sub>no GPU · Needs LLM provider API (OpenAI in example) · Models: OpenAI, LangChain · [Repo](https://github.com/vibrantlabsai/ragas) · [📖 Docs ↗](https://docs.ragas.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ragas/)</sub>
 
 <a name="bifrost"></a>
-### #&#8288;17 [Bifrost](https://github.com/maximhq/bifrost) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;17 [Bifrost](https://github.com/maximhq/bifrost) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (80) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · Apache-2.0 · Dec 2026</sub>
 
 **Go AI gateway with web UI, fallbacks, budgets and semantic caching.**
 
@@ -328,26 +328,8 @@ OpenLLMetry is a set of OpenTelemetry extensions that trace calls to LLM provide
 
 <sub>no GPU · Needs OpenTelemetry-compatible backend · Models: OpenAI, Azure OpenAI, Anthropic, AWS Bedrock, Google Gemini · [Repo](https://github.com/traceloop/openllmetry) · [📖 Docs ↗](https://traceloop.com/docs/openllmetry/introduction) · [🌐 Site ↗](https://www.traceloop.com/openllmetry) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openllmetry/)</sub>
 
-<a name="agenta"></a>
-### #&#8288;19 [Agenta](https://github.com/agenta-ai/agenta) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (58) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.0k · custom license · Dec 2026</sub>
-
-**Shared team workspace for building and running chat-built agents.**
-
-Agenta is a multi-user workspace where agents are built by chatting, then shared with a team and reached from the web app, Slack, Telegram or WhatsApp Business. Agents run in per-session sandboxes with a browser and file system, can be scheduled or triggered by events in connected apps, and every run is traced with cost tracking. Integrations come through MCP or Composio (1,000+ apps), and models can be hosted APIs or Ollama.
-
-- **+** Multi-user with roles, shared agents and chat sessions
-- **+** Per-agent tool permissions; each session runs in its own sandbox
-- **+** Every run is traced and cost-tracked, with agent versions visible
-- **+** Reachable from Slack, Telegram and WhatsApp Business; supports Ollama models
-- **−** Supports only Claude Code, Pi and Codex as agent harnesses today
-- **−** Not a visual workflow builder; agents decide their own steps
-- **−** No Docker or compose files detected in the repository
-- **−** License detected as NOASSERTION while the README badge says MIT
-
-<sub>Needs Composio (optional, for 1,000+ app integrations), Ollama (optional, for self-hosted models) · Models: Hosted model APIs, Ollama, Claude subscription, ChatGPT subscription · [Repo](https://github.com/agenta-ai/agenta) · [▶️ Demo ↗](https://cloud.agenta.ai) · [📖 Docs ↗](https://agenta.ai/docs/) · [🌐 Site ↗](https://agenta.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agenta/)</sub>
-
 <a name="harbor"></a>
-### #&#8288;20 [harbor-framework/harbor](https://github.com/harbor-framework/harbor) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: fair (74) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.4k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;19 [harbor-framework/harbor](https://github.com/harbor-framework/harbor) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: fair (74) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.4k · Apache-2.0 · Dec 2026</sub>
 
 **Evaluation harness for running agents and models against container-based benchmarks.**
 
@@ -364,25 +346,8 @@ Harbor is a Python CLI from the Terminal-Bench team that runs agents such as Cla
 
 <sub>no GPU · Needs Docker, Daytona, Modal · Models: Provider/model strings via --model, e.g. anthropic/... · [Repo](https://github.com/harbor-framework/harbor) · [📖 Docs ↗](https://harborframework.com/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/harbor/)</sub>
 
-<a name="higress"></a>
-### #&#8288;21 [Higress](https://github.com/higress-group/higress) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · Apache-2.0 · Dec 2026</sub>
-
-**Istio and Envoy API gateway with LLM proxying and MCP server hosting.**
-
-Higress is a cloud-native API gateway built on Istio and Envoy, extended through Wasm plugins written in Go, Rust or JS. For AI use it proxies many LLM providers behind a unified protocol with token rate limiting, caching, load balancing and observability. It can also host remote MCP servers, including ones converted from OpenAPI specs, and doubles as a Kubernetes ingress controller.
-
-- **+** Wasm plugins in Go/Rust/JS with hot updates, no connection drops on config change
-- **+** Streams request and response bodies, including SSE, for LLM traffic
-- **+** Hosts MCP servers with auth, rate limiting and audit logs; OpenAPI-to-MCP conversion
-- **+** Also a Kubernetes ingress and Gateway API implementation; one-command Docker start
-- **−** Heavier to operate than a lightweight LLM proxy; Istio/Envoy concepts apply
-- **−** Default images are pulled from Alibaba Cloud registries; mirrors needed in some regions
-- **−** Plugin hub and much of the documentation are hosted on higress.cn
-
-<sub>no GPU · Docker · Needs Docker or Kubernetes · Models: multiple domestic and international LLM providers via ai-proxy plugin · port 8001 · [Repo](https://github.com/higress-group/higress) · [▶️ Demo ↗](https://demo.higress.io/) · [📖 Docs ↗](https://higress.cn/en/docs/latest/overview/what-is-higress/) · [🌐 Site ↗](https://higress.ai/en/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/higress/)</sub>
-
 <a name="semantic-router"></a>
-### #&#8288;22 [vllm-project/semantic-router](https://github.com/vllm-project/semantic-router) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.9k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;20 [vllm-project/semantic-router](https://github.com/vllm-project/semantic-router) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.9k · Apache-2.0 · Dec 2026</sub>
 
 **Policy-driven router that selects or combines models behind one API endpoint.**
 
@@ -399,8 +364,43 @@ vLLM Semantic Router sits between an agent harness and several configured model 
 
 <sub>Docker · Models: local, private and cloud backends · [Repo](https://github.com/vllm-project/semantic-router) · [📖 Docs ↗](https://vllm-sr.ai/docs/intro/) · [🌐 Site ↗](https://vllm-sr.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/semantic-router/)</sub>
 
+<a name="agenta"></a>
+### #&#8288;21 [Agenta](https://github.com/agenta-ai/agenta) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: popular (58) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.0k · custom license · Dec 2026</sub>
+
+**Shared team workspace for building and running chat-built agents.**
+
+Agenta is a multi-user workspace where agents are built by chatting, then shared with a team and reached from the web app, Slack, Telegram or WhatsApp Business. Agents run in per-session sandboxes with a browser and file system, can be scheduled or triggered by events in connected apps, and every run is traced with cost tracking. Integrations come through MCP or Composio (1,000+ apps), and models can be hosted APIs or Ollama.
+
+- **+** Multi-user with roles, shared agents and chat sessions
+- **+** Per-agent tool permissions; each session runs in its own sandbox
+- **+** Every run is traced and cost-tracked, with agent versions visible
+- **+** Reachable from Slack, Telegram and WhatsApp Business; supports Ollama models
+- **−** Supports only Claude Code, Pi and Codex as agent harnesses today
+- **−** Not a visual workflow builder; agents decide their own steps
+- **−** No Docker or compose files detected in the repository
+- **−** License detected as NOASSERTION while the README badge says MIT
+
+<sub>Needs Composio (optional, for 1,000+ app integrations), Ollama (optional, for self-hosted models) · Models: Hosted model APIs, Ollama, Claude subscription, ChatGPT subscription · [Repo](https://github.com/agenta-ai/agenta) · [▶️ Demo ↗](https://cloud.agenta.ai) · [📖 Docs ↗](https://agenta.ai/docs/) · [🌐 Site ↗](https://agenta.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agenta/)</sub>
+
+<a name="higress"></a>
+### #&#8288;22 [Higress](https://github.com/higress-group/higress) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · Apache-2.0 · Dec 2026</sub>
+
+**Istio and Envoy API gateway with LLM proxying and MCP server hosting.**
+
+Higress is a cloud-native API gateway built on Istio and Envoy, extended through Wasm plugins written in Go, Rust or JS. For AI use it proxies many LLM providers behind a unified protocol with token rate limiting, caching, load balancing and observability. It can also host remote MCP servers, including ones converted from OpenAPI specs, and doubles as a Kubernetes ingress controller.
+
+- **+** Wasm plugins in Go/Rust/JS with hot updates, no connection drops on config change
+- **+** Streams request and response bodies, including SSE, for LLM traffic
+- **+** Hosts MCP servers with auth, rate limiting and audit logs; OpenAPI-to-MCP conversion
+- **+** Also a Kubernetes ingress and Gateway API implementation; one-command Docker start
+- **−** Heavier to operate than a lightweight LLM proxy; Istio/Envoy concepts apply
+- **−** Default images are pulled from Alibaba Cloud registries; mirrors needed in some regions
+- **−** Plugin hub and much of the documentation are hosted on higress.cn
+
+<sub>no GPU · Docker · Needs Docker or Kubernetes · Models: multiple domestic and international LLM providers via ai-proxy plugin · port 8001 · [Repo](https://github.com/higress-group/higress) · [▶️ Demo ↗](https://demo.higress.io/) · [📖 Docs ↗](https://higress.cn/en/docs/latest/overview/what-is-higress/) · [🌐 Site ↗](https://higress.ai/en/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/higress/)</sub>
+
 <a name="langwatch"></a>
-### #&#8288;23 [LangWatch](https://github.com/langwatch/langwatch) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.1k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;23 [LangWatch](https://github.com/langwatch/langwatch) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (61) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.1k · Apache-2.0 · Dec 2026</sub>
 
 **Tracing, evals, prompt management and an LLM gateway for AI apps and coding agents.**
 
@@ -418,7 +418,7 @@ LangWatch traces LLM calls and runs evaluations, agent simulation tests and prom
 <sub>no GPU · Needs Node.js 24+ · Models: OpenAI, Anthropic, Azure OpenAI, Vertex AI, Bedrock · [Repo](https://github.com/langwatch/langwatch) · [📖 Docs ↗](https://langwatch.ai/docs/introduction) · [🌐 Site ↗](https://langwatch.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/langwatch/)</sub>
 
 <a name="tokscale"></a>
-### #&#8288;24 [tokscale](https://github.com/junhoyeo/tokscale) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.1k · MIT · Dec 2026</sub>
+### #&#8288;24 [tokscale](https://github.com/junhoyeo/tokscale) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.1k · MIT · Dec 2026</sub>
 
 **CLI and dashboard that tallies token usage and cost across AI coding agents.**
 
@@ -541,43 +541,8 @@ ContextForge is a Python gateway that registers MCP servers, A2A agents, and RES
 
 <sub>no GPU · Docker + Compose · Needs Python 3.11+, PostgreSQL, Redis, Nginx, Docker or Podman, Kubernetes (optional) · port 4444 · [Repo](https://github.com/ibm/mcp-context-forge) · [📖 Docs ↗](https://ibm.github.io/mcp-context-forge/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mcp-context-forge/)</sub>
 
-<a name="latitude-llm"></a>
-### #&#8288;31 [Latitude](https://github.com/latitude-dev/latitude-llm) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.8k · MIT · Dec 2026</sub>
-
-**Agent observability that groups failures and dispatches coding agents to fix them.**
-
-Captures traces, sessions and tool calls via a one-line SDK (TypeScript, Python) or OpenTelemetry, groups failing traces into tracked signals, then dispatches Claude Code or Cursor with those traces to open a fix PR and replays fixes against regression datasets. The UI is also reachable from an MCP server and CLI; self-hosts from Docker Hub images via Compose or Helm. For teams operating agents in production.
-
-- **+** Signals auto-group failing traces with status, size and trend
-- **+** Agent Dispatch sends sample traces to Claude Code or Cursor via Linear or webhooks
-- **+** Regression datasets replay fixes against the real failing traces
-- **+** MIT license; Compose and Helm paths plus Railway one-click
-- **−** README quickstart targets the cloud; self-host steps are in external docs
-- **−** Automatic fixing depends on third-party coding agents and their subscriptions
-- **−** Claude Code session capture is a separate telemetry package
-
-<sub>no GPU · Docker + Compose · Compose runs PostgreSQL, ClickHouse, Redis · Models: OpenAI, Anthropic, Bedrock, Vercel AI SDK and LangChain apps, any OpenTelemetry source · [Repo](https://github.com/latitude-dev/latitude-llm) · [📖 Docs ↗](https://docs.latitude.so) · [🌐 Site ↗](https://latitude.so) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/latitude-llm/)</sub>
-
-<a name="switchyard"></a>
-### #&#8288;32 [switchyard](https://github.com/nvidia-nemo/switchyard) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: known (48) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · Apache-2.0 · Dec 2026</sub>
-
-**Rust library that routes each agent request to an efficient or capable model.**
-
-Switchyard is a Rust routing library (libsy) that decides which model handles each agent request, mixing efficient and more capable models to trade off task success, cost and latency. Algorithms include Auto (a Stage preset), Task (LLM classifier), Execution (tool-activity signals) and Composite. It embeds in your gateway or harness, with integrations for Agent Router (Envoy), LiteLLM, NeMo Relay and OpenRouter, plus Python and TypeScript bindings.
-
-- **+** Routing can change mid-run using recent tool activity, not only the first prompt
-- **+** You keep model clients and credentials; the library only returns the routing decision
-- **+** Several algorithms: Auto, Task, Execution, Composite, escalation, advisor, sub-agent, random
-- **+** Integrations for Agent Router, LiteLLM, NeMo Relay, OpenRouter; Python and TypeScript bindings
-- **−** Pre-1.0: libsy is Beta and its API will change before v1.0
-- **−** Standalone server is demo-only, not a supported production path
-- **−** LiteLLM integration is experimental and cannot serve classifier or escalation algorithms
-- **−** Cheaper calls may not mean cheaper completed tasks; needs your own evaluation
-
-<sub>Docker · Needs Rust toolchain, Python 3 (NeMo Relay plugin source build) · Models: OpenAI-compatible APIs, Anthropic-compatible APIs · [Repo](https://github.com/nvidia-nemo/switchyard) · [📖 Docs ↗](https://nvidia-nemo.github.io/Switchyard/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/switchyard/)</sub>
-
 <a name="future-agi"></a>
-### #&#8288;33 [Future AGI](https://github.com/future-agi/future-agi) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.7k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;31 [Future AGI](https://github.com/future-agi/future-agi) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (59) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.1k · Apache-2.0 · Dec 2026</sub>
 
 **Evaluation, tracing, simulation and gateway platform for LLM agents.**
 
@@ -594,8 +559,25 @@ Future AGI is a self-hostable platform that traces agents over OpenTelemetry, sc
 
 <sub>RAM ≥ 4 GB · no GPU · Docker + Compose · Needs Docker Compose v2.24+, PostgreSQL, ClickHouse, Redis, Temporal · Models: OpenAI-compatible HTTP, 100+ providers via gateway · port 3000 · [Repo](https://github.com/future-agi/future-agi) · [▶️ Demo ↗](https://www.youtube.com/watch?v=6keOTAOUUWI) · [📖 Docs ↗](https://docs.futureagi.com) · [🌐 Site ↗](https://futureagi.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/future-agi/)</sub>
 
+<a name="latitude-llm"></a>
+### #&#8288;32 [Latitude](https://github.com/latitude-dev/latitude-llm) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.8k · MIT · Dec 2026</sub>
+
+**Agent observability that groups failures and dispatches coding agents to fix them.**
+
+Captures traces, sessions and tool calls via a one-line SDK (TypeScript, Python) or OpenTelemetry, groups failing traces into tracked signals, then dispatches Claude Code or Cursor with those traces to open a fix PR and replays fixes against regression datasets. The UI is also reachable from an MCP server and CLI; self-hosts from Docker Hub images via Compose or Helm. For teams operating agents in production.
+
+- **+** Signals auto-group failing traces with status, size and trend
+- **+** Agent Dispatch sends sample traces to Claude Code or Cursor via Linear or webhooks
+- **+** Regression datasets replay fixes against the real failing traces
+- **+** MIT license; Compose and Helm paths plus Railway one-click
+- **−** README quickstart targets the cloud; self-host steps are in external docs
+- **−** Automatic fixing depends on third-party coding agents and their subscriptions
+- **−** Claude Code session capture is a separate telemetry package
+
+<sub>no GPU · Docker + Compose · Compose runs PostgreSQL, ClickHouse, Redis · Models: OpenAI, Anthropic, Bedrock, Vercel AI SDK and LangChain apps, any OpenTelemetry source · [Repo](https://github.com/latitude-dev/latitude-llm) · [📖 Docs ↗](https://docs.latitude.so) · [🌐 Site ↗](https://latitude.so) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/latitude-llm/)</sub>
+
 <a name="optillm"></a>
-### #&#8288;34 [optillm](https://github.com/algorithmicsuperintelligence/optillm) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;33 [optillm](https://github.com/algorithmicsuperintelligence/optillm) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · Apache-2.0 · Dec 2026</sub>
 
 **OpenAI-compatible proxy that applies inference-time reasoning techniques to any LLM.**
 
@@ -612,8 +594,26 @@ OptiLLM is a Python proxy that exposes an OpenAI-compatible chat completions end
 
 <sub>GPU optional · Docker + Compose · Needs OpenAI-compatible API or LiteLLM provider, spaCy (privacy plugin), Selenium and Chrome (web_search plugin) · Models: OpenAI, Azure OpenAI, Cerebras, Anthropic, Google Gemini · port 8000 · [Repo](https://github.com/algorithmicsuperintelligence/optillm) · [▶️ Demo ↗](https://huggingface.co/spaces/codelion/optillm) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/optillm/)</sub>
 
+<a name="switchyard"></a>
+### #&#8288;34 [switchyard](https://github.com/nvidia-nemo/switchyard) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: known (48) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · Apache-2.0 · Dec 2026</sub>
+
+**Rust library that routes each agent request to an efficient or capable model.**
+
+Switchyard is a Rust routing library (libsy) that decides which model handles each agent request, mixing efficient and more capable models to trade off task success, cost and latency. Algorithms include Auto (a Stage preset), Task (LLM classifier), Execution (tool-activity signals) and Composite. It embeds in your gateway or harness, with integrations for Agent Router (Envoy), LiteLLM, NeMo Relay and OpenRouter, plus Python and TypeScript bindings.
+
+- **+** Routing can change mid-run using recent tool activity, not only the first prompt
+- **+** You keep model clients and credentials; the library only returns the routing decision
+- **+** Several algorithms: Auto, Task, Execution, Composite, escalation, advisor, sub-agent, random
+- **+** Integrations for Agent Router, LiteLLM, NeMo Relay, OpenRouter; Python and TypeScript bindings
+- **−** Pre-1.0: libsy is Beta and its API will change before v1.0
+- **−** Standalone server is demo-only, not a supported production path
+- **−** LiteLLM integration is experimental and cannot serve classifier or escalation algorithms
+- **−** Cheaper calls may not mean cheaper completed tasks; needs your own evaluation
+
+<sub>Docker · Needs Rust toolchain, Python 3 (NeMo Relay plugin source build) · Models: OpenAI-compatible APIs, Anthropic-compatible APIs · [Repo](https://github.com/nvidia-nemo/switchyard) · [📖 Docs ↗](https://nvidia-nemo.github.io/Switchyard/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/switchyard/)</sub>
+
 <a name="inspect-ai"></a>
-### #&#8288;35 [inspect_ai](https://github.com/ukgovernmentbeis/inspect_ai) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: known (44) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · MIT · Dec 2026</sub>
+### #&#8288;35 [inspect_ai](https://github.com/ukgovernmentbeis/inspect_ai) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: known (45) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · MIT · Dec 2026</sub>
 
 **Python framework for running and scoring LLM evaluations.**
 
@@ -629,23 +629,23 @@ Inspect is an evaluation framework from the UK AI Security Institute. It provide
 
 <sub>Needs uv (for development) · [Repo](https://github.com/ukgovernmentbeis/inspect_ai) · [📖 Docs ↗](https://inspect.aisi.org.uk/) · [🌐 Site ↗](https://inspect.aisi.org.uk/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/inspect-ai/)</sub>
 
-<a name="inferencex"></a>
-### #&#8288;36 [inferencex](https://github.com/semianalysisai/inferencex) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: niche (28) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · Apache-2.0 · Dec 2026</sub>
+<a name="openlit"></a>
+### #&#8288;36 [OpenLIT](https://github.com/openlit/openlit) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: known (40) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · Apache-2.0 · Dec 2026</sub>
 
-**Continuous inference benchmarks across GPUs and serving frameworks, with public dashboard.**
+**OpenTelemetry tracing, evals and cost tracking for LLM apps and coding agents.**
 
-InferenceX runs automated, repeated benchmarks of open-source inference stacks (SGLang, vLLM, TensorRT-LLM) on NVIDIA, AMD and TPU hardware, so results track software releases instead of going stale. The repo holds end-to-end serving benchmarks, the AgentX long-context multi-turn benchmark, plus experimental collective, kernel, microbenchmark, power-model and video-generation suites. Results are published on a separate open-source dashboard.
+OpenLIT is a self-hosted observability platform that receives OpenTelemetry traces and metrics from LLM apps and stores them in ClickHouse. Python and TypeScript SDKs auto-instrument 70+ providers, frameworks and vector databases, and a CLI adds tracing for Claude Code, Cursor, Codex and OpenCode. It also includes LLM-as-a-judge evals, SDK guardrails, a versioned Prompt Hub, a Vault for API keys, and GPU monitoring.
 
-- **+** Covers many SKUs: H100/H200, B200/B300, GB200/GB300 NVL72, MI300X to MI355X, TPUv7x
-- **+** Benchmarks rerun continuously, with new models added on release day per the news log
-- **+** Apache-2.0, with an open-source dashboard in a separate repo
-- **+** Includes AgentX, an open long-context multi-turn benchmark, and a standalone harness to test your own server
-- **−** Not a tool for serving models; it measures other engines
-- **−** Official results need the SemiAnalysis repo and their hardware; forks are labelled unofficial
-- **−** Collective, operator, microbenchmark suites are marked experimental beta
-- **−** Full runs rely on CI and Slurm clusters with datacenter GPUs
+- **+** Follows OpenTelemetry GenAI conventions, so telemetry can also go to Datadog, Grafana or Honeycomb
+- **+** One openlit.init() call auto-instruments 70+ providers, frameworks and vector databases
+- **+** Traces coding agents (Claude Code, Cursor, Codex, OpenCode) through a CLI installer
+- **+** Bundles evals, guardrails, Prompt Hub, Vault and GPU monitoring (NVIDIA, AMD, Intel)
+- **−** Needs a ClickHouse backend plus the dashboard service, so it is more than a library to run
+- **−** Guardrails run in the SDK, not as a network gateway or proxy
+- **−** Does not route or cache LLM requests, so it does not replace a gateway
+- **−** CLI install is a curl-piped shell script
 
-<sub>GPU required · Needs SGLang, vLLM, TensorRT-LLM, Slurm · Models: DeepSeek V4, Kimi K3, Qwen3.5, GLM5, MiniMax M3 · [Repo](https://github.com/semianalysisai/inferencex) · [▶️ Demo ↗](https://inferencex.semianalysis.com/) · [📖 Docs ↗](https://deepwiki.com/SemiAnalysisAI/InferenceX) · [🌐 Site ↗](https://inferencex.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/inferencex/)</sub>
+<sub>no GPU · Compose · Needs ClickHouse, Docker Compose · Models: OpenAI, Anthropic, Ollama, vLLM, Amazon Bedrock · port 3000 · [Repo](https://github.com/openlit/openlit) · [📖 Docs ↗](https://docs.openlit.io/latest/overview) · [🌐 Site ↗](https://openlit.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openlit/)</sub>
 
 <a name="agentgateway"></a>
 ### #&#8288;37 [agentgateway](https://github.com/agentgateway/agentgateway) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.0k · Apache-2.0 · Dec 2026</sub>
@@ -701,8 +701,26 @@ EvalScope is a Python CLI and library from the ModelScope community that runs be
 
 <sub>GPU optional · Needs Docker or E2B (agent/code benchmarks), OpenCompass, VLMEvalKit, RAGEval (optional backends) · Models: OpenAI-compatible API, Anthropic API, LLM, VLM, Embedding · [Repo](https://github.com/modelscope/evalscope) · [📖 Docs ↗](https://evalscope.readthedocs.io/en/latest/) · [🌐 Site ↗](https://modelscope.github.io/evalscope/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/evalscope/)</sub>
 
+<a name="inferencex"></a>
+### #&#8288;40 [inferencex](https://github.com/semianalysisai/inferencex) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: niche (28) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · Apache-2.0 · Dec 2026</sub>
+
+**Continuous inference benchmarks across GPUs and serving frameworks, with public dashboard.**
+
+InferenceX runs automated, repeated benchmarks of open-source inference stacks (SGLang, vLLM, TensorRT-LLM) on NVIDIA, AMD and TPU hardware, so results track software releases instead of going stale. The repo holds end-to-end serving benchmarks, the AgentX long-context multi-turn benchmark, plus experimental collective, kernel, microbenchmark, power-model and video-generation suites. Results are published on a separate open-source dashboard.
+
+- **+** Covers many SKUs: H100/H200, B200/B300, GB200/GB300 NVL72, MI300X to MI355X, TPUv7x
+- **+** Benchmarks rerun continuously, with new models added on release day per the news log
+- **+** Apache-2.0, with an open-source dashboard in a separate repo
+- **+** Includes AgentX, an open long-context multi-turn benchmark, and a standalone harness to test your own server
+- **−** Not a tool for serving models; it measures other engines
+- **−** Official results need the SemiAnalysis repo and their hardware; forks are labelled unofficial
+- **−** Collective, operator, microbenchmark suites are marked experimental beta
+- **−** Full runs rely on CI and Slurm clusters with datacenter GPUs
+
+<sub>GPU required · Needs SGLang, vLLM, TensorRT-LLM, Slurm · Models: DeepSeek V4, Kimi K3, Qwen3.5, GLM5, MiniMax M3 · [Repo](https://github.com/semianalysisai/inferencex) · [▶️ Demo ↗](https://inferencex.semianalysis.com/) · [📖 Docs ↗](https://deepwiki.com/SemiAnalysisAI/InferenceX) · [🌐 Site ↗](https://inferencex.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/inferencex/)</sub>
+
 <a name="router"></a>
-### #&#8288;40 [weave-os/router](https://github.com/weave-os/router) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: fair (53) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.5k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;41 [weave-os/router](https://github.com/weave-os/router) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: fair (53) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.5k · Apache-2.0 · Dec 2026</sub>
 
 **Proxy that picks a model per request across Anthropic, OpenAI and Gemini APIs.**
 
@@ -718,24 +736,6 @@ Weave Router is a Go proxy that chooses a model for each request using an embedd
 - **−** Multi-replica deployments additionally need Pub/Sub for cache invalidation
 
 <sub>no GPU · Docker + Compose · Needs Docker, Postgres, Go 1.26+, Node 18+ (installer), Provider API key, Pub/Sub (multi-replica) · Models: Anthropic, OpenAI, Gemini, OpenRouter, OpenAI-compatible endpoints · port 8080 · [Repo](https://github.com/weave-os/router) · [📖 Docs ↗](https://github.com/weave-os/router/blob/main/docs/README.md) · [🌐 Site ↗](https://weaveos.com/router/quickstart) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/router/)</sub>
-
-<a name="openlit"></a>
-### #&#8288;41 [OpenLIT](https://github.com/openlit/openlit) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: known (39) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · Apache-2.0 · Dec 2026</sub>
-
-**OpenTelemetry tracing, evals and cost tracking for LLM apps and coding agents.**
-
-OpenLIT is a self-hosted observability platform that receives OpenTelemetry traces and metrics from LLM apps and stores them in ClickHouse. Python and TypeScript SDKs auto-instrument 70+ providers, frameworks and vector databases, and a CLI adds tracing for Claude Code, Cursor, Codex and OpenCode. It also includes LLM-as-a-judge evals, SDK guardrails, a versioned Prompt Hub, a Vault for API keys, and GPU monitoring.
-
-- **+** Follows OpenTelemetry GenAI conventions, so telemetry can also go to Datadog, Grafana or Honeycomb
-- **+** One openlit.init() call auto-instruments 70+ providers, frameworks and vector databases
-- **+** Traces coding agents (Claude Code, Cursor, Codex, OpenCode) through a CLI installer
-- **+** Bundles evals, guardrails, Prompt Hub, Vault and GPU monitoring (NVIDIA, AMD, Intel)
-- **−** Needs a ClickHouse backend plus the dashboard service, so it is more than a library to run
-- **−** Guardrails run in the SDK, not as a network gateway or proxy
-- **−** Does not route or cache LLM requests, so it does not replace a gateway
-- **−** CLI install is a curl-piped shell script
-
-<sub>no GPU · Compose · Needs ClickHouse, Docker Compose · Models: OpenAI, Anthropic, Ollama, vLLM, Amazon Bedrock · port 3000 · [Repo](https://github.com/openlit/openlit) · [📖 Docs ↗](https://docs.openlit.io/latest/overview) · [🌐 Site ↗](https://openlit.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openlit/)</sub>
 
 <a name="deepeval"></a>
 ### #&#8288;42 [deepeval](https://github.com/confident-ai/deepeval) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: fair (58) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 20k · Apache-2.0 · Dec 2026</sub>
@@ -810,7 +810,7 @@ DashClaw scores each agent tool call against policies and returns allow, warn, a
 <sub>no GPU · Docker + Compose · Needs Postgres (Docker or embedded), Node 20+ · port 3000 · [Repo](https://github.com/ucsandman/dashclaw) · [▶️ Demo ↗](https://www.dashclaw.io/demo) · [📖 Docs ↗](https://dashclaw.io/docs) · [🌐 Site ↗](https://dashclaw.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/dashclaw/)</sub>
 
 <a name="lmnr"></a>
-### #&#8288;46 [Laminar](https://github.com/lmnr-ai/lmnr) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: known (43) · Freshness: active (100) · Maintenance: fair (69) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;46 [Laminar](https://github.com/lmnr-ai/lmnr) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: known (44) · Freshness: active (100) · Maintenance: fair (69) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · Apache-2.0 · Dec 2026</sub>
 
 **Observability platform for AI agents with tracing, evals and SQL-queryable traces.**
 
@@ -844,25 +844,8 @@ Tracekit checks each agent tool call against a policy before it runs (allow, den
 
 <sub>no GPU · Docker + Compose · Needs Python 3.9-3.13 (integrations need 3.10+), Node 18+ for TypeScript SDK · [Repo](https://github.com/cygnux-labs/tracekit) · [📖 Docs ↗](https://github.com/Cygnux-Labs/Tracekit/wiki/Deploy) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/tracekit/)</sub>
 
-<a name="openinference"></a>
-### #&#8288;48 [openinference](https://github.com/arize-ai/openinference) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: healthy (80) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Dec 2026</sub>
-
-**OpenTelemetry tracing spec and instrumentation libraries for LLM apps and agents.**
-
-OpenInference defines a specification for recording LLM calls, agents, tools, retrievers and embeddings as OpenTelemetry spans, with attributes for inputs, outputs and token counts. It ships auto-instrumentation packages for model providers and agent frameworks in Python, JavaScript, Java and Go. Traces work natively with Arize Phoenix and Arize AX, and with any OpenTelemetry-compatible backend.
-
-- **+** Built on OpenTelemetry, so traces go to any OTel-compatible backend
-- **+** Separate packages for many frameworks: LangChain, LlamaIndex, CrewAI, OpenAI Agents, DSPy, MCP
-- **+** Published spec and schema registry keep traces consistent across languages
-- **+** Covers Python, JavaScript, Java and Go
-- **−** Library only: needs a separate backend such as Phoenix to store and view traces
-- **−** One package per framework or provider, so each integration is installed separately
-- **−** Native support is centered on Arize products (Phoenix, AX)
-
-<sub>no GPU · Needs OpenTelemetry-compatible backend (e.g. Arize Phoenix) · Models: OpenAI, Anthropic, AWS Bedrock, VertexAI, Google GenAI · [Repo](https://github.com/arize-ai/openinference) · [🌐 Site ↗](https://openinf.dev/spec/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openinference/)</sub>
-
 <a name="cost-xray"></a>
-### #&#8288;49 [cost-xray](https://github.com/tigerless-labs/cost-xray) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: known (47) · Freshness: active (100) · Maintenance: fair (71) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · MIT · Dec 2026</sub>
+### #&#8288;48 [cost-xray](https://github.com/tigerless-labs/cost-xray) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: fair (71) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.2k · MIT · Dec 2026</sub>
 
 **Per-source token and cost breakdown of Claude Code and Codex API requests.**
 
@@ -878,6 +861,23 @@ cost-xray captures the real API traffic from Claude Code and Codex through a loc
 - **−** Codex capture needs a scoped local CA; installer runs via curl-pipe-bash, macOS/Linux only
 
 <sub>no GPU · Needs mitmproxy, Claude Code or Codex, systemd (optional, Linux) · Models: Claude Code (Anthropic wire), Codex (OpenAI Responses wire) · [Repo](https://github.com/tigerless-labs/cost-xray) · [🌐 Site ↗](https://tigerless.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/cost-xray/)</sub>
+
+<a name="openinference"></a>
+### #&#8288;49 [openinference](https://github.com/arize-ai/openinference) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Dec 2026</sub>
+
+**OpenTelemetry tracing spec and instrumentation libraries for LLM apps and agents.**
+
+OpenInference defines a specification for recording LLM calls, agents, tools, retrievers and embeddings as OpenTelemetry spans, with attributes for inputs, outputs and token counts. It ships auto-instrumentation packages for model providers and agent frameworks in Python, JavaScript, Java and Go. Traces work natively with Arize Phoenix and Arize AX, and with any OpenTelemetry-compatible backend.
+
+- **+** Built on OpenTelemetry, so traces go to any OTel-compatible backend
+- **+** Separate packages for many frameworks: LangChain, LlamaIndex, CrewAI, OpenAI Agents, DSPy, MCP
+- **+** Published spec and schema registry keep traces consistent across languages
+- **+** Covers Python, JavaScript, Java and Go
+- **−** Library only: needs a separate backend such as Phoenix to store and view traces
+- **−** One package per framework or provider, so each integration is installed separately
+- **−** Native support is centered on Arize products (Phoenix, AX)
+
+<sub>no GPU · Needs OpenTelemetry-compatible backend (e.g. Arize Phoenix) · Models: OpenAI, Anthropic, AWS Bedrock, VertexAI, Google GenAI · [Repo](https://github.com/arize-ai/openinference) · [🌐 Site ↗](https://openinf.dev/spec/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openinference/)</sub>
 
 <a name="claude-tap"></a>
 ### #&#8288;50 [claude-tap](https://github.com/liaohch3/claude-tap) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: known (42) · Freshness: active (100) · Maintenance: fair (64) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.4k · MIT · Nov 2026</sub>
@@ -916,7 +916,7 @@ Otari is a Python gateway that exposes OpenAI- and Anthropic-compatible endpoint
 <sub>no GPU · Docker + Compose · Needs Docker, PostgreSQL (Compose setup), any-llm · Models: OpenAI-compatible API, Anthropic-compatible API, 40+ providers via any-llm · port 8000 · [Repo](https://github.com/mozilla-ai/otari) · [📖 Docs ↗](https://github.com/mozilla-ai/otari/blob/main/docs/index.md) · [🌐 Site ↗](https://otari.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/otari/)</sub>
 
 <a name="octopus"></a>
-### #&#8288;52 [octopus](https://github.com/bestruirui/octopus) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: known (34) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;52 [octopus](https://github.com/bestruirui/octopus) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: known (34) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · AGPL-3.0 · Dec 2026</sub>
 
 **LLM API gateway that aggregates provider channels behind one endpoint.**
 
@@ -988,7 +988,7 @@ OrcaRouter Lite is a local or self-hosted router that accepts OpenAI, Anthropic 
 <sub>no GPU · Docker + Compose · Needs Provider API keys (e.g. OpenAI) or an OrcaRouter key, SQLite (default), Postgres (optional), Redis (optional) · Models: OpenAI API, Anthropic API, Gemini API, 100+ models from LiteLLM pricing catalog · port 8000 · [Repo](https://github.com/continuum-ai-corp/orcarouter-lite) · [📖 Docs ↗](https://docs.orcarouter.ai/introduction) · [🌐 Site ↗](https://www.orcarouter.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/orcarouter-lite/)</sub>
 
 <a name="agent-router"></a>
-### #&#8288;56 [agent-router](https://github.com/theagentrouter/agent-router) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: known (31) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;56 [agent-router](https://github.com/theagentrouter/agent-router) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: known (31) · Freshness: active (100) · Maintenance: fair (74) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · Apache-2.0 · Dec 2026</sub>
 
 **Envoy-based OpenAI-compatible gateway for LLM providers, self-hosted models and MCP.**
 
@@ -1006,7 +1006,7 @@ Agent Router, formerly Envoy AI Gateway, exposes one OpenAI-compatible API in fr
 <sub>no GPU · Docker · Needs Envoy Gateway, Kubernetes · Models: OpenAI, Azure OpenAI, Google Gemini, Vertex AI, AWS Bedrock · port 1975 · [Repo](https://github.com/theagentrouter/agent-router) · [📖 Docs ↗](https://theagentrouter.ai/docs) · [🌐 Site ↗](https://theagentrouter.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agent-router/)</sub>
 
 <a name="clawmetry"></a>
-### #&#8288;57 [clawmetry](https://github.com/vivekchand/clawmetry) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 443 · MIT · Dec 2026</sub>
+### #&#8288;57 [clawmetry](https://github.com/vivekchand/clawmetry) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 444 · MIT · Dec 2026</sub>
 
 **Dashboard for agent session timelines, tool calls and cost.**
 
@@ -1023,23 +1023,23 @@ ClawMetry tails the session files and logs that agent runtimes already write. It
 
 <sub>no GPU · Docker + Compose · Needs Python 3.8+, at least one supported agent runtime on the same machine · Models: Anthropic, OpenAI, Google, xAI, DeepSeek · port 8900 · [Repo](https://github.com/vivekchand/clawmetry) · [🌐 Site ↗](https://clawmetry.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/clawmetry/)</sub>
 
-<a name="harvey-labs"></a>
-### #&#8288;58 [harvey-labs](https://github.com/harveyai/harvey-labs) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Dec 2026</sub>
+<a name="traceroot"></a>
+### #&#8288;58 [traceroot](https://github.com/traceroot-ai/traceroot) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: healthy (80) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · custom license · Dec 2026</sub>
 
-**Benchmark and harness for evaluating LLM agents on legal tasks.**
+**LLM tracing, detectors and evals that feed fixes back to your coding agent.**
 
-Harvey LAB is a dataset of 2,010 legal tasks across 24 practice areas plus contracting, each with agent instructions, documents and rubrics. It also ships an execution harness and grader as the `lab-core` Python package, which runs agents against the tasks and scores them with all-pass rubrics and an LLM judge. Reports and comparison dashboards are covered in the tutorial.
+Traceroot records model calls, tool calls and responses from agent applications, with inputs, outputs, latency and cost. Detectors flag production runs that miss defined behavior, and flagged runs are clustered into signals. A background agent investigates traces and connected GitHub code in a sandbox, and offline evals check the changes. Python and TypeScript SDKs cover frameworks such as LangChain, CrewAI and the OpenAI Agents SDK.
 
-- **+** 2,010 tasks with documents and rubrics across 24 practice areas plus contracting
-- **+** Harness and grader installable as a `lab-core` wheel, usable outside the repo
-- **+** Tutorial walks one M&A data-room task from setup through scoring and reports
-- **+** Releases are tagged and a changelog lists changes that move scores
-- **−** Scores from different releases are not always comparable
-- **−** Grading .docx output requires pandoc 3.5 or later installed separately
-- **−** Domain-specific to legal work; not a general agent benchmark
-- **−** Grading relies on an LLM judge, so results depend on the judge model
+- **+** Closes the loop: tracing, detectors, signals and dataset evals in one tool
+- **+** Python and TypeScript SDKs with integrations for 14 agent frameworks and 5 providers
+- **+** CLI setup command has a coding agent add instrumentation and waits for first trace
+- **+** Self-hostable with Docker Compose via make prod-lite; hosted cloud also available
+- **−** Mixed licensing: Apache 2.0 outside ee directories, Enterprise License inside them
+- **−** Several provider integrations (Gemini, Mistral) are Python only
+- **−** Signals feature relies on a sandboxed coding agent and GitHub connection
+- **−** Self-hosting needs Git, Docker Compose and Make; resource requirements not documented
 
-<sub>Needs pandoc >= 3.5 (for .docx grading), uv · [Repo](https://github.com/harveyai/harvey-labs) · [🌐 Site ↗](https://www.harvey.ai/blog/introducing-harveys-legal-agent-benchmark) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/harvey-labs/)</sub>
+<sub>no GPU · Docker + Compose · Needs Docker Compose, Make, Git · Models: OpenAI, Anthropic, Google Gemini, Mistral, OpenRouter · port 3000 · [Repo](https://github.com/traceroot-ai/traceroot) · [📖 Docs ↗](https://traceroot.ai/docs) · [🌐 Site ↗](https://traceroot.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/traceroot/)</sub>
 
 <a name="weave"></a>
 ### #&#8288;59 [wandb/weave](https://github.com/wandb/weave) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (7) · Freshness: active (100) · Maintenance: fair (68) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · Apache-2.0 · Dec 2026</sub>
@@ -1077,23 +1077,23 @@ Metorial sits between AI clients or agents (Claude, Cursor, Codex, custom agents
 
 <sub>no GPU · Needs Docker, PostgreSQL, Redis, MongoDB, Bun · Models: OpenAI, Anthropic, Google Gemini, Mistral, DeepSeek · [Repo](https://github.com/metorial/metorial) · [📖 Docs ↗](https://metorial.com/docs) · [🌐 Site ↗](https://metorial.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/metorial/)</sub>
 
-<a name="traceroot"></a>
-### #&#8288;61 [traceroot](https://github.com/traceroot-ai/traceroot) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · custom license · Dec 2026</sub>
+<a name="harvey-labs"></a>
+### #&#8288;61 [harvey-labs](https://github.com/harveyai/harvey-labs) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Dec 2026</sub>
 
-**LLM tracing, detectors and evals that feed fixes back to your coding agent.**
+**Benchmark and harness for evaluating LLM agents on legal tasks.**
 
-Traceroot records model calls, tool calls and responses from agent applications, with inputs, outputs, latency and cost. Detectors flag production runs that miss defined behavior, and flagged runs are clustered into signals. A background agent investigates traces and connected GitHub code in a sandbox, and offline evals check the changes. Python and TypeScript SDKs cover frameworks such as LangChain, CrewAI and the OpenAI Agents SDK.
+Harvey LAB is a dataset of 2,010 legal tasks across 24 practice areas plus contracting, each with agent instructions, documents and rubrics. It also ships an execution harness and grader as the `lab-core` Python package, which runs agents against the tasks and scores them with all-pass rubrics and an LLM judge. Reports and comparison dashboards are covered in the tutorial.
 
-- **+** Closes the loop: tracing, detectors, signals and dataset evals in one tool
-- **+** Python and TypeScript SDKs with integrations for 14 agent frameworks and 5 providers
-- **+** CLI setup command has a coding agent add instrumentation and waits for first trace
-- **+** Self-hostable with Docker Compose via make prod-lite; hosted cloud also available
-- **−** Mixed licensing: Apache 2.0 outside ee directories, Enterprise License inside them
-- **−** Several provider integrations (Gemini, Mistral) are Python only
-- **−** Signals feature relies on a sandboxed coding agent and GitHub connection
-- **−** Self-hosting needs Git, Docker Compose and Make; resource requirements not documented
+- **+** 2,010 tasks with documents and rubrics across 24 practice areas plus contracting
+- **+** Harness and grader installable as a `lab-core` wheel, usable outside the repo
+- **+** Tutorial walks one M&A data-room task from setup through scoring and reports
+- **+** Releases are tagged and a changelog lists changes that move scores
+- **−** Scores from different releases are not always comparable
+- **−** Grading .docx output requires pandoc 3.5 or later installed separately
+- **−** Domain-specific to legal work; not a general agent benchmark
+- **−** Grading relies on an LLM judge, so results depend on the judge model
 
-<sub>no GPU · Docker + Compose · Needs Docker Compose, Make, Git · Models: OpenAI, Anthropic, Google Gemini, Mistral, OpenRouter · port 3000 · [Repo](https://github.com/traceroot-ai/traceroot) · [📖 Docs ↗](https://traceroot.ai/docs) · [🌐 Site ↗](https://traceroot.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/traceroot/)</sub>
+<sub>Needs pandoc >= 3.5 (for .docx grading), uv · [Repo](https://github.com/harveyai/harvey-labs) · [🌐 Site ↗](https://www.harvey.ai/blog/introducing-harveys-legal-agent-benchmark) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/harvey-labs/)</sub>
 
 <a name="aihelms"></a>
 ### #&#8288;62 [aihelms](https://github.com/beizhu-1209/aihelms) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (4) · Freshness: active (100) · Maintenance: fair (74) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · GPL-3.0 · Nov 2026</sub>
@@ -1114,7 +1114,7 @@ AIHelms is a self-hosted management platform that sits in front of multiple mode
 <sub>RAM ≥ 8 GB · no GPU · Docker + Compose · Needs Docker Compose, PostgreSQL 16+, Redis 7+, Nginx, LiteLLM · Models: OpenAI-format APIs, Anthropic-format APIs, vLLM, SGLang · [Repo](https://github.com/beizhu-1209/aihelms) · [📖 Docs ↗](http://www.aihelms.cn/docs) · [🌐 Site ↗](http://www.aihelms.cn) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/aihelms/)</sub>
 
 <a name="helicone"></a>
-### #&#8288;63 [Helicone](https://github.com/helicone/helicone) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (66) · Freshness: recent (74) · Maintenance: weak (30) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.3k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;63 [Helicone](https://github.com/helicone/helicone) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (67) · Freshness: recent (74) · Maintenance: weak (29) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.3k · Apache-2.0 · Dec 2026</sub>
 
 **LLM proxy gateway with request logging, cost tracking and sessions.**
 
@@ -1132,7 +1132,7 @@ Sits as an OpenAI-compatible gateway in front of 100+ models with routing and au
 <sub>no GPU · Docker + Compose · Needs Supabase (database and auth), ClickHouse, MinIO, Cloudflare Workers runtime (proxy) · Models: 100+ providers via gateway (OpenAI, Azure, Anthropic, Bedrock, Gemini, Groq, Together, Fireworks, Ollama) · [Repo](https://github.com/helicone/helicone) · [▶️ Demo ↗](https://helicone.ai/demo) · [📖 Docs ↗](https://docs.helicone.ai/) · [🌐 Site ↗](https://www.helicone.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/helicone/)</sub>
 
 <a name="llmrouter"></a>
-### #&#8288;64 [llmrouter](https://github.com/ulab-uiuc/llmrouter) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: known (38) · Freshness: active (100) · Maintenance: fair (54) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · MIT · Dec 2026</sub>
+### #&#8288;64 [llmrouter](https://github.com/ulab-uiuc/llmrouter) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: known (39) · Freshness: active (100) · Maintenance: fair (54) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · MIT · Dec 2026</sub>
 
 **Python library for training and running routers that pick an LLM per query.**
 
@@ -1293,7 +1293,7 @@ OrcaReplay puts a local proxy in front of an unmodified coding agent (Claude Cod
 <sub>no GPU · Docker · Needs Node.js 20+, Provider API keys or an OpenAI-compatible gateway (for fork and compare) · Models: Anthropic, OpenAI, OpenAI-compatible gateways (OrcaRouter default) · [Repo](https://github.com/continuum-ai-corp/orcareplay) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/orcareplay/)</sub>
 
 <a name="portkey-gateway"></a>
-### #&#8288;73 [Portkey Gateway](https://github.com/portkey-ai/gateway) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: widely used (83) · Freshness: recent (55) · Maintenance: weak (1) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · MIT · May 2026</sub>
+### #&#8288;73 [Portkey Gateway](https://github.com/portkey-ai/gateway) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: widely used (84) · Freshness: recent (55) · Maintenance: weak (1) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · MIT · May 2026</sub>
 
 **Node.js LLM gateway with fallbacks, load balancing and guardrails.**
 
@@ -1329,7 +1329,7 @@ GPTCache is a Python library that caches LLM responses and serves them for exact
 <sub>no GPU · Needs Python 3.8.1+, SQLite or another SQL database, FAISS or Milvus vector store, OpenAI API key (for OpenAI adapter) · Models: OpenAI, LangChain, llama.cpp, MiniGPT-4, Dolly · [Repo](https://github.com/zilliztech/gptcache) · [📖 Docs ↗](https://gptcache.readthedocs.io/en/latest/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/gptcache/)</sub>
 
 <a name="openclaw-bot-review"></a>
-### #&#8288;75 [openclaw-bot-review](https://github.com/xmanrui/openclaw-bot-review) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: niche (26) · Freshness: active (82) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Jul 2026</sub>
+### #&#8288;75 [openclaw-bot-review](https://github.com/xmanrui/openclaw-bot-review) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: niche (26) · Freshness: active (82) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Jul 2026</sub>
 
 **Web dashboard for monitoring OpenClaw agents, models, sessions and token usage.**
 
@@ -1347,7 +1347,7 @@ A Next.js dashboard that reads ~/.openclaw/openclaw.json and local session files
 <sub>no GPU · Docker · Needs OpenClaw, Node.js 18+ · Models: MiniMax-M2.7, MiniMax-M2.7-highspeed, OpenAI-compatible providers via OpenClaw config · port 3000 · [Repo](https://github.com/xmanrui/openclaw-bot-review) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openclaw-bot-review/)</sub>
 
 <a name="evals"></a>
-### #&#8288;76 [evals](https://github.com/openai/evals) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: widely used (87) · Freshness: slowing (40) · Maintenance: weak (4) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 20k · custom license · Apr 2026</sub>
+### #&#8288;76 [evals](https://github.com/openai/evals) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: widely used (88) · Freshness: slowing (40) · Maintenance: weak (4) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 20k · custom license · Apr 2026</sub>
 
 **Python framework and registry for evaluating LLMs and LLM-based systems.**
 
@@ -1365,7 +1365,7 @@ Runs evals against OpenAI models and LLM-built systems, using a registry of exis
 <sub>no GPU · Needs OpenAI API key, Git-LFS, Snowflake (optional) · Models: OpenAI models, custom completion functions · [Repo](https://github.com/openai/evals) · [📖 Docs ↗](https://platform.openai.com/docs/guides/evals) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/evals/)</sub>
 
 <a name="agentops"></a>
-### #&#8288;77 [agentops-ai/agentops](https://github.com/agentops-ai/agentops) <sub>score [38](../README.md#-how-we-rank "Score 38/100. Adoption: popular (64) · Freshness: recent (51) · Maintenance: weak (7) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.0k · MIT · Jun 2026</sub>
+### #&#8288;77 [agentops-ai/agentops](https://github.com/agentops-ai/agentops) <sub>score [38](../README.md#-how-we-rank "Score 38/100. Adoption: popular (65) · Freshness: recent (51) · Maintenance: weak (7) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.0k · MIT · Jun 2026</sub>
 
 **Tracing, session replay and LLM cost tracking for AI agents.**
 
@@ -1401,7 +1401,7 @@ CoAI pairs a multi-user chat frontend with an OpenAI-compatible API proxy and bi
 <sub>no GPU · Docker + Compose · Needs MySQL, Redis, SearXNG (optional web search), CoAI blob-service (optional file parsing) · Models: OpenAI, Azure OpenAI, Anthropic, Gemini, Midjourney, SparkDesk, Zhipu, Qwen, Hunyuan, Baichuan, Moonshot, DeepSeek, Skylark, Groq, OpenRouter, 360, LocalAI, Ollama · port 8000 · [Repo](https://github.com/coaidev/coai) · [🌐 Site ↗](https://coai.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/coai/)</sub>
 
 <a name="pezzo"></a>
-### #&#8288;79 [Pezzo](https://github.com/pezzolabs/pezzo) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: known (40) · Freshness: recent (70) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;79 [Pezzo](https://github.com/pezzolabs/pezzo) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: known (41) · Freshness: recent (70) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · Apache-2.0 · Nov 2026</sub>
 
 **Prompt management, observability and caching for LLM apps.**
 
@@ -1455,7 +1455,7 @@ A small Python library from OpenAI that runs language-model evals (MMLU, MATH, G
 <sub>no GPU · Needs openai, anthropic, human-eval · Models: OpenAI API, Anthropic Claude API · [Repo](https://github.com/openai/simple-evals) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/simple-evals/)</sub>
 
 <a name="one-hub"></a>
-### #&#8288;82 [one-hub](https://github.com/martialbe/one-hub) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: known (35) · Freshness: quiet (28) · Maintenance: weak (19) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · Apache-2.0 · Feb 2026</sub>
+### #&#8288;82 [one-hub](https://github.com/martialbe/one-hub) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: known (36) · Freshness: quiet (27) · Maintenance: weak (19) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · Apache-2.0 · Feb 2026</sub>
 
 **OpenAI-compatible gateway for routing, pricing and billing across LLM providers.**
 
@@ -1491,7 +1491,7 @@ A TypeScript web UI that reads an existing OpenClaw installation and shows healt
 <sub>no GPU · Docker + Compose · Needs OpenClaw, OpenClaw Gateway, Node.js, npm · port 4310 · [Repo](https://github.com/tianyidatascience/openclaw-control-center) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openclaw-control-center/)</sub>
 
 <a name="skill"></a>
-### #&#8288;84 [skill](https://github.com/pinchbench/skill) <sub>score [24](../README.md#-how-we-rank "Score 24/100. Adoption: niche (16) · Freshness: recent (64) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · May 2026</sub>
+### #&#8288;84 [skill](https://github.com/pinchbench/skill) <sub>score [24](../README.md#-how-we-rank "Score 24/100. Adoption: niche (15) · Freshness: recent (63) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · May 2026</sub>
 
 **Benchmark suite that scores LLMs as the model behind an OpenClaw agent.**
 
