@@ -76,7 +76,7 @@ AiToEarn is a TypeScript platform where an agent generates video and image-text 
 <sub>Compose · Needs Docker Compose, Relay service for platform OAuth, AI model provider APIs, Node 20.18.x · Models: Grok, Veo, Seedance 2.0, HappyHorse 1.0, Nano Banana · port 8080 · [Repo](https://github.com/yikart/aitoearn) · [▶️ Demo ↗](https://aitoearn.ai/) · [📖 Docs ↗](https://docs.aitoearn.ai/zh/home) · [🌐 Site ↗](https://aitoearn.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/aitoearn/)</sub>
 
 <a name="autocua"></a>
-### #&#8288;5 [autocua](https://github.com/computeruseagent/autocua) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (38) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · MIT · Dec 2026</sub>
+### #&#8288;5 [autocua](https://github.com/computeruseagent/autocua) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (39) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · MIT · Dec 2026</sub>
 
 **AI agent for automating desktop, browser and mobile tasks.**
 

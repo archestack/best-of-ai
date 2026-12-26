@@ -23,7 +23,7 @@ A 20-phase course covering math foundations, ML fundamentals, LLM engineering, a
 <sub>Needs Python 3.10+, Node.js 22.18+ (agent trace project, tutor skills), Rust (tool call firewall project) · [Repo](https://github.com/rohitg00/ai-engineering-from-scratch) · [🌐 Site ↗](https://aiengineeringfromscratch.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ai-engineering-from-scratch/)</sub>
 
 <a name="ai-agent-book"></a>
-### 🥈 [ai-agent-book](https://github.com/bojieli/ai-agent-book) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 62k · Apache-2.0 · Dec 2026</sub>
+### 🥈 [ai-agent-book](https://github.com/bojieli/ai-agent-book) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 62k · Apache-2.0 · Dec 2026</sub>
 
 **Open-source book on AI agent design with 109 runnable experiments.**
 
@@ -271,7 +271,7 @@ A course on the Model Context Protocol with runnable examples in C#, Java, JavaS
 <sub>Needs Azure, Microsoft Foundry, PostgreSQL · [Repo](https://github.com/microsoft/mcp-for-beginners) · [📖 Docs ↗](https://modelcontextprotocol.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mcp-for-beginners/)</sub>
 
 <a name="awesome-ai-apps"></a>
-### #&#8288;16 [awesome-ai-apps](https://github.com/arindam200/awesome-ai-apps) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: patchy (50) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · MIT · Dec 2026</sub>
+### #&#8288;16 [awesome-ai-apps](https://github.com/arindam200/awesome-ai-apps) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: patchy (49) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · MIT · Dec 2026</sub>
 
 **Collection of 141 runnable LLM agent and RAG example apps.**
 
@@ -501,26 +501,8 @@ A Python library built on LangGraph that implements 35 agentic patterns (Reflect
 
 <sub>no GPU · Docker + Compose · Needs LangGraph, FAISS (optional extra), Tavily (optional extra), Playwright (BrowserAgent), LLM provider API key · Models: Nebius, OpenAI, Anthropic, Groq, Ollama · [Repo](https://github.com/fareedkhan-dev/all-agentic-architectures) · [📖 Docs ↗](https://fareedkhan-dev.github.io/all-agentic-architectures/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/all-agentic-architectures/)</sub>
 
-<a name="learn-claude-code"></a>
-### #&#8288;29 [learn-claude-code](https://github.com/shareai-lab/learn-claude-code) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: widely used (97) · Freshness: active (100) · Maintenance: patchy (38) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 82k · MIT · Nov 2026</sub>
-
-**17-chapter Python course on building a Claude Code-style agent harness.**
-
-A tutorial repo that rebuilds the parts of a coding-agent harness one chapter at a time. It starts with a single while-loop and bash, then adds permissions, hooks, memory, subagents, task graphs, cron, agent teams, MCP, a workflow runtime and a goal loop. Each root-level chapter (s01 to s17) has a runnable code.py and Chinese and Japanese translations.
-
-- **+** Each chapter isolates one mechanism with a runnable code.py
-- **+** Covers permissions, hooks, memory, context compaction, MCP and agent teams in order
-- **+** Includes a legacy-to-current chapter mapping for older links
-- **+** Chapter READMEs in English, Chinese and Japanese
-- **−** Teaching code, not an installable library or product
-- **−** Legacy and current tracks use different chapter numbers
-- **−** Long opinionated preamble before any code
-- **−** Setup, API key and model requirements not shown in the visible README
-
-<sub>no GPU · Needs LLM API with tool use (Anthropic-style messages API) · Models: Claude · [Repo](https://github.com/shareai-lab/learn-claude-code) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/learn-claude-code/)</sub>
-
 <a name="self-llm"></a>
-### #&#8288;30 [self-llm](https://github.com/datawhalechina/self-llm) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: patchy (47) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 33k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;29 [self-llm](https://github.com/datawhalechina/self-llm) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: patchy (47) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 33k · Apache-2.0 · Nov 2026</sub>
 
 **Chinese-language tutorials for deploying and fine-tuning open LLMs on Linux.**
 
@@ -536,6 +518,24 @@ A Datawhale tutorial collection, mostly Jupyter notebooks and Markdown, covering
 - **−** Each tutorial pins its own library versions, which may drift from upstream
 
 <sub>Needs Linux, vLLM, Ollama, llama.cpp, LM Studio, LangChain, SwanLab · Models: Qwen, LLaMA, ChatGLM, GLM, InternLM · [Repo](https://github.com/datawhalechina/self-llm) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/self-llm/)</sub>
+
+<a name="learn-claude-code"></a>
+### #&#8288;30 [learn-claude-code](https://github.com/shareai-lab/learn-claude-code) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: widely used (97) · Freshness: active (100) · Maintenance: patchy (38) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 82k · MIT · Nov 2026</sub>
+
+**17-chapter Python course on building a Claude Code-style agent harness.**
+
+A tutorial repo that rebuilds the parts of a coding-agent harness one chapter at a time. It starts with a single while-loop and bash, then adds permissions, hooks, memory, subagents, task graphs, cron, agent teams, MCP, a workflow runtime and a goal loop. Each root-level chapter (s01 to s17) has a runnable code.py and Chinese and Japanese translations.
+
+- **+** Each chapter isolates one mechanism with a runnable code.py
+- **+** Covers permissions, hooks, memory, context compaction, MCP and agent teams in order
+- **+** Includes a legacy-to-current chapter mapping for older links
+- **+** Chapter READMEs in English, Chinese and Japanese
+- **−** Teaching code, not an installable library or product
+- **−** Legacy and current tracks use different chapter numbers
+- **−** Long opinionated preamble before any code
+- **−** Setup, API key and model requirements not shown in the visible README
+
+<sub>no GPU · Needs LLM API with tool use (Anthropic-style messages API) · Models: Claude · [Repo](https://github.com/shareai-lab/learn-claude-code) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/learn-claude-code/)</sub>
 
 <a name="hands-on-modern-rl"></a>
 ### #&#8288;31 [hands-on-modern-rl](https://github.com/walkinglabs/hands-on-modern-rl) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: popular (58) · Freshness: active (99) · Maintenance: fair (67) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.2k · custom license · Nov 2026</sub>
@@ -938,7 +938,7 @@ A collection of Jupyter notebooks that use the Hugging Face libraries. The READM
 <sub>[Repo](https://github.com/huggingface/notebooks) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/huggingface-notebooks/)</sub>
 
 <a name="ailearning-theory-applying"></a>
-### #&#8288;54 [ailearning-theory-applying](https://github.com/ben1234560/ailearning-theory-applying) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: known (44) · Freshness: active (100) · Maintenance: fair (59) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · MIT · Oct 2026</sub>
+### #&#8288;54 [ailearning-theory-applying](https://github.com/ben1234560/ailearning-theory-applying) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: known (44) · Freshness: active (100) · Maintenance: fair (57) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · MIT · Oct 2026</sub>
 
 **Chinese course notes and notebooks on ML math, deep learning, Transformer and BERT.**
 
@@ -3000,25 +3000,8 @@ Plays Snake on a 6x6 grid with two agents: a rule-based graph search (Hamiltonia
 
 <sub>GPU optional · Needs Python >= 3.10, PyTorch (optional, for RL) · Models: Double DQN (PyTorch) · [Repo](https://github.com/chynl/snake) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/snake/)</sub>
 
-<a name="rainbow-is-all-you-need"></a>
-### #&#8288;172 [rainbow-is-all-you-need](https://github.com/curt-park/rainbow-is-all-you-need) <sub>score [17](../README.md#-how-we-rank "Score 17/100. Adoption: niche (25) · Freshness: quiet (30) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Mar 2026</sub>
-
-**Step-by-step marimo notebooks implementing DQN through Rainbow and Rainbow IQN.**
-
-A tutorial series of nine marimo notebooks, each pairing theory with an object-oriented Python implementation of one deep RL technique: DQN, Double DQN, prioritized replay, dueling nets, NoisyNet, categorical DQN, n-step learning, Rainbow and Rainbow IQN. Notebooks are plain .py files that can be run locally with make run or in the cloud through molab. A paper list is included for each chapter.
-
-- **+** Each technique is a separate notebook, so chapters can be read in any order
-- **+** Notebooks are plain .py files, giving clean git diffs
-- **+** Runs in the browser via molab without local setup
-- **+** Links the original paper for every chapter
-- **−** Covers only value-based methods; policy gradient is in a separate repository
-- **−** No tagged releases
-- **−** Local setup depends on mise and make
-
-<sub>Needs mise, make, marimo · [Repo](https://github.com/curt-park/rainbow-is-all-you-need) · [▶️ Demo ↗](https://molab.marimo.io/github/Curt-Park/rainbow-is-all-you-need/blob/master/01_dqn.py) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/rainbow-is-all-you-need/)</sub>
-
 <a name="ml-nlp"></a>
-### #&#8288;173 [ml-nlp](https://github.com/nlp-love/ml-nlp) <sub>score [16](../README.md#-how-we-rank "Score 16/100. Adoption: widely used (82) · Freshness: quiet (5) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 18k · no license · Jan 2026</sub>
+### #&#8288;172 [ml-nlp](https://github.com/nlp-love/ml-nlp) <sub>score [16](../README.md#-how-we-rank "Score 16/100. Adoption: widely used (82) · Freshness: quiet (5) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 18k · no license · Jan 2026</sub>
 
 **Chinese-language ML and NLP interview study notes with code examples.**
 
@@ -3036,7 +3019,7 @@ A set of Markdown chapters, with Jupyter notebook code, covering topics commonly
 <sub>[Repo](https://github.com/nlp-love/ml-nlp) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ml-nlp/)</sub>
 
 <a name="ai-engineering-academy"></a>
-### #&#8288;174 [ai-engineering.academy](https://github.com/adithya-s-k/ai-engineering.academy) <sub>score [16](../README.md#-how-we-rank "Score 16/100. Adoption: known (31) · Freshness: quiet (23) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Feb 2026</sub>
+### #&#8288;173 [ai-engineering.academy](https://github.com/adithya-s-k/ai-engineering.academy) <sub>score [16](../README.md#-how-we-rank "Score 16/100. Adoption: known (31) · Freshness: quiet (23) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Feb 2026</sub>
 
 **Structured learning paths and notebooks for applied generative AI engineering.**
 
@@ -3052,6 +3035,23 @@ A curriculum repository of Jupyter notebooks and docs organized into learning pa
 - **−** Mostly notebooks and docs, with no single runnable app or environment setup
 
 <sub>[Repo](https://github.com/adithya-s-k/ai-engineering.academy) · [🌐 Site ↗](https://aiengineering.academy/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ai-engineering-academy/)</sub>
+
+<a name="rainbow-is-all-you-need"></a>
+### #&#8288;174 [rainbow-is-all-you-need](https://github.com/curt-park/rainbow-is-all-you-need) <sub>score [16](../README.md#-how-we-rank "Score 16/100. Adoption: niche (25) · Freshness: quiet (30) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Mar 2026</sub>
+
+**Step-by-step marimo notebooks implementing DQN through Rainbow and Rainbow IQN.**
+
+A tutorial series of nine marimo notebooks, each pairing theory with an object-oriented Python implementation of one deep RL technique: DQN, Double DQN, prioritized replay, dueling nets, NoisyNet, categorical DQN, n-step learning, Rainbow and Rainbow IQN. Notebooks are plain .py files that can be run locally with make run or in the cloud through molab. A paper list is included for each chapter.
+
+- **+** Each technique is a separate notebook, so chapters can be read in any order
+- **+** Notebooks are plain .py files, giving clean git diffs
+- **+** Runs in the browser via molab without local setup
+- **+** Links the original paper for every chapter
+- **−** Covers only value-based methods; policy gradient is in a separate repository
+- **−** No tagged releases
+- **−** Local setup depends on mise and make
+
+<sub>Needs mise, make, marimo · [Repo](https://github.com/curt-park/rainbow-is-all-you-need) · [▶️ Demo ↗](https://molab.marimo.io/github/Curt-Park/rainbow-is-all-you-need/blob/master/01_dqn.py) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/rainbow-is-all-you-need/)</sub>
 
 <a name="learn-agentic-ai"></a>
 ### #&#8288;175 [learn-agentic-ai](https://github.com/panaversity/learn-agentic-ai) <sub>score [15](../README.md#-how-we-rank "Score 15/100. Adoption: popular (52) · Freshness: quiet (0) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · MIT · Oct 2025</sub>
