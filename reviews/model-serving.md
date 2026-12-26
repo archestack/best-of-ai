@@ -23,7 +23,7 @@ vLLM is a Python library and server for LLM inference. It manages attention KV m
 <sub>GPU optional · Docker · Models: Hugging Face models, Llama, Qwen, Gemma, Mixtral · [Repo](https://github.com/vllm-project/vllm) · [📖 Docs ↗](https://docs.vllm.ai) · [🌐 Site ↗](https://vllm.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/vllm/)</sub>
 
 <a name="sglang"></a>
-### 🥈 [SGLang](https://github.com/sgl-project/sglang) <sub>score [92](../README.md#-how-we-rank "Score 92/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 40k · Apache-2.0 · Dec 2026</sub>
+### 🥈 [SGLang](https://github.com/sgl-project/sglang) <sub>score [92](../README.md#-how-we-rank "Score 92/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 40k · Apache-2.0 · Dec 2026</sub>
 
 **Inference engine for LLM, vision-language and diffusion models on many hardware types.**
 
@@ -41,7 +41,7 @@ SGLang is an inference framework that serves large language, vision-language and
 <sub>GPU optional · Docker + Compose · Models: LLMs, vision-language models, diffusion models · [Repo](https://github.com/sgl-project/sglang) · [📖 Docs ↗](https://docs.sglang.io/) · [🌐 Site ↗](https://www.sglang.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/sglang/)</sub>
 
 <a name="ollama"></a>
-### 🥉 [Ollama](https://github.com/ollama/ollama) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 191k · MIT · Dec 2026</sub>
+### 🥉 [Ollama](https://github.com/ollama/ollama) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 192k · MIT · Dec 2026</sub>
 
 **Runs open models locally through a CLI and REST API.**
 
@@ -956,7 +956,7 @@ vllm-ascend is a community-maintained plugin that adds a Huawei Ascend NPU backe
 <sub>GPU required · Docker · Needs vLLM, Huawei Ascend NPU, CANN 9.2.1, PyTorch 2.10.0, TorchNPU 2.10.0.post7, Python 3.12 · Models: Transformer LLMs, Mixture-of-Experts, Embedding, Multi-modal LLMs · [Repo](https://github.com/vllm-project/vllm-ascend) · [📖 Docs ↗](https://docs.vllm.ai/projects/ascend/en/latest/) · [🌐 Site ↗](https://www.hiascend.com/en/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/vllm-ascend/)</sub>
 
 <a name="polystrata"></a>
-### #&#8288;54 [polystrata](https://github.com/simplexai-labs/polystrata) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: known (43) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · MIT · Dec 2026</sub>
+### #&#8288;54 [polystrata](https://github.com/simplexai-labs/polystrata) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: known (43) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · MIT · Dec 2026</sub>
 
 **Local server for large MoE models on PCs with small GPUs.**
 
@@ -1262,7 +1262,7 @@ Text Embeddings Inference (TEI) serves open text embedding, re-ranker and sequen
 <sub>GPU optional · Docker · Needs Docker, NVIDIA Container Toolkit (GPU images) · Models: Safetensors, ONNX, BERT, XLM-RoBERTa, Qwen2 · port 8080 · [Repo](https://github.com/huggingface/text-embeddings-inference) · [📖 Docs ↗](https://huggingface.github.io/text-embeddings-inference) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/text-embeddings-inference/)</sub>
 
 <a name="sglang-omni"></a>
-### #&#8288;71 [sglang-omni](https://github.com/sgl-project/sglang-omni) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (32) · Freshness: active (100) · Maintenance: fair (77) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;71 [sglang-omni](https://github.com/sgl-project/sglang-omni) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (32) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · Apache-2.0 · Dec 2026</sub>
 
 **Multi-stage serving runtime for omni, speech, TTS and ASR models.**
 
@@ -1314,26 +1314,8 @@ LMDeploy compresses, deploys and serves LLMs and vision-language models through 
 
 <sub>GPU required · Docker · Needs Python 3.10-3.13, CUDA 12.8 (default wheels) · Models: Llama, Qwen, InternLM, InternVL, DeepSeek · [Repo](https://github.com/internlm/lmdeploy) · [📖 Docs ↗](https://lmdeploy.readthedocs.io/en/latest/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/lmdeploy/)</sub>
 
-<a name="zml"></a>
-### #&#8288;74 [zml](https://github.com/zml/zml) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: fair (65) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · Apache-2.0 · Dec 2026</sub>
-
-**Zig and MLIR inference stack compiling models for GPUs, TPUs and Trainium.**
-
-ZML is an inference stack written in Zig on top of MLIR and built with Bazel. Models are written in Zig with tagged tensors and compiled for CUDA, ROCm, Intel OneAPI, Google TPU and AWS Trainium/Inferentia 2 from one codebase. The bundled LLM example runs Llama 3.1/3.2, Qwen 3.5 and LFM 2.5 from Hugging Face, local directories or S3.
-
-- **+** One Zig codebase targets CUDA, ROCm, OneAPI, TPU and Trainium via build flags
-- **+** Loads weights from hf://, local paths, https:// and s3:// through a VFS layer
-- **+** Bazel is the only prerequisite; examples run with a single bazel run command
-- **+** Includes sharding, profiler and benchmark examples for multi-device use
-- **−** LLM example supports only Llama 3.1/3.2, Qwen 3.5 and LFM 2.5
-- **−** Models must be written in Zig; much smaller ecosystem than PyTorch
-- **−** Examples are CLIs; README shows no OpenAI-compatible HTTP server
-- **−** Bazel build adds setup and build-time overhead for casual use
-
-<sub>GPU optional · Needs Bazel (via bazelisk), Hugging Face token for gated models · Models: Llama 3.1, Llama 3.2, Qwen 3.5, LFM 2.5, MNIST · [Repo](https://github.com/zml/zml) · [🌐 Site ↗](https://zml.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/zml/)</sub>
-
 <a name="mtplx"></a>
-### #&#8288;75 [mtplx](https://github.com/youssofal/mtplx) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (40) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;74 [mtplx](https://github.com/youssofal/mtplx) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (40) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · Apache-2.0 · Dec 2026</sub>
 
 **MTP speculative-decoding inference server and Mac app for Apple Silicon.**
 
@@ -1351,7 +1333,7 @@ MTPLX runs Qwen, Gemma 4 and Ternary Bonsai models on Apple Silicon using each m
 <sub>RAM ≥ 8 GB · GPU required · Needs Apple Silicon Mac, macOS 14+, Python 3.11+, Hugging Face model downloads · Models: Qwen 3.8 Flash Next, Qwen 3.8 27B, Ternary Bonsai 2 27B, Qwen 3.6, Qwen 3.5 · port 8000 · [Repo](https://github.com/youssofal/mtplx) · [📖 Docs ↗](https://mtplx.com/models/qwen3.8-27b/) · [🌐 Site ↗](https://mtplx.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mtplx/)</sub>
 
 <a name="nobodywho"></a>
-### #&#8288;76 [nobodywho](https://github.com/nobodywho-ooo/nobodywho) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · EUPL-1.2 · Dec 2026</sub>
+### #&#8288;75 [nobodywho](https://github.com/nobodywho-ooo/nobodywho) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · EUPL-1.2 · Dec 2026</sub>
 
 **Rust inference engine with bindings for running GGUF LLMs on-device.**
 
@@ -1369,7 +1351,7 @@ NobodyWho is a Rust core built on llama.cpp and ONNX Runtime that runs GGUF chat
 <sub>RAM ≥ 8 GB · GPU optional · Needs llama.cpp, ONNX Runtime, espeak-ng · Models: GGUF, Whisper, Kokoro, Pocket TTS, Supertonic · port 8888 · [Repo](https://github.com/nobodywho-ooo/nobodywho) · [📖 Docs ↗](https://docs.nobodywho.ooo) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/nobodywho/)</sub>
 
 <a name="deepinfer"></a>
-### #&#8288;77 [deepinfer](https://github.com/deepseek-ai/deepinfer) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: patchy (37) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 28k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;76 [deepinfer](https://github.com/deepseek-ai/deepinfer) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: patchy (37) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 28k · Apache-2.0 · Dec 2026</sub>
 
 **Offline inference engine for DeepSeek-V4.1-Flash on SM100 GPUs and Ascend NPUs.**
 
@@ -1387,7 +1369,7 @@ DeepInfer is DeepSeek's inference framework, released here as offline inference 
 <sub>GPU required · Needs Python 3.12, GCC >= 13, CUDA >= 13.2 (NVIDIA), CANN 9.3 (Ascend), Linux · Models: DeepSeek-V4.1-Flash · [Repo](https://github.com/deepseek-ai/deepinfer) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deepinfer/)</sub>
 
 <a name="ds4"></a>
-### #&#8288;78 [ds4](https://github.com/antirez/ds4) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: patchy (37) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 25k · MIT · Dec 2026</sub>
+### #&#8288;77 [ds4](https://github.com/antirez/ds4) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: patchy (37) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 25k · MIT · Dec 2026</sub>
 
 **Native C inference engine for a few large open models on Mac, CUDA and ROCm.**
 
@@ -1403,6 +1385,24 @@ DwarfStar (ds4) is a C inference engine targeted at DeepSeek V4 Flash and PRO, G
 - **−** Built with heavy AI coding-agent assistance, which the README states openly
 
 <sub>RAM ≥ 64 GB · GPU required · Needs Metal, CUDA or ROCm backend, Project-built GGUF model files, Fast local SSD for streaming and Engram tables · Models: DeepSeek V4 Flash, DeepSeek V4.1 Flash, DeepSeek V4 PRO, GLM 5.2, GLM 5.3 · port 8000 · [Repo](https://github.com/antirez/ds4) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ds4/)</sub>
+
+<a name="zml"></a>
+### #&#8288;78 [zml](https://github.com/zml/zml) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: fair (65) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · Apache-2.0 · Dec 2026</sub>
+
+**Zig and MLIR inference stack compiling models for GPUs, TPUs and Trainium.**
+
+ZML is an inference stack written in Zig on top of MLIR and built with Bazel. Models are written in Zig with tagged tensors and compiled for CUDA, ROCm, Intel OneAPI, Google TPU and AWS Trainium/Inferentia 2 from one codebase. The bundled LLM example runs Llama 3.1/3.2, Qwen 3.5 and LFM 2.5 from Hugging Face, local directories or S3.
+
+- **+** One Zig codebase targets CUDA, ROCm, OneAPI, TPU and Trainium via build flags
+- **+** Loads weights from hf://, local paths, https:// and s3:// through a VFS layer
+- **+** Bazel is the only prerequisite; examples run with a single bazel run command
+- **+** Includes sharding, profiler and benchmark examples for multi-device use
+- **−** LLM example supports only Llama 3.1/3.2, Qwen 3.5 and LFM 2.5
+- **−** Models must be written in Zig; much smaller ecosystem than PyTorch
+- **−** Examples are CLIs; README shows no OpenAI-compatible HTTP server
+- **−** Bazel build adds setup and build-time overhead for casual use
+
+<sub>GPU optional · Needs Bazel (via bazelisk), Hugging Face token for gated models · Models: Llama 3.1, Llama 3.2, Qwen 3.5, LFM 2.5, MNIST · [Repo](https://github.com/zml/zml) · [🌐 Site ↗](https://zml.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/zml/)</sub>
 
 <a name="mlc-llm"></a>
 ### #&#8288;79 [mlc-llm](https://github.com/mlc-ai/mlc-llm) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: patchy (36) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 24k · Apache-2.0 · Dec 2026</sub>
@@ -1493,8 +1493,24 @@ Runs the upstream Laya open-weight models as Core ML programs on CPU, GPU or Neu
 
 <sub>GPU optional · Needs Hugging Face model bundles, Core ML, macOS 15+ · Models: Core ML, Laya multilingual, Laya English 421M, FP16, FP32 · [Repo](https://github.com/mizorewww/laya-coreml) · [📖 Docs ↗](https://github.com/mizorewww/laya-coreml/blob/main/docs/USAGE.md) · [🌐 Site ↗](https://pypi.org/project/laya-coreml/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/laya-coreml/)</sub>
 
+<a name="trnrt"></a>
+### #&#8288;84 [trnrt](https://github.com/runanywhereai/trnrt) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Dec 2026</sub>
+
+**LLM inference server for AWS Trainium2.**
+
+TrnRT serves FP8 GLM-5.3-Flash with a 1M-token context on one AWS trn2.48xlarge. It exposes OpenAI-compatible and Anthropic Messages APIs and caches prompt prefixes in device and host memory. Qwen3.8-27B is in preview, while GLM-5.3 and DeepSeek-V4.1-Flash are experimental.
+
+- **+** Supports streaming, tool calls, and structured output via JSON Schema, regex, or EBNF.
+- **+** Session-aware routing sends repeat requests to the engine holding their cached prefixes.
+- **+** Compiles graphs offline on x86_64 and loads them on the serving host.
+- **−** Serving requires an AWS trn2.48xlarge instance.
+- **−** Building the compile cache takes hours.
+- **−** GLM-5.3-Flash delivered fewer P90 tokens per second per user than H200 at every AgentX setting tested.
+
+<sub>no GPU · Docker · Needs AWS Trainium2 (trn2.48xlarge), Neuron SDK 2.32, Python 3.13 · Models: GLM-5.3-Flash (FP8, 1M-token context), Qwen3.8-27B (BF16, preview, 262,144-token context), GLM-5.3 (FP8, experimental, 4,096-token context), DeepSeek-V4.1-Flash (MXFP4 experts, experimental, first 4 layers tested) · port 8000 · [Repo](https://github.com/runanywhereai/trnrt) · [📖 Docs ↗](https://github.com/runanywhereai/trnrt/blob/5994091829a8fe78d16c4fc788ddff8472d1ff44/docs/README.md) · [🌐 Site ↗](https://runanywhere.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/trnrt/)</sub>
+
 <a name="airunner"></a>
-### #&#8288;84 [airunner](https://github.com/capsize-games/airunner) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;85 [airunner](https://github.com/capsize-games/airunner) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · Apache-2.0 · Dec 2026</sub>
 
 **Headless Python service serving local LLM, speech and image models over HTTP.**
 
@@ -1512,7 +1528,7 @@ AI Runner is a headless daemon with FastAPI HTTP and WebSocket APIs, model worke
 <sub>Docker + Compose · Needs Python 3.13.3+, llama.cpp sidecar, whisper.cpp sidecar, airunner-common, PyTorch (CUDA 12.9 on Linux profile) · Models: llama.cpp LLMs, whisper.cpp STT, Python TTS, Python image generation · port 8080 · [Repo](https://github.com/capsize-games/airunner) · [🌐 Site ↗](https://capsize.online) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/airunner/)</sub>
 
 <a name="metarank"></a>
-### #&#8288;85 [metarank](https://github.com/metarank/metarank) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: known (33) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;86 [metarank](https://github.com/metarank/metarank) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: known (33) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · Apache-2.0 · Dec 2026</sub>
 
 **Ranking service that reranks search and recommendation results from click signals.**
 
@@ -1530,7 +1546,7 @@ Metarank is a Scala service that reranks items from an existing search or recomm
 <sub>Needs Redis (production state store), Elasticsearch/OpenSearch (optional, for LTR integration) · Models: LambdaMART (XGBoost), Matrix factorization ALS, LLM bi-encoder and cross-encoder text features · port 8080 · [Repo](https://github.com/metarank/metarank) · [▶️ Demo ↗](https://demo.metarank.ai) · [📖 Docs ↗](https://docs.metarank.ai) · [🌐 Site ↗](https://metarank.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/metarank/)</sub>
 
 <a name="llama-macos"></a>
-### #&#8288;86 [llama-macos](https://github.com/ggml-org/llama-macos) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Dec 2026</sub>
+### #&#8288;87 [llama-macos](https://github.com/ggml-org/llama-macos) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Dec 2026</sub>
 
 **macOS menu bar app for serving local GGUF models.**
 
@@ -1546,7 +1562,7 @@ Llama runs Hugging Face GGUF models through llama.cpp and serves them over an Op
 <sub>Needs llama.cpp (auto-installed if absent) · Models: GGUF models from Hugging Face · port 9931 · [Repo](https://github.com/ggml-org/llama-macos) · [📖 Docs ↗](https://github.com/ggml-org/llama.cpp/tree/master/tools/server#api-endpoints) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/llama-macos/)</sub>
 
 <a name="openset-llm"></a>
-### #&#8288;87 [openset-llm](https://github.com/opensetlabs/openset-llm) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (25) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Dec 2026</sub>
+### #&#8288;88 [openset-llm](https://github.com/opensetlabs/openset-llm) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (25) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Dec 2026</sub>
 
 **CPU-only inference engine serving a ternary 27B model over an OpenAI API.**
 
@@ -1562,22 +1578,6 @@ openset-llm is a set of new kernels and runtime patches on PrismML's llama.cpp f
 - **−** Speculation is off below 12 GB RAM at 16k context; web chat page is experimental
 
 <sub>RAM ≥ 8 GB · no GPU · Docker + Compose · Needs Hugging Face model download (~7.3 GB), cmake and C++ compiler (source build only) · Models: Ternary-Bonsai-2-27B GGUF (Qwen3.8-27B) · port 8080 · [Repo](https://github.com/opensetlabs/openset-llm) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openset-llm/)</sub>
-
-<a name="trnrt"></a>
-### #&#8288;88 [trnrt](https://github.com/runanywhereai/trnrt) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Dec 2026</sub>
-
-**LLM inference server for AWS Trainium2.**
-
-TrnRT serves FP8 GLM-5.3-Flash with a 1M-token context on one AWS trn2.48xlarge. It exposes OpenAI-compatible and Anthropic Messages APIs and caches prompt prefixes in device and host memory. Qwen3.8-27B is in preview, while GLM-5.3 and DeepSeek-V4.1-Flash are experimental.
-
-- **+** Supports streaming, tool calls, and structured output via JSON Schema, regex, or EBNF.
-- **+** Session-aware routing sends repeat requests to the engine holding their cached prefixes.
-- **+** Compiles graphs offline on x86_64 and loads them on the serving host.
-- **−** Serving requires an AWS trn2.48xlarge instance.
-- **−** Building the compile cache takes hours.
-- **−** GLM-5.3-Flash delivered fewer P90 tokens per second per user than H200 at every AgentX setting tested.
-
-<sub>no GPU · Docker · Needs AWS Trainium2 (trn2.48xlarge), Neuron SDK 2.32, Python 3.13 · Models: GLM-5.3-Flash (FP8, 1M-token context), Qwen3.8-27B (BF16, preview, 262,144-token context), GLM-5.3 (FP8, experimental, 4,096-token context), DeepSeek-V4.1-Flash (MXFP4 experts, experimental, first 4 layers tested) · port 8000 · [Repo](https://github.com/runanywhereai/trnrt) · [📖 Docs ↗](https://github.com/runanywhereai/trnrt/blob/5994091829a8fe78d16c4fc788ddff8472d1ff44/docs/README.md) · [🌐 Site ↗](https://runanywhere.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/trnrt/)</sub>
 
 <a name="bentoml"></a>
 ### #&#8288;89 [bentoml](https://github.com/bentoml/bentoml) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.0k · Apache-2.0 · Nov 2026</sub>
@@ -2079,7 +2079,7 @@ LitServe is a Python library where you subclass LitAPI, implement setup() and pr
 <sub>GPU optional · Needs FastAPI · Models: PyTorch, JAX, TensorFlow, Hugging Face, vLLM · port 8000 · [Repo](https://github.com/lightning-ai/litserve) · [📖 Docs ↗](https://lightning.ai/docs/litserve) · [🌐 Site ↗](https://lightning.ai/litserve) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/litserve/)</sub>
 
 <a name="fastflowlm"></a>
-### #&#8288;117 [fastflowlm](https://github.com/rocm/fastflowlm) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: known (30) · Freshness: active (100) · Maintenance: healthy (80) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 2.2k · no license · Dec 2026</sub>
+### #&#8288;117 [fastflowlm](https://github.com/rocm/fastflowlm) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: known (30) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 2.2k · no license · Dec 2026</sub>
 
 **LLM runtime for AMD Ryzen AI NPUs with Ollama-style CLI and server.**
 
@@ -2471,7 +2471,7 @@ deepseek-ocr.rs runs DeepSeek-OCR, PaddleOCR-VL, and DotsOCR locally through a R
 <sub>GPU optional · Docker · Needs Rust 1.78+ and Git for source builds, CUDA 12.2+ toolkit and driver for NVIDIA acceleration, Intel oneMKL for optional x86 acceleration · Models: DeepSeek-OCR, PaddleOCR-VL, DotsOCR, Safetensors, DSQ (Q4_K, Q6_K, Q8_0) · port 8000 · [Repo](https://github.com/timmyovo/deepseek-ocr.rs) · [📖 Docs ↗](https://github.com/TimmyOVO/deepseek-ocr.rs/blob/5fedd13ffd2a6e72ae30e5f046d3d197d4345565/crates/server/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deepseek-ocr-rs/)</sub>
 
 <a name="deepstream-yolo"></a>
-### #&#8288;139 [deepstream-yolo](https://github.com/marcoslucianops/deepstream-yolo) <sub>score [17](../README.md#-how-we-rank "Score 17/100. Adoption: niche (27) · Freshness: quiet (11) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · MIT · Jan 2026</sub>
+### #&#8288;139 [deepstream-yolo](https://github.com/marcoslucianops/deepstream-yolo) <sub>score [16](../README.md#-how-we-rank "Score 16/100. Adoption: niche (27) · Freshness: quiet (11) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · MIT · Jan 2026</sub>
 
 **NVIDIA DeepStream configs and GPU parsers for running YOLO and DETR detectors.**
 

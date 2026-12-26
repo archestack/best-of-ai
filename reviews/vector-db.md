@@ -398,7 +398,7 @@ Voyager uses HNSW to find approximate nearest neighbors in an in-memory vector i
 <sub>[Repo](https://github.com/spotify/voyager) · [📖 Docs ↗](https://spotify.github.io/voyager) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/voyager/)</sub>
 
 <a name="qdrant-client"></a>
-### #&#8288;23 [qdrant-client](https://github.com/qdrant/qdrant-client) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;23 [qdrant-client](https://github.com/qdrant/qdrant-client) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Dec 2026</sub>
 
 **Python sync and async client for the Qdrant vector search engine.**
 

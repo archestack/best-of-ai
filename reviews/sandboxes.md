@@ -219,26 +219,8 @@ nono is a single unprivileged Rust binary that runs agents such as Claude Code, 
 
 <sub>no GPU · Docker · [Repo](https://github.com/nolabs-ai/nono) · [📖 Docs ↗](https://docs.nono.sh) · [🌐 Site ↗](https://nono.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/nono/)</sub>
 
-<a name="openenv"></a>
-### #&#8288;13 [openenv](https://github.com/openenv/openenv) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: known (36) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · BSD-3-Clause · Dec 2026</sub>
-
-**Gymnasium-style API for building and serving RL environments for agents.**
-
-OpenEnv is a Python framework for defining isolated agent execution environments behind a reset(), step() and state() API, sync or async over a WebSocket. Environments ship as Docker images that run locally, on a cloud sandbox or as Hugging Face Spaces, with 40+ prebuilt ones (coding, BrowserGym, OpenSpiel, TextArena, Harbor). It integrates with RL trainers such as TRL, Unsloth, SkyRL, ART and torchforge.
-
-- **+** One reset/step/state API across all environments, with sync and async clients
-- **+** 40+ prebuilt environments including coding sandbox, BrowserGym, OpenSpiel and TextArena
-- **+** Documented integrations with TRL, Unsloth, SkyRL, ART, Oumi, torchforge and Miles
-- **+** CLI scaffolds, validates and pushes new environments to Hugging Face Spaces
-- **−** README says early development; APIs may still change
-- **−** Not a trainer: you still need a separate RL framework and GPUs
-- **−** `openenv serve` runs on the host without isolation; isolation needs Docker or Spaces
-- **−** Quick start leans on Hugging Face Spaces for hosted environments
-
-<sub>GPU optional · Needs Docker, Hugging Face Spaces · [Repo](https://github.com/openenv/openenv) · [📖 Docs ↗](https://huggingface.co/docs/openenv) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openenv/)</sub>
-
 <a name="boxlite"></a>
-### #&#8288;14 [boxlite](https://github.com/boxlite-ai/boxlite) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: known (32) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;13 [boxlite](https://github.com/boxlite-ai/boxlite) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: known (32) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · Apache-2.0 · Dec 2026</sub>
 
 **Embeddable micro-VM sandboxes that run OCI images for AI agents.**
 
@@ -254,6 +236,24 @@ BoxLite runs each sandbox ("Box") as a hardware-isolated micro-VM with its own k
 - **−** Self-hosted cloud setup needs your own AWS account or GCP project
 
 <sub>no GPU · Needs KVM (Linux), Hypervisor.framework (macOS), WSL2 (Windows) · port 8100 · [Repo](https://github.com/boxlite-ai/boxlite) · [🌐 Site ↗](https://boxlite.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/boxlite/)</sub>
+
+<a name="openenv"></a>
+### #&#8288;14 [openenv](https://github.com/openenv/openenv) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: known (36) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · BSD-3-Clause · Dec 2026</sub>
+
+**Gymnasium-style API for building and serving RL environments for agents.**
+
+OpenEnv is a Python framework for defining isolated agent execution environments behind a reset(), step() and state() API, sync or async over a WebSocket. Environments ship as Docker images that run locally, on a cloud sandbox or as Hugging Face Spaces, with 40+ prebuilt ones (coding, BrowserGym, OpenSpiel, TextArena, Harbor). It integrates with RL trainers such as TRL, Unsloth, SkyRL, ART and torchforge.
+
+- **+** One reset/step/state API across all environments, with sync and async clients
+- **+** 40+ prebuilt environments including coding sandbox, BrowserGym, OpenSpiel and TextArena
+- **+** Documented integrations with TRL, Unsloth, SkyRL, ART, Oumi, torchforge and Miles
+- **+** CLI scaffolds, validates and pushes new environments to Hugging Face Spaces
+- **−** README says early development; APIs may still change
+- **−** Not a trainer: you still need a separate RL framework and GPUs
+- **−** `openenv serve` runs on the host without isolation; isolation needs Docker or Spaces
+- **−** Quick start leans on Hugging Face Spaces for hosted environments
+
+<sub>GPU optional · Needs Docker, Hugging Face Spaces · [Repo](https://github.com/openenv/openenv) · [📖 Docs ↗](https://huggingface.co/docs/openenv) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openenv/)</sub>
 
 <a name="steel-browser"></a>
 ### #&#8288;15 [Steel Browser](https://github.com/steel-dev/steel-browser) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.2k · Apache-2.0 · Dec 2026</sub>
