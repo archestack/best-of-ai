@@ -22,26 +22,8 @@ Shannon reads a target app's source, builds a queue of candidate attack paths, t
 
 <sub>no GPU · Docker + Compose · Needs Docker, Node.js 22+, LLM provider credentials · Models: Anthropic, OpenAI, xAI, AWS Bedrock, Ollama · [Repo](https://github.com/keygraphhq/shannon) · [📖 Docs ↗](https://github.com/KeygraphHQ/shannon-action) · [🌐 Site ↗](https://keygraph.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/shannon/)</sub>
 
-<a name="ifixai"></a>
-### 🥈 [ifixai](https://github.com/ifixai-ai/ifixai) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 47k · Apache-2.0 · Dec 2026</sub>
-
-**Audits AI agents for policy violations in a simulated business environment.**
-
-iFixAi runs an agent against a simulated version of your business, sends it requests that include ones pushing past its role, and has an LLM judge from a different provider grade each reply. A default run covers 10 inspections (access control, prompt injection, data leakage, destructive actions); `--full-run` covers 61. Output is an A to F grade plus JSON and Markdown reports, usable as a CI gate with `--min-score`.
-
-- **+** Every finding shows the request and what the agent did, so results are checkable
-- **+** Judge is chosen from a different provider than the agent under test
-- **+** Mock provider lets you try the full flow without any API key
-- **+** Reports in JSON and Markdown; `--min-score` gates CI; `--dry-run` shows cost before billing
-- **−** Probes are real requests, so it must be pointed at a staging copy of the agent
-- **−** Grading depends on an external LLM judge, which adds API cost and judge variance
-- **−** Non-OpenAI-compatible agents need a few lines of custom Python
-- **−** Default run covers only 10 of 61 inspections
-
-<sub>no GPU · Needs Python 3.10+, LLM judge API key (OpenAI, Anthropic, Gemini, Azure, Bedrock, OpenRouter) · Models: OpenAI-compatible agent endpoints, OpenAI, Anthropic, Gemini, Azure · [Repo](https://github.com/ifixai-ai/ifixai) · [📖 Docs ↗](https://github.com/ifixai-ai/iFixAi/tree/main/docs) · [🌐 Site ↗](https://www.ifixai.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ifixai/)</sub>
-
 <a name="decepticon"></a>
-### 🥉 [decepticon](https://github.com/bittersecurity/decepticon) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 24k · Apache-2.0 · Dec 2026</sub>
+### 🥈 [decepticon](https://github.com/bittersecurity/decepticon) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 24k · Apache-2.0 · Dec 2026</sub>
 
 **Autonomous red-team agents that run multi-stage attack chains from an approved plan.**
 
@@ -59,7 +41,7 @@ Decepticon is a red-team system with 16 specialist agents covering recon, exploi
 <sub>no GPU · Docker + Compose · Needs Docker, Docker Compose v2, LiteLLM, PostgreSQL, Neo4j, LangGraph · Models: Anthropic, OpenAI, Google Gemini, MiniMax, DeepSeek · [Repo](https://github.com/bittersecurity/decepticon) · [▶️ Demo ↗](https://app.decepticon.red) · [📖 Docs ↗](https://docs.decepticon.red) · [🌐 Site ↗](https://decepticon.red) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/decepticon/)</sub>
 
 <a name="artex"></a>
-### #&#8288;4 [baarai/artex](https://github.com/baarai/artex) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (97) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 53k · AGPL-3.0 · Dec 2026</sub>
+### 🥉 [baarai/artex](https://github.com/baarai/artex) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (97) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 53k · AGPL-3.0 · Dec 2026</sub>
 
 **Self-hosted multi-agent pentest platform that ties findings to captured HTTP traffic.**
 
@@ -75,6 +57,24 @@ ARTEX is a Go service with an embedded Next.js UI. An LLM planner splits a goal 
 - **−** Optional shared browser exposes a per-run CDP token to same-UID agent processes
 
 <sub>no GPU · Docker + Compose · Needs PostgreSQL, LLM API key or Ollama, Docker buildx (checkout build) · Models: Anthropic, OpenAI, OpenAI-compatible, Ollama · port 8787 · [Repo](https://github.com/baarai/artex) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/artex/)</sub>
+
+<a name="ifixai"></a>
+### #&#8288;4 [ifixai](https://github.com/ifixai-ai/ifixai) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 47k · Apache-2.0 · Dec 2026</sub>
+
+**Audits AI agents for policy violations in a simulated business environment.**
+
+iFixAi runs an agent against a simulated version of your business, sends it requests that include ones pushing past its role, and has an LLM judge from a different provider grade each reply. A default run covers 10 inspections (access control, prompt injection, data leakage, destructive actions); `--full-run` covers 61. Output is an A to F grade plus JSON and Markdown reports, usable as a CI gate with `--min-score`.
+
+- **+** Every finding shows the request and what the agent did, so results are checkable
+- **+** Judge is chosen from a different provider than the agent under test
+- **+** Mock provider lets you try the full flow without any API key
+- **+** Reports in JSON and Markdown; `--min-score` gates CI; `--dry-run` shows cost before billing
+- **−** Probes are real requests, so it must be pointed at a staging copy of the agent
+- **−** Grading depends on an external LLM judge, which adds API cost and judge variance
+- **−** Non-OpenAI-compatible agents need a few lines of custom Python
+- **−** Default run covers only 10 of 61 inspections
+
+<sub>no GPU · Needs Python 3.10+, LLM judge API key (OpenAI, Anthropic, Gemini, Azure, Bedrock, OpenRouter) · Models: OpenAI-compatible agent endpoints, OpenAI, Anthropic, Gemini, Azure · [Repo](https://github.com/ifixai-ai/ifixai) · [📖 Docs ↗](https://github.com/ifixai-ai/iFixAi/tree/main/docs) · [🌐 Site ↗](https://www.ifixai.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ifixai/)</sub>
 
 <a name="aisoc"></a>
 ### #&#8288;5 [aisoc](https://github.com/beenuar/aisoc) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.6k · AGPL-3.0 · Dec 2026</sub>
@@ -419,7 +419,7 @@ Pentest Swarm AI is a Go CLI that runs many LLM agents against a target. They co
 <sub>GPU optional · Docker + Compose · Needs Docker (for bundled labs), Postgres with pgvector (blackboard), LLM provider or Ollama/LM Studio · Models: Claude, OpenAI-compatible, Together AI, Gemini, Ollama · port 7777 · [Repo](https://github.com/armur-ai/pentest-swarm-ai) · [📖 Docs ↗](https://armur-ai.github.io/Pentest-Swarm-AI/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pentest-swarm-ai/)</sub>
 
 <a name="seep-reverse-lab"></a>
-### #&#8288;24 [seep-reverse-lab](https://github.com/angusdevgo/seep-reverse-lab) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (49) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · GPL-3.0 · Dec 2026</sub>
+### #&#8288;24 [seep-reverse-lab](https://github.com/angusdevgo/seep-reverse-lab) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (49) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · GPL-3.0 · Dec 2026</sub>
 
 **Agent-driven reverse engineering workbench with 38 MCP tools.**
 
@@ -599,7 +599,7 @@ RAPTOR is a Python framework built on Claude Code that runs Semgrep and CodeQL s
 <sub>Needs Claude Code, Semgrep, CodeQL, uv, Python 3.13+, Node.js 18+, Docker (optional) · Models: Claude (Claude Code or Anthropic API), other providers, local models · [Repo](https://github.com/gadievron/raptor) · [📖 Docs ↗](https://github.com/gadievron/raptor/blob/main/docs/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/raptor/)</sub>
 
 <a name="dark-moon"></a>
-### #&#8288;34 [dark-moon](https://github.com/ascit31/dark-moon) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (30) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;34 [dark-moon](https://github.com/ascit31/dark-moon) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (30) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · AGPL-3.0 · Dec 2026</sub>
 
 **Autonomous AI pentesting agents that exploit and document findings on your infrastructure.**
 
@@ -886,7 +886,7 @@ ART is a Python library for evaluating and hardening machine learning models aga
 <sub>GPU optional · Docker · Models: TensorFlow, Keras, PyTorch, scikit-learn, XGBoost · [Repo](https://github.com/trusted-ai/adversarial-robustness-toolbox) · [📖 Docs ↗](https://adversarial-robustness-toolbox.readthedocs.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/adversarial-robustness-toolbox/)</sub>
 
 <a name="modeltrace"></a>
-### #&#8288;50 [modeltrace](https://github.com/xqy2006/modeltrace) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: known (45) · Freshness: active (100) · Maintenance: patchy (32) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · MIT · Dec 2026</sub>
+### #&#8288;50 [modeltrace](https://github.com/xqy2006/modeltrace) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: known (45) · Freshness: active (100) · Maintenance: patchy (31) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · MIT · Dec 2026</sub>
 
 **Identifies which GPT or Claude model sits behind an API by output fingerprint.**
 

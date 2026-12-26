@@ -591,8 +591,24 @@ A documentation repository (MDX) that lays out learning paths for AI agent devel
 
 <sub>no GPU · [Repo](https://github.com/adongwanai/agentguide) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agentguide/)</sub>
 
+<a name="mlalgorithms"></a>
+### #&#8288;34 [mlalgorithms](https://github.com/rushter/mlalgorithms) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: fair (52) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Dec 2026</sub>
+
+**Python implementations for learning how machine learning algorithms work.**
+
+MLAlgorithms implements models from scratch in Python using NumPy, SciPy and Autograd. The collection covers regression, random forests, SVMs, CNNs, LSTMs and deep Q-learning. You can run the linear regression and logistic regression example directly from the checkout.
+
+- **+** SVM implementations include linear, polynomial and RBF kernels.
+- **+** Includes source for both PCA and t-SNE dimensionality reduction.
+- **+** The linear models example runs without installing the project.
+- **−** The implementations prioritize readability over runtime performance.
+- **−** The documented installation uses an editable checkout.
+- **−** The documented Docker workflow requires building the image locally.
+
+<sub>Docker · Needs NumPy, SciPy, Autograd · [Repo](https://github.com/rushter/mlalgorithms) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mlalgorithms/)</sub>
+
 <a name="gpt-image2-skill"></a>
-### #&#8288;34 [gpt-image2-skill](https://github.com/wuyoscar/gpt-image2-skill) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.4k · MIT · Dec 2026</sub>
+### #&#8288;35 [gpt-image2-skill](https://github.com/wuyoscar/gpt-image2-skill) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.4k · MIT · Dec 2026</sub>
 
 **Prompt gallery, agent skills and CLI for GPT Image generation and editing.**
 
@@ -610,7 +626,7 @@ A gallery of 171 numbered prompts with reference images across 31 categories for
 <sub>no GPU · Needs OpenAI GPT Image API, Python 3.11+ · Models: gpt-image-2, gpt-image-2.5-sunburst, gpt-image-2.6-flare · [Repo](https://github.com/wuyoscar/gpt-image2-skill) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/gpt-image2-skill/)</sub>
 
 <a name="study-mate"></a>
-### #&#8288;35 [study-mate](https://github.com/miaotofu01/study-mate) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Dec 2026</sub>
+### #&#8288;36 [study-mate](https://github.com/miaotofu01/study-mate) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Dec 2026</sub>
 
 **AI tutoring plugin for math and computer science.**
 
@@ -627,7 +643,7 @@ StudyMate builds courses in DeepSeek Harness, ordering lessons by prerequisite a
 <sub>Needs DeepSeek Harness 0.1.7-alpha.1+ for the main plugin, Node.js 24+, React and React DOM for static export · [Repo](https://github.com/miaotofu01/study-mate) · [📖 Docs ↗](https://github.com/miaotofu01/study-mate/blob/f6d77c2e683cccf0fd69d68b8770ae9c17c4c652/docs/使用/使用说明.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/study-mate/)</sub>
 
 <a name="ai-engineering-from-scratch-zh"></a>
-### #&#8288;36 [ai-engineering-from-scratch-zh](https://github.com/fancyboi999/ai-engineering-from-scratch-zh) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Dec 2026</sub>
+### #&#8288;37 [ai-engineering-from-scratch-zh](https://github.com/fancyboi999/ai-engineering-from-scratch-zh) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Dec 2026</sub>
 
 **Simplified Chinese course on building AI systems from scratch, 542 lessons.**
 
@@ -645,7 +661,7 @@ Simplified Chinese derivative of Rohit Ghumare's AI Engineering from Scratch. It
 <sub>GPU optional · Needs Python 3.10+, Node.js 22.18+ (agent trace project), Rust (tool-call firewall project), npx (tutor skills) · [Repo](https://github.com/fancyboi999/ai-engineering-from-scratch-zh) · [📖 Docs ↗](https://aieng-zh.cn/lessons/00-setup-and-tooling/01-dev-environment/) · [🌐 Site ↗](https://aieng-zh.cn) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ai-engineering-from-scratch-zh/)</sub>
 
 <a name="annotated-deep-learning-paper-implementations"></a>
-### #&#8288;37 [annotated_deep_learning_paper_implementations](https://github.com/labmlai/annotated_deep_learning_paper_implementations) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: weak (29) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 68k · MIT · Nov 2026</sub>
+### #&#8288;38 [annotated_deep_learning_paper_implementations](https://github.com/labmlai/annotated_deep_learning_paper_implementations) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: weak (29) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 68k · MIT · Nov 2026</sub>
 
 **Annotated PyTorch implementations of deep learning papers with side-by-side notes.**
 
@@ -661,22 +677,6 @@ A collection of short PyTorch implementations of neural network architectures an
 - **−** README gives no hardware requirements beyond GPU notes for the GPT-NeoX examples
 
 <sub>GPU optional · Needs PyTorch · Models: PyTorch, JAX (transformer example), Triton (Flash Attention) · [Repo](https://github.com/labmlai/annotated_deep_learning_paper_implementations) · [📖 Docs ↗](https://nn.labml.ai/index.html) · [🌐 Site ↗](https://nn.labml.ai/index.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/annotated-deep-learning-paper-implementations/)</sub>
-
-<a name="mlalgorithms"></a>
-### #&#8288;38 [mlalgorithms](https://github.com/rushter/mlalgorithms) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: patchy (49) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Nov 2026</sub>
-
-**Python implementations for learning how machine learning algorithms work.**
-
-MLAlgorithms implements models from scratch in Python using NumPy, SciPy and Autograd. The collection covers regression, random forests, SVMs, CNNs, LSTMs and deep Q-learning. You can run the linear regression and logistic regression example directly from the checkout.
-
-- **+** SVM implementations include linear, polynomial and RBF kernels.
-- **+** Includes source for both PCA and t-SNE dimensionality reduction.
-- **+** The linear models example runs without installing the project.
-- **−** The implementations prioritize readability over runtime performance.
-- **−** The documented installation uses an editable checkout.
-- **−** The documented Docker workflow requires building the image locally.
-
-<sub>Docker · Needs NumPy, SciPy, Autograd · [Repo](https://github.com/rushter/mlalgorithms) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mlalgorithms/)</sub>
 
 <a name="nlp-course"></a>
 ### #&#8288;39 [nlp_course](https://github.com/yandexdataschool/nlp_course) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Dec 2026</sub>

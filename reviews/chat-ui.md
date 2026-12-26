@@ -23,7 +23,7 @@ Onyx indexes content from 50+ applications along with metadata and permissions, 
 <sub>GPU optional · Docker + Compose · Needs Redis, MinIO, vector and keyword index, Docker or Kubernetes · Models: Ollama, vLLM, LiteLLM, OpenAI, Anthropic · [Repo](https://github.com/onyx-dot-app/onyx) · [▶️ Demo ↗](https://cloud.onyx.app/auth/signup) · [📖 Docs ↗](https://docs.onyx.app/welcome) · [🌐 Site ↗](https://www.onyx.app/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/onyx/)</sub>
 
 <a name="open-webui"></a>
-### 🥈 [Open WebUI](https://github.com/open-webui/open-webui) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 162k · custom license · Dec 2026</sub>
+### 🥈 [Open WebUI](https://github.com/open-webui/open-webui) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 162k · custom license · Dec 2026</sub>
 
 **Self-hosted web UI for Ollama and OpenAI-compatible models with users and RAG.**
 
@@ -309,26 +309,8 @@ Chat UI is a SvelteKit web app that talks to any OpenAI-compatible endpoint set 
 
 <sub>no GPU · Docker + Compose · Needs MongoDB 6/7 (embedded fallback for dev), OpenAI-compatible API endpoint · Models: OpenAI-compatible API, Hugging Face Inference Providers router, llama.cpp server, Ollama, OpenRouter · port 3000 · [Repo](https://github.com/huggingface/chat-ui) · [▶️ Demo ↗](https://huggingface.co/chat) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/huggingface-chat-ui/)</sub>
 
-<a name="synaplan"></a>
-### #&#8288;18 [synaplan](https://github.com/metadist/synaplan) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · Apache-2.0 · Dec 2026</sub>
-
-**Team AI platform that answers on web, WhatsApp, email and Outlook from your files.**
-
-Synaplan is a Symfony and Vue application for chat over your own documents, with the same assistant reachable through a site widget, WhatsApp, email, Outlook, Nextcloud and ownCloud. It mixes local Ollama models with OpenAI, Anthropic, Google, Mistral or EU providers, shows model and price on each answer, and requires human approval before mail or tickets are sent. It also ships an MCP server and client and a plugin system.
-
-- **+** Per-answer model and cost shown in chat
-- **+** Same assistant on widget, WhatsApp, email, Outlook and Nextcloud
-- **+** Mixes Ollama with OpenAI, Anthropic, Google, Mistral and EU providers
-- **+** Apache-2.0 self-hosted edition, said to be the same software as the cloud
-- **−** Multi-container stack needing 8 GB RAM; first start takes 5-15 minutes
-- **−** README says a plain chat window is faster with Open WebUI or LibreChat
-- **−** Desktop app has no installer yet; must be built from source
-- **−** Hosted version needs a paid plan or invitation code
-
-<sub>RAM ≥ 8 GB · GPU optional · Compose · Needs Docker Compose v2, MariaDB VECTOR or Qdrant, Redis, Ollama (optional) · Models: Ollama, OpenAI, Anthropic, Google, Mistral · port 5173 · [Repo](https://github.com/metadist/synaplan) · [▶️ Demo ↗](https://web.synaplan.com/) · [📖 Docs ↗](https://docs.synaplan.com/) · [🌐 Site ↗](https://www.synaplan.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/synaplan/)</sub>
-
 <a name="risuai"></a>
-### #&#8288;19 [risuai](https://github.com/kwaroran/risuai) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · GPL-3.0 · Dec 2026</sub>
+### #&#8288;18 [risuai](https://github.com/kwaroran/risuai) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · GPL-3.0 · Dec 2026</sub>
 
 **Roleplay-oriented chat client for many LLM APIs, with lorebooks and regex scripts.**
 
@@ -344,6 +326,24 @@ Risuai is a Svelte and Tauri chat application for character-based conversations,
 - **−** Does not run models itself; needs an external API or backend
 
 <sub>no GPU · Docker + Compose · Needs LLM API or backend (OpenAI, Claude, Gemini, Ooba, etc.) · Models: OpenAI, Claude, Gemini, DeepInfra, Ooba · port 6001 · [Repo](https://github.com/kwaroran/risuai) · [▶️ Demo ↗](https://risuai.net) · [📖 Docs ↗](https://github.com/kwaroran/Risuai/wiki) · [🌐 Site ↗](https://risuai.net) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/risuai/)</sub>
+
+<a name="synaplan"></a>
+### #&#8288;19 [synaplan](https://github.com/metadist/synaplan) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · Apache-2.0 · Dec 2026</sub>
+
+**Team AI platform that answers on web, WhatsApp, email and Outlook from your files.**
+
+Synaplan is a Symfony and Vue application for chat over your own documents, with the same assistant reachable through a site widget, WhatsApp, email, Outlook, Nextcloud and ownCloud. It mixes local Ollama models with OpenAI, Anthropic, Google, Mistral or EU providers, shows model and price on each answer, and requires human approval before mail or tickets are sent. It also ships an MCP server and client and a plugin system.
+
+- **+** Per-answer model and cost shown in chat
+- **+** Same assistant on widget, WhatsApp, email, Outlook and Nextcloud
+- **+** Mixes Ollama with OpenAI, Anthropic, Google, Mistral and EU providers
+- **+** Apache-2.0 self-hosted edition, said to be the same software as the cloud
+- **−** Multi-container stack needing 8 GB RAM; first start takes 5-15 minutes
+- **−** README says a plain chat window is faster with Open WebUI or LibreChat
+- **−** Desktop app has no installer yet; must be built from source
+- **−** Hosted version needs a paid plan or invitation code
+
+<sub>RAM ≥ 8 GB · GPU optional · Compose · Needs Docker Compose v2, MariaDB VECTOR or Qdrant, Redis, Ollama (optional) · Models: Ollama, OpenAI, Anthropic, Google, Mistral · port 5173 · [Repo](https://github.com/metadist/synaplan) · [▶️ Demo ↗](https://web.synaplan.com/) · [📖 Docs ↗](https://docs.synaplan.com/) · [🌐 Site ↗](https://www.synaplan.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/synaplan/)</sub>
 
 <a name="deeix-chat"></a>
 ### #&#8288;20 [deeix-chat](https://github.com/deeix-ai/deeix-chat) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Nov 2026</sub>
