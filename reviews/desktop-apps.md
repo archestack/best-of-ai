@@ -113,7 +113,7 @@ Prompt Optimizer is a TypeScript app that rewrites system prompts, user prompts 
 <sub>no GPU · Docker + Compose · Needs Model provider API key or local Ollama endpoint · Models: OpenAI, Gemini, DeepSeek, Grok, Zhipu AI · port 28081 · [Repo](https://github.com/linshenkx/prompt-optimizer) · [▶️ Demo ↗](https://prompt.always200.com) · [📖 Docs ↗](https://docs.always200.com) · [🌐 Site ↗](https://always200.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/prompt-optimizer/)</sub>
 
 <a name="dsh-go"></a>
-### #&#8288;7 [dsh-go](https://github.com/ccch1mneyyy/dsh-go) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 79k · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;7 [dsh-go](https://github.com/ccch1mneyyy/dsh-go) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 80k · AGPL-3.0 · Dec 2026</sub>
 
 **Android client for DeepSeek Harness, local or remote.**
 
@@ -742,7 +742,7 @@ Oh My PPT is an Electron and React desktop app that has an LLM plan an outline, 
 <sub>no GPU · Needs Text LLM API or local Ollama, Image generation provider (optional) · Models: OpenAI-compatible APIs, Ollama, DeepSeek, Kimi, Qwen · [Repo](https://github.com/arcsin1/oh-my-ppt) · [📖 Docs ↗](https://www.ohmyppt.cc/#/help) · [🌐 Site ↗](https://www.ohmyppt.cc) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/oh-my-ppt/)</sub>
 
 <a name="ballonstranslator"></a>
-### #&#8288;42 [ballonstranslator](https://github.com/dmmaze/ballonstranslator) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.4k · GPL-3.0 · Dec 2026</sub>
+### #&#8288;42 [ballonstranslator](https://github.com/dmmaze/ballonstranslator) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.4k · GPL-3.0 · Dec 2026</sub>
 
 **Desktop app for translating and lettering comics.**
 
@@ -759,7 +759,7 @@ BallonsTranslator detects text in manga and American comics, reads it with OCR, 
 <sub>GPU optional · Needs PowerShell (Windows script installer) · Models: Koharu Layout HighRes, manga_ocr, PaddleOCRVLManga, Hayai OCR v2.7 Supernova, AOT · [Repo](https://github.com/dmmaze/ballonstranslator) · [📖 Docs ↗](https://github.com/dmMaze/BallonsTranslator/blob/5f64ff850edc5f6bd267da513fc3dd2594ea31ca/README_EN.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ballonstranslator/)</sub>
 
 <a name="pagekin"></a>
-### #&#8288;43 [pagekin](https://github.com/ethanyoq/pagekin) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: known (48) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · GPL-3.0 · Dec 2026</sub>
+### #&#8288;43 [pagekin](https://github.com/ethanyoq/pagekin) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: known (48) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · GPL-3.0 · Dec 2026</sub>
 
 **Desktop app for writing novels chapter by chapter with your own LLM.**
 
@@ -1148,7 +1148,7 @@ holaOS is an Electron desktop app where agents (Claude Code, Codex, or a built-i
 <sub>no GPU · Needs Node.js 24.14.1, npm, git, Electron · Models: Kimi K3, GLM 5.2, GPT 5.6, Claude Opus 5, OpenAI-compatible endpoints · [Repo](https://github.com/holaboss-ai/holaos) · [📖 Docs ↗](https://www.holaos.ai/docs/getting-started) · [🌐 Site ↗](https://www.holaos.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/holaos/)</sub>
 
 <a name="beav"></a>
-### #&#8288;65 [beav](https://github.com/jamailar/beav) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: known (39) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · custom license · Dec 2026</sub>
+### #&#8288;65 [beav](https://github.com/jamailar/beav) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: known (39) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · custom license · Dec 2026</sub>
 
 **Desktop workspace for social-media creators: research, drafting, image and video editing.**
 
@@ -1396,7 +1396,7 @@ Open Cowork is an Electron app for Windows and macOS that runs an agent over a c
 <sub>no GPU · Needs Node.js 18+ (build from source), WSL2 (Windows, optional), Lima (macOS, optional), LLM API key · Models: Claude, OpenAI-compatible APIs, OpenRouter, GLM, MiniMax · [Repo](https://github.com/opencoworkai/open-cowork) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/open-cowork/)</sub>
 
 <a name="5ire"></a>
-### #&#8288;79 [5ire](https://github.com/nanbingxyz/5ire) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: popular (60) · Freshness: active (91) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.4k · custom license · Dec 2026</sub>
+### #&#8288;79 [5ire](https://github.com/nanbingxyz/5ire) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: popular (59) · Freshness: active (91) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.4k · custom license · Dec 2026</sub>
 
 **Desktop chat app and MCP client with local knowledge base.**
 
@@ -1536,26 +1536,8 @@ Portable AI Studio is a self-contained web UI, served on port 1420, that wraps s
 
 <sub>GPU optional · Needs Node.js 22 (bundled portable), stable-diffusion.cpp, llama.cpp, whisper.cpp, kokoro-js · Models: Stable Diffusion 1.5 (.safetensors, .ckpt), SDXL single-file checkpoints, GGUF LLMs (llama.cpp), whisper.cpp .bin, Kokoro-82M ONNX · port 1420 · [Repo](https://github.com/techjarves/portable-local-studio) · [▶️ Demo ↗](https://youtu.be/yeFvP3SWMak) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/portable-local-studio/)</sub>
 
-<a name="cotabby"></a>
-### #&#8288;87 [cotabby](https://github.com/fujacob/cotabby) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: niche (5) · Freshness: active (100) · Maintenance: fair (59) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · AGPL-3.0 · Dec 2026</sub>
-
-**Inline AI autocomplete for text fields on macOS, with local models.**
-
-Cotabby is a Swift menu bar app that shows gray ghost-text suggestions in almost any macOS text field; Tab accepts a word at a time. It generates with Apple Intelligence, local GGUF base models run in-process via llama.cpp, or an optional OpenAI-compatible endpoint such as Ollama. It also provides emoji completion, inline macros and one-key autocorrect.
-
-- **+** Default engines generate on-device; README states no telemetry, analytics or crash reporting
-- **+** Works in most macOS text fields and blocks generation in password fields
-- **+** Bring-your-own GGUF model by dropping a file into the models folder
-- **+** Installable via Homebrew cask; also offers emoji completion, macros and autocorrect
-- **−** macOS only: requires macOS 14+, and the Apple Intelligence engine needs macOS 26+
-- **−** Still labeled beta
-- **−** Needs Accessibility permission, plus Screen Recording for optional visual context
-- **−** AGPL-3.0 adds obligations if you distribute or host modified versions
-
-<sub>GPU optional · Needs macOS 14+, Xcode (to build from source) · Models: Apple Intelligence, GGUF base models via llama.cpp, OpenAI-compatible endpoints, Ollama · [Repo](https://github.com/fujacob/cotabby) · [▶️ Demo ↗](https://www.youtube.com/watch?v=p3TIgxQFQGE) · [🌐 Site ↗](https://cotabby.app) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/cotabby/)</sub>
-
 <a name="autoshorts"></a>
-### #&#8288;88 [autoshorts](https://github.com/jaywebtech/autoshorts) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 1.6k · no license · Dec 2026</sub>
+### #&#8288;87 [autoshorts](https://github.com/jaywebtech/autoshorts) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 1.6k · no license · Dec 2026</sub>
 
 **Desktop app that cuts long recordings into ranked vertical short-form clips.**
 
@@ -1573,7 +1555,7 @@ AutoShorts is a Tauri 2 desktop app (React, Rust, SQLite) that imports video or 
 <sub>Needs ffmpeg, ffprobe, Deepgram API (cloud transcription), Ollama (offline mode), openai-whisper via Python (offline mode), PostOnce (optional posting) · Models: DeepSeek, Claude, Gemini, OpenAI, Groq · [Repo](https://github.com/jaywebtech/autoshorts) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/autoshorts/)</sub>
 
 <a name="rwkv-runner"></a>
-### #&#8288;89 [rwkv-runner](https://github.com/josstorer/rwkv-runner) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.5k · MIT · Nov 2026</sub>
+### #&#8288;88 [rwkv-runner](https://github.com/josstorer/rwkv-runner) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.5k · MIT · Nov 2026</sub>
 
 **Desktop app for running and chatting with RWKV models.**
 
@@ -1589,7 +1571,7 @@ RWKV Runner manages and launches RWKV models on Windows, macOS, and Linux. It se
 <sub>Docker + Compose · Needs Python for backend deployment, npm for building the frontend from source · Models: RWKV · port 8000 · [Repo](https://github.com/josstorer/rwkv-runner) · [📖 Docs ↗](http://127.0.0.1:8000/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/rwkv-runner/)</sub>
 
 <a name="enchanted"></a>
-### #&#8288;90 [enchanted](https://github.com/gluonfield/enchanted) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: popular (63) · Freshness: recent (78) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.0k · Apache-2.0 · Jul 2026</sub>
+### #&#8288;89 [enchanted](https://github.com/gluonfield/enchanted) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: popular (63) · Freshness: recent (78) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.0k · Apache-2.0 · Jul 2026</sub>
 
 **Native iOS, macOS and visionOS chat client for Ollama servers.**
 
@@ -1605,6 +1587,24 @@ Enchanted is a Swift app for macOS, iOS and visionOS that connects to an Ollama 
 - **−** README points to Jaz as the new iteration of the project
 
 <sub>Needs Ollama v0.1.14 or later, ngrok (to expose a local Ollama server) · Models: Ollama models (Llama 2, Mistral, Vicuna, Starling) · [Repo](https://github.com/gluonfield/enchanted) · [▶️ Demo ↗](https://www.youtube.com/watch?v=zW3roZ_vM5Q) · [🌐 Site ↗](https://apps.apple.com/gb/app/enchanted-llm/id6474268307) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/enchanted/)</sub>
+
+<a name="cotabby"></a>
+### #&#8288;90 [cotabby](https://github.com/fujacob/cotabby) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: niche (5) · Freshness: active (100) · Maintenance: fair (54) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · AGPL-3.0 · Dec 2026</sub>
+
+**Inline AI autocomplete for text fields on macOS, with local models.**
+
+Cotabby is a Swift menu bar app that shows gray ghost-text suggestions in almost any macOS text field; Tab accepts a word at a time. It generates with Apple Intelligence, local GGUF base models run in-process via llama.cpp, or an optional OpenAI-compatible endpoint such as Ollama. It also provides emoji completion, inline macros and one-key autocorrect.
+
+- **+** Default engines generate on-device; README states no telemetry, analytics or crash reporting
+- **+** Works in most macOS text fields and blocks generation in password fields
+- **+** Bring-your-own GGUF model by dropping a file into the models folder
+- **+** Installable via Homebrew cask; also offers emoji completion, macros and autocorrect
+- **−** macOS only: requires macOS 14+, and the Apple Intelligence engine needs macOS 26+
+- **−** Still labeled beta
+- **−** Needs Accessibility permission, plus Screen Recording for optional visual context
+- **−** AGPL-3.0 adds obligations if you distribute or host modified versions
+
+<sub>GPU optional · Needs macOS 14+, Xcode (to build from source) · Models: Apple Intelligence, GGUF base models via llama.cpp, OpenAI-compatible endpoints, Ollama · [Repo](https://github.com/fujacob/cotabby) · [▶️ Demo ↗](https://www.youtube.com/watch?v=p3TIgxQFQGE) · [🌐 Site ↗](https://cotabby.app) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/cotabby/)</sub>
 
 <a name="overlay-translator"></a>
 ### #&#8288;91 [overlay-translator](https://github.com/ciddwd/overlay-translator) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: niche (18) · Freshness: active (100) · Maintenance: fair (53) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Oct 2026</sub>

@@ -395,26 +395,8 @@ Liger Kernel is a PyTorch library of Triton kernels for RMSNorm, RoPE, SwiGLU, C
 
 <sub>GPU required · Needs torch >= 2.1.2, triton >= 2.3.1, transformers >= 5.0.0 (optional) · Models: Hugging Face transformers models, LLaMA 3, Qwen2-VL, Llama 3.2-Vision · [Repo](https://github.com/linkedin/liger-kernel) · [📖 Docs ↗](https://linkedin.github.io/Liger-Kernel/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/liger-kernel/)</sub>
 
-<a name="lora-scripts"></a>
-### #&#8288;23 [lora-scripts](https://github.com/akegarasu/lora-scripts) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.3k · AGPL-3.0 · Dec 2026</sub>
-
-**Local web UI for training LoRAs on Stable Diffusion-family models, with captioning.**
-
-SD-Trainer (lora-scripts) wraps kohya-ss/sd-scripts in a local web app for configuring and running LoRA training jobs. It covers SD, SDXL, SD3, FLUX.1, Chroma, Lumina, HunyuanImage 2.1, Anima and MOSS-Image, and adds dataset captioning, a tag editor, job logs with loss charts, and a built-in MCP server so agents can submit jobs.
-
-- **+** Covers many trainers: SD, SDXL, SD3, FLUX.1, Chroma, Lumina, HunyuanImage, Anima, MOSS-Image
-- **+** Windows portable 7z bundles Python 3.11.9 and PyTorch; no separate CUDA install
-- **+** Captioning with WD/CL taggers and BLIP/GIT, plus tag editor with backup and rollback
-- **+** Built-in MCP server on port 28000 lets agents queue jobs and read logs
-- **−** Requires an NVIDIA GPU, Turing or newer; Pascal and Volta are unsupported
-- **−** AGPL-3.0 license restricts closed-source network use
-- **−** Source checkout needs a manual frontend build with Node.js 22+
-- **−** No prebuilt Docker image or compose file; image must be built locally
-
-<sub>GPU required · Docker · Needs NVIDIA driver (R580+ for CUDA 13.0), PyTorch 2.6+, Python 3.11, Node.js 22+ (frontend build only), NVIDIA Container Toolkit (Docker) · Models: SD, SDXL, SD3, FLUX.1, Chroma · port 28000 · [Repo](https://github.com/akegarasu/lora-scripts) · [📖 Docs ↗](https://github.com/Akegarasu/lora-scripts/blob/main/docs/human/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/lora-scripts/)</sub>
-
 <a name="h2o-llmstudio"></a>
-### #&#8288;24 [h2o-llmstudio](https://github.com/h2oai/h2o-llmstudio) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.2k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;23 [h2o-llmstudio](https://github.com/h2oai/h2o-llmstudio) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.2k · Apache-2.0 · Dec 2026</sub>
 
 **No-code GUI and CLI for fine-tuning LLMs with LoRA and DPO.**
 
@@ -430,6 +412,24 @@ H2O LLM Studio is a Python framework with an H2O Wave web GUI and a CLI for fine
 - **−** RLHF was removed; reinforcement learning is limited to DPO/IPO/KTO
 
 <sub>GPU required · Docker · Needs NVIDIA drivers >= 580, CUDA 13 (PyTorch), H2O Wave, uv, Python 3.12, nvidia-container-toolkit (Docker) · Models: Hugging Face LLMs, LoRA, 8-bit training, DPO/IPO/KTO · port 10101 · [Repo](https://github.com/h2oai/h2o-llmstudio) · [📖 Docs ↗](https://docs.h2o.ai/h2o-llmstudio/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/h2o-llmstudio/)</sub>
+
+<a name="lora-scripts"></a>
+### #&#8288;24 [lora-scripts](https://github.com/akegarasu/lora-scripts) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.3k · AGPL-3.0 · Dec 2026</sub>
+
+**Local web UI for training LoRAs on Stable Diffusion-family models, with captioning.**
+
+SD-Trainer (lora-scripts) wraps kohya-ss/sd-scripts in a local web app for configuring and running LoRA training jobs. It covers SD, SDXL, SD3, FLUX.1, Chroma, Lumina, HunyuanImage 2.1, Anima and MOSS-Image, and adds dataset captioning, a tag editor, job logs with loss charts, and a built-in MCP server so agents can submit jobs.
+
+- **+** Covers many trainers: SD, SDXL, SD3, FLUX.1, Chroma, Lumina, HunyuanImage, Anima, MOSS-Image
+- **+** Windows portable 7z bundles Python 3.11.9 and PyTorch; no separate CUDA install
+- **+** Captioning with WD/CL taggers and BLIP/GIT, plus tag editor with backup and rollback
+- **+** Built-in MCP server on port 28000 lets agents queue jobs and read logs
+- **−** Requires an NVIDIA GPU, Turing or newer; Pascal and Volta are unsupported
+- **−** AGPL-3.0 license restricts closed-source network use
+- **−** Source checkout needs a manual frontend build with Node.js 22+
+- **−** No prebuilt Docker image or compose file; image must be built locally
+
+<sub>GPU required · Docker · Needs NVIDIA driver (R580+ for CUDA 13.0), PyTorch 2.6+, Python 3.11, Node.js 22+ (frontend build only), NVIDIA Container Toolkit (Docker) · Models: SD, SDXL, SD3, FLUX.1, Chroma · port 28000 · [Repo](https://github.com/akegarasu/lora-scripts) · [📖 Docs ↗](https://github.com/Akegarasu/lora-scripts/blob/main/docs/human/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/lora-scripts/)</sub>
 
 <a name="sagemaker-python-sdk"></a>
 ### #&#8288;25 [sagemaker-python-sdk](https://github.com/aws/sagemaker-python-sdk) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: known (33) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · Apache-2.0 · Dec 2026</sub>
@@ -2356,7 +2356,7 @@ TensorFlow-based trainer for image captcha recognition and other fixed-format im
 <sub>GPU optional · Needs TensorFlow, Python 3.8, CUDA, cuDNN, captcha_platform (for deployment) · Models: CNN5, ResNet50, DenseNet, LSTM, BiLSTM · [Repo](https://github.com/kerlomz/captcha_trainer) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/captcha-trainer/)</sub>
 
 <a name="voxceleb-trainer"></a>
-### #&#8288;133 [voxceleb_trainer](https://github.com/clovaai/voxceleb_trainer) <sub>score [15](../README.md#-how-we-rank "Score 15/100. Adoption: niche (7) · Freshness: slowing (43) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Apr 2026</sub>
+### #&#8288;133 [voxceleb_trainer](https://github.com/clovaai/voxceleb_trainer) <sub>score [15](../README.md#-how-we-rank "Score 15/100. Adoption: niche (8) · Freshness: slowing (43) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Apr 2026</sub>
 
 **PyTorch training framework for speaker recognition on VoxCeleb.**
 
