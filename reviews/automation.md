@@ -182,7 +182,7 @@ Roubao 2.0 reads iPhone screenshots and uses taps, swipes, and text input to com
 <sub>Needs iOS 26+, Developer Mode, Local VPN, Networked model API, Mac, USB, Xcode, and Rust for initial setup, LocalDevVPN for free Apple Personal Teams · Models: Configurable vision model API with a base URL, API key, and model ID · [Repo](https://github.com/turbo1123/roubao) · [▶️ Demo ↗](https://www.youtube.com/watch?v=H0GKo_TD2i4) · [📖 Docs ↗](https://github.com/turbo1123/roubao/blob/cfa53e7a921f842dea747f9890d5b8b41a2e6894/ios/docs/INSTALL.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/roubao/)</sub>
 
 <a name="turix-cua"></a>
-### #&#8288;11 [turix-cua](https://github.com/turixai/turix-cua) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: known (48) · Freshness: active (87) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · MIT · Sep 2026</sub>
+### #&#8288;11 [turix-cua](https://github.com/turixai/turix-cua) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: known (48) · Freshness: active (87) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · MIT · Sep 2026</sub>
 
 **AI agent that automates desktop apps from text instructions.**
 
