@@ -203,7 +203,7 @@ Ekko Studio (formerly Hermes Web UI) is an Electron desktop app and self-hosted 
 <sub>no GPU · Docker + Compose · Needs Hermes Agent (bundled in desktop and Docker; discovered for npm installs), Node.js/npm, Coding-agent CLIs (optional) · Models: OpenAI-compatible providers, OAuth: OpenAI Codex, Nous Portal, xAI, Claude, GitHub Copilot, Models depend on selected agent runtime · [Repo](https://github.com/ekkolearnai/ekko-studio) · [📖 Docs ↗](https://ekkostudio.xyz/#/docs/getting-started) · [🌐 Site ↗](https://ekkostudio.xyz) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ekko-studio/)</sub>
 
 <a name="page-assist"></a>
-### #&#8288;12 [page-assist](https://github.com/n4ze3m/page-assist) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.4k · MIT · Dec 2026</sub>
+### #&#8288;12 [page-assist](https://github.com/n4ze3m/page-assist) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.4k · MIT · Dec 2026</sub>
 
 **Browser extension with a sidebar and web UI for local models.**
 
@@ -486,26 +486,8 @@ SourceWeft is a ChatGPT/NotebookLM-style workstation with a web app and macOS, W
 
 <sub>Docker + Compose · Needs Docker, Model provider or API key · Models: BYOK via supported model providers · port 3000 · README: alternative to ChatGPT, NotebookLM · [Repo](https://github.com/sourceweft/sourceweft) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/sourceweft/)</sub>
 
-<a name="bedrock-chat"></a>
-### #&#8288;28 [bedrock-chat](https://github.com/aws-samples/bedrock-chat) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT-0 · Dec 2026</sub>
-
-**Multi-user chat app on Amazon Bedrock with RAG bots and agents.**
-
-Bedrock Chat is a React and FastAPI chat application deployed to your AWS account with CDK. It talks to Amazon Bedrock models (Claude, Nova, Mistral, Llama, DeepSeek), lets approved users build custom bots backed by Bedrock Knowledge Bases, share them in a bot store, and publish them as APIs. Agents can call external tools and split tasks into steps.
-
-- **+** Runs entirely on AWS managed services; model calls stay inside AWS via Bedrock
-- **+** Cognito auth with WAF IP limits, signup email-domain allowlist and self-signup toggle
-- **+** Custom RAG bots can be shared in a bot store or published as standalone APIs
-- **+** Multi-tenant mode shares one Knowledge Base across bots, avoiding the 100-per-account limit
-- **−** Locked to AWS and Bedrock; no local models or other providers
-- **−** No Docker or compose setup; deployment is through CodeBuild or CDK
-- **−** Initial deployment takes about 35 minutes
-- **−** V2 to V3 upgrade makes existing V2 bots unusable without following the migration guide
-
-<sub>no GPU · Needs AWS account, Amazon Bedrock, Amazon Cognito, DynamoDB, Lambda and API Gateway, CloudFront and S3, OpenSearch Serverless, Bedrock Knowledge Bases · Models: Claude, Amazon Nova, Mistral, DeepSeek R1, Meta Llama · [Repo](https://github.com/aws-samples/bedrock-chat) · [📖 Docs ↗](https://github.com/aws-samples/bedrock-chat/blob/v3/docs/ADMINISTRATOR.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/bedrock-chat/)</sub>
-
 <a name="nextchat"></a>
-### #&#8288;29 [NextChat](https://github.com/chatgptnextweb/nextchat) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: widely used (97) · Freshness: recent (72) · Maintenance: patchy (31) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 89k · MIT · Oct 2026</sub>
+### #&#8288;28 [NextChat](https://github.com/chatgptnextweb/nextchat) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: widely used (97) · Freshness: recent (72) · Maintenance: patchy (31) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 89k · MIT · Oct 2026</sub>
 
 **Web and desktop chat client for OpenAI, Claude, Gemini and other model APIs.**
 
@@ -521,6 +503,24 @@ NextChat is a Next.js chat front-end that talks to hosted APIs (OpenAI, Azure, A
 - **−** Last release is 2025-07-29; README docs partly Chinese-only or marked deprecated
 
 <sub>no GPU · Docker + Compose · Needs OpenAI or other LLM API key, Node.js >= 18, Docker >= 20 (optional), UpStash (optional, chat sync) · Models: OpenAI, Azure OpenAI, Anthropic Claude, Google Gemini, DeepSeek · port 3000 · [Repo](https://github.com/chatgptnextweb/nextchat) · [▶️ Demo ↗](https://app.nextchat.club) · [🌐 Site ↗](https://nextchat.club) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/nextchat/)</sub>
+
+<a name="bedrock-chat"></a>
+### #&#8288;29 [bedrock-chat](https://github.com/aws-samples/bedrock-chat) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT-0 · Dec 2026</sub>
+
+**Multi-user chat app on Amazon Bedrock with RAG bots and agents.**
+
+Bedrock Chat is a React and FastAPI chat application deployed to your AWS account with CDK. It talks to Amazon Bedrock models (Claude, Nova, Mistral, Llama, DeepSeek), lets approved users build custom bots backed by Bedrock Knowledge Bases, share them in a bot store, and publish them as APIs. Agents can call external tools and split tasks into steps.
+
+- **+** Runs entirely on AWS managed services; model calls stay inside AWS via Bedrock
+- **+** Cognito auth with WAF IP limits, signup email-domain allowlist and self-signup toggle
+- **+** Custom RAG bots can be shared in a bot store or published as standalone APIs
+- **+** Multi-tenant mode shares one Knowledge Base across bots, avoiding the 100-per-account limit
+- **−** Locked to AWS and Bedrock; no local models or other providers
+- **−** No Docker or compose setup; deployment is through CodeBuild or CDK
+- **−** Initial deployment takes about 35 minutes
+- **−** V2 to V3 upgrade makes existing V2 bots unusable without following the migration guide
+
+<sub>no GPU · Needs AWS account, Amazon Bedrock, Amazon Cognito, DynamoDB, Lambda and API Gateway, CloudFront and S3, OpenSearch Serverless, Bedrock Knowledge Bases · Models: Claude, Amazon Nova, Mistral, DeepSeek R1, Meta Llama · [Repo](https://github.com/aws-samples/bedrock-chat) · [📖 Docs ↗](https://github.com/aws-samples/bedrock-chat/blob/v3/docs/ADMINISTRATOR.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/bedrock-chat/)</sub>
 
 <a name="mirrai"></a>
 ### #&#8288;30 [mirrai](https://github.com/ch1rpys/mirrai) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Dec 2026</sub>
@@ -647,7 +647,7 @@ LoLLMs WebUI is a Python web interface that connects to many LLM backends (GGUF,
 <sub>GPU optional · Docker + Compose · Needs Python 3.11, git submodules · Models: GGUF/GGML, ExLlamaV2, Hugging Face, Ollama, vLLM · port 9600 · [Repo](https://github.com/parisneo/lollms-webui) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/lollms-webui/)</sub>
 
 <a name="ptero"></a>
-### #&#8288;37 [ptero](https://github.com/ptero-ai/ptero) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: niche (18) · Freshness: active (100) · Maintenance: patchy (43) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;37 [ptero](https://github.com/ptero-ai/ptero) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: niche (18) · Freshness: active (100) · Maintenance: patchy (41) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · Apache-2.0 · Nov 2026</sub>
 
 **WordPress plugin that embeds a multi-model AI chat interface via shortcode.**
 
