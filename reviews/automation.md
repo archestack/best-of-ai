@@ -40,7 +40,7 @@ Activepieces is a no-code workflow builder with loops, branches, auto retries, H
 <sub>no GPU · Docker + Compose · Compose runs PostgreSQL, Redis · Models: OpenAI · [Repo](https://github.com/activepieces/activepieces) · [📖 Docs ↗](https://www.activepieces.com/docs) · [🌐 Site ↗](https://activepieces.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/activepieces/)</sub>
 
 <a name="youtube-automation-agent"></a>
-### 🥉 [youtube-automation-agent](https://github.com/darkzogx/youtube-automation-agent) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.8k · MIT · Dec 2026</sub>
+### 🥉 [youtube-automation-agent](https://github.com/darkzogx/youtube-automation-agent) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.9k · MIT · Dec 2026</sub>
 
 **Agent that researches, produces and schedules YouTube videos after your approval.**
 
@@ -76,7 +76,7 @@ AiToEarn is a TypeScript platform where an agent generates video and image-text 
 <sub>Compose · Needs Docker Compose, Relay service for platform OAuth, AI model provider APIs, Node 20.18.x · Models: Grok, Veo, Seedance 2.0, HappyHorse 1.0, Nano Banana · port 8080 · [Repo](https://github.com/yikart/aitoearn) · [▶️ Demo ↗](https://aitoearn.ai/) · [📖 Docs ↗](https://docs.aitoearn.ai/zh/home) · [🌐 Site ↗](https://aitoearn.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/aitoearn/)</sub>
 
 <a name="autocua"></a>
-### #&#8288;5 [autocua](https://github.com/computeruseagent/autocua) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (39) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · MIT · Dec 2026</sub>
+### #&#8288;5 [autocua](https://github.com/computeruseagent/autocua) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (40) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · MIT · Dec 2026</sub>
 
 **AI agent for automating desktop, browser and mobile tasks.**
 
@@ -93,7 +93,7 @@ AutoCua runs tasks from a Python call, a desktop app or Telegram. It controls de
 <sub>GPU optional · Needs Python 3.10+, Google Chrome for browser mode, AT-SPI, GTK and XDG RemoteDesktop portal for Linux desktop control, Xcode and WebDriverAgent v15.1.1 for iOS, adb for Android, Hypervisor for Android emulation · Models: gemini-3.8-flash via OpenRouter, claude-sonnet-5 via Anthropic · [Repo](https://github.com/computeruseagent/autocua) · [📖 Docs ↗](https://github.com/ComputerUseAgent/AutoCua/blob/main/agent_capabilities.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/autocua/)</sub>
 
 <a name="bytechef"></a>
-### #&#8288;6 [bytechef](https://github.com/bytechefhq/bytechef) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (7) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · custom license · Dec 2026</sub>
+### #&#8288;6 [bytechef](https://github.com/bytechefhq/bytechef) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · custom license · Dec 2026</sub>
 
 **Visual workflow automation with AI agent steps and 250+ connectors.**
 
