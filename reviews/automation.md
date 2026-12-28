@@ -5,7 +5,7 @@ Workflow and integration platforms with AI steps or agent nodes, for wiring mode
 <sub>🌐 Also on the web: [Workflow automation with AI on archestack.com](https://archestack.com/best-of-ai/automation/), each project on its own page.</sub>
 
 <a name="n8n"></a>
-### 🥇 [n8n](https://github.com/n8n-io/n8n) <sub>score [94](../README.md#-how-we-rank "Score 94/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 216k · custom license · Dec 2026</sub>
+### 🥇 [n8n](https://github.com/n8n-io/n8n) <sub>score [94](../README.md#-how-we-rank "Score 94/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 216k · custom license · Dec 2026</sub>
 
 **Visual workflow builder with AI agent nodes and 1500+ integrations.**
 
@@ -58,7 +58,7 @@ Node.js app that runs a YouTube channel pipeline on your own machine: topic rese
 <sub>no GPU · Docker + Compose · Needs Node.js 18.17+, YouTube Data API v3 credentials, Playwright Chromium, ffmpeg-static, text provider API key · Models: Gemini, OpenAI, OpenRouter, Kimi, MiMo · port 3456 · [Repo](https://github.com/darkzogx/youtube-automation-agent) · [📖 Docs ↗](https://github.com/darkzOGx/youtube-automation-agent/blob/HEAD/docs/features.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/youtube-automation-agent/)</sub>
 
 <a name="aitoearn"></a>
-### #&#8288;4 [aitoearn](https://github.com/yikart/aitoearn) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: widely used (91) · Freshness: active (99) · Maintenance: fair (59) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 31k · MIT · Dec 2026</sub>
+### #&#8288;4 [aitoearn](https://github.com/yikart/aitoearn) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: widely used (91) · Freshness: active (99) · Maintenance: fair (58) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 31k · MIT · Dec 2026</sub>
 
 **AI agent that creates and publishes social media content across 14+ platforms.**
 
@@ -76,7 +76,7 @@ AiToEarn is a TypeScript platform where an agent generates video and image-text 
 <sub>Compose · Needs Docker Compose, Relay service for platform OAuth, AI model provider APIs, Node 20.18.x · Models: Grok, Veo, Seedance 2.0, HappyHorse 1.0, Nano Banana · port 8080 · [Repo](https://github.com/yikart/aitoearn) · [▶️ Demo ↗](https://aitoearn.ai/) · [📖 Docs ↗](https://docs.aitoearn.ai/zh/home) · [🌐 Site ↗](https://aitoearn.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/aitoearn/)</sub>
 
 <a name="autocua"></a>
-### #&#8288;5 [autocua](https://github.com/computeruseagent/autocua) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (40) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · MIT · Dec 2026</sub>
+### #&#8288;5 [autocua](https://github.com/computeruseagent/autocua) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (40) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · MIT · Dec 2026</sub>
 
 **AI agent for automating desktop, browser and mobile tasks.**
 
@@ -111,7 +111,7 @@ ByteChef is a Java workflow automation platform where an AI Agent component runs
 <sub>no GPU · Docker + Compose · Needs Docker, PostgreSQL (pgvector for knowledge base) · Models: OpenAI, Anthropic, Azure OpenAI, Amazon Bedrock, Google Gemini · port 8080 · [Repo](https://github.com/bytechefhq/bytechef) · [📖 Docs ↗](https://docs.bytechef.io) · [🌐 Site ↗](https://www.bytechef.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/bytechef/)</sub>
 
 <a name="openoutreach"></a>
-### #&#8288;7 [openoutreach](https://github.com/eracle/openoutreach) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: fair (56) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.1k · GPL-3.0 · Dec 2026</sub>
+### #&#8288;7 [openoutreach](https://github.com/eracle/openoutreach) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: fair (56) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.2k · GPL-3.0 · Dec 2026</sub>
 
 **CLI that finds B2B leads from a product description and emails them.**
 
@@ -129,7 +129,7 @@ OpenOutreach is a Python CLI that takes a product description and target market,
 <sub>no GPU · Needs BetterContact API key, SMTP/IMAP mailbox with app password, uv · Models: OpenAI, Anthropic, OpenAI-compatible endpoints · [Repo](https://github.com/eracle/openoutreach) · [🌐 Site ↗](https://openoutreach.app/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openoutreach/)</sub>
 
 <a name="okou"></a>
-### #&#8288;8 [okou](https://github.com/okou-ai/okou) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · custom license · Dec 2026</sub>
+### #&#8288;8 [okou](https://github.com/okou-ai/okou) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Dec 2026</sub>
 
 **Workspace agent that does cross-tool jobs from Slack and saves them as workflows.**
 
@@ -147,7 +147,7 @@ Okou is a workspace agent you @mention in Slack or chat to do work across connec
 <sub>Docker · Needs Slack · Models: Anthropic, OpenAI, DeepSeek, Google · [Repo](https://github.com/okou-ai/okou) · [🌐 Site ↗](https://www.okou.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/okou/)</sub>
 
 <a name="flyto-core"></a>
-### #&#8288;9 [flyto-core](https://github.com/flytohub/flyto-core) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (0) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 484 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;9 [flyto-core](https://github.com/flytohub/flyto-core) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: niche (0) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 484 · Apache-2.0 · Nov 2026</sub>
 
 **Python engine that runs YAML workflows of browser, API and file steps.**
 
@@ -182,7 +182,7 @@ Roubao 2.0 reads iPhone screenshots and uses taps, swipes, and text input to com
 <sub>Needs iOS 26+, Developer Mode, Local VPN, Networked model API, Mac, USB, Xcode, and Rust for initial setup, LocalDevVPN for free Apple Personal Teams · Models: Configurable vision model API with a base URL, API key, and model ID · [Repo](https://github.com/turbo1123/roubao) · [▶️ Demo ↗](https://www.youtube.com/watch?v=H0GKo_TD2i4) · [📖 Docs ↗](https://github.com/turbo1123/roubao/blob/cfa53e7a921f842dea747f9890d5b8b41a2e6894/ios/docs/INSTALL.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/roubao/)</sub>
 
 <a name="turix-cua"></a>
-### #&#8288;11 [turix-cua](https://github.com/turixai/turix-cua) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: known (48) · Freshness: active (87) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · MIT · Sep 2026</sub>
+### #&#8288;11 [turix-cua](https://github.com/turixai/turix-cua) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: known (48) · Freshness: active (86) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · MIT · Sep 2026</sub>
 
 **AI agent that automates desktop apps from text instructions.**
 
