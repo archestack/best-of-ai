@@ -5,7 +5,7 @@ Vector stores and hybrid search engines for embeddings. Back to the [leaderboard
 <sub>🌐 Also on the web: [Vector databases on archestack.com](https://archestack.com/best-of-ai/vector-db/), each project on its own page.</sub>
 
 <a name="milvus"></a>
-### 🥇 [Milvus](https://github.com/milvus-io/milvus) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 47k · Apache-2.0 · Dec 2026</sub>
+### 🥇 [Milvus](https://github.com/milvus-io/milvus) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 47k · Apache-2.0 · Dec 2026</sub>
 
 **Distributed vector database with dense, sparse and hybrid search at scale.**
 
@@ -328,7 +328,7 @@ DiskANN3 is a Rust library for approximate nearest neighbor search. You implemen
 <sub>no GPU · Needs Garnet (optional, for Garnet provider) · [Repo](https://github.com/microsoft/diskann) · [📖 Docs ↗](https://github.com/microsoft/DiskANN/wiki/DiskANN-Project-and-Research-Overview-(2018%E2%80%90present)) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/diskann/)</sub>
 
 <a name="jvector"></a>
-### #&#8288;19 [jvector](https://github.com/datastax/jvector) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;19 [jvector](https://github.com/datastax/jvector) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · Apache-2.0 · Dec 2026</sub>
 
 **Java graph-based vector index combining HNSW layers with DiskANN's Vamana.**
 
@@ -364,7 +364,7 @@ NGT is a C++ library with command-line tools (ngt, qbg) for approximate nearest 
 <sub>no GPU · Needs CMake, BLAS, LAPACK, OpenMP · Models: float32, float16, uint8 vectors, scalar quantization, product quantization · [Repo](https://github.com/ngt-labs/ngt) · [📖 Docs ↗](https://github.com/NGT-labs/NGT/wiki) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ngt/)</sub>
 
 <a name="vald"></a>
-### #&#8288;21 [vald](https://github.com/vdaas/vald) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;21 [vald](https://github.com/vdaas/vald) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: fair (74) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Dec 2026</sub>
 
 **Distributed approximate nearest neighbor vector search engine for Kubernetes.**
 
@@ -398,7 +398,7 @@ Voyager uses HNSW to find approximate nearest neighbors in an in-memory vector i
 <sub>[Repo](https://github.com/spotify/voyager) · [📖 Docs ↗](https://spotify.github.io/voyager) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/voyager/)</sub>
 
 <a name="qdrant-client"></a>
-### #&#8288;23 [qdrant-client](https://github.com/qdrant/qdrant-client) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;23 [qdrant-client](https://github.com/qdrant/qdrant-client) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Dec 2026</sub>
 
 **Python sync and async client for the Qdrant vector search engine.**
 
