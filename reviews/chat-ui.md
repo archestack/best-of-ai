@@ -94,26 +94,8 @@ LobeHub is a TypeScript (Next.js plus Vite SPA) web app for running agents and a
 
 <sub>no GPU · Docker + Compose · Needs PostgreSQL, Redis, RustFS, SearXNG · Models: 40+ providers, local models · port 3210 · [Repo](https://github.com/lobehub/lobehub) · [📖 Docs ↗](https://lobehub.com/docs/usage/start) · [🌐 Site ↗](https://lobehub.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/lobehub/)</sub>
 
-<a name="anything-llm"></a>
-### #&#8288;6 [AnythingLLM](https://github.com/mintplex-labs/anything-llm) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 70k · MIT · Dec 2026</sub>
-
-**Chat-with-your-documents app with agents, workspaces and multi-user support.**
-
-AnythingLLM ingests documents (PDF, TXT, DOCX and others) into workspaces and answers questions with source citations against a local or hosted LLM. It ships as a desktop app and as a Docker server, built from a React frontend and Node.js server and collector. It also includes a no-code agent builder, MCP compatibility, scheduled tasks and a developer API.
-
-- **+** Supports dozens of LLM providers plus a built-in llama.cpp/Lemonade local engine
-- **+** Default LanceDB vector store needs no setup; PGVector, Qdrant, Milvus and others selectable
-- **+** Built-in agents, no-code agent flows, MCP support and a developer API
-- **+** Ships as desktop app (Mac, Windows, Linux) and as a Docker server
-- **−** Multi-user, white-labeling and embeddable chat widget are Docker version only
-- **−** Anonymous telemetry is on by default and must be disabled manually
-- **−** Three Node services (frontend, server, collector) make running from source heavier
-- **−** Speech-to-text is limited to the browser built-in option
-
-<sub>GPU optional · Docker + Compose · Needs Docker (for server install), LLM provider (local or API) · Models: llama.cpp-compatible models, OpenAI, Anthropic, Azure OpenAI, AWS Bedrock · [Repo](https://github.com/mintplex-labs/anything-llm) · [📖 Docs ↗](https://docs.anythingllm.com) · [🌐 Site ↗](https://anythingllm.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/anything-llm/)</sub>
-
 <a name="sillytavern"></a>
-### #&#8288;7 [SillyTavern](https://github.com/sillytavern/sillytavern) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 37k · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;6 [SillyTavern](https://github.com/sillytavern/sillytavern) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 37k · AGPL-3.0 · Dec 2026</sub>
 
 **Local chat front end for role-play across many LLM backends.**
 
@@ -130,8 +112,26 @@ SillyTavern is a locally installed Node.js 20+ interface for text-generation LLM
 
 <sub>no GPU · Docker + Compose · Models: KoboldAI/KoboldCpp, Horde, NovelAI, oobabooga, TabbyAPI · [Repo](https://github.com/sillytavern/sillytavern) · [📖 Docs ↗](https://docs.sillytavern.app/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/sillytavern/)</sub>
 
+<a name="anything-llm"></a>
+### #&#8288;7 [AnythingLLM](https://github.com/mintplex-labs/anything-llm) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 70k · MIT · Dec 2026</sub>
+
+**Chat-with-your-documents app with agents, workspaces and multi-user support.**
+
+AnythingLLM ingests documents (PDF, TXT, DOCX and others) into workspaces and answers questions with source citations against a local or hosted LLM. It ships as a desktop app and as a Docker server, built from a React frontend and Node.js server and collector. It also includes a no-code agent builder, MCP compatibility, scheduled tasks and a developer API.
+
+- **+** Supports dozens of LLM providers plus a built-in llama.cpp/Lemonade local engine
+- **+** Default LanceDB vector store needs no setup; PGVector, Qdrant, Milvus and others selectable
+- **+** Built-in agents, no-code agent flows, MCP support and a developer API
+- **+** Ships as desktop app (Mac, Windows, Linux) and as a Docker server
+- **−** Multi-user, white-labeling and embeddable chat widget are Docker version only
+- **−** Anonymous telemetry is on by default and must be disabled manually
+- **−** Three Node services (frontend, server, collector) make running from source heavier
+- **−** Speech-to-text is limited to the browser built-in option
+
+<sub>GPU optional · Docker + Compose · Needs Docker (for server install), LLM provider (local or API) · Models: llama.cpp-compatible models, OpenAI, Anthropic, Azure OpenAI, AWS Bedrock · [Repo](https://github.com/mintplex-labs/anything-llm) · [📖 Docs ↗](https://docs.anythingllm.com) · [🌐 Site ↗](https://anythingllm.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/anything-llm/)</sub>
+
 <a name="big-agi"></a>
-### #&#8288;8 [big-AGI](https://github.com/enricoros/big-agi) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.2k · MIT · Dec 2026</sub>
+### #&#8288;8 [big-AGI](https://github.com/enricoros/big-agi) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.2k · MIT · Dec 2026</sub>
 
 **Multi-model chat web app that sends one prompt to several LLMs.**
 
@@ -292,7 +292,7 @@ Jupyter AI adds a chat panel to JupyterLab that talks to external agents over th
 <sub>Needs JupyterLab, An ACP-compatible agent (e.g. Claude, Codex, Gemini, OpenCode) · Models: Claude, Codex, GitHub Copilot, Gemini, Goose · [Repo](https://github.com/jupyterlab/jupyter-ai) · [📖 Docs ↗](https://jupyter-ai.readthedocs.io/en/stable/getting-started.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/jupyter-ai/)</sub>
 
 <a name="synaplan"></a>
-### #&#8288;17 [synaplan](https://github.com/metadist/synaplan) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;17 [synaplan](https://github.com/metadist/synaplan) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Dec 2026</sub>
 
 **Team AI platform that answers on web, WhatsApp, email and Outlook from your files.**
 
