@@ -113,7 +113,7 @@ DeepTutor is a Python tutoring application that builds a learning workspace arou
 <sub>Docker + Compose · Needs LLM provider or local model endpoint, Embedding model provider · Models: OpenAI-compatible providers, Anthropic, Gemini, OpenAI Codex OAuth, NVIDIA NIM · [Repo](https://github.com/hkuds/deeptutor) · [📖 Docs ↗](https://deeptutor.info) · [🌐 Site ↗](https://deeptutor.info) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deeptutor/)</sub>
 
 <a name="morphic"></a>
-### #&#8288;7 [Morphic](https://github.com/miurla/morphic) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.4k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;7 [Morphic](https://github.com/miurla/morphic) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.4k · Apache-2.0 · Dec 2026</sub>
 
 **AI answer engine with cited search results and generative UI components.**
 
@@ -221,7 +221,7 @@ Horizon pulls items from RSS, Hacker News, Reddit, Telegram, X, GitHub and other
 <sub>no GPU · Docker + Compose · Needs LLM provider API key (OpenAI, Gemini, etc.), uv or pip, SMTP/IMAP for email delivery (optional), Apify for X source (optional) · Models: OpenAI, Gemini, Claude, DeepSeek, Doubao · [Repo](https://github.com/thysrael/horizon) · [▶️ Demo ↗](https://thysrael.github.io/Horizon/) · [📖 Docs ↗](https://thysrael.github.io/Horizon/configuration) · [🌐 Site ↗](https://www.horizon1123.top/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/horizon/)</sub>
 
 <a name="docsgpt"></a>
-### #&#8288;13 [docsgpt](https://github.com/arc53/docsgpt) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · MIT · Dec 2026</sub>
+### #&#8288;13 [docsgpt](https://github.com/arc53/docsgpt) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · MIT · Dec 2026</sub>
 
 **Document-grounded AI agents and visual workflows with cited answers.**
 
@@ -380,8 +380,26 @@ AutoRAG Agent (@autorag/librarian, TypeScript, Node 24+ or Bun) is a single-mode
 
 <sub>Needs Node.js >= 24 or Bun >= 1.2, MinSync, Pi coding agent, filee-cli, Jikji (optional, Rust), fsearch-cli (optional) · Models: Provider-configured LLMs via Pi, Qwen3-Embedding-0.6B (local embeddings), KURE-Sparse-nano (SPLADE) · [Repo](https://github.com/marker-inc-korea/autorag) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/autorag/)</sub>
 
+<a name="paperless-ai"></a>
+### #&#8288;22 [Paperless-AI](https://github.com/clusterzx/paperless-ai) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (66) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.3k · MIT · Dec 2026</sub>
+
+**AI metadata tagging and archive Q&A extension for Paperless-ngx.**
+
+Paperless-AI is a Node.js (TypeScript) service that connects to Paperless-ngx 2.x and 3.x and fills in title, tags, correspondent, document type, date and custom fields using an LLM. It also provides "Ask your archive", a hybrid BM25 plus vector search with streamed, cited answers. Providers include OpenAI, Anthropic, Ollama, Azure OpenAI and OpenAI-compatible APIs.
+
+- **+** Runs as one Node.js process; README cites ~135 MB image and 80–150 MB idle RAM
+- **+** Works fully local with Ollama and a built-in offline CPU embedding model
+- **+** History with undo restores original values in Paperless; settings apply without restart
+- **+** Webhook from a Paperless workflow triggers processing on document add
+- **−** Only works with Paperless-ngx; not a general document search tool
+- **−** Versions before 4.0 had an unauthenticated setup wizard that is being exploited
+- **−** Local embedding model needs ~0.5 GB RAM while indexing and a ~120 MB first download
+- **−** Upgrading from 3.x on an exposed instance may require a fresh data volume
+
+<sub>GPU optional · Docker + Compose · Needs Paperless-ngx, Docker, Ollama or a cloud LLM API · Models: OpenAI, Anthropic, Ollama, Azure OpenAI, OpenAI-compatible APIs · port 3000 · [Repo](https://github.com/clusterzx/paperless-ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/paperless-ai/)</sub>
+
 <a name="githubstarsmanager"></a>
-### #&#8288;22 [githubstarsmanager](https://github.com/amintacccp/githubstarsmanager) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.1k · MIT · Dec 2026</sub>
+### #&#8288;23 [githubstarsmanager](https://github.com/amintacccp/githubstarsmanager) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.1k · MIT · Dec 2026</sub>
 
 **Organizes your GitHub stars with AI summaries, semantic search and release tracking.**
 
@@ -399,7 +417,7 @@ Syncs your starred GitHub repositories and uses an LLM to generate summaries, ta
 <sub>no GPU · Docker + Compose · Needs GitHub API, LLM provider (OpenAI, Anthropic, Ollama, etc.), Cloudflare Vectorize (optional), aria2 (optional), WebDAV (optional) · Models: OpenAI, Anthropic, Ollama, DeepSeek, OpenRouter · [Repo](https://github.com/amintacccp/githubstarsmanager) · [📖 Docs ↗](https://github.com/AmintaCCCP/GithubStarsManager/wiki/Plugin-Usage-EN) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/githubstarsmanager/)</sub>
 
 <a name="opendeepwiki"></a>
-### #&#8288;23 [opendeepwiki](https://github.com/aidotnet/opendeepwiki) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.7k · MIT · Dec 2026</sub>
+### #&#8288;24 [opendeepwiki](https://github.com/aidotnet/opendeepwiki) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.7k · MIT · Dec 2026</sub>
 
 **Generates wiki-style docs and chat for Git repos, with per-repo MCP endpoints.**
 
@@ -417,7 +435,7 @@ OpenDeepWiki ingests Git URLs, ZIP archives or local directories and uses config
 <sub>no GPU · Compose · Needs LLM API (OpenAI-compatible endpoint), SQLite or PostgreSQL, Docker Compose · Models: OpenAI-compatible APIs, Ollama (Graphify only) · port 3000 · [Repo](https://github.com/aidotnet/opendeepwiki) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/opendeepwiki/)</sub>
 
 <a name="pageindex"></a>
-### #&#8288;24 [pageindex](https://github.com/vectifyai/pageindex) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: fair (69) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 41k · MIT · Dec 2026</sub>
+### #&#8288;25 [pageindex](https://github.com/vectifyai/pageindex) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: fair (69) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 41k · MIT · Dec 2026</sub>
 
 **Vectorless RAG that builds a tree index of a document and searches it with an LLM.**
 
@@ -434,26 +452,26 @@ PageIndex builds a hierarchical tree index from each long PDF and has an LLM rea
 
 <sub>no GPU · Needs LLM API key (OpenAI or other supported provider), PageIndex API key (Cloud mode only) · Models: OpenAI models, Claude via Claude Code subscription, PageIndex Cloud compatible models · [Repo](https://github.com/vectifyai/pageindex) · [▶️ Demo ↗](https://app.pageindex.ai) · [📖 Docs ↗](https://docs.pageindex.ai) · [🌐 Site ↗](https://pageindex.ai/developer) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pageindex/)</sub>
 
-<a name="paperless-ai"></a>
-### #&#8288;25 [Paperless-AI](https://github.com/clusterzx/paperless-ai) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (66) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.4k · MIT · Dec 2026</sub>
+<a name="helix-foundry"></a>
+### #&#8288;26 [helix-foundry](https://github.com/helixdb/helix-foundry) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: known (42) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · Apache-2.0 · Dec 2026</sub>
 
-**AI metadata tagging and archive Q&A extension for Paperless-ngx.**
+**Knowledge graph builder that turns company data into a queryable ontology.**
 
-Paperless-AI is a Node.js (TypeScript) service that connects to Paperless-ngx 2.x and 3.x and fills in title, tags, correspondent, document type, date and custom fields using an LLM. It also provides "Ask your archive", a hybrid BM25 plus vector search with streamed, cited answers. Providers include OpenAI, Anthropic, Ollama, Azure OpenAI and OpenAI-compatible APIs.
+Helix Foundry connects databases, SaaS tools and documents, has an agent draft an ontology over them, and loads it into HelixDB as one graph. Each value links back to its source row or document quote, and an Analyst answers questions with cited sources and charts. Runs hosted on Helix Cloud or locally via Docker Compose, with a Go backend and Next.js site.
 
-- **+** Runs as one Node.js process; README cites ~135 MB image and 80–150 MB idle RAM
-- **+** Works fully local with Ollama and a built-in offline CPU embedding model
-- **+** History with undo restores original values in Paperless; settings apply without restart
-- **+** Webhook from a Paperless workflow triggers processing on document add
-- **−** Only works with Paperless-ngx; not a general document search tool
-- **−** Versions before 4.0 had an unauthenticated setup wizard that is being exploited
-- **−** Local embedding model needs ~0.5 GB RAM while indexing and a ~120 MB first download
-- **−** Upgrading from 3.x on an exposed instance may require a fresh data volume
+- **+** Every loaded value traces back to a table row or document quote
+- **+** Connectors for PostgreSQL, MySQL, S3, Stripe, GitHub, Slack, Notion and more
+- **+** Incremental syncs, with change capture for PostgreSQL and MySQL where allowed
+- **+** Works with Claude, OpenAI, Bedrock, Ollama, LM Studio or any OpenAI-compatible server
+- **−** Local install has no sign-in; single-user and must not be exposed
+- **−** Drafting, uploads and questions do nothing until an AI provider is configured
+- **−** Ontology agent drafts need manual review before a version is made current
+- **−** docker compose down -v deletes data and the key sealing stored credentials
 
-<sub>GPU optional · Docker + Compose · Needs Paperless-ngx, Docker, Ollama or a cloud LLM API · Models: OpenAI, Anthropic, Ollama, Azure OpenAI, OpenAI-compatible APIs · port 3000 · [Repo](https://github.com/clusterzx/paperless-ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/paperless-ai/)</sub>
+<sub>GPU optional · Docker + Compose · Needs Docker Compose v2, HelixDB, MySQL, Ollama or LM Studio or a cloud LLM API key · Models: Claude, OpenAI, Azure OpenAI, Amazon Bedrock, Cohere · port 3000 · [Repo](https://github.com/helixdb/helix-foundry) · [▶️ Demo ↗](https://foundry.helix-db.com/login?return_to=%2Fontology%2Fsample) · [📖 Docs ↗](https://docs.helix-db.com/foundry) · [🌐 Site ↗](https://foundry.helix-db.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/helix-foundry/)</sub>
 
 <a name="pandawiki"></a>
-### #&#8288;26 [pandawiki](https://github.com/chaitin/pandawiki) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;27 [pandawiki](https://github.com/chaitin/pandawiki) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · AGPL-3.0 · Dec 2026</sub>
 
 **Knowledge base and docs site builder with AI writing, Q&A and search.**
 
@@ -471,7 +489,7 @@ PandaWiki builds documentation sites, FAQs and blogs from an admin console, and 
 <sub>no GPU · Needs Docker 20.x or newer, Linux server with root access, LLM provider (Baizhi Cloud model square suggested) · Models: unknown · port 2443 · [Repo](https://github.com/chaitin/pandawiki) · [📖 Docs ↗](https://pandawiki.docs.baizhi.cloud/node/01971602-bb4e-7c90-99df-6d3c38cfd6d5) · [🌐 Site ↗](https://ly.safepoint.cloud/Br48PoX) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pandawiki/)</sub>
 
 <a name="utopia"></a>
-### #&#8288;27 [utopia](https://github.com/deeplethe/utopia) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.1k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;28 [utopia](https://github.com/deeplethe/utopia) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.1k · Apache-2.0 · Dec 2026</sub>
 
 **Bitemporal knowledge graph with ontology, review queue and MCP access.**
 
@@ -487,24 +505,6 @@ Utopia ingests documents and database tables into a bitemporal knowledge graph, 
 - **−** Scanned documents need a MinerU service or a Volcengine Ark vision model
 
 <sub>no GPU · Docker + Compose · Needs Postgres with pgvector, OpenAI-compatible chat model endpoint, OpenAI-compatible embedding endpoint, MinerU or Volcengine Ark (optional, for scans) · Models: OpenAI-compatible endpoints, DeepSeek, Qwen, GLM, Ollama · port 1516 · [Repo](https://github.com/deeplethe/utopia) · [🌐 Site ↗](https://utopia.bi) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/utopia/)</sub>
-
-<a name="helix-foundry"></a>
-### #&#8288;28 [helix-foundry](https://github.com/helixdb/helix-foundry) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: known (42) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · Apache-2.0 · Dec 2026</sub>
-
-**Knowledge graph builder that turns company data into a queryable ontology.**
-
-Helix Foundry connects databases, SaaS tools and documents, has an agent draft an ontology over them, and loads it into HelixDB as one graph. Each value links back to its source row or document quote, and an Analyst answers questions with cited sources and charts. Runs hosted on Helix Cloud or locally via Docker Compose, with a Go backend and Next.js site.
-
-- **+** Every loaded value traces back to a table row or document quote
-- **+** Connectors for PostgreSQL, MySQL, S3, Stripe, GitHub, Slack, Notion and more
-- **+** Incremental syncs, with change capture for PostgreSQL and MySQL where allowed
-- **+** Works with Claude, OpenAI, Bedrock, Ollama, LM Studio or any OpenAI-compatible server
-- **−** Local install has no sign-in; single-user and must not be exposed
-- **−** Drafting, uploads and questions do nothing until an AI provider is configured
-- **−** Ontology agent drafts need manual review before a version is made current
-- **−** docker compose down -v deletes data and the key sealing stored credentials
-
-<sub>GPU optional · Docker + Compose · Needs Docker Compose v2, HelixDB, MySQL, Ollama or LM Studio or a cloud LLM API key · Models: Claude, OpenAI, Azure OpenAI, Amazon Bedrock, Cohere · port 3000 · [Repo](https://github.com/helixdb/helix-foundry) · [▶️ Demo ↗](https://foundry.helix-db.com/login?return_to=%2Fontology%2Fsample) · [📖 Docs ↗](https://docs.helix-db.com/foundry) · [🌐 Site ↗](https://foundry.helix-db.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/helix-foundry/)</sub>
 
 <a name="hyper-extract"></a>
 ### #&#8288;29 [hyper-extract](https://github.com/yifanfeng97/hyper-extract) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · custom license · Dec 2026</sub>
@@ -651,7 +651,7 @@ paperless-gpt is a Go service that sits next to paperless-ngx and uses an LLM to
 <sub>GPU optional · Docker + Compose · Needs paperless-ngx, OpenAI, Anthropic, Mistral or Ollama LLM provider, Docker · Models: OpenAI, Azure OpenAI, Mistral, Anthropic, Ollama · port 8080 · [Repo](https://github.com/icereed/paperless-gpt) · [📖 Docs ↗](https://github.com/icereed/paperless-gpt/blob/main/docs/workflows.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/paperless-gpt/)</sub>
 
 <a name="sag-wiki"></a>
-### #&#8288;37 [sag-wiki](https://github.com/zleap-ai/sag-wiki) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (33) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · MIT · Dec 2026</sub>
+### #&#8288;37 [sag-wiki](https://github.com/zleap-ai/sag-wiki) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (34) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · MIT · Dec 2026</sub>
 
 **Local file knowledge base with LLM-free indexing and cited Q&A.**
 
@@ -705,7 +705,7 @@ A Zotero add-on (.xpi) that adds an LLM sidebar to the PDF reader for Q&A with c
 <sub>no GPU · Needs Zotero, LLM provider API key or local OpenAI-compatible server, Tavily API key (optional, web search), MinerU (optional, PDF parsing) · Models: OpenAI Responses API, OpenAI-compatible chat, Anthropic Messages, Gemini native, Codex App Server · [Repo](https://github.com/yilewang/llm-for-zotero) · [📖 Docs ↗](https://yilewang.github.io/llm-for-zotero) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/llm-for-zotero/)</sub>
 
 <a name="ktx"></a>
-### #&#8288;40 [ktx](https://github.com/kaelio/ktx) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;40 [ktx](https://github.com/kaelio/ktx) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Dec 2026</sub>
 
 **Builds a semantic layer and wiki so agents query your warehouse accurately.**
 
@@ -830,8 +830,26 @@ EdgeQuake ingests documents, extracts entities and relationships with an LLM, an
 
 <sub>GPU optional · Docker + Compose · Needs PostgreSQL 16/17/18, pgvector, Apache AGE, Docker · Models: OpenAI, Anthropic, Gemini, Mistral, Ollama · port 3000 · [Repo](https://github.com/raphaelmansuy/edgequake) · [📖 Docs ↗](https://github.com/raphaelmansuy/edgequake/blob/edgequake-main/docs/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/edgequake/)</sub>
 
+<a name="synthadoc"></a>
+### #&#8288;47 [synthadoc](https://github.com/axoviq-ai/synthadoc) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (35) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · AGPL-3.0 · Dec 2026</sub>
+
+**LLM wiki engine that compiles documents into cited, self-maintaining Markdown.**
+
+Synthadoc ingests PDFs, spreadsheets, slides, web pages, images, video and Word files, and has an LLM synthesize them into a cross-linked Markdown wiki usable in Obsidian. Claims carry ^[file:L-L] source-line citations, contradictions are flagged at ingest, and every ingest, query and cost event is logged to an audit database. It exposes a CLI, REST API, web UI and a 12-tool MCP server, and works with Gemini, Anthropic, OpenAI, DeepSeek, Ollama and others.
+
+- **+** Source-line citations on claims, with an on-demand check that cited lines support them
+- **+** Contradiction detection at ingest; active pages are protected from being overwritten
+- **+** Immutable audit.db plus soft-warn and hard-gate cost thresholds and a 3-layer cache
+- **+** Output is plain Markdown with YAML frontmatter, readable without the tool running
+- **−** AGPL-3.0 license may restrict embedding in proprietary products
+- **−** Citation quality depends on the model; weaker models trigger missing-citation warnings
+- **−** Needs an LLM API or local Ollama; synthesis cost is paid at ingest
+- **−** Labelled Community Edition, but the README excerpt does not say what other editions add
+
+<sub>GPU optional · Docker · Needs Python 3.11+, LLM provider API or local Ollama, Obsidian (optional) · Models: Gemini, Anthropic Claude, OpenAI, DeepSeek, MiniMax · [Repo](https://github.com/axoviq-ai/synthadoc) · [📖 Docs ↗](https://github.com/axoviq-ai/synthadoc/blob/main/docs/user-quick-start-guide.md) · [🌐 Site ↗](https://axoviq.com/resources/synthadoc) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/synthadoc/)</sub>
+
 <a name="company-research-agent"></a>
-### #&#8288;47 [company-research-agent](https://github.com/guy-hartstein/company-research-agent) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (35) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;48 [company-research-agent](https://github.com/guy-hartstein/company-research-agent) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (34) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · Apache-2.0 · Dec 2026</sub>
 
 **Turns a company name into a source-backed research briefing with PDF export.**
 
@@ -849,7 +867,7 @@ FastAPI backend and React UI that run a research graph (analyzers, collector, cu
 <sub>no GPU · Docker + Compose · Needs Tavily API, OpenRouter or OpenAI API, MongoDB (optional), Google Maps API (optional) · Models: OpenRouter catalog, OpenAI, Gemini · port 5174 · [Repo](https://github.com/guy-hartstein/company-research-agent) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/company-research-agent/)</sub>
 
 <a name="smart-second-brain"></a>
-### #&#8288;48 [smart-second-brain](https://github.com/s2b-dev/smart-second-brain) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Dec 2026</sub>
+### #&#8288;49 [smart-second-brain](https://github.com/s2b-dev/smart-second-brain) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Dec 2026</sub>
 
 **Obsidian plugin adding hybrid search, a topic graph and an AI agent.**
 
@@ -867,7 +885,7 @@ Smart Second Brain is an Obsidian community plugin that adds keyword plus semant
 <sub>Needs Obsidian, Embedding model (optional), AI provider (optional, for agent) · [Repo](https://github.com/s2b-dev/smart-second-brain) · [📖 Docs ↗](https://smartsecondbrain.dev/start/installation/) · [🌐 Site ↗](https://smartsecondbrain.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/smart-second-brain/)</sub>
 
 <a name="ultrarag"></a>
-### #&#8288;49 [ultrarag](https://github.com/openbmb/ultrarag) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: patchy (43) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.8k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;50 [ultrarag](https://github.com/openbmb/ultrarag) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: patchy (43) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.8k · Apache-2.0 · Nov 2026</sub>
 
 **MCP-based RAG framework with YAML pipelines and a visual pipeline builder.**
 
@@ -885,7 +903,7 @@ UltraRAG splits RAG components such as retriever and generation into independent
 <sub>GPU optional · Docker · Needs uv, Milvus, Docker, NVIDIA Container Toolkit · Models: vLLM, AgentCPM-Report, MiniCPM-Embedding-Light · port 5050 · [Repo](https://github.com/openbmb/ultrarag) · [📖 Docs ↗](https://ultrarag.openbmb.cn/pages/en/getting_started/introduction) · [🌐 Site ↗](https://ultrarag.github.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ultrarag/)</sub>
 
 <a name="document-ai"></a>
-### #&#8288;50 [document.ai](https://github.com/ganymedenil/document.ai) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.7k · AGPL-3.0 · Nov 2026</sub>
+### #&#8288;51 [document.ai](https://github.com/ganymedenil/document.ai) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.7k · AGPL-3.0 · Nov 2026</sub>
 
 **Enterprise document Q&A with versioned citations and date-aware retrieval.**
 
@@ -901,7 +919,7 @@ document.ai answers questions about company policies and cites the exact passage
 <sub>GPU optional · Docker + Compose · Needs Python 3.14, Docker, Node.js 20.9+ (Web UI), PostgreSQL 18.6, OpenSearch 3.9.0, OpenAI-compatible generation service · Models: OpenAI-compatible generation APIs, DeepSeek, Qwen3-Embedding-0.6B, Qwen3-Reranker-0.6B · port 3200 · [Repo](https://github.com/ganymedenil/document.ai) · [📖 Docs ↗](https://github.com/ganymedenil/document.ai/blob/3cbff1e6c47978415ecacb7473e8ae9fdf3fc307/docs/%E9%83%A8%E7%BD%B2%E8%AF%B4%E6%98%8E.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/document-ai/)</sub>
 
 <a name="papersgpt-for-zotero"></a>
-### #&#8288;51 [papersgpt-for-zotero](https://github.com/papersgpt/papersgpt-for-zotero) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (41) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;52 [papersgpt-for-zotero](https://github.com/papersgpt/papersgpt-for-zotero) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (41) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · AGPL-3.0 · Dec 2026</sub>
 
 **Zotero plugin for chatting with PDFs and searching your whole library.**
 
@@ -918,26 +936,8 @@ PapersGPT is a Zotero plugin (.xpi) that indexes PDFs locally and answers questi
 
 <sub>GPU optional · Needs Zotero 7+, Ollama (optional) · Models: OpenAI, Claude, Gemini, DeepSeek, Grok · [Repo](https://github.com/papersgpt/papersgpt-for-zotero) · [📖 Docs ↗](https://www.papersgpt.com/quickstart) · [🌐 Site ↗](https://www.papersgpt.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/papersgpt-for-zotero/)</sub>
 
-<a name="synthadoc"></a>
-### #&#8288;52 [synthadoc](https://github.com/axoviq-ai/synthadoc) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (34) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · AGPL-3.0 · Dec 2026</sub>
-
-**LLM wiki engine that compiles documents into cited, self-maintaining Markdown.**
-
-Synthadoc ingests PDFs, spreadsheets, slides, web pages, images, video and Word files, and has an LLM synthesize them into a cross-linked Markdown wiki usable in Obsidian. Claims carry ^[file:L-L] source-line citations, contradictions are flagged at ingest, and every ingest, query and cost event is logged to an audit database. It exposes a CLI, REST API, web UI and a 12-tool MCP server, and works with Gemini, Anthropic, OpenAI, DeepSeek, Ollama and others.
-
-- **+** Source-line citations on claims, with an on-demand check that cited lines support them
-- **+** Contradiction detection at ingest; active pages are protected from being overwritten
-- **+** Immutable audit.db plus soft-warn and hard-gate cost thresholds and a 3-layer cache
-- **+** Output is plain Markdown with YAML frontmatter, readable without the tool running
-- **−** AGPL-3.0 license may restrict embedding in proprietary products
-- **−** Citation quality depends on the model; weaker models trigger missing-citation warnings
-- **−** Needs an LLM API or local Ollama; synthesis cost is paid at ingest
-- **−** Labelled Community Edition, but the README excerpt does not say what other editions add
-
-<sub>GPU optional · Docker · Needs Python 3.11+, LLM provider API or local Ollama, Obsidian (optional) · Models: Gemini, Anthropic Claude, OpenAI, DeepSeek, MiniMax · [Repo](https://github.com/axoviq-ai/synthadoc) · [📖 Docs ↗](https://github.com/axoviq-ai/synthadoc/blob/main/docs/user-quick-start-guide.md) · [🌐 Site ↗](https://axoviq.com/resources/synthadoc) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/synthadoc/)</sub>
-
 <a name="llmware"></a>
-### #&#8288;53 [llmware](https://github.com/llmware-ai/llmware) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: patchy (45) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;53 [llmware](https://github.com/llmware-ai/llmware) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: patchy (42) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · Apache-2.0 · Dec 2026</sub>
 
 **Python framework for RAG pipelines with a catalog of 300+ local models.**
 
@@ -973,7 +973,7 @@ Python/Flask web app where you upload Excel or CSV files, or connect SQLite, MyS
 <sub>no GPU · Docker + Compose · Needs Python 3.10+, LLM API (OpenAI-compatible) · Models: OpenAI, DeepSeek, AtlasCloud, OpenAI-compatible APIs, local OpenAI-compatible services · port 5001 · [Repo](https://github.com/zafer-liu/data-analysis-agent) · [🌐 Site ↗](https://sage-agent.online/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/data-analysis-agent/)</sub>
 
 <a name="academic-commercialization-agent"></a>
-### #&#8288;55 [academic-commercialization-agent](https://github.com/shuxiachai/academic-commercialization-agent) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 799 · MIT · Dec 2026</sub>
+### #&#8288;55 [academic-commercialization-agent](https://github.com/shuxiachai/academic-commercialization-agent) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 801 · MIT · Dec 2026</sub>
 
 **Multi-agent pipeline that scores a paper's commercialization readiness, with citations.**
 
@@ -1098,7 +1098,7 @@ Nuxt app that has an LLM plan web searches, reads source pages, and writes a cit
 <sub>no GPU · Docker · Needs LLM provider API, Web search API (Tavily, Firecrawl, fastCRW, Google PSE, You.com, Serply or Parallel) · Models: OpenAI-compatible, SiliconFlow, DeepSeek, OpenRouter, Requesty · port 3000 · [Repo](https://github.com/anotiawang/deep-research-web-ui) · [▶️ Demo ↗](https://deep-research.ataw.top) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deep-research-web-ui/)</sub>
 
 <a name="omnibox"></a>
-### #&#8288;62 [omnibox](https://github.com/import-ai/omnibox) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;62 [omnibox](https://github.com/import-ai/omnibox) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · Apache-2.0 · Dec 2026</sub>
 
 **Knowledge base with web clipping and cited answers.**
 
@@ -1669,7 +1669,7 @@ AtomSpace is OpenCog's in-memory knowledge representation database. It stores im
 <sub>no GPU · [Repo](https://github.com/opencog/atomspace) · [📖 Docs ↗](https://wiki.opencog.org/w/AtomSpace) · [🌐 Site ↗](https://wiki.opencog.org/w/AtomSpace) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/atomspace/)</sub>
 
 <a name="autoflow"></a>
-### #&#8288;94 [autoflow](https://github.com/pingcap/autoflow) <sub>score [45](../README.md#-how-we-rank "Score 45/100. Adoption: known (44) · Freshness: recent (70) · Maintenance: patchy (38) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;94 [autoflow](https://github.com/pingcap/autoflow) <sub>score [45](../README.md#-how-we-rank "Score 45/100. Adoption: known (44) · Freshness: recent (70) · Maintenance: patchy (37) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · Apache-2.0 · Dec 2026</sub>
 
 **Graph RAG knowledge base with conversational search, built on TiDB Vector.**
 
@@ -1704,7 +1704,7 @@ EmbedAnything is a Rust library with Python bindings that reads PDFs, text, Mark
 <sub>GPU optional · Docker · Needs Hugging Face model hub, Vector database (optional, via adapters), Cohere API (optional) · Models: Candle (Hugging Face), ONNX, BERT, Jina, CLIP · [Repo](https://github.com/starlightsearch/embedanything) · [📖 Docs ↗](https://embed-anything.com/references/) · [🌐 Site ↗](https://embed-anything.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/embedanything/)</sub>
 
 <a name="aix-db"></a>
-### #&#8288;96 [aix-db](https://github.com/apconw/aix-db) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: known (33) · Freshness: active (93) · Maintenance: patchy (30) · Agent-ready: minimal (40) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 2.3k · no license · Nov 2026</sub>
+### #&#8288;96 [aix-db](https://github.com/apconw/aix-db) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: known (33) · Freshness: active (93) · Maintenance: weak (27) · Agent-ready: minimal (40) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 2.3k · no license · Nov 2026</sub>
 
 **Text2SQL chat interface that answers data questions and renders charts.**
 
