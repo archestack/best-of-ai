@@ -22,26 +22,8 @@ Milvus is a distributed vector database (Go and C++, LF AI & Data Foundation) th
 
 <sub>GPU optional · Compose · Compose runs Milvus, MinIO · Models: any embedding model or service; pymilvus[model] wraps embedding and reranking models · [Repo](https://github.com/milvus-io/milvus) · [▶️ Demo ↗](https://milvus.io/milvus-demos) · [📖 Docs ↗](https://milvus.io/docs) · [🌐 Site ↗](https://milvus.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/milvus/)</sub>
 
-<a name="faiss"></a>
-### 🥈 [faiss](https://github.com/facebookresearch/faiss) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: healthy (80) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 42k · MIT · Dec 2026</sub>
-
-**C++ library for similarity search and clustering of dense vectors.**
-
-Faiss is a C++ library with Python/numpy wrappers for nearest-neighbor search over dense vectors using L2 distance, dot product or cosine. It offers exact search, HNSW and NSG graph indexes, and compressed indexes that scale to billions of vectors in memory. Some indexes also run on GPU via CUDA or AMD ROCm, with optional NVIDIA cuVS backends.
-
-- **+** Many index types trading off speed, accuracy, memory per vector and training time
-- **+** Compressed and binary indexes handle sets that do not fit in RAM uncompressed
-- **+** GPU indexes (CUDA, ROCm) replace CPU ones, single or multi-GPU
-- **+** Only hard dependency is a BLAS implementation; MIT licensed
-- **−** Library only: no server, REST API, auth or built-in persistence service
-- **−** Vectors are identified by integers; metadata filtering must be built separately
-- **−** Choosing and tuning an index type requires understanding the trade-offs
-- **−** Builds with cmake; prebuilt packages are listed for Anaconda only
-
-<sub>GPU optional · Needs BLAS, CUDA or ROCm (optional), NVIDIA cuVS (optional) · [Repo](https://github.com/facebookresearch/faiss) · [📖 Docs ↗](https://github.com/facebookresearch/faiss/wiki) · [🌐 Site ↗](https://faiss.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/faiss/)</sub>
-
 <a name="qdrant"></a>
-### 🥉 [Qdrant](https://github.com/qdrant/qdrant) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (92) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 36k · Apache-2.0 · Dec 2026</sub>
+### 🥈 [Qdrant](https://github.com/qdrant/qdrant) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (92) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 36k · Apache-2.0 · Dec 2026</sub>
 
 **Rust vector database with payload filtering, REST and gRPC.**
 
@@ -59,7 +41,7 @@ Qdrant is a Rust vector database exposing REST (OpenAPI 3.0) and gRPC on port 63
 <sub>GPU optional · Docker · Models: any embedding model; dense, sparse and late-interaction (ColBERT) vectors · port 6333 · [Repo](https://github.com/qdrant/qdrant) · [▶️ Demo ↗](https://qdrant.to/semantic-search-demo) · [📖 Docs ↗](https://qdrant.tech/documentation/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/qdrant/)</sub>
 
 <a name="meilisearch"></a>
-### #&#8288;4 [Meilisearch](https://github.com/meilisearch/meilisearch) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 60k · custom license · Dec 2026</sub>
+### 🥉 [Meilisearch](https://github.com/meilisearch/meilisearch) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 60k · custom license · Dec 2026</sub>
 
 **Rust search engine with typo tolerance, filters, and hybrid semantic search.**
 
@@ -75,6 +57,24 @@ Meilisearch is a search engine written in Rust that serves full-text, semantic a
 - **−** License detected as NOASSERTION; README badge says MIT, Enterprise terms differ
 
 <sub>Docker · Models: embedding models for semantic search (providers unknown) · port 7700 · [Repo](https://github.com/meilisearch/meilisearch) · [▶️ Demo ↗](https://where2watch.meilisearch.com/) · [📖 Docs ↗](https://www.meilisearch.com/docs) · [🌐 Site ↗](https://www.meilisearch.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/meilisearch/)</sub>
+
+<a name="faiss"></a>
+### #&#8288;4 [faiss](https://github.com/facebookresearch/faiss) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 42k · MIT · Dec 2026</sub>
+
+**C++ library for similarity search and clustering of dense vectors.**
+
+Faiss is a C++ library with Python/numpy wrappers for nearest-neighbor search over dense vectors using L2 distance, dot product or cosine. It offers exact search, HNSW and NSG graph indexes, and compressed indexes that scale to billions of vectors in memory. Some indexes also run on GPU via CUDA or AMD ROCm, with optional NVIDIA cuVS backends.
+
+- **+** Many index types trading off speed, accuracy, memory per vector and training time
+- **+** Compressed and binary indexes handle sets that do not fit in RAM uncompressed
+- **+** GPU indexes (CUDA, ROCm) replace CPU ones, single or multi-GPU
+- **+** Only hard dependency is a BLAS implementation; MIT licensed
+- **−** Library only: no server, REST API, auth or built-in persistence service
+- **−** Vectors are identified by integers; metadata filtering must be built separately
+- **−** Choosing and tuning an index type requires understanding the trade-offs
+- **−** Builds with cmake; prebuilt packages are listed for Anaconda only
+
+<sub>GPU optional · Needs BLAS, CUDA or ROCm (optional), NVIDIA cuVS (optional) · [Repo](https://github.com/facebookresearch/faiss) · [📖 Docs ↗](https://github.com/facebookresearch/faiss/wiki) · [🌐 Site ↗](https://faiss.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/faiss/)</sub>
 
 <a name="lancedb"></a>
 ### #&#8288;5 [lancedb](https://github.com/lancedb/lancedb) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · Apache-2.0 · Dec 2026</sub>
@@ -112,7 +112,7 @@ HelixDB is a transactional graph database written in Rust that stores nodes, edg
 <sub>no GPU · Docker · Needs Docker or Podman (local server), S3-compatible object storage (optional) · port 6969 · [Repo](https://github.com/helixdb/helix-db) · [▶️ Demo ↗](https://foundry.helix-db.com/login?return_to=%2Fontology%2Fsample) · [📖 Docs ↗](https://docs.helix-db.com) · [🌐 Site ↗](https://helix-db.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/helix-db/)</sub>
 
 <a name="weaviate"></a>
-### #&#8288;7 [Weaviate](https://github.com/weaviate/weaviate) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · custom license · Dec 2026</sub>
+### #&#8288;7 [Weaviate](https://github.com/weaviate/weaviate) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 17k · custom license · Dec 2026</sub>
 
 **Go vector database with built-in vectorizers, hybrid search and RAG.**
 
@@ -130,7 +130,7 @@ Weaviate is a Go vector database that stores objects with their vectors and serv
 <sub>no GPU · Docker + Compose · Needs optional embedding inference container (e.g. model2vec) or external embedding APIs · Models: OpenAI, Cohere, HuggingFace, Google and other integrated model providers, local model2vec (minishlab/potion-base-32M), precomputed vectors · port 8080 · [Repo](https://github.com/weaviate/weaviate) · [▶️ Demo ↗](https://elysia.weaviate.io) · [📖 Docs ↗](https://docs.weaviate.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/weaviate/)</sub>
 
 <a name="lance"></a>
-### #&#8288;8 [lance-format/lance](https://github.com/lance-format/lance) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (66) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.5k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;8 [lance-format/lance](https://github.com/lance-format/lance) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (66) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.5k · Apache-2.0 · Dec 2026</sub>
 
 **Columnar table format for multimodal AI data with vector and full-text search.**
 
@@ -220,7 +220,7 @@ Infinity is a C++ database that runs hybrid search over dense vectors, sparse ve
 <sub>no GPU · Models: dense embeddings, sparse embeddings, tensors, ColBERT reranking · [Repo](https://github.com/infiniflow/infinity) · [📖 Docs ↗](https://infiniflow.org/docs/dev/category/get-started) · [🌐 Site ↗](https://infiniflow.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/infinity/)</sub>
 
 <a name="pgvector"></a>
-### #&#8288;13 [pgvector](https://github.com/pgvector/pgvector) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 24k · custom license · Dec 2026</sub>
+### #&#8288;13 [pgvector](https://github.com/pgvector/pgvector) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: fair (62) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 24k · custom license · Dec 2026</sub>
 
 **Postgres extension for exact and approximate vector similarity search.**
 
@@ -364,7 +364,7 @@ NGT is a C++ library with command-line tools (ngt, qbg) for approximate nearest 
 <sub>no GPU · Needs CMake, BLAS, LAPACK, OpenMP · Models: float32, float16, uint8 vectors, scalar quantization, product quantization · [Repo](https://github.com/ngt-labs/ngt) · [📖 Docs ↗](https://github.com/NGT-labs/NGT/wiki) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ngt/)</sub>
 
 <a name="vald"></a>
-### #&#8288;21 [vald](https://github.com/vdaas/vald) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: fair (74) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;21 [vald](https://github.com/vdaas/vald) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Dec 2026</sub>
 
 **Distributed approximate nearest neighbor vector search engine for Kubernetes.**
 
@@ -416,7 +416,7 @@ Python SDK for Qdrant with type definitions for the whole API, over REST or gRPC
 <sub>GPU optional · Needs Qdrant server (optional, local mode needs none), FastEmbed (optional), orjson (optional) · Models: sentence-transformers/all-MiniLM-L6-v2 (via FastEmbed, example) · [Repo](https://github.com/qdrant/qdrant-client) · [📖 Docs ↗](https://qdrant.tech/documentation/) · [🌐 Site ↗](https://qdrant.tech) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/qdrant-client/)</sub>
 
 <a name="pymilvus"></a>
-### #&#8288;24 [pymilvus](https://github.com/milvus-io/pymilvus) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: fair (77) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;24 [pymilvus](https://github.com/milvus-io/pymilvus) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Dec 2026</sub>
 
 **Official Python client for the Milvus vector database.**
 
