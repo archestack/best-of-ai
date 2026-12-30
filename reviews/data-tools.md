@@ -131,7 +131,7 @@ CocoIndex is a Python framework with a Rust core for declaring how source data (
 <sub>Needs Python 3.10-3.13, Postgres (pgvector) or LanceDB as target · Models: sentence-transformers · [Repo](https://github.com/cocoindex-io/cocoindex) · [📖 Docs ↗](https://cocoindex.io/docs) · [🌐 Site ↗](https://cocoindex.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/cocoindex/)</sub>
 
 <a name="agent-reach"></a>
-### #&#8288;8 [agent-reach](https://github.com/panniantong/agent-reach) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 130k · MIT · Dec 2026</sub>
+### #&#8288;8 [agent-reach](https://github.com/panniantong/agent-reach) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 131k · MIT · Dec 2026</sub>
 
 **CLI that gives coding agents read access to login-gated and Chinese web platforms.**
 
@@ -184,7 +184,7 @@ Labelme is a Qt (PySide6) desktop app for annotating images with polygon, rectan
 <sub>Needs Python 3.12+, PySide6 (Qt6) · Models: SAM, EfficientSAM, YOLO-world, SAM3 · [Repo](https://github.com/wkentaro/labelme) · [📖 Docs ↗](https://www.labelme.io/docs/install-labelme-terminal) · [🌐 Site ↗](https://labelme.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/labelme/)</sub>
 
 <a name="moli"></a>
-### #&#8288;11 [moli](https://github.com/lexmount/moli) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 26k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;11 [moli](https://github.com/lexmount/moli) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 26k · Apache-2.0 · Dec 2026</sub>
 
 **Rust headless browser for AI agents with CLI, CDP and WebDriver access.**
 
@@ -274,7 +274,7 @@ Tesseract is a C++ OCR engine (libtesseract) with a tesseract command-line progr
 <sub>no GPU · Needs Leptonica, traineddata files · Models: LSTM traineddata, legacy Tesseract 3 traineddata · [Repo](https://github.com/tesseract-ocr/tesseract) · [📖 Docs ↗](https://tesseract-ocr.github.io/tessdoc/) · [🌐 Site ↗](https://tesseract-ocr.github.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/tesseract/)</sub>
 
 <a name="markitdown"></a>
-### #&#8288;16 [markitdown](https://github.com/microsoft/markitdown) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: fair (77) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 205k · MIT · Dec 2026</sub>
+### #&#8288;16 [markitdown](https://github.com/microsoft/markitdown) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 205k · MIT · Dec 2026</sub>
 
 **Python library and CLI that converts office files, PDFs and audio to Markdown.**
 
@@ -516,8 +516,26 @@ RapidOCR runs PaddleOCR models converted to ONNX to extract text from images off
 
 <sub>GPU optional · Docker + Compose · Needs Python >=3.8, ONNX Runtime (quickstart backend) · Models: PaddleOCR-derived ONNX models, PyTorch-format OCR models · [Repo](https://github.com/rapidai/rapidocr) · [▶️ Demo ↗](https://huggingface.co/spaces/RapidAI/RapidOCRv3) · [📖 Docs ↗](https://rapidai.github.io/RapidOCRDocs/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/rapidocr/)</sub>
 
+<a name="webclaw"></a>
+### #&#8288;30 [webclaw](https://github.com/0xmassi/webclaw) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: known (37) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · AGPL-3.0 · Dec 2026</sub>
+
+**Rust CLI and MCP server that turns web pages into clean markdown or JSON.**
+
+webclaw fetches a URL and returns main-content markdown, LLM-optimized text, JSON, tables, or CSS/XPath selections. It also offers query-based filtering, token-sized chunks for RAG, numbered citations, crawling, caching and WARC archiving. It ships as a CLI, MCP server, Python wrapper and self-hostable server, with a hosted API at webclaw.io.
+
+- **+** Many output modes: markdown, llm text, tables JSON, selectors, query filtering, and RAG chunks
+- **+** Prebuilt binaries for macOS, Linux and Windows, plus Homebrew, Cargo and Docker installs
+- **+** npx create-webclaw configures MCP for Claude, Cursor, Windsurf, Codex CLI and others
+- **+** Crawl output can be archived to WARC files or cached on disk
+- **−** JavaScript rendering needs a build with the browser feature and local Chrome
+- **−** AGPL-3.0 license restricts use in closed-source network services
+- **−** Chunk token counts are estimates, with 4.5% of chunks over the size in cl100k
+- **−** --warc refuses --cache, --cloud and browser render modes such as --render always
+
+<sub>no GPU · Docker + Compose · Needs Chrome (optional, for JavaScript rendering) · [Repo](https://github.com/0xmassi/webclaw) · [📖 Docs ↗](https://webclaw.io/docs) · [🌐 Site ↗](https://webclaw.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/webclaw/)</sub>
+
 <a name="clipy"></a>
-### #&#8288;30 [clipy](https://github.com/clipy-recorder/clipy) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.5k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;31 [clipy](https://github.com/clipy-recorder/clipy) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.5k · Apache-2.0 · Dec 2026</sub>
 
 **Screen recorder and CLI that turns recordings and videos into agent-readable Markdown.**
 
@@ -535,7 +553,7 @@ Clipy records your screen, camera and voice, or takes a YouTube link, Loom link 
 <sub>Needs Node.js 20.19+, ffmpeg, Rust 1.88+ (desktop build), pnpm, Ollama or LM Studio (optional) · Models: Whisper, Parakeet, Apple speech, Ollama, LM Studio · [Repo](https://github.com/clipy-recorder/clipy) · [📖 Docs ↗](https://clipy.online/docs) · [🌐 Site ↗](https://clipy.online) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/clipy/)</sub>
 
 <a name="openmed"></a>
-### #&#8288;31 [openmed](https://github.com/maziyarpanahi/openmed) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.3k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;32 [openmed](https://github.com/maziyarpanahi/openmed) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.3k · Apache-2.0 · Dec 2026</sub>
 
 **Clinical NER and PII de-identification SDK that runs locally on CPU, GPU, Apple, mobile.**
 
@@ -552,44 +570,8 @@ OpenMed is a Python SDK with a registry of clinical NER and PII models. It extra
 
 <sub>GPU optional · Docker + Compose · Needs Hugging Face Hub (model download), PyTorch, MLX (optional, Apple Silicon), ONNX Runtime (optional) · Models: Hugging Face PyTorch, MLX, ONNX, CoreML, Transformers.js · port 8080 · [Repo](https://github.com/maziyarpanahi/openmed) · [📖 Docs ↗](https://openmed.life/docs) · [🌐 Site ↗](https://openmed.life/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openmed/)</sub>
 
-<a name="webclaw"></a>
-### #&#8288;32 [webclaw](https://github.com/0xmassi/webclaw) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: known (37) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · AGPL-3.0 · Dec 2026</sub>
-
-**Rust CLI and MCP server that turns web pages into clean markdown or JSON.**
-
-webclaw fetches a URL and returns main-content markdown, LLM-optimized text, JSON, tables, or CSS/XPath selections. It also offers query-based filtering, token-sized chunks for RAG, numbered citations, crawling, caching and WARC archiving. It ships as a CLI, MCP server, Python wrapper and self-hostable server, with a hosted API at webclaw.io.
-
-- **+** Many output modes: markdown, llm text, tables JSON, selectors, query filtering, and RAG chunks
-- **+** Prebuilt binaries for macOS, Linux and Windows, plus Homebrew, Cargo and Docker installs
-- **+** npx create-webclaw configures MCP for Claude, Cursor, Windsurf, Codex CLI and others
-- **+** Crawl output can be archived to WARC files or cached on disk
-- **−** JavaScript rendering needs a build with the browser feature and local Chrome
-- **−** AGPL-3.0 license restricts use in closed-source network services
-- **−** Chunk token counts are estimates, with 4.5% of chunks over the size in cl100k
-- **−** --warc refuses --cache, --cloud and browser render modes such as --render always
-
-<sub>no GPU · Docker + Compose · Needs Chrome (optional, for JavaScript rendering) · [Repo](https://github.com/0xmassi/webclaw) · [📖 Docs ↗](https://webclaw.io/docs) · [🌐 Site ↗](https://webclaw.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/webclaw/)</sub>
-
-<a name="dataflow"></a>
-### #&#8288;33 [dataflow](https://github.com/opendcai/dataflow) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.7k · Apache-2.0 · Dec 2026</sub>
-
-**Python operator pipelines for generating and cleaning LLM training data.**
-
-DataFlow is a Python framework that turns noisy sources such as PDFs, plain text and low-quality QA pairs into datasets for pre-training, SFT and RL. Work is organized as Pipeline, Operator and Prompt, with 10+ core operators and 100+ pipeline-specific ones for generation, evaluation, filtering and refinement. A visual builder starts with `dataflow webui`, and an agent can assemble new pipelines from existing operators.
-
-- **+** Ready-made pipelines for text, reasoning, Text2SQL, and PDF-to-QA data
-- **+** PyTorch-like operator API; custom operators ship via GitHub or PyPI
-- **+** Works with API-based LLM serving; the example uses an OpenAI-compatible endpoint
-- **+** Visual pipeline builder available through `dataflow webui`
-- **−** Output quality depends on the LLM backend you configure
-- **−** Suite is split across several repos (WebUI, Skills, RayOrch, MM)
-- **−** Some written and video tutorials are hosted on Chinese platforms (Bilibili, Feishu)
-- **−** Operator inputs limited to JSON, JSONL and CSV
-
-<sub>Docker · Needs LLM API or local LLM serving, Ray (optional, via RayOrch) · Models: OpenAI-compatible chat completions API · [Repo](https://github.com/opendcai/dataflow) · [▶️ Demo ↗](https://colab.research.google.com/drive/1haosl2QS4N4HM7u7HvSsz_MnLabxexXl?usp=sharing) · [📖 Docs ↗](https://OpenDCAI.github.io/DataFlow-Doc/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/dataflow/)</sub>
-
 <a name="unstract"></a>
-### #&#8288;34 [unstract](https://github.com/zipstack/unstract) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.5k · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;33 [unstract](https://github.com/zipstack/unstract) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.5k · AGPL-3.0 · Dec 2026</sub>
 
 **Extracts structured JSON from PDFs and scans using LLM prompts.**
 
@@ -607,7 +589,7 @@ Unstract extracts structured JSON from documents such as PDFs, images and scans.
 <sub>RAM ≥ 8 GB · no GPU · Docker + Compose · Needs Docker, Docker Compose, PostgreSQL, Redis, RabbitMQ, LLM provider, Vector database, Text extractor (LLMWhisperer, Unstructured.io or LlamaIndex Parse) · Models: OpenAI, Azure OpenAI, OpenAI Compatible, Anthropic Claude, AWS Bedrock · [Repo](https://github.com/zipstack/unstract) · [📖 Docs ↗](https://docs.unstract.com) · [🌐 Site ↗](https://unstract.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/unstract/)</sub>
 
 <a name="datadesigner"></a>
-### #&#8288;35 [datadesigner](https://github.com/nvidia-nemo/datadesigner) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: known (36) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;34 [datadesigner](https://github.com/nvidia-nemo/datadesigner) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: known (36) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · Apache-2.0 · Dec 2026</sub>
 
 **Python library for generating synthetic datasets.**
 
@@ -621,6 +603,24 @@ NeMo Data Designer generates text, structured records, and images from scratch o
 - **−** Reading GitHub or local Git repositories as seed data requires a separate plugin.
 
 <sub>Needs Python 3.11–3.14 · Models: NVIDIA Build API, OpenAI, OpenRouter, Custom model providers · [Repo](https://github.com/nvidia-nemo/datadesigner) · [📖 Docs ↗](https://docs.nvidia.com/nemo/datadesigner/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/datadesigner/)</sub>
+
+<a name="dataflow"></a>
+### #&#8288;35 [dataflow](https://github.com/opendcai/dataflow) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: healthy (80) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.7k · Apache-2.0 · Dec 2026</sub>
+
+**Python operator pipelines for generating and cleaning LLM training data.**
+
+DataFlow is a Python framework that turns noisy sources such as PDFs, plain text and low-quality QA pairs into datasets for pre-training, SFT and RL. Work is organized as Pipeline, Operator and Prompt, with 10+ core operators and 100+ pipeline-specific ones for generation, evaluation, filtering and refinement. A visual builder starts with `dataflow webui`, and an agent can assemble new pipelines from existing operators.
+
+- **+** Ready-made pipelines for text, reasoning, Text2SQL, and PDF-to-QA data
+- **+** PyTorch-like operator API; custom operators ship via GitHub or PyPI
+- **+** Works with API-based LLM serving; the example uses an OpenAI-compatible endpoint
+- **+** Visual pipeline builder available through `dataflow webui`
+- **−** Output quality depends on the LLM backend you configure
+- **−** Suite is split across several repos (WebUI, Skills, RayOrch, MM)
+- **−** Some written and video tutorials are hosted on Chinese platforms (Bilibili, Feishu)
+- **−** Operator inputs limited to JSON, JSONL and CSV
+
+<sub>Docker · Needs LLM API or local LLM serving, Ray (optional, via RayOrch) · Models: OpenAI-compatible chat completions API · [Repo](https://github.com/opendcai/dataflow) · [▶️ Demo ↗](https://colab.research.google.com/drive/1haosl2QS4N4HM7u7HvSsz_MnLabxexXl?usp=sharing) · [📖 Docs ↗](https://OpenDCAI.github.io/DataFlow-Doc/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/dataflow/)</sub>
 
 <a name="data-juicer"></a>
 ### #&#8288;36 [data-juicer](https://github.com/datajuicer/data-juicer) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.4k · Apache-2.0 · Dec 2026</sub>
@@ -749,7 +749,7 @@ ContextGem is a Python library that extracts structured data from documents usin
 <sub>GPU optional · Needs LiteLLM, Docling (optional), LibreOffice (some formats) · Models: OpenAI, Anthropic, Google, Azure OpenAI, xAI · [Repo](https://github.com/shcherbak-ai/contextgem) · [📖 Docs ↗](https://contextgem.shcherbak.ai/) · [🌐 Site ↗](https://contextgem.shcherbak.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/contextgem/)</sub>
 
 <a name="datatrove"></a>
-### #&#8288;43 [datatrove](https://github.com/huggingface/datatrove) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (47) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;43 [datatrove](https://github.com/huggingface/datatrove) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (48) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · Apache-2.0 · Dec 2026</sub>
 
 **Python library for filtering and deduplicating large text datasets.**
 
@@ -1210,8 +1210,25 @@ Oxen is a Rust version control system with git-like commands (init, add, commit,
 
 <sub>no GPU · Docker + Compose · Needs FFmpeg libraries (optional, thumbnails), cmake (build only) · [Repo](https://github.com/oxen-ai/oxen) · [📖 Docs ↗](https://docs.oxen.ai) · [🌐 Site ↗](https://oxen.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/oxen/)</sub>
 
+<a name="textract"></a>
+### #&#8288;69 [textract](https://github.com/deanmalmgren/textract) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: patchy (32) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.8k · MIT · Oct 2026</sub>
+
+**Python library and CLI that extracts text from many document formats.**
+
+textract extracts plain text from documents through a single Python interface and command line. The README gives only a one-line description and a link to the full documentation on Read the Docs, so supported formats and system dependencies are not listed there. It does not use models itself; it prepares document text for downstream use.
+
+- **+** Published on PyPI, so installation is a standard pip install
+- **+** MIT license
+- **+** Full documentation hosted on Read the Docs
+- **+** Latest release dated 2026-09-01, with recent commits
+- **−** README has no usage example or install instructions
+- **−** README badges point to Travis CI, which suggests dated CI config
+- **−** Plain text extraction only per README; no layout or table output described
+
+<sub>no GPU · Docker · [Repo](https://github.com/deanmalmgren/textract) · [📖 Docs ↗](http://textract.readthedocs.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/textract/)</sub>
+
 <a name="quant-mind"></a>
-### #&#8288;69 [quant-mind](https://github.com/llmquant/quant-mind) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: known (46) · Freshness: active (83) · Maintenance: patchy (33) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · MIT · Aug 2026</sub>
+### #&#8288;70 [quant-mind](https://github.com/llmquant/quant-mind) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: known (45) · Freshness: active (83) · Maintenance: patchy (33) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · MIT · Aug 2026</sub>
 
 **Python library turning financial papers and news into typed, cited knowledge records.**
 
@@ -1229,7 +1246,7 @@ QuantMind refines financial sources such as arXiv papers and PR Newswire news in
 <sub>no GPU · Needs uv, LLM API (model set in config) · Models: gpt-5.6-luna (README example) · [Repo](https://github.com/llmquant/quant-mind) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/quant-mind/)</sub>
 
 <a name="easyocr"></a>
-### #&#8288;70 [easyocr](https://github.com/jaidedai/easyocr) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: widely used (90) · Freshness: recent (70) · Maintenance: weak (28) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 30k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;71 [easyocr](https://github.com/jaidedai/easyocr) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: widely used (90) · Freshness: recent (70) · Maintenance: weak (28) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 30k · Apache-2.0 · Nov 2026</sub>
 
 **Python OCR library for 80+ languages using CRAFT detection and CRNN recognition.**
 
@@ -1247,7 +1264,7 @@ EasyOCR is a Python package that detects and reads text in images with a CRAFT d
 <sub>GPU optional · Docker · Needs PyTorch, torchvision, Ninja (optional, for DBNet) · Models: CRAFT detector, CRNN recognizer, DBNet detector (optional) · [Repo](https://github.com/jaidedai/easyocr) · [▶️ Demo ↗](https://huggingface.co/spaces/tomofi/EasyOCR) · [📖 Docs ↗](https://www.jaided.ai/easyocr/documentation) · [🌐 Site ↗](https://www.jaided.ai/easyocr) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/easyocr/)</sub>
 
 <a name="chonkie"></a>
-### #&#8288;71 [chonkie](https://github.com/feyninc/chonkie) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: popular (58) · Freshness: active (91) · Maintenance: patchy (32) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.9k · MIT · Aug 2026</sub>
+### #&#8288;72 [chonkie](https://github.com/feyninc/chonkie) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: popular (58) · Freshness: active (91) · Maintenance: patchy (32) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.9k · MIT · Aug 2026</sub>
 
 **Python library that chunks text and code for RAG ingestion pipelines.**
 
@@ -1265,7 +1282,7 @@ Chonkie is a Python library that splits text, code and markdown tables into chun
 <sub>GPU optional · Docker + Compose · Needs Python, SQLite (API server pipelines), Optional: embedding/LLM providers and vector DBs · Models: sentence-transformers, Model2Vec, OpenAI, Azure OpenAI, Cohere · port 8000 · [Repo](https://github.com/feyninc/chonkie) · [📖 Docs ↗](https://docs.chonkie.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/chonkie/)</sub>
 
 <a name="oxr"></a>
-### #&#8288;72 [oxr](https://github.com/somarkai/oxr) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: weak (29) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.8k · custom license · Nov 2026</sub>
+### #&#8288;73 [oxr](https://github.com/somarkai/oxr) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: weak (29) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.8k · custom license · Nov 2026</sub>
 
 **1.3B document parsing model that turns PDFs and images into Markdown or JSON.**
 
@@ -1281,23 +1298,6 @@ OXR is a 1.3B-parameter model from SoMark that parses PDFs and document images i
 - **−** Benchmark rankings are self-reported; technical report not yet published
 
 <sub>GPU required · Docker · Needs NVIDIA driver (CUDA 13.0 compatible), vLLM 0.25.1, PyTorch 2.11.0, Python 3.12, Docker · Models: OXR-1.0 (BF16, 1.3B), D-FINE layout analysis model · port 8000 · [Repo](https://github.com/somarkai/oxr) · [▶️ Demo ↗](https://free-oxr.somark.ai) · [📖 Docs ↗](https://docs.somark.ai/api-reference) · [🌐 Site ↗](https://somark.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/oxr/)</sub>
-
-<a name="textract"></a>
-### #&#8288;73 [textract](https://github.com/deanmalmgren/textract) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: patchy (31) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.8k · MIT · Oct 2026</sub>
-
-**Python library and CLI that extracts text from many document formats.**
-
-textract extracts plain text from documents through a single Python interface and command line. The README gives only a one-line description and a link to the full documentation on Read the Docs, so supported formats and system dependencies are not listed there. It does not use models itself; it prepares document text for downstream use.
-
-- **+** Published on PyPI, so installation is a standard pip install
-- **+** MIT license
-- **+** Full documentation hosted on Read the Docs
-- **+** Latest release dated 2026-09-01, with recent commits
-- **−** README has no usage example or install instructions
-- **−** README badges point to Travis CI, which suggests dated CI config
-- **−** Plain text extraction only per README; no layout or table output described
-
-<sub>no GPU · Docker · [Repo](https://github.com/deanmalmgren/textract) · [📖 Docs ↗](http://textract.readthedocs.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/textract/)</sub>
 
 <a name="lhotse"></a>
 ### #&#8288;74 [lhotse](https://github.com/lhotse-speech/lhotse) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: niche (5) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · Apache-2.0 · Dec 2026</sub>
@@ -1438,7 +1438,7 @@ Jina Reader Local Edition v7 scores page elements by text and link density to ex
 <sub>Needs Chrome, npm (setup and build) · [Repo](https://github.com/ahmadhassan-bted/jinaclip) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/jinaclip/)</sub>
 
 <a name="humanize-text"></a>
-### #&#8288;82 [humanize-text](https://github.com/lynote-ai/humanize-text) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: known (46) · Freshness: active (100) · Maintenance: weak (20) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · MIT · Dec 2026</sub>
+### #&#8288;82 [humanize-text](https://github.com/lynote-ai/humanize-text) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: known (45) · Freshness: active (100) · Maintenance: weak (20) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · MIT · Dec 2026</sub>
 
 **Rewrites AI-generated text through LLM passes and a translation chain, with step traces.**
 

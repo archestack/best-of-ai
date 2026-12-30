@@ -130,7 +130,7 @@ AgentMemory captures coding-session events through agent hooks and plugins, scru
 <sub>no GPU · Docker + Compose · Needs Node.js 20+, curl, sh and tar on macOS/Linux for runtime setup · Models: BM25 keyword search (no model), Local embeddings (Xenova/all-MiniLM-L6-v2), Remote embedding and LLM providers (optional) · port 3113 · [Repo](https://github.com/rohitg00/agentmemory) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agentmemory/)</sub>
 
 <a name="everos"></a>
-### #&#8288;8 [everos](https://github.com/evermind-ai/everos) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;8 [everos](https://github.com/evermind-ai/everos) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · Apache-2.0 · Dec 2026</sub>
 
 **Agent memory runtime that keeps memories as Markdown, indexed in SQLite and LanceDB.**
 
@@ -274,7 +274,7 @@ A Claude Code plugin, also usable from Codex, Gemini CLI, OpenCode and others, t
 <sub>Needs Obsidian, Claude Code (or Codex, Gemini CLI, OpenCode), Python 3.10+, LibreOffice 26.2+ (Word/ODT ingest), Local Whisper (audio ingest), ffmpeg (YouTube --visual), Perplexity, Grok, Gemini (optional research) · Models: Claude Code, Codex, Gemini CLI, OpenCode, Grok Bot · [Repo](https://github.com/eugeniughelbur/obsidian-second-brain) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/obsidian-second-brain/)</sub>
 
 <a name="obsidian-wiki"></a>
-### #&#8288;16 [obsidian-wiki](https://github.com/ar9av/obsidian-wiki) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: known (49) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.2k · MIT · Dec 2026</sub>
+### #&#8288;16 [obsidian-wiki](https://github.com/ar9av/obsidian-wiki) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: known (49) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.2k · MIT · Dec 2026</sub>
 
 **Markdown skills that let coding agents compile notes into an Obsidian wiki.**
 
@@ -346,7 +346,7 @@ ReMe stores agent memory as plain Markdown files with frontmatter and wikilinks,
 <sub>no GPU · Docker + Compose · Needs Python 3.11+, OpenAI-compatible LLM API (for auto features), Optional embedding API, Docker Compose 2.24.0+ (Docker path) · Models: OpenAI-compatible LLM endpoints (e.g. DashScope), Optional OpenAI-compatible embeddings · port 2333 · [Repo](https://github.com/agentscope-ai/reme) · [▶️ Demo ↗](https://reme.agentscope.io/studio/?lang=en) · [📖 Docs ↗](https://reme.agentscope.io/en/configuration) · [🌐 Site ↗](https://reme.agentscope.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/reme/)</sub>
 
 <a name="semantica"></a>
-### #&#8288;20 [semantica](https://github.com/semantica-agi/semantica) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: fair (74) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · MIT · Dec 2026</sub>
+### #&#8288;20 [semantica](https://github.com/semantica-agi/semantica) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · MIT · Dec 2026</sub>
 
 **Python library for building context graphs and knowledge graphs with decision provenance.**
 
@@ -470,22 +470,8 @@ Vestige is a Rust memory kernel for AI agents that records facts in an append-on
 
 <sub>no GPU · Docker · Needs Node.js (npx installer) · [Repo](https://github.com/samvallad33/vestige) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/vestige/)</sub>
 
-<a name="autosci"></a>
-### #&#8288;27 [autosci](https://github.com/pku-dair/autosci) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Dec 2026</sub>
-
-**Local Markdown wiki and agent skills for scientific research.**
-
-AutoSci’s MIT-licensed project pairs a local Markdown wiki with four research skills: SciMem, SciFlow, SciDAG and SciEvolve. The hosted AutoSci platform tracks research directions in a Research Tree, connects to lab servers and Slurm clusters, and previews LaTeX manuscripts as PDFs.
-
-- **+** Keeps research knowledge locally in Markdown.
-- **+** Provides four research skills on the paper branch and arxiv-v1 tag.
-- **−** The interactive Research Tree is part of the hosted platform.
-- **−** Lab server and Slurm integration are part of the hosted platform.
-
-<sub>[Repo](https://github.com/pku-dair/autosci) · [▶️ Demo ↗](https://autosci.pkudair.site) · [📖 Docs ↗](https://docs.autosci.pkudair.site) · [🌐 Site ↗](https://autosci.pkudair.site) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/autosci/)</sub>
-
 <a name="memory-os"></a>
-### #&#8288;28 [memory-os](https://github.com/claudiodrews/memory-os) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Dec 2026</sub>
+### #&#8288;27 [memory-os](https://github.com/claudiodrews/memory-os) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Dec 2026</sub>
 
 **Seven-layer long-term memory for Hermes Agent, backed by Qdrant and SQLite.**
 
@@ -503,7 +489,7 @@ Memory OS adds persistent memory to Hermes Agent through seven layers: workspace
 <sub>Docker + Compose · Needs Hermes Agent, Docker, Qdrant, Redis, ARQ Worker, Python 3.11+, SQLite · Models: OpenRouter, OpenAI, Anthropic, Ollama · [Repo](https://github.com/claudiodrews/memory-os) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/memory-os/)</sub>
 
 <a name="memmachine"></a>
-### #&#8288;29 [memmachine](https://github.com/memmachine/memmachine) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: known (40) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;28 [memmachine](https://github.com/memmachine/memmachine) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: known (40) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · Apache-2.0 · Dec 2026</sub>
 
 **Long-term memory server for AI agents with episodic and profile memory.**
 
@@ -519,6 +505,20 @@ MemMachine stores and retrieves agent memory across sessions through a REST API,
 - **−** Managed platform exists, so some convenience pushes toward the hosted service
 
 <sub>Docker + Compose · Needs Neo4j, SQL database · Models: OpenAI, Anthropic, Bedrock, Ollama · port 8080 · [Repo](https://github.com/memmachine/memmachine) · [📖 Docs ↗](https://docs.memmachine.ai) · [🌐 Site ↗](https://memmachine.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/memmachine/)</sub>
+
+<a name="autosci"></a>
+### #&#8288;29 [autosci](https://github.com/pku-dair/autosci) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: fair (65) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Dec 2026</sub>
+
+**Local Markdown wiki and agent skills for scientific research.**
+
+AutoSci’s MIT-licensed project pairs a local Markdown wiki with four research skills: SciMem, SciFlow, SciDAG and SciEvolve. The hosted AutoSci platform tracks research directions in a Research Tree, connects to lab servers and Slurm clusters, and previews LaTeX manuscripts as PDFs.
+
+- **+** Keeps research knowledge locally in Markdown.
+- **+** Provides four research skills on the paper branch and arxiv-v1 tag.
+- **−** The interactive Research Tree is part of the hosted platform.
+- **−** Lab server and Slurm integration are part of the hosted platform.
+
+<sub>[Repo](https://github.com/pku-dair/autosci) · [▶️ Demo ↗](https://autosci.pkudair.site) · [📖 Docs ↗](https://docs.autosci.pkudair.site) · [🌐 Site ↗](https://autosci.pkudair.site) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/autosci/)</sub>
 
 <a name="m-flow"></a>
 ### #&#8288;30 [m_flow](https://github.com/flowelement-xinliuyuansu/m_flow) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: popular (53) · Freshness: recent (78) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.5k · Apache-2.0 · Aug 2026</sub>
@@ -575,7 +575,7 @@ Open Brain is a guide and contribution repo for building a personal memory store
 <sub>no GPU · Needs Supabase, PostgreSQL with pgvector, Slack or Discord, AI gateway · Models: MCP clients: Claude, ChatGPT, Cursor, Claude Code · [Repo](https://github.com/natebjones-projects/ob1) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ob1/)</sub>
 
 <a name="tradememory-protocol"></a>
-### #&#8288;33 [tradememory-protocol](https://github.com/mnemox-ai/tradememory-protocol) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: fair (55) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Oct 2026</sub>
+### #&#8288;33 [tradememory-protocol](https://github.com/mnemox-ai/tradememory-protocol) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: fair (56) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Oct 2026</sub>
 
 **Local trade memory and pre-order policy brake for AI trading agents.**
 
