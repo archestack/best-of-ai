@@ -41,7 +41,7 @@ LightRAG indexes documents into both a knowledge graph and vector embeddings, th
 <sub>no GPU · Docker + Compose · Needs OpenAI-compatible LLM and embedding API, Optional: PostgreSQL, Neo4j, MongoDB, OpenSearch, Milvus, Optional: MinerU or Docling for multimodal parsing · Models: OpenAI-compatible APIs, Open-source LLMs such as Qwen3-30B-A3B · port 9621 · [Repo](https://github.com/hkuds/lightrag) · [📖 Docs ↗](https://github.com/HKUDS/LightRAG/blob/main/docs/ExploreLightRAG.md) · [🌐 Site ↗](https://github.com/HKUDS/LightRAG) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/lightrag/)</sub>
 
 <a name="maxkb"></a>
-### 🥉 [MaxKB](https://github.com/1panel-dev/maxkb) <sub>score [92](../README.md#-how-we-rank "Score 92/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 24k · GPL-3.0 · Dec 2026</sub>
+### 🥉 [MaxKB](https://github.com/1panel-dev/maxkb) <sub>score [92](../README.md#-how-we-rank "Score 92/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 24k · GPL-3.0 · Dec 2026</sub>
 
 **Enterprise knowledge-base agent platform with RAG, workflows and MCP tools.**
 
@@ -203,7 +203,7 @@ Local Deep Research runs multi-step research on a question using an LLM (Ollama 
 <sub>GPU optional · Docker + Compose · Needs Ollama or OpenAI-compatible LLM endpoint, SearXNG, SQLCipher · Models: Ollama, OpenAI-compatible endpoints · port 5000 · [Repo](https://github.com/learningcircuit/local-deep-research) · [📖 Docs ↗](https://github.com/LearningCircuit/local-deep-research/blob/main/docs/installation.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/local-deep-research/)</sub>
 
 <a name="horizon"></a>
-### #&#8288;12 [horizon](https://github.com/thysrael/horizon) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 24k · MIT · Dec 2026</sub>
+### #&#8288;12 [horizon](https://github.com/thysrael/horizon) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 24k · MIT · Dec 2026</sub>
 
 **Daily AI-curated news briefings from RSS, Hacker News, Reddit and more.**
 
@@ -221,7 +221,7 @@ Horizon pulls items from RSS, Hacker News, Reddit, Telegram, X, GitHub and other
 <sub>no GPU · Docker + Compose · Needs LLM provider API key (OpenAI, Gemini, etc.), uv or pip, SMTP/IMAP for email delivery (optional), Apify for X source (optional) · Models: OpenAI, Gemini, Claude, DeepSeek, Doubao · [Repo](https://github.com/thysrael/horizon) · [▶️ Demo ↗](https://thysrael.github.io/Horizon/) · [📖 Docs ↗](https://thysrael.github.io/Horizon/configuration) · [🌐 Site ↗](https://www.horizon1123.top/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/horizon/)</sub>
 
 <a name="docsgpt"></a>
-### #&#8288;13 [docsgpt](https://github.com/arc53/docsgpt) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · MIT · Dec 2026</sub>
+### #&#8288;13 [docsgpt](https://github.com/arc53/docsgpt) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · MIT · Dec 2026</sub>
 
 **Document-grounded AI agents and visual workflows with cited answers.**
 
@@ -704,23 +704,23 @@ A Zotero add-on (.xpi) that adds an LLM sidebar to the PDF reader for Q&A with c
 
 <sub>no GPU · Needs Zotero, LLM provider API key or local OpenAI-compatible server, Tavily API key (optional, web search), MinerU (optional, PDF parsing) · Models: OpenAI Responses API, OpenAI-compatible chat, Anthropic Messages, Gemini native, Codex App Server · [Repo](https://github.com/yilewang/llm-for-zotero) · [📖 Docs ↗](https://yilewang.github.io/llm-for-zotero) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/llm-for-zotero/)</sub>
 
-<a name="flashrag"></a>
-### #&#8288;40 [flashrag](https://github.com/ruc-nlpir/flashrag) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · MIT · Dec 2026</sub>
+<a name="ktx"></a>
+### #&#8288;40 [ktx](https://github.com/kaelio/ktx) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Dec 2026</sub>
 
-**Python toolkit for reproducing and building RAG pipelines on benchmarks.**
+**Builds a semantic layer and wiki so agents query your warehouse accurately.**
 
-FlashRAG is a Python library for RAG research. It provides retrievers, rerankers, generators and compressors that can be assembled into pipelines, with 36 pre-processed benchmark datasets and 23 implemented RAG algorithms, 7 of them reasoning-based. It includes index-building scripts for Faiss, BM25s, Pyserini and SPLADE (Seismic), plus a UI for configuring and evaluating methods.
+ktx is a TypeScript CLI that ingests warehouse metadata, dbt/Looker/Metabase models and wiki content, then builds a semantic layer (YAML) and Markdown wiki. Agents query it through an MCP server or CLI, with full-text and semantic search. Metrics compile to read-only SQL, using a join graph that resolves fan and chasm traps.
 
-- **+** 36 pre-processed RAG benchmark datasets and 23 algorithms with reported results
-- **+** Dense (Faiss), BM25 (bm25s or Pyserini) and SPLADE retrieval via Seismic
-- **+** Custom pipelines by subclassing BasicPipeline, configured through YAML or dict
-- **+** Optional vLLM for faster generation; multimodal RAG and OpenAI generators supported
-- **−** Research-oriented; not a ready-made document Q&A app for end users
-- **−** Faiss has to be installed through conda because the pip package is incompatible
-- **−** faiss-gpu is Linux x86_64 only; latest Faiss unavailable on some systems
-- **−** Roadmap still lists API-based retriever (vLLM server) support as not done
+- **+** Supports PostgreSQL, Snowflake, BigQuery, ClickHouse, MySQL, SQL Server, DuckDB, Athena, MongoDB and more
+- **+** Ingests dbt, MetricFlow, LookML, Looker, Metabase, Sigma, Notion and Google Drive
+- **+** Read-only warehouse connections; runs locally with no hosted service
+- **+** Context is plain YAML and Markdown files that can be committed to git
+- **−** Requires an LLM provider (Anthropic, Vertex AI, AI Gateway, Claude Code or Codex sign-in)
+- **−** No local open-weight model backend listed among supported LLMs
+- **−** Needs an existing SQL warehouse; not useful for one-off queries
+- **−** Collects usage telemetry by default; opt-out is documented separately
 
-<sub>GPU optional · Needs Faiss, PyTorch, vLLM (optional), Pyserini or bm25s, sentence-transformers (optional), Serper API key (web search retriever) · Models: OpenAI models, vLLM, FastChat, Hugging Face embedding models (E5, BGE), Llava, Qwen, InternVL (multimodal) · [Repo](https://github.com/ruc-nlpir/flashrag) · [📖 Docs ↗](https://ruc-nlpir.github.io/FlashRAG/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/flashrag/)</sub>
+<sub>no GPU · Needs Node.js/npm, LLM provider API or local Claude Code/Codex sign-in, SQL warehouse, Embeddings provider · Models: Anthropic API, Google Vertex AI, AI Gateway, Claude Code session, Codex · [Repo](https://github.com/kaelio/ktx) · [📖 Docs ↗](https://docs.kaelio.com/ktx/docs/) · [🌐 Site ↗](https://www.kaelio.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ktx/)</sub>
 
 <a name="obsidian-smart-connections"></a>
 ### #&#8288;41 [obsidian-smart-connections](https://github.com/brianpetro/obsidian-smart-connections) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.6k · custom license · Dec 2026</sub>
@@ -758,8 +758,26 @@ A set of schema files (CLAUDE.md, AGENTS.md, GEMINI.md) and Claude Code slash co
 
 <sub>no GPU · Needs Claude Code, Codex, OpenCode or Gemini CLI, markitdown, NetworkX, ANTHROPIC_API_KEY (standalone tools/ scripts) · Models: Claude, Codex, Gemini CLI · [Repo](https://github.com/samuraigpt/llm-wiki-agent) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/llm-wiki-agent/)</sub>
 
+<a name="flashrag"></a>
+### #&#8288;43 [flashrag](https://github.com/ruc-nlpir/flashrag) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.6k · MIT · Dec 2026</sub>
+
+**Python toolkit for reproducing and building RAG pipelines on benchmarks.**
+
+FlashRAG is a Python library for RAG research. It provides retrievers, rerankers, generators and compressors that can be assembled into pipelines, with 36 pre-processed benchmark datasets and 23 implemented RAG algorithms, 7 of them reasoning-based. It includes index-building scripts for Faiss, BM25s, Pyserini and SPLADE (Seismic), plus a UI for configuring and evaluating methods.
+
+- **+** 36 pre-processed RAG benchmark datasets and 23 algorithms with reported results
+- **+** Dense (Faiss), BM25 (bm25s or Pyserini) and SPLADE retrieval via Seismic
+- **+** Custom pipelines by subclassing BasicPipeline, configured through YAML or dict
+- **+** Optional vLLM for faster generation; multimodal RAG and OpenAI generators supported
+- **−** Research-oriented; not a ready-made document Q&A app for end users
+- **−** Faiss has to be installed through conda because the pip package is incompatible
+- **−** faiss-gpu is Linux x86_64 only; latest Faiss unavailable on some systems
+- **−** Roadmap still lists API-based retriever (vLLM server) support as not done
+
+<sub>GPU optional · Needs Faiss, PyTorch, vLLM (optional), Pyserini or bm25s, sentence-transformers (optional), Serper API key (web search retriever) · Models: OpenAI models, vLLM, FastChat, Hugging Face embedding models (E5, BGE), Llava, Qwen, InternVL (multimodal) · [Repo](https://github.com/ruc-nlpir/flashrag) · [📖 Docs ↗](https://ruc-nlpir.github.io/FlashRAG/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/flashrag/)</sub>
+
 <a name="sag"></a>
-### #&#8288;43 [sag](https://github.com/zleap-ai/sag) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (47) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · MIT · Nov 2026</sub>
+### #&#8288;44 [sag](https://github.com/zleap-ai/sag) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (47) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · MIT · Nov 2026</sub>
 
 **Self-hosted knowledge base with event-entity retrieval and cited agent answers.**
 
@@ -777,7 +795,7 @@ SAG ingests documents (Markdown, text, PDF, Office, web), chunks and embeds them
 <sub>no GPU · Compose · Needs LLM and embedding API (302.AI, DeepSeek, Zhipu, Alibaba Bailian, or OpenAI-compatible), MinerU (optional, for PDF parsing) · Models: OpenAI-compatible, OpenAI Responses API, Azure, Bedrock, DeepSeek · port 3000 · [Repo](https://github.com/zleap-ai/sag) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/sag/)</sub>
 
 <a name="swirl-search"></a>
-### #&#8288;44 [swirl-search](https://github.com/swirlai/swirl-search) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (44) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;45 [swirl-search](https://github.com/swirlai/swirl-search) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: known (44) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · Apache-2.0 · Dec 2026</sub>
 
 **Federated search and RAG that queries your apps live, without copying data.**
 
@@ -793,24 +811,6 @@ SWIRL Community runs a query against 100+ connected sources at request time, re-
 - **−** Default login is admin/password; RAG documented only with OpenAI keys
 
 <sub>no GPU · Docker + Compose · Needs Docker, SQLite or Postgres, OpenAI API key (optional, for RAG) · Models: OpenAI · port 8000 · [Repo](https://github.com/swirlai/swirl-search) · [📖 Docs ↗](https://docs.swirlaiconnect.com/) · [🌐 Site ↗](https://www.swirlaiconnect.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/swirl-search/)</sub>
-
-<a name="ktx"></a>
-### #&#8288;45 [ktx](https://github.com/kaelio/ktx) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Dec 2026</sub>
-
-**Builds a semantic layer and wiki so agents query your warehouse accurately.**
-
-ktx is a TypeScript CLI that ingests warehouse metadata, dbt/Looker/Metabase models and wiki content, then builds a semantic layer (YAML) and Markdown wiki. Agents query it through an MCP server or CLI, with full-text and semantic search. Metrics compile to read-only SQL, using a join graph that resolves fan and chasm traps.
-
-- **+** Supports PostgreSQL, Snowflake, BigQuery, ClickHouse, MySQL, SQL Server, DuckDB, Athena, MongoDB and more
-- **+** Ingests dbt, MetricFlow, LookML, Looker, Metabase, Sigma, Notion and Google Drive
-- **+** Read-only warehouse connections; runs locally with no hosted service
-- **+** Context is plain YAML and Markdown files that can be committed to git
-- **−** Requires an LLM provider (Anthropic, Vertex AI, AI Gateway, Claude Code or Codex sign-in)
-- **−** No local open-weight model backend listed among supported LLMs
-- **−** Needs an existing SQL warehouse; not useful for one-off queries
-- **−** Collects usage telemetry by default; opt-out is documented separately
-
-<sub>no GPU · Needs Node.js/npm, LLM provider API or local Claude Code/Codex sign-in, SQL warehouse, Embeddings provider · Models: Anthropic API, Google Vertex AI, AI Gateway, Claude Code session, Codex · [Repo](https://github.com/kaelio/ktx) · [📖 Docs ↗](https://docs.kaelio.com/ktx/docs/) · [🌐 Site ↗](https://www.kaelio.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ktx/)</sub>
 
 <a name="edgequake"></a>
 ### #&#8288;46 [edgequake](https://github.com/raphaelmansuy/edgequake) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (35) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · Apache-2.0 · Dec 2026</sub>
@@ -973,7 +973,7 @@ Python/Flask web app where you upload Excel or CSV files, or connect SQLite, MyS
 <sub>no GPU · Docker + Compose · Needs Python 3.10+, LLM API (OpenAI-compatible) · Models: OpenAI, DeepSeek, AtlasCloud, OpenAI-compatible APIs, local OpenAI-compatible services · port 5001 · [Repo](https://github.com/zafer-liu/data-analysis-agent) · [🌐 Site ↗](https://sage-agent.online/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/data-analysis-agent/)</sub>
 
 <a name="academic-commercialization-agent"></a>
-### #&#8288;55 [academic-commercialization-agent](https://github.com/shuxiachai/academic-commercialization-agent) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 783 · MIT · Dec 2026</sub>
+### #&#8288;55 [academic-commercialization-agent](https://github.com/shuxiachai/academic-commercialization-agent) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 792 · MIT · Dec 2026</sub>
 
 **Multi-agent pipeline that scores a paper's commercialization readiness, with citations.**
 
@@ -1062,7 +1062,7 @@ Python CLI that splits text, PDF or DOCX input into chunks, has an OpenAI-compat
 <sub>GPU optional · Needs OpenAI-compatible LLM endpoint, Python 3.11+, networkx, jinja2, requests, FastAPI and uvicorn (web extra) · Models: Ollama, LM Studio, vLLM, OpenAI, Gemini · port 8008 · [Repo](https://github.com/robert-mcdermott/ai-knowledge-graph) · [▶️ Demo ↗](https://robert-mcdermott.github.io/ai-knowledge-graph/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ai-knowledge-graph/)</sub>
 
 <a name="pyserini"></a>
-### #&#8288;60 [pyserini](https://github.com/castorini/pyserini) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: known (32) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;60 [pyserini](https://github.com/castorini/pyserini) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: known (32) · Freshness: active (100) · Maintenance: healthy (80) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · Apache-2.0 · Dec 2026</sub>
 
 **Python toolkit for reproducible sparse and dense retrieval research.**
 
@@ -1203,7 +1203,7 @@ Open Glean is a Next.js front-end for Hydra DB. It retrieves context from your m
 <sub>no GPU · Docker · Needs Hydra DB (api.hydradb.com), OpenRouter or other OpenAI-compatible LLM, MongoDB (optional) · Models: OpenRouter, OpenAI-compatible endpoints, Ollama, LM Studio · port 3000 · [Repo](https://github.com/hydra-db/open-glean) · [🌐 Site ↗](https://hydradb.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/open-glean/)</sub>
 
 <a name="jonex"></a>
-### #&#8288;68 [jonex](https://github.com/yuezhiai/jonex) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: known (36) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · custom license · Dec 2026</sub>
+### #&#8288;68 [jonex](https://github.com/yuezhiai/jonex) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: known (37) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · custom license · Dec 2026</sub>
 
 **Ontology-backed knowledge search over parsed documents, audio and video.**
 
@@ -1256,26 +1256,8 @@ Ragent is a Spring Boot 4 and React 18 application for document ingestion and qu
 
 <sub>Needs Redis, RocketMQ, Langfuse, MCP servers, vector database, object storage · Models: Chat, Embedding, Rerank, VLM, MCP tools · [Repo](https://github.com/nageoffer/ragent) · [▶️ Demo ↗](https://nageoffer.com/ragent/demo/) · [📖 Docs ↗](https://nageoffer.com/ragent/local-dev/) · [🌐 Site ↗](https://nageoffer.com/ragent) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ragent/)</sub>
 
-<a name="queryweaver"></a>
-### #&#8288;71 [queryweaver](https://github.com/falkordb/queryweaver) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (6) · Freshness: active (100) · Maintenance: fair (70) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · AGPL-3.0 · Dec 2026</sub>
-
-**Text2SQL over PostgreSQL and MySQL using a FalkorDB schema graph.**
-
-QueryWeaver loads a PostgreSQL or MySQL schema into FalkorDB as a graph, then uses an LLM to turn plain-English questions into SQL and run it. It ships as a web app, a streaming REST API, a built-in MCP endpoint at /mcp, and a Python SDK that works without a web server. Destructive statements require an explicit confirmation step.
-
-- **+** Web UI, REST API, MCP endpoint and embeddable Python SDK in one project
-- **+** INSERT/UPDATE/DELETE statements need explicit confirmation before they execute
-- **+** Supports OpenAI, Gemini, Anthropic and Azure keys, with per-request model overrides in the SDK
-- **+** Data-source credentials are supplied per request and never stored
-- **−** Requires a running FalkorDB instance and will not start without it
-- **−** Only PostgreSQL and MySQL are listed as target databases
-- **−** AGPL-3.0 license limits use in closed-source network services
-- **−** Streaming API uses a custom message boundary string that clients must parse
-
-<sub>no GPU · Docker + Compose · Needs FalkorDB, PostgreSQL or MySQL target database, LLM provider API key (OpenAI, Gemini, Anthropic or Azure) · Models: OpenAI, Gemini, Anthropic, Azure OpenAI · port 5000 · [Repo](https://github.com/falkordb/queryweaver) · [▶️ Demo ↗](https://app.queryweaver.ai) · [📖 Docs ↗](https://app.queryweaver.ai/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/queryweaver/)</sub>
-
 <a name="morphik"></a>
-### #&#8288;72 [Morphik](https://github.com/morphik-org/morphik-core) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: patchy (32) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.7k · custom license · Dec 2026</sub>
+### #&#8288;71 [Morphik](https://github.com/morphik-org/morphik-core) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.7k · custom license · Dec 2026</sub>
 
 **Multimodal retrieval engine for visually rich PDFs, images and video.**
 
@@ -1291,6 +1273,24 @@ Morphik Core is a retrieval engine for visually rich documents: it embeds page i
 - **−** Parent company now focuses on back-office AI workers; Core is a side product
 
 <sub>no GPU · Docker + Compose · Compose runs Redis, PostgreSQL, Ollama · Models: ColPali multimodal embeddings · [Repo](https://github.com/morphik-org/morphik-core) · [▶️ Demo ↗](https://dev.morphik.ai) · [📖 Docs ↗](https://dev.morphik.ai/docs) · [🌐 Site ↗](https://morphik.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/morphik/)</sub>
+
+<a name="queryweaver"></a>
+### #&#8288;72 [queryweaver](https://github.com/falkordb/queryweaver) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (6) · Freshness: active (100) · Maintenance: fair (70) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · AGPL-3.0 · Dec 2026</sub>
+
+**Text2SQL over PostgreSQL and MySQL using a FalkorDB schema graph.**
+
+QueryWeaver loads a PostgreSQL or MySQL schema into FalkorDB as a graph, then uses an LLM to turn plain-English questions into SQL and run it. It ships as a web app, a streaming REST API, a built-in MCP endpoint at /mcp, and a Python SDK that works without a web server. Destructive statements require an explicit confirmation step.
+
+- **+** Web UI, REST API, MCP endpoint and embeddable Python SDK in one project
+- **+** INSERT/UPDATE/DELETE statements need explicit confirmation before they execute
+- **+** Supports OpenAI, Gemini, Anthropic and Azure keys, with per-request model overrides in the SDK
+- **+** Data-source credentials are supplied per request and never stored
+- **−** Requires a running FalkorDB instance and will not start without it
+- **−** Only PostgreSQL and MySQL are listed as target databases
+- **−** AGPL-3.0 license limits use in closed-source network services
+- **−** Streaming API uses a custom message boundary string that clients must parse
+
+<sub>no GPU · Docker + Compose · Needs FalkorDB, PostgreSQL or MySQL target database, LLM provider API key (OpenAI, Gemini, Anthropic or Azure) · Models: OpenAI, Gemini, Anthropic, Azure OpenAI · port 5000 · [Repo](https://github.com/falkordb/queryweaver) · [▶️ Demo ↗](https://app.queryweaver.ai) · [📖 Docs ↗](https://app.queryweaver.ai/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/queryweaver/)</sub>
 
 <a name="bm25s"></a>
 ### #&#8288;73 [bm25s](https://github.com/xhluca/bm25s) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Dec 2026</sub>
@@ -1562,7 +1562,7 @@ Scira is a Next.js app that takes a question, uploaded file or URL, breaks it in
 <sub>no GPU · Docker + Compose · Needs Exa, Firecrawl, Tavily, Parallel, Valyu, Supadata, Daytona, Upstash Redis, Cloudflare R2, Supermemory, Cohere, ElevenLabs, Database (DATABASE_URL), Better Auth · Models: xAI Grok, OpenAI GPT, Anthropic Claude, Google Gemini, Qwen · port 3000 · [Repo](https://github.com/zaidmukaddam/scira) · [▶️ Demo ↗](https://scira.ai) · [🌐 Site ↗](https://scira.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/scira/)</sub>
 
 <a name="bertopic"></a>
-### #&#8288;88 [bertopic](https://github.com/maartengr/bertopic) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: popular (71) · Freshness: recent (74) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.0k · MIT · Aug 2026</sub>
+### #&#8288;88 [bertopic](https://github.com/maartengr/bertopic) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: popular (71) · Freshness: recent (73) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.0k · MIT · Aug 2026</sub>
 
 **Python topic modeling library using transformer embeddings and c-TF-IDF.**
 
@@ -1721,26 +1721,8 @@ Aix-DB turns natural-language questions into SQL against connected databases, ru
 
 <sub>no GPU · Docker + Compose · Needs PostgreSQL, MinIO, Neo4j, LLM API or Ollama · Models: OpenAI, Anthropic, DeepSeek, Qwen, Ollama · port 18080 · [Repo](https://github.com/apconw/aix-db) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/aix-db/)</sub>
 
-<a name="u14app-deep-research"></a>
-### #&#8288;97 [u14app/deep-research](https://github.com/u14app/deep-research) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: popular (60) · Freshness: recent (62) · Maintenance: weak (0) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.7k · MIT · Jun 2026</sub>
-
-**Next.js app that runs multi-step web research and writes a Markdown report.**
-
-Deep Research takes a topic, asks clarifying questions, drafts a research plan, then runs rounds of search queries and compiles a Markdown report using separate thinking and task models. It works with many LLM providers (Gemini, OpenAI, Anthropic, Ollama, OpenRouter and others) and search backends (Searxng, Tavily, Firecrawl, Exa, Brave). It also exposes an SSE API and an MCP server.
-
-- **+** Supports many LLM providers, including Ollama and any OpenAI-compatible endpoint
-- **+** Pluggable search: Searxng, Tavily, Firecrawl, Exa, Bocha, or the model's own search
-- **+** Exposes /api/sse and an MCP server (streamable-http and SSE) for use from other tools
-- **+** Research history and local knowledge base from uploaded files, stored in the browser in local mode
-- **−** Calling Ollama or Searxng from the browser can hit CORS errors; server proxy mode needed
-- **−** Custom model list works only in proxy mode
-- **−** MCP clients need long timeouts (README example uses 600) because runs are slow
-- **−** Docker image can lag the latest release by one to two days
-
-<sub>no GPU · Docker + Compose · Needs LLM API key or Ollama, Search provider (Searxng, Tavily, Firecrawl, Exa, Brave, or model search), Node.js 18.18+ for development · Models: Gemini, OpenAI, Anthropic, DeepSeek, Grok · port 3000 · [Repo](https://github.com/u14app/deep-research) · [▶️ Demo ↗](https://research.u14.app/) · [📖 Docs ↗](https://github.com/u14app/deep-research/blob/main/docs/deep-research-api-doc.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/u14app-deep-research/)</sub>
-
 <a name="jamaibase"></a>
-### #&#8288;98 [jamaibase](https://github.com/embeddedllm/jamaibase) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: niche (6) · Freshness: recent (70) · Maintenance: patchy (34) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;97 [jamaibase](https://github.com/embeddedllm/jamaibase) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: niche (6) · Freshness: recent (70) · Maintenance: patchy (34) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · Apache-2.0 · Dec 2026</sub>
 
 **RAG backend with spreadsheet-style tables over SQLite and LanceDB.**
 
@@ -1756,6 +1738,24 @@ JamAI Base is a RAG backend that stores data in embedded SQLite and LanceDB and 
 - **−** Contributing guide link in the README is a placeholder
 
 <sub>Docker + Compose · Needs SQLite, LanceDB · Models: OpenAI GPT-4, Anthropic Claude 3, Meta Llama 3, BGE M3 embeddings · [Repo](https://github.com/embeddedllm/jamaibase) · [▶️ Demo ↗](https://cloud.jamaibase.com/) · [📖 Docs ↗](https://docs.jamaibase.com) · [🌐 Site ↗](https://cloud.jamaibase.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/jamaibase/)</sub>
+
+<a name="u14app-deep-research"></a>
+### #&#8288;98 [u14app/deep-research](https://github.com/u14app/deep-research) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: popular (60) · Freshness: recent (61) · Maintenance: weak (0) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.7k · MIT · Jun 2026</sub>
+
+**Next.js app that runs multi-step web research and writes a Markdown report.**
+
+Deep Research takes a topic, asks clarifying questions, drafts a research plan, then runs rounds of search queries and compiles a Markdown report using separate thinking and task models. It works with many LLM providers (Gemini, OpenAI, Anthropic, Ollama, OpenRouter and others) and search backends (Searxng, Tavily, Firecrawl, Exa, Brave). It also exposes an SSE API and an MCP server.
+
+- **+** Supports many LLM providers, including Ollama and any OpenAI-compatible endpoint
+- **+** Pluggable search: Searxng, Tavily, Firecrawl, Exa, Bocha, or the model's own search
+- **+** Exposes /api/sse and an MCP server (streamable-http and SSE) for use from other tools
+- **+** Research history and local knowledge base from uploaded files, stored in the browser in local mode
+- **−** Calling Ollama or Searxng from the browser can hit CORS errors; server proxy mode needed
+- **−** Custom model list works only in proxy mode
+- **−** MCP clients need long timeouts (README example uses 600) because runs are slow
+- **−** Docker image can lag the latest release by one to two days
+
+<sub>no GPU · Docker + Compose · Needs LLM API key or Ollama, Search provider (Searxng, Tavily, Firecrawl, Exa, Brave, or model search), Node.js 18.18+ for development · Models: Gemini, OpenAI, Anthropic, DeepSeek, Grok · port 3000 · [Repo](https://github.com/u14app/deep-research) · [▶️ Demo ↗](https://research.u14.app/) · [📖 Docs ↗](https://github.com/u14app/deep-research/blob/main/docs/deep-research-api-doc.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/u14app-deep-research/)</sub>
 
 <a name="langchain-chatchat"></a>
 ### #&#8288;99 [langchain-chatchat](https://github.com/chatchat-space/langchain-chatchat) <sub>score [37](../README.md#-how-we-rank "Score 37/100. Adoption: widely used (93) · Freshness: quiet (0) · Maintenance: weak (29) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 39k · Apache-2.0 · Nov 2025</sub>
@@ -1845,26 +1845,8 @@ Beever Atlas syncs team chat history from Slack, Discord, Microsoft Teams and Ma
 
 <sub>no GPU · Docker + Compose · Needs Weaviate, Neo4j, MongoDB, Redis, Google Gemini API, Jina API · Models: Google Gemini, OpenAI, Anthropic, Mistral, DeepSeek · port 3000 · [Repo](https://github.com/beever-ai/beever-atlas) · [📖 Docs ↗](https://docs.beever.ai/atlas) · [🌐 Site ↗](https://beever.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/beever-atlas/)</sub>
 
-<a name="deepbi"></a>
-### #&#8288;104 [deepbi](https://github.com/deepinsight-ai/deepbi) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: known (37) · Freshness: recent (62) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Aug 2026</sub>
-
-**Conversational BI tool that turns questions into SQL queries and dashboards.**
-
-DeepBI is a data analysis platform where an LLM answers questions about connected databases, generates persistent queries and visualizations from chat, and assembles them into dashboards. It connects to MySQL, PostgreSQL, Doris, StarRocks, MongoDB and CSV/Excel imports. It installs via a Docker script, a Windows exe or an Ubuntu script, with the web UI on port 8338.
-
-- **+** Supports MySQL, PostgreSQL, Doris, StarRocks, MongoDB and CSV/Excel sources
-- **+** Chat-generated queries are saved and can be placed on dashboards
-- **+** Low minimum footprint: 1 core and 2 GB RAM, 2 core 4 GB recommended
-- **+** Install options include Docker, a Windows exe and an Ubuntu script
-- **−** Automated analysis reports are listed as still to be developed
-- **−** Last tagged release is from October 2024
-- **−** Ubuntu install needs Python 3.8, PostgreSQL 16 and Redis
-- **−** UI and manual are limited to English and Chinese
-
-<sub>RAM ≥ 2 GB · Docker + Compose · Needs Redis, PostgreSQL 16, Python 3.8 · port 8338 · [Repo](https://github.com/deepinsight-ai/deepbi) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deepbi/)</sub>
-
 <a name="aperag"></a>
-### #&#8288;105 [aperag](https://github.com/apecloud/aperag) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: niche (12) · Freshness: recent (70) · Maintenance: weak (18) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · Apache-2.0 · Oct 2026</sub>
+### #&#8288;104 [aperag](https://github.com/apecloud/aperag) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: niche (12) · Freshness: recent (70) · Maintenance: weak (18) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · Apache-2.0 · Oct 2026</sub>
 
 **RAG platform combining graph, vector and full-text search with built-in agents.**
 
@@ -1882,7 +1864,7 @@ ApeRAG is a self-hosted RAG platform with a FastAPI backend and React frontend. 
 <sub>RAM ≥ 4 GB · GPU optional · Docker + Compose · Needs PostgreSQL, Redis, Qdrant, Elasticsearch, Neo4j (optional), Docker Compose or Kubernetes with Helm · Models: unknown · port 3000 · [Repo](https://github.com/apecloud/aperag) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/aperag/)</sub>
 
 <a name="rag-web-ui"></a>
-### #&#8288;106 [rag-web-ui](https://github.com/rag-web-ui/rag-web-ui) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: known (48) · Freshness: slowing (47) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · Apache-2.0 · Apr 2026</sub>
+### #&#8288;105 [rag-web-ui](https://github.com/rag-web-ui/rag-web-ui) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: known (48) · Freshness: slowing (47) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · Apache-2.0 · Apr 2026</sub>
 
 **Knowledge-base Q&A web app with FastAPI backend and Next.js frontend.**
 
@@ -1899,8 +1881,26 @@ RAG Web UI lets you upload PDF, DOCX, Markdown and text files, chunks and embeds
 
 <sub>RAM ≥ 8 GB · GPU optional · Compose · Needs MySQL, MinIO, ChromaDB or Qdrant, Docker Compose · Models: OpenAI, DeepSeek, MiniMax, Ollama, DashScope embeddings · [Repo](https://github.com/rag-web-ui/rag-web-ui) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/rag-web-ui/)</sub>
 
+<a name="deepbi"></a>
+### #&#8288;106 [deepbi](https://github.com/deepinsight-ai/deepbi) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: known (37) · Freshness: recent (61) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Aug 2026</sub>
+
+**Conversational BI tool that turns questions into SQL queries and dashboards.**
+
+DeepBI is a data analysis platform where an LLM answers questions about connected databases, generates persistent queries and visualizations from chat, and assembles them into dashboards. It connects to MySQL, PostgreSQL, Doris, StarRocks, MongoDB and CSV/Excel imports. It installs via a Docker script, a Windows exe or an Ubuntu script, with the web UI on port 8338.
+
+- **+** Supports MySQL, PostgreSQL, Doris, StarRocks, MongoDB and CSV/Excel sources
+- **+** Chat-generated queries are saved and can be placed on dashboards
+- **+** Low minimum footprint: 1 core and 2 GB RAM, 2 core 4 GB recommended
+- **+** Install options include Docker, a Windows exe and an Ubuntu script
+- **−** Automated analysis reports are listed as still to be developed
+- **−** Last tagged release is from October 2024
+- **−** Ubuntu install needs Python 3.8, PostgreSQL 16 and Redis
+- **−** UI and manual are limited to English and Chinese
+
+<sub>RAM ≥ 2 GB · Docker + Compose · Needs Redis, PostgreSQL 16, Python 3.8 · port 8338 · [Repo](https://github.com/deepinsight-ai/deepbi) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deepbi/)</sub>
+
 <a name="memfree"></a>
-### #&#8288;107 [memfree](https://github.com/memfreeme/memfree) <sub>score [26](../README.md#-how-we-rank "Score 26/100. Adoption: niche (18) · Freshness: recent (69) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Jul 2026</sub>
+### #&#8288;107 [memfree](https://github.com/memfreeme/memfree) <sub>score [26](../README.md#-how-we-rank "Score 26/100. Adoption: niche (18) · Freshness: recent (68) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Jul 2026</sub>
 
 **AI search engine over your bookmarks, files and the web, plus a UI page generator.**
 
@@ -2025,7 +2025,7 @@ Unblink is a camera monitoring app written in Go. A node on your local network p
 <sub>Docker + Compose · Needs PostgreSQL, go2rtc · Models: Qwen3-VL · [Repo](https://github.com/zapdos-labs/unblink) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/unblink/)</sub>
 
 <a name="maestro"></a>
-### #&#8288;114 [murtaza-nasir/maestro](https://github.com/murtaza-nasir/maestro) <sub>score [16](../README.md#-how-we-rank "Score 16/100. Adoption: niche (17) · Freshness: slowing (36) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · AGPL-3.0 · Apr 2026</sub>
+### #&#8288;114 [murtaza-nasir/maestro](https://github.com/murtaza-nasir/maestro) <sub>score [16](../README.md#-how-we-rank "Score 16/100. Adoption: niche (17) · Freshness: slowing (35) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · AGPL-3.0 · Apr 2026</sub>
 
 **Multi-agent research platform that writes long reports from documents and web.**
 
@@ -2042,26 +2042,8 @@ Planning, Research, Reflection and Writing agents run research missions over upl
 
 <sub>RAM ≥ 16 GB · GPU optional · Compose · Needs Docker Compose v2+, API key for an AI provider or an OpenAI-compatible endpoint, PostgreSQL with pgvector (in compose) · Models: OpenAI-compatible APIs, Azure OpenAI (GPT-5), BGE-M3 embeddings · port 80 · [Repo](https://github.com/murtaza-nasir/maestro) · [📖 Docs ↗](https://murtaza-nasir.github.io/maestro/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/maestro/)</sub>
 
-<a name="flashrank"></a>
-### #&#8288;115 [flashrank](https://github.com/prithivirajdamodaran/flashrank) <sub>score [16](../README.md#-how-we-rank "Score 16/100. Adoption: niche (2) · Freshness: slowing (49) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · Apache-2.0 · Jul 2026</sub>
-
-**Python library that reranks search results with small cross-encoder or LLM models.**
-
-FlashRank adds a reranking step to existing search and RAG pipelines in Python, without requiring Torch or Transformers. It ships pairwise cross-encoder models (default ms-marco-TinyBERT-L-2-v2, about 4MB) that run on CPU, plus an optional listwise LLM reranker, rank_zephyr_7b_v1_full, as a 4-bit GGUF of about 4GB. Passages go in as dicts with id, text and meta, and come back sorted with scores.
-
-- **+** No Torch or Transformers dependency; default ~4MB model runs on CPU
-- **+** Several models: MiniLM-L-12 (~34MB), rank-T5-flan, multilingual MultiBERT, Arabic reranker
-- **+** Small package suits serverless; cache_dir option documented for read-only AWS Lambda
-- **+** Simple API: Ranker and RerankRequest, with passage ids and metadata passed through
-- **−** Cross-encoder models cap at 512 tokens; longer passages need the listwise LLM model
-- **−** rank_zephyr integration handles at most 20 passages per pass; no sliding window
-- **−** Last release was 2024-11-29; detailed benchmarking is marked TBD in the README
-- **−** Library only, no server; you wrap it in your own service
-
-<sub>no GPU · Models: ms-marco-TinyBERT-L-2-v2, ms-marco-MiniLM-L-12-v2, rank-T5-flan, ms-marco-MultiBERT-L-12, ce-esci-MiniLM-L12-v2 · [Repo](https://github.com/prithivirajdamodaran/flashrank) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/flashrank/)</sub>
-
 <a name="huixiangdou"></a>
-### #&#8288;116 [huixiangdou](https://github.com/internlm/huixiangdou) <sub>score [15](../README.md#-how-we-rank "Score 15/100. Adoption: known (38) · Freshness: quiet (11) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · BSD-3-Clause · Nov 2025</sub>
+### #&#8288;115 [huixiangdou](https://github.com/internlm/huixiangdou) <sub>score [15](../README.md#-how-we-rank "Score 15/100. Adoption: known (38) · Freshness: quiet (11) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · BSD-3-Clause · Nov 2025</sub>
 
 **RAG assistant that answers technical questions in group chats without flooding.**
 
@@ -2077,6 +2059,24 @@ HuixiangDou builds a knowledge base from documents (pdf, word, excel, ppt, html,
 - **−** Authors point to HuixiangDou2 for GraphRAG, so this repo is the older version
 
 <sub>GPU optional · Needs Hugging Face login (BCE embedding model), faiss, LLM API or vLLM server, apt packages (antiword, tesseract-ocr, poppler-utils, ffmpeg) · Models: DeepSeek, InternLM, GLM, KIMI, StepFun · port 23333 · [Repo](https://github.com/internlm/huixiangdou) · [▶️ Demo ↗](https://openxlab.org.cn/apps/detail/tpoisonooo/huixiangdou-web) · [📖 Docs ↗](https://huixiangdou.readthedocs.io/en/latest/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/huixiangdou/)</sub>
+
+<a name="flashrank"></a>
+### #&#8288;116 [flashrank](https://github.com/prithivirajdamodaran/flashrank) <sub>score [15](../README.md#-how-we-rank "Score 15/100. Adoption: niche (2) · Freshness: slowing (49) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · Apache-2.0 · Jul 2026</sub>
+
+**Python library that reranks search results with small cross-encoder or LLM models.**
+
+FlashRank adds a reranking step to existing search and RAG pipelines in Python, without requiring Torch or Transformers. It ships pairwise cross-encoder models (default ms-marco-TinyBERT-L-2-v2, about 4MB) that run on CPU, plus an optional listwise LLM reranker, rank_zephyr_7b_v1_full, as a 4-bit GGUF of about 4GB. Passages go in as dicts with id, text and meta, and come back sorted with scores.
+
+- **+** No Torch or Transformers dependency; default ~4MB model runs on CPU
+- **+** Several models: MiniLM-L-12 (~34MB), rank-T5-flan, multilingual MultiBERT, Arabic reranker
+- **+** Small package suits serverless; cache_dir option documented for read-only AWS Lambda
+- **+** Simple API: Ranker and RerankRequest, with passage ids and metadata passed through
+- **−** Cross-encoder models cap at 512 tokens; longer passages need the listwise LLM model
+- **−** rank_zephyr integration handles at most 20 passages per pass; no sliding window
+- **−** Last release was 2024-11-29; detailed benchmarking is marked TBD in the README
+- **−** Library only, no server; you wrap it in your own service
+
+<sub>no GPU · Models: ms-marco-TinyBERT-L-2-v2, ms-marco-MiniLM-L-12-v2, rank-T5-flan, ms-marco-MultiBERT-L-12, ce-esci-MiniLM-L12-v2 · [Repo](https://github.com/prithivirajdamodaran/flashrank) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/flashrank/)</sub>
 
 <a name="trieve"></a>
 ### #&#8288;117 [trieve](https://github.com/devflowinc/trieve) <sub>score [14](../README.md#-how-we-rank "Score 14/100. Adoption: known (40) · Freshness: quiet (7) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · MIT · Jan 2026</sub>
@@ -2133,7 +2133,7 @@ An agent skill that drives the web chat UIs of eight AI platforms (Gemini, Grok,
 <sub>no GPU · Needs Python 3, Chrome with remote debugging, Accounts on the target AI platforms · Models: Gemini, Grok, Doubao, Yuanbao, LongCat · [Repo](https://github.com/minsight-ai-info/ai-search-hub) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ai-search-hub/)</sub>
 
 <a name="minima"></a>
-### #&#8288;120 [minima](https://github.com/minima-ai-inc/minima) <sub>score [4](../README.md#-how-we-rank "Score 4/100. Adoption: niche (5) · Freshness: quiet (9) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MPL-2.0 · Jan 2026</sub>
+### #&#8288;120 [minima](https://github.com/minima-ai-inc/minima) <sub>score [4](../README.md#-how-we-rank "Score 4/100. Adoption: niche (5) · Freshness: quiet (8) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MPL-2.0 · Jan 2026</sub>
 
 **Local document RAG with Ollama, OpenAI-compatible LLMs, ChatGPT or MCP front ends.**
 
@@ -2151,7 +2151,7 @@ Minima indexes a local folder (pdf, xls, docx, txt, md, csv) into Qdrant using S
 <sub>Needs Docker Compose, Qdrant, Ollama (local mode), uv and Python >=3.10 (MCP), Node.js and npm (Electron app) · Models: Ollama models, OpenAI-compatible LLMs (vLLM, TGI, LocalAI, LiteLLM), Sentence Transformers embeddings, BAAI rerankers, ChatGPT · port 3000 · [Repo](https://github.com/minima-ai-inc/minima) · [🌐 Site ↗](https://mnma.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/minima/)</sub>
 
 <a name="webwhiz"></a>
-### #&#8288;121 [webwhiz](https://github.com/webwhiz-ai/webwhiz) <sub>score [1](../README.md#-how-we-rank "Score 1/100. Adoption: niche (4) · Freshness: quiet (1) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · AGPL-3.0 · Dec 2025</sub>
+### #&#8288;121 [webwhiz](https://github.com/webwhiz-ai/webwhiz) <sub>score [1](../README.md#-how-we-rank "Score 1/100. Adoption: niche (4) · Freshness: quiet (0) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · AGPL-3.0 · Dec 2025</sub>
 
 **Chatbot builder that crawls your website and answers questions from its content.**
 
