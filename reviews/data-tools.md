@@ -273,8 +273,26 @@ Tesseract is a C++ OCR engine (libtesseract) with a tesseract command-line progr
 
 <sub>no GPU · Needs Leptonica, traineddata files · Models: LSTM traineddata, legacy Tesseract 3 traineddata · [Repo](https://github.com/tesseract-ocr/tesseract) · [📖 Docs ↗](https://tesseract-ocr.github.io/tessdoc/) · [🌐 Site ↗](https://tesseract-ocr.github.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/tesseract/)</sub>
 
+<a name="markitdown"></a>
+### #&#8288;16 [markitdown](https://github.com/microsoft/markitdown) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: fair (77) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 205k · MIT · Dec 2026</sub>
+
+**Python library and CLI that converts office files, PDFs and audio to Markdown.**
+
+MarkItDown converts PDF, Word, PowerPoint, Excel, images, audio, HTML, CSV/JSON/XML, ZIP, EPub and YouTube URLs into Markdown that keeps headings, lists, tables and links. It runs as a Python library or the `markitdown` CLI. It can optionally call an OpenAI-compatible LLM for image descriptions, or Azure Document Intelligence and Content Understanding for higher-quality extraction. Output targets LLM pipelines, not human-facing fidelity.
+
+- **+** Covers many formats (PDF, DOCX, PPTX, XLSX, EPub, ZIP, YouTube) through one convert call
+- **+** Built-in converters run offline; install only needed formats via extras like [pdf,docx,pptx]
+- **+** Plugin system, plus a markitdown-ocr plugin that uses an LLM vision client for embedded images
+- **+** Optional Azure Document Intelligence and Content Understanding backends with YAML front matter fields
+- **−** Not meant for high-fidelity conversion for human reading, per the README
+- **−** Runs with the calling process's privileges; untrusted input must be sanitized by the caller
+- **−** Azure backends are billable; Content Understanding is the only route for video
+- **−** Repo accepts no web server, REST API or GUI; those must be separate projects
+
+<sub>no GPU · Docker · Needs Python 3.10-3.14, Azure Document Intelligence (optional), Azure Content Understanding (optional), OpenAI-compatible client (optional) · Models: OpenAI-compatible vision models (gpt-4o in examples) · [Repo](https://github.com/microsoft/markitdown) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/markitdown/)</sub>
+
 <a name="rea-video"></a>
-### #&#8288;16 [rea-video](https://github.com/juneyaooo/rea-video) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 23k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;17 [rea-video](https://github.com/juneyaooo/rea-video) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 23k · Apache-2.0 · Dec 2026</sub>
 
 **Agent skill and CLI that breaks a video into shots and judges how each was made.**
 
@@ -292,7 +310,7 @@ rea-video splits a video into shots and decides for each whether it was filmed, 
 <sub>Needs ffmpeg, Python 3.10+ · Models: Gemini, Doubao · [Repo](https://github.com/juneyaooo/rea-video) · [🌐 Site ↗](https://www.reavideo.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/rea-video/)</sub>
 
 <a name="x-anylabeling"></a>
-### #&#8288;17 [x-anylabeling](https://github.com/cvhub520/x-anylabeling) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · GPL-3.0 · Dec 2026</sub>
+### #&#8288;18 [x-anylabeling](https://github.com/cvhub520/x-anylabeling) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · GPL-3.0 · Dec 2026</sub>
 
 **Desktop app for AI-assisted annotation of images, video, text and point clouds.**
 
@@ -309,7 +327,7 @@ X-AnyLabeling is a cross-platform desktop annotation tool for building datasets 
 <sub>GPU optional · Needs ONNX Runtime, TensorRT, OpenCV DNN, vLLM, SGLang · Models: ONNX, YOLO, SAM, Grounding DINO, Qwen3-VL · [Repo](https://github.com/cvhub520/x-anylabeling) · [📖 Docs ↗](https://xanylabeling.com/docs/x-anylabeling/user_guide) · [🌐 Site ↗](https://xanylabeling.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/x-anylabeling/)</sub>
 
 <a name="kordoc"></a>
-### #&#8288;18 [kordoc](https://github.com/chrisryugj/kordoc) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: known (47) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.4k · MIT · Dec 2026</sub>
+### #&#8288;19 [kordoc](https://github.com/chrisryugj/kordoc) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: known (47) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.4k · MIT · Dec 2026</sub>
 
 **Parses HWP, HWPX, PDF and Office files into Markdown, as library, CLI and MCP server.**
 
@@ -326,26 +344,8 @@ kordoc converts Korean government document formats (HWP 3.x/5.x, HWPX, HWPML) pl
 
 <sub>no GPU · Needs Node.js 20+ · Models: HWP 3.x/5.x, HWPX, HWPML, PDF, XLS/XLSX · [Repo](https://github.com/chrisryugj/kordoc) · [📖 Docs ↗](https://github.com/chrisryugj/kordoc/blob/main/docs/usage.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/kordoc/)</sub>
 
-<a name="markitdown"></a>
-### #&#8288;19 [markitdown](https://github.com/microsoft/markitdown) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: fair (74) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 205k · MIT · Dec 2026</sub>
-
-**Python library and CLI that converts office files, PDFs and audio to Markdown.**
-
-MarkItDown converts PDF, Word, PowerPoint, Excel, images, audio, HTML, CSV/JSON/XML, ZIP, EPub and YouTube URLs into Markdown that keeps headings, lists, tables and links. It runs as a Python library or the `markitdown` CLI. It can optionally call an OpenAI-compatible LLM for image descriptions, or Azure Document Intelligence and Content Understanding for higher-quality extraction. Output targets LLM pipelines, not human-facing fidelity.
-
-- **+** Covers many formats (PDF, DOCX, PPTX, XLSX, EPub, ZIP, YouTube) through one convert call
-- **+** Built-in converters run offline; install only needed formats via extras like [pdf,docx,pptx]
-- **+** Plugin system, plus a markitdown-ocr plugin that uses an LLM vision client for embedded images
-- **+** Optional Azure Document Intelligence and Content Understanding backends with YAML front matter fields
-- **−** Not meant for high-fidelity conversion for human reading, per the README
-- **−** Runs with the calling process's privileges; untrusted input must be sanitized by the caller
-- **−** Azure backends are billable; Content Understanding is the only route for video
-- **−** Repo accepts no web server, REST API or GUI; those must be separate projects
-
-<sub>no GPU · Docker · Needs Python 3.10-3.14, Azure Document Intelligence (optional), Azure Content Understanding (optional), OpenAI-compatible client (optional) · Models: OpenAI-compatible vision models (gpt-4o in examples) · [Repo](https://github.com/microsoft/markitdown) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/markitdown/)</sub>
-
 <a name="unstructured"></a>
-### #&#8288;20 [unstructured](https://github.com/unstructured-io/unstructured) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;20 [unstructured](https://github.com/unstructured-io/unstructured) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 16k · Apache-2.0 · Dec 2026</sub>
 
 **Python library that parses PDFs, Office files and HTML into typed elements.**
 
@@ -465,7 +465,7 @@ PyMuPDF 2.0 converts PDFs into layout-aware Markdown or JSON on CPU, preserving 
 <sub>no GPU · Needs Python 3.11–3.15, ONNX Runtime for certain layout features, RapidOCR or Tesseract language data for OCR, pymupdf-office for Office documents, C/C++ toolchain for source builds · [Repo](https://github.com/pymupdf/pymupdf) · [📖 Docs ↗](https://pymupdf.readthedocs.io?utm_source=github&utm_medium=referral&utm_campaign=pymupdf_github&utm_content=badges&utm_term=docs) · [🌐 Site ↗](https://pymupdf.io?utm_source=github&utm_medium=referral&utm_campaign=pymupdf_github&utm_content=logo&utm_term=website) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pymupdf/)</sub>
 
 <a name="firecrawl"></a>
-### #&#8288;27 [Firecrawl](https://github.com/firecrawl/firecrawl) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: widely used (100) · Freshness: active (99) · Maintenance: patchy (37) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 225k · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;27 [Firecrawl](https://github.com/firecrawl/firecrawl) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: widely used (100) · Freshness: active (99) · Maintenance: patchy (37) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 226k · AGPL-3.0 · Dec 2026</sub>
 
 **Web search, scrape, crawl and map API that returns clean Markdown for agents.**
 
@@ -857,7 +857,7 @@ anydoc parses Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV and text-bas
 <sub>no GPU · Needs Firecrawl Parse API (optional, for OCR) · [Repo](https://github.com/firecrawl/anydoc) · [▶️ Demo ↗](https://firecrawl.github.io/anydoc/) · [🌐 Site ↗](https://firecrawl.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/anydoc/)</sub>
 
 <a name="crw"></a>
-### #&#8288;49 [crw](https://github.com/fastcrw/crw) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;49 [crw](https://github.com/fastcrw/crw) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · AGPL-3.0 · Dec 2026</sub>
 
 **Rust engine that scrapes, crawls, maps and searches URLs into markdown or JSON.**
 
@@ -1210,25 +1210,8 @@ Oxen is a Rust version control system with git-like commands (init, add, commit,
 
 <sub>no GPU · Docker + Compose · Needs FFmpeg libraries (optional, thumbnails), cmake (build only) · [Repo](https://github.com/oxen-ai/oxen) · [📖 Docs ↗](https://docs.oxen.ai) · [🌐 Site ↗](https://oxen.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/oxen/)</sub>
 
-<a name="textract"></a>
-### #&#8288;69 [textract](https://github.com/deanmalmgren/textract) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: patchy (32) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.8k · MIT · Oct 2026</sub>
-
-**Python library and CLI that extracts text from many document formats.**
-
-textract extracts plain text from documents through a single Python interface and command line. The README gives only a one-line description and a link to the full documentation on Read the Docs, so supported formats and system dependencies are not listed there. It does not use models itself; it prepares document text for downstream use.
-
-- **+** Published on PyPI, so installation is a standard pip install
-- **+** MIT license
-- **+** Full documentation hosted on Read the Docs
-- **+** Latest release dated 2026-09-01, with recent commits
-- **−** README has no usage example or install instructions
-- **−** README badges point to Travis CI, which suggests dated CI config
-- **−** Plain text extraction only per README; no layout or table output described
-
-<sub>no GPU · Docker · [Repo](https://github.com/deanmalmgren/textract) · [📖 Docs ↗](http://textract.readthedocs.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/textract/)</sub>
-
 <a name="quant-mind"></a>
-### #&#8288;70 [quant-mind](https://github.com/llmquant/quant-mind) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: known (46) · Freshness: active (83) · Maintenance: patchy (33) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · MIT · Aug 2026</sub>
+### #&#8288;69 [quant-mind](https://github.com/llmquant/quant-mind) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: known (46) · Freshness: active (83) · Maintenance: patchy (33) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · MIT · Aug 2026</sub>
 
 **Python library turning financial papers and news into typed, cited knowledge records.**
 
@@ -1246,7 +1229,7 @@ QuantMind refines financial sources such as arXiv papers and PR Newswire news in
 <sub>no GPU · Needs uv, LLM API (model set in config) · Models: gpt-5.6-luna (README example) · [Repo](https://github.com/llmquant/quant-mind) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/quant-mind/)</sub>
 
 <a name="easyocr"></a>
-### #&#8288;71 [easyocr](https://github.com/jaidedai/easyocr) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: widely used (90) · Freshness: recent (70) · Maintenance: weak (28) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 30k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;70 [easyocr](https://github.com/jaidedai/easyocr) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: widely used (90) · Freshness: recent (70) · Maintenance: weak (28) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 30k · Apache-2.0 · Nov 2026</sub>
 
 **Python OCR library for 80+ languages using CRAFT detection and CRNN recognition.**
 
@@ -1264,7 +1247,7 @@ EasyOCR is a Python package that detects and reads text in images with a CRAFT d
 <sub>GPU optional · Docker · Needs PyTorch, torchvision, Ninja (optional, for DBNet) · Models: CRAFT detector, CRNN recognizer, DBNet detector (optional) · [Repo](https://github.com/jaidedai/easyocr) · [▶️ Demo ↗](https://huggingface.co/spaces/tomofi/EasyOCR) · [📖 Docs ↗](https://www.jaided.ai/easyocr/documentation) · [🌐 Site ↗](https://www.jaided.ai/easyocr) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/easyocr/)</sub>
 
 <a name="chonkie"></a>
-### #&#8288;72 [chonkie](https://github.com/feyninc/chonkie) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: popular (58) · Freshness: active (91) · Maintenance: patchy (32) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.9k · MIT · Aug 2026</sub>
+### #&#8288;71 [chonkie](https://github.com/feyninc/chonkie) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: popular (58) · Freshness: active (91) · Maintenance: patchy (32) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.9k · MIT · Aug 2026</sub>
 
 **Python library that chunks text and code for RAG ingestion pipelines.**
 
@@ -1282,7 +1265,7 @@ Chonkie is a Python library that splits text, code and markdown tables into chun
 <sub>GPU optional · Docker + Compose · Needs Python, SQLite (API server pipelines), Optional: embedding/LLM providers and vector DBs · Models: sentence-transformers, Model2Vec, OpenAI, Azure OpenAI, Cohere · port 8000 · [Repo](https://github.com/feyninc/chonkie) · [📖 Docs ↗](https://docs.chonkie.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/chonkie/)</sub>
 
 <a name="oxr"></a>
-### #&#8288;73 [oxr](https://github.com/somarkai/oxr) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: weak (29) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.8k · custom license · Nov 2026</sub>
+### #&#8288;72 [oxr](https://github.com/somarkai/oxr) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: weak (29) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.8k · custom license · Nov 2026</sub>
 
 **1.3B document parsing model that turns PDFs and images into Markdown or JSON.**
 
@@ -1298,6 +1281,23 @@ OXR is a 1.3B-parameter model from SoMark that parses PDFs and document images i
 - **−** Benchmark rankings are self-reported; technical report not yet published
 
 <sub>GPU required · Docker · Needs NVIDIA driver (CUDA 13.0 compatible), vLLM 0.25.1, PyTorch 2.11.0, Python 3.12, Docker · Models: OXR-1.0 (BF16, 1.3B), D-FINE layout analysis model · port 8000 · [Repo](https://github.com/somarkai/oxr) · [▶️ Demo ↗](https://free-oxr.somark.ai) · [📖 Docs ↗](https://docs.somark.ai/api-reference) · [🌐 Site ↗](https://somark.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/oxr/)</sub>
+
+<a name="textract"></a>
+### #&#8288;73 [textract](https://github.com/deanmalmgren/textract) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: patchy (31) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.8k · MIT · Oct 2026</sub>
+
+**Python library and CLI that extracts text from many document formats.**
+
+textract extracts plain text from documents through a single Python interface and command line. The README gives only a one-line description and a link to the full documentation on Read the Docs, so supported formats and system dependencies are not listed there. It does not use models itself; it prepares document text for downstream use.
+
+- **+** Published on PyPI, so installation is a standard pip install
+- **+** MIT license
+- **+** Full documentation hosted on Read the Docs
+- **+** Latest release dated 2026-09-01, with recent commits
+- **−** README has no usage example or install instructions
+- **−** README badges point to Travis CI, which suggests dated CI config
+- **−** Plain text extraction only per README; no layout or table output described
+
+<sub>no GPU · Docker · [Repo](https://github.com/deanmalmgren/textract) · [📖 Docs ↗](http://textract.readthedocs.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/textract/)</sub>
 
 <a name="lhotse"></a>
 ### #&#8288;74 [lhotse](https://github.com/lhotse-speech/lhotse) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: niche (5) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · Apache-2.0 · Dec 2026</sub>
@@ -1474,7 +1474,7 @@ KeyBERT embeds a document and its candidate n-grams, then ranks phrases by cosin
 <sub>GPU optional · Needs Python 3.10+, scikit-learn, sentence-transformers, openai (for KeyLLM) · Models: Sentence-Transformers, Flair, spaCy, Gensim, Universal Sentence Encoder · [Repo](https://github.com/maartengr/keybert) · [📖 Docs ↗](https://maartengr.github.io/KeyBERT/guides/embeddings.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/keybert/)</sub>
 
 <a name="anakin"></a>
-### #&#8288;84 [anakin](https://github.com/anakin-inc/anakin) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: known (49) · Freshness: active (81) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.7k · AGPL-3.0 · Aug 2026</sub>
+### #&#8288;84 [anakin](https://github.com/anakin-inc/anakin) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: known (49) · Freshness: active (80) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.7k · AGPL-3.0 · Aug 2026</sub>
 
 **Self-hosted scraping API that returns LLM-ready markdown or JSON.**
 
@@ -1526,7 +1526,7 @@ Pix2Text converts images and entire PDFs, including scanned pages, into Markdown
 <sub>Needs Python 3, CnOCR, EasyOCR (multilingual extra), LiteLLM (VLM extra) · Models: DocLayout-YOLO, pix2text-table-rec, mfd-1.5, mfr-1.5, VlmTableOCR · [Repo](https://github.com/breezedeus/pix2text) · [▶️ Demo ↗](https://huggingface.co/spaces/breezedeus/Pix2Text-Demo) · [📖 Docs ↗](https://pix2text.readthedocs.io) · [🌐 Site ↗](https://www.breezedeus.com/article/pix2text) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pix2text/)</sub>
 
 <a name="agentql"></a>
-### #&#8288;87 [agentql](https://github.com/tinyfish-io/agentql) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Dec 2026</sub>
+### #&#8288;87 [agentql](https://github.com/tinyfish-io/agentql) <sub>score [47](../README.md#-how-we-rank "Score 47/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: patchy (39) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Dec 2026</sub>
 
 **Natural-language queries to extract data and automate live web pages.**
 
@@ -1559,7 +1559,7 @@ LandingAI’s ADE CLI parses documents with tables, figures, and charts into Mar
 <sub>Needs LandingAI ADE API · [Repo](https://github.com/landing-ai/ade-cli) · [▶️ Demo ↗](https://ade.landing.ai) · [📖 Docs ↗](https://docs.landing.ai/cli/quickstart) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ade-cli/)</sub>
 
 <a name="tesseract-js"></a>
-### #&#8288;89 [tesseract.js](https://github.com/naptha/tesseract.js) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: widely used (93) · Freshness: slowing (49) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 39k · Apache-2.0 · May 2026</sub>
+### #&#8288;89 [tesseract.js](https://github.com/naptha/tesseract.js) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: widely used (93) · Freshness: slowing (48) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 39k · Apache-2.0 · May 2026</sub>
 
 **JavaScript OCR library that runs Tesseract in the browser and Node.js.**
 
@@ -1613,7 +1613,7 @@ Python scripts that convert robotics datasets (Open X-Embodiment, AgiBot-World, 
 <sub>Needs LeRobot · Models: LeRobotDataset v1.6, LeRobotDataset v2.0, LeRobotDataset v2.1, LeRobotDataset v3.0, RLDS · [Repo](https://github.com/tavish9/any4lerobot) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/any4lerobot/)</sub>
 
 <a name="olmocr"></a>
-### #&#8288;92 [olmocr](https://github.com/allenai/olmocr) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: widely used (86) · Freshness: slowing (43) · Maintenance: weak (6) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 20k · Apache-2.0 · Mar 2026</sub>
+### #&#8288;92 [olmocr](https://github.com/allenai/olmocr) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: widely used (86) · Freshness: slowing (42) · Maintenance: weak (6) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 20k · Apache-2.0 · Mar 2026</sub>
 
 **PDF and image to Markdown converter built on a 7B vision-language model.**
 
@@ -1663,25 +1663,8 @@ LLM Scraper loads a page through Playwright and asks an LLM to fill a Zod or JSO
 
 <sub>no GPU · Needs Playwright, Zod, Vercel AI SDK provider package, LLM provider API or Ollama · Models: OpenAI GPT, Anthropic Claude, Google Gemini, Groq Llama, Ollama · [Repo](https://github.com/mishushakov/llm-scraper) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/llm-scraper/)</sub>
 
-<a name="manga-ocr"></a>
-### #&#8288;95 [manga-ocr](https://github.com/kha-white/manga-ocr) <sub>score [37](../README.md#-how-we-rank "Score 37/100. Adoption: known (40) · Freshness: active (81) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · Apache-2.0 · Jul 2026</sub>
-
-**OCR for Japanese manga and other printed Japanese text.**
-
-Manga OCR extracts Japanese text from images using a custom Transformers Vision Encoder Decoder model. It reads vertical and horizontal text with furigana, including multiline speech bubbles in one pass. The Python API accepts image paths or Pillow images, and the CLI watches the clipboard or a screenshot folder.
-
-- **+** Reads whole multiline speech bubbles without splitting them into lines.
-- **+** Recognizes furigana and text printed over artwork.
-- **+** Watches the clipboard or a screenshot folder and copies recognized text to the clipboard.
-- **−** Can generate plausible Japanese text from images containing no text.
-- **−** Recognition errors become more likely as passages get longer.
-- **−** Clipboard scanning replaces copied images with recognized text.
-- **−** First run downloads about 400 MB of model weights.
-
-<sub>GPU optional · Needs Python 3.9+, PyTorch, wl-copy on Wayland or xclip on X11 for Linux clipboard mode · Models: Custom Transformers Vision Encoder Decoder model for Japanese OCR · [Repo](https://github.com/kha-white/manga-ocr) · [▶️ Demo ↗](https://user-images.githubusercontent.com/22717958/150238361-052b95d1-0152-485f-a441-48a957536239.mp4) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/manga-ocr/)</sub>
-
 <a name="logics-parsing"></a>
-### #&#8288;96 [logics-parsing](https://github.com/alibaba/logics-parsing) <sub>score [37](../README.md#-how-we-rank "Score 37/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;95 [logics-parsing](https://github.com/alibaba/logics-parsing) <sub>score [37](../README.md#-how-we-rank "Score 37/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · Apache-2.0 · Dec 2026</sub>
 
 **0.8B vision-language model that parses multi-page PDFs into structured Markdown.**
 
@@ -1697,6 +1680,23 @@ Logics-Parsing-V3 is a 0.8B vision-language model for document parsing. It proce
 - **−** Benchmark comparisons are reported by the authors; no independent results are given
 
 <sub>Needs vllm==0.22.1, transformers==5.6.0, Pillow, PyMuPDF, conda (Python 3.10) · Models: Logics-Parsing-V3 (0.8B VLM), Hugging Face weights, ModelScope weights · [Repo](https://github.com/alibaba/logics-parsing) · [▶️ Demo ↗](https://www.modelscope.cn/studios/Alibaba-DT/Logics-Parsing) · [🌐 Site ↗](https://logics.alibaba-inc.com/parsing/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/logics-parsing/)</sub>
+
+<a name="manga-ocr"></a>
+### #&#8288;96 [manga-ocr](https://github.com/kha-white/manga-ocr) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: known (40) · Freshness: active (81) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · Apache-2.0 · Jul 2026</sub>
+
+**OCR for Japanese manga and other printed Japanese text.**
+
+Manga OCR extracts Japanese text from images using a custom Transformers Vision Encoder Decoder model. It reads vertical and horizontal text with furigana, including multiline speech bubbles in one pass. The Python API accepts image paths or Pillow images, and the CLI watches the clipboard or a screenshot folder.
+
+- **+** Reads whole multiline speech bubbles without splitting them into lines.
+- **+** Recognizes furigana and text printed over artwork.
+- **+** Watches the clipboard or a screenshot folder and copies recognized text to the clipboard.
+- **−** Can generate plausible Japanese text from images containing no text.
+- **−** Recognition errors become more likely as passages get longer.
+- **−** Clipboard scanning replaces copied images with recognized text.
+- **−** First run downloads about 400 MB of model weights.
+
+<sub>GPU optional · Needs Python 3.9+, PyTorch, wl-copy on Wayland or xclip on X11 for Linux clipboard mode · Models: Custom Transformers Vision Encoder Decoder model for Japanese OCR · [Repo](https://github.com/kha-white/manga-ocr) · [▶️ Demo ↗](https://user-images.githubusercontent.com/22717958/150238361-052b95d1-0152-485f-a441-48a957536239.mp4) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/manga-ocr/)</sub>
 
 <a name="fastdup"></a>
 ### #&#8288;97 [fastdup](https://github.com/visual-layer/fastdup) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: niche (27) · Freshness: recent (60) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · custom license · Aug 2026</sub>
@@ -1836,8 +1836,22 @@ Diffgram is a self-installed platform for storing AI data (schemas, blobs, predi
 
 <sub>Compose · [Repo](https://github.com/diffgram/diffgram) · [📖 Docs ↗](https://diffgram.readme.io/docs) · [🌐 Site ↗](https://diffgram.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/diffgram/)</sub>
 
+<a name="dolphin"></a>
+### #&#8288;105 [dolphin](https://github.com/bytedance/dolphin) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: popular (72) · Freshness: slowing (31) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.1k · custom license · Mar 2026</sub>
+
+**Document parser for PDFs and photographed pages.**
+
+Dolphin-v2 is a 3B-parameter model that turns PDFs and document images into structured JSON and Markdown. It detects 21 element types and predicts reading order, then parses photographed pages as a whole and digital pages element by element in parallel.
+
+- **+** Processes multi-page PDFs and batches input files from a directory.
+- **+** Parses cropped tables, formulas, text, and code independently of the full page.
+- **−** The v2 model has 3B parameters, up from 0.3B in Dolphin-1.5.
+- **−** The element-level CLI requires callers to specify the element type.
+
+<sub>Needs Python, Hugging Face Transformers · Models: Dolphin-v2 (3B) · [Repo](https://github.com/bytedance/dolphin) · [▶️ Demo ↗](http://115.190.42.15:8888/dolphin/) · [📖 Docs ↗](https://github.com/bytedance/Dolphin/blob/master/deployment/vllm/ReadMe.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/dolphin/)</sub>
+
 <a name="mokuro"></a>
-### #&#8288;105 [mokuro](https://github.com/kha-white/mokuro) <sub>score [32](../README.md#-how-we-rank "Score 32/100. Adoption: niche (24) · Freshness: active (81) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · GPL-3.0 · Jul 2026</sub>
+### #&#8288;106 [mokuro](https://github.com/kha-white/mokuro) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: niche (24) · Freshness: active (81) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · GPL-3.0 · Jul 2026</sub>
 
 **OCR for reading Japanese manga with selectable text.**
 
@@ -1852,22 +1866,8 @@ Mokuro uses comic-text-detector and manga-ocr to detect and recognize Japanese t
 
 <sub>GPU optional · Needs Python 3.10 or newer, PyTorch · Models: manga-ocr, comic-text-detector · [Repo](https://github.com/kha-white/mokuro) · [▶️ Demo ↗](https://kha-white.github.io/manga-demo) · [📖 Docs ↗](https://lazyguidejp.github.io/jp-lazy-guide/setupMangaOnPC/) · [🌐 Site ↗](https://reader.mokuro.app/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mokuro/)</sub>
 
-<a name="dolphin"></a>
-### #&#8288;106 [dolphin](https://github.com/bytedance/dolphin) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: popular (72) · Freshness: slowing (31) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.1k · custom license · Mar 2026</sub>
-
-**Document parser for PDFs and photographed pages.**
-
-Dolphin-v2 is a 3B-parameter model that turns PDFs and document images into structured JSON and Markdown. It detects 21 element types and predicts reading order, then parses photographed pages as a whole and digital pages element by element in parallel.
-
-- **+** Processes multi-page PDFs and batches input files from a directory.
-- **+** Parses cropped tables, formulas, text, and code independently of the full page.
-- **−** The v2 model has 3B parameters, up from 0.3B in Dolphin-1.5.
-- **−** The element-level CLI requires callers to specify the element type.
-
-<sub>Needs Python, Hugging Face Transformers · Models: Dolphin-v2 (3B) · [Repo](https://github.com/bytedance/dolphin) · [▶️ Demo ↗](http://115.190.42.15:8888/dolphin/) · [📖 Docs ↗](https://github.com/bytedance/Dolphin/blob/master/deployment/vllm/ReadMe.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/dolphin/)</sub>
-
 <a name="cleanlab"></a>
-### #&#8288;107 [cleanlab](https://github.com/cleanlab/cleanlab) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: popular (77) · Freshness: quiet (20) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · Apache-2.0 · Jan 2026</sub>
+### #&#8288;107 [cleanlab](https://github.com/cleanlab/cleanlab) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: popular (77) · Freshness: quiet (19) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · Apache-2.0 · Jan 2026</sub>
 
 **Python library that finds label errors and outliers in ML datasets.**
 
@@ -1884,8 +1884,23 @@ cleanlab uses predictions and embeddings from your existing model to detect labe
 
 <sub>no GPU · Needs Python 3.10+ · Models: PyTorch, TensorFlow, Keras, JAX, HuggingFace · [Repo](https://github.com/cleanlab/cleanlab) · [📖 Docs ↗](https://docs.cleanlab.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/cleanlab/)</sub>
 
+<a name="docling-api"></a>
+### #&#8288;108 [docling-api](https://github.com/drmingler/docling-api) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: niche (16) · Freshness: recent (76) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Jul 2026</sub>
+
+**HTTP API for converting documents to Markdown.**
+
+Docling API converts PDF, DOCX, PPTX, HTML, CSV, AsciiDoc, Markdown, and JPG, PNG, TIFF, and BMP files to Markdown. It uses IBM's Docling for multilingual OCR and table and image extraction, with synchronous and asynchronous endpoints for single files and batches.
+
+- **+** OCR supports English, French, German, Spanish, Italian, and Portuguese.
+- **+** Asynchronous single-file and batch conversions expose job status endpoints.
+- **+** Tables can be extracted as images, with image resolution scaling from 1 to 4.
+- **−** The documented setup runs FastAPI, Celery workers, and Redis as separate components.
+- **−** Default upload caps are 100 MB per file and 500 MB per batch.
+
+<sub>GPU optional · Docker + Compose · Needs Redis · port 8080 · [Repo](https://github.com/drmingler/docling-api) · [📖 Docs ↗](http://localhost:8080/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/docling-api/)</sub>
+
 <a name="kubric"></a>
-### #&#8288;108 [kubric](https://github.com/google-research/kubric) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: known (40) · Freshness: recent (52) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · Apache-2.0 · May 2026</sub>
+### #&#8288;109 [kubric](https://github.com/google-research/kubric) <sub>score [27](../README.md#-how-we-rank "Score 27/100. Adoption: known (40) · Freshness: recent (52) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · Apache-2.0 · May 2026</sub>
 
 **Synthetic multi-object video generator with segmentation, depth and optical flow labels.**
 
@@ -1901,21 +1916,6 @@ Kubric generates semi-realistic synthetic videos of multiple objects, using pybu
 - **−** Aimed at vision research datasets, not general-purpose image or video generation
 
 <sub>Docker · Needs Blender 2.93, pybullet, Docker · [Repo](https://github.com/google-research/kubric) · [📖 Docs ↗](https://kubric.readthedocs.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/kubric/)</sub>
-
-<a name="docling-api"></a>
-### #&#8288;109 [docling-api](https://github.com/drmingler/docling-api) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: niche (16) · Freshness: recent (76) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · MIT · Jul 2026</sub>
-
-**HTTP API for converting documents to Markdown.**
-
-Docling API converts PDF, DOCX, PPTX, HTML, CSV, AsciiDoc, Markdown, and JPG, PNG, TIFF, and BMP files to Markdown. It uses IBM's Docling for multilingual OCR and table and image extraction, with synchronous and asynchronous endpoints for single files and batches.
-
-- **+** OCR supports English, French, German, Spanish, Italian, and Portuguese.
-- **+** Asynchronous single-file and batch conversions expose job status endpoints.
-- **+** Tables can be extracted as images, with image resolution scaling from 1 to 4.
-- **−** The documented setup runs FastAPI, Celery workers, and Redis as separate components.
-- **−** Default upload caps are 100 MB per file and 500 MB per batch.
-
-<sub>GPU optional · Docker + Compose · Needs Redis · port 8080 · [Repo](https://github.com/drmingler/docling-api) · [📖 Docs ↗](http://localhost:8080/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/docling-api/)</sub>
 
 <a name="onnxocr"></a>
 ### #&#8288;110 [onnxocr](https://github.com/jingsongliujing/onnxocr) <sub>score [27](../README.md#-how-we-rank "Score 27/100. Adoption: niche (25) · Freshness: recent (65) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · Apache-2.0 · May 2026</sub>
@@ -1952,26 +1952,8 @@ BlenderProc is a Python API and CLI that runs scripts inside Blender's Python en
 
 <sub>Needs Blender · Models: obj, ply, blend, fbx, BOP · [Repo](https://github.com/dlr-rm/blenderproc) · [📖 Docs ↗](https://dlr-rm.github.io/BlenderProc) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/blenderproc/)</sub>
 
-<a name="extractthinker"></a>
-### #&#8288;112 [extractthinker](https://github.com/enoch3712/extractthinker) <sub>score [26](../README.md#-how-we-rank "Score 26/100. Adoption: niche (19) · Freshness: recent (66) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · Apache-2.0 · Sep 2026</sub>
-
-**Python library that extracts Pydantic-typed data from documents using LLMs.**
-
-ExtractThinker is a Python library that loads documents (PDF, images, tables, spreadsheets, text), then classifies, splits and extracts fields into validated Pydantic contracts using a configurable LLM. Loaders include PyPdf, PyMuPDF, Camelot, Tabula and Adobe; local models work through Ollama. Recent additions on main, such as SQLite page retrieval, parallel field extraction and an MCP service, are not in the latest PyPI release.
-
-- **+** Pydantic contracts give typed, validated output with field constraints and post-validation
-- **+** Classification and splitting handle mixed document bundles
-- **+** Pluggable loaders and LLM providers, including local models via Ollama
-- **+** Completion strategies for long inputs and incomplete responses
-- **−** 2026 features (MCP service, SQLite retrieval) need install from a checkout, not PyPI
-- **−** Scanned documents need OCR or a vision-capable model
-- **−** System MIME detection requires libmagic installed on the host
-- **−** Schema validity does not ensure accuracy; hosted providers may incur charges
-
-<sub>GPU optional · Docker + Compose · Needs LLM provider API or Ollama, libmagic, pypdf (for PDFs) · Models: Ollama local models, Hosted LLM providers via EXTRACT_THINKER_MODEL · [Repo](https://github.com/enoch3712/extractthinker) · [📖 Docs ↗](https://enoch3712.github.io/ExtractThinker/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/extractthinker/)</sub>
-
 <a name="scattertext"></a>
-### #&#8288;113 [scattertext](https://github.com/jasonkessler/scattertext) <sub>score [25](../README.md#-how-we-rank "Score 25/100. Adoption: known (34) · Freshness: slowing (48) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · Apache-2.0 · Jul 2026</sub>
+### #&#8288;112 [scattertext](https://github.com/jasonkessler/scattertext) <sub>score [25](../README.md#-how-we-rank "Score 25/100. Adoption: known (34) · Freshness: slowing (47) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · Apache-2.0 · Jul 2026</sub>
 
 **Python library that plots distinguishing terms between text corpora as interactive HTML.**
 
@@ -1987,6 +1969,24 @@ Scattertext is a Python library that scores which words and phrases are characte
 - **−** README recommends Chrome or Safari for viewing output; docs are a work in progress
 
 <sub>no GPU · Needs Python 3.11+, spacy (optional), gensim (optional), empath (optional), umap-learn (optional), jieba (optional), flashtext (optional), astropy (optional) · [Repo](https://github.com/jasonkessler/scattertext) · [▶️ Demo ↗](https://jasonkessler.github.io/demo_compact.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/scattertext/)</sub>
+
+<a name="extractthinker"></a>
+### #&#8288;113 [extractthinker](https://github.com/enoch3712/extractthinker) <sub>score [25](../README.md#-how-we-rank "Score 25/100. Adoption: niche (19) · Freshness: recent (66) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · Apache-2.0 · Sep 2026</sub>
+
+**Python library that extracts Pydantic-typed data from documents using LLMs.**
+
+ExtractThinker is a Python library that loads documents (PDF, images, tables, spreadsheets, text), then classifies, splits and extracts fields into validated Pydantic contracts using a configurable LLM. Loaders include PyPdf, PyMuPDF, Camelot, Tabula and Adobe; local models work through Ollama. Recent additions on main, such as SQLite page retrieval, parallel field extraction and an MCP service, are not in the latest PyPI release.
+
+- **+** Pydantic contracts give typed, validated output with field constraints and post-validation
+- **+** Classification and splitting handle mixed document bundles
+- **+** Pluggable loaders and LLM providers, including local models via Ollama
+- **+** Completion strategies for long inputs and incomplete responses
+- **−** 2026 features (MCP service, SQLite retrieval) need install from a checkout, not PyPI
+- **−** Scanned documents need OCR or a vision-capable model
+- **−** System MIME detection requires libmagic installed on the host
+- **−** Schema validity does not ensure accuracy; hosted providers may incur charges
+
+<sub>GPU optional · Docker + Compose · Needs LLM provider API or Ollama, libmagic, pypdf (for PDFs) · Models: Ollama local models, Hosted LLM providers via EXTRACT_THINKER_MODEL · [Repo](https://github.com/enoch3712/extractthinker) · [📖 Docs ↗](https://enoch3712.github.io/ExtractThinker/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/extractthinker/)</sub>
 
 <a name="tr"></a>
 ### #&#8288;114 [tr](https://github.com/myhub/tr) <sub>score [23](../README.md#-how-we-rank "Score 23/100. Adoption: niche (12) · Freshness: recent (70) · Maintenance: weak (26) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 1.4k · no license · Oct 2026</sub>
@@ -2024,8 +2024,26 @@ fg-data-synthetic is a Python package, the renamed successor to ydata-synthetic,
 
 <sub>GPU optional · Needs TensorFlow 2, Streamlit (optional extra) · Models: CGAN, WGAN, WGAN-GP, DRAGAN, Cramer GAN · [Repo](https://github.com/data-centric-ai-community/fg-data-synthetic) · [🌐 Site ↗](https://ydata.ai/products/synthetic_data) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/fg-data-synthetic/)</sub>
 
+<a name="nvtabular"></a>
+### #&#8288;116 [nvtabular](https://github.com/nvidia-merlin/nvtabular) <sub>score [22](../README.md#-how-we-rank "Score 22/100. Adoption: niche (5) · Freshness: slowing (36) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · Apache-2.0 · May 2026</sub>
+
+**GPU-accelerated feature engineering and preprocessing for tabular recommender data.**
+
+NVTabular is a Python library for feature engineering and preprocessing of tabular datasets, aimed at training deep learning recommender systems. It runs operations on the GPU through RAPIDS Dask-cuDF and can process datasets larger than GPU or CPU memory. It is part of NVIDIA Merlin, and the same preprocessing workflow can be applied at inference through Triton Inference Server.
+
+- **+** Processes datasets exceeding GPU and CPU memory using Dask-cuDF
+- **+** README reports Criteo 1TB preprocessing in 13 minutes on one V100 32GB
+- **+** Training-time transforms can be reused at inference via Triton and Merlin Systems
+- **+** Operation-level API plus notebooks for CPU and multi-GPU use
+- **−** Pip install runs CPU-only; GPU use needs conda or NGC containers
+- **−** Last release is 2023-08-29, though commits continue
+- **−** Targets recommender pipelines, not general document or text preprocessing
+- **−** Install docs reference Python 3.7 and CUDA 11.x, which are dated
+
+<sub>GPU optional · Needs RAPIDS Dask-cuDF, CUDA 11.0+, NVIDIA driver 450.80.02+, Triton Inference Server (inference) · Models: HugeCTR, TensorFlow, PyTorch · [Repo](https://github.com/nvidia-merlin/nvtabular) · [📖 Docs ↗](https://nvidia-merlin.github.io/NVTabular/stable/Introduction.html) · [🌐 Site ↗](https://developer.nvidia.com/nvidia-merlin) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/nvtabular/)</sub>
+
 <a name="video-analyzer"></a>
-### #&#8288;116 [video-analyzer](https://github.com/byjlw/video-analyzer) <sub>score [21](../README.md#-how-we-rank "Score 21/100. Adoption: niche (20) · Freshness: slowing (50) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · Apache-2.0 · Apr 2026</sub>
+### #&#8288;117 [video-analyzer](https://github.com/byjlw/video-analyzer) <sub>score [21](../README.md#-how-we-rank "Score 21/100. Adoption: niche (20) · Freshness: slowing (49) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · Apache-2.0 · Apr 2026</sub>
 
 **CLI that describes videos using key frames, a vision LLM and Whisper.**
 
@@ -2043,7 +2061,7 @@ Extracts key frames from a video with OpenCV, transcribes audio with Whisper, an
 <sub>RAM ≥ 16 GB · GPU optional · Needs Python 3.11+, FFmpeg, Ollama, OpenCV, Whisper · Models: Llama 3.2 Vision 11B (Ollama), OpenAI-compatible APIs (OpenRouter, OpenAI), Whisper · [Repo](https://github.com/byjlw/video-analyzer) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/video-analyzer/)</sub>
 
 <a name="lingua-py"></a>
-### #&#8288;117 [lingua-py](https://github.com/pemistahl/lingua-py) <sub>score [19](../README.md#-how-we-rank "Score 19/100. Adoption: niche (24) · Freshness: slowing (38) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · Apache-2.0 · Mar 2026</sub>
+### #&#8288;118 [lingua-py](https://github.com/pemistahl/lingua-py) <sub>score [19](../README.md#-how-we-rank "Score 19/100. Adoption: niche (24) · Freshness: slowing (38) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · Apache-2.0 · Mar 2026</sub>
 
 **Offline language detector for Python, accurate on short text and single words.**
 
@@ -2061,7 +2079,7 @@ Python bindings to a Rust implementation that identifies which of 75 languages a
 <sub>no GPU · [Repo](https://github.com/pemistahl/lingua-py) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/lingua-py/)</sub>
 
 <a name="libpostal"></a>
-### #&#8288;118 [libpostal](https://github.com/openvenues/libpostal) <sub>score [18](../README.md#-how-we-rank "Score 18/100. Adoption: popular (58) · Freshness: quiet (0) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.9k · MIT · Dec 2025</sub>
+### #&#8288;119 [libpostal](https://github.com/openvenues/libpostal) <sub>score [18](../README.md#-how-we-rank "Score 18/100. Adoption: popular (58) · Freshness: quiet (0) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.9k · MIT · Dec 2025</sub>
 
 **C library for parsing and normalizing street addresses worldwide.**
 
@@ -2079,7 +2097,7 @@ libpostal is a C library that parses free-form street addresses into components 
 <sub>no GPU · Needs autoconf, automake, libtool, pkg-config, curl · Models: Conditional Random Field address parser, Senzing alternative model · [Repo](https://github.com/openvenues/libpostal) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/libpostal/)</sub>
 
 <a name="deepseek-ocr-app"></a>
-### #&#8288;119 [deepseek_ocr_app](https://github.com/rdumasia303/deepseek_ocr_app) <sub>score [18](../README.md#-how-we-rank "Score 18/100. Adoption: niche (26) · Freshness: slowing (33) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Mar 2026</sub>
+### #&#8288;120 [deepseek_ocr_app](https://github.com/rdumasia303/deepseek_ocr_app) <sub>score [18](../README.md#-how-we-rank "Score 18/100. Adoption: niche (26) · Freshness: slowing (33) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Mar 2026</sub>
 
 **Web UI and API for running DeepSeek-OCR on images and PDFs.**
 
@@ -2097,7 +2115,7 @@ A React frontend and FastAPI backend that wrap the DeepSeek-OCR model from Huggi
 <sub>RAM ≥ 16 GB · GPU required · Compose · Needs Docker Compose, NVIDIA Container Toolkit, NVIDIA driver · Models: deepseek-ai/DeepSeek-OCR · port 3000 · [Repo](https://github.com/rdumasia303/deepseek_ocr_app) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deepseek-ocr-app/)</sub>
 
 <a name="local-notebooklm"></a>
-### #&#8288;120 [local-notebooklm](https://github.com/goekdeniz-guelmez/local-notebooklm) <sub>score [18](../README.md#-how-we-rank "Score 18/100. Adoption: niche (2) · Freshness: recent (59) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · Apache-2.0 · May 2026</sub>
+### #&#8288;121 [local-notebooklm](https://github.com/goekdeniz-guelmez/local-notebooklm) <sub>score [18](../README.md#-how-we-rank "Score 18/100. Adoption: niche (2) · Freshness: recent (58) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · Apache-2.0 · May 2026</sub>
 
 **Turns PDFs into podcast-style or narrated audio using LLMs and TTS.**
 
@@ -2114,26 +2132,8 @@ Python pipeline that extracts text from a PDF, has an LLM write a transcript in 
 
 <sub>RAM ≥ 8 GB · GPU optional · Docker · Needs Python 3.9+, LLM server (Ollama, LMStudio, OpenAI, Groq or Azure), TTS server (e.g. Kokoro-FastAPI) · Models: OpenAI, Groq, LMStudio, Ollama, Azure · port 7860 · [Repo](https://github.com/goekdeniz-guelmez/local-notebooklm) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/local-notebooklm/)</sub>
 
-<a name="nvtabular"></a>
-### #&#8288;121 [nvtabular](https://github.com/nvidia-merlin/nvtabular) <sub>score [17](../README.md#-how-we-rank "Score 17/100. Adoption: niche (5) · Freshness: slowing (37) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · Apache-2.0 · May 2026</sub>
-
-**GPU-accelerated feature engineering and preprocessing for tabular recommender data.**
-
-NVTabular is a Python library for feature engineering and preprocessing of tabular datasets, aimed at training deep learning recommender systems. It runs operations on the GPU through RAPIDS Dask-cuDF and can process datasets larger than GPU or CPU memory. It is part of NVIDIA Merlin, and the same preprocessing workflow can be applied at inference through Triton Inference Server.
-
-- **+** Processes datasets exceeding GPU and CPU memory using Dask-cuDF
-- **+** README reports Criteo 1TB preprocessing in 13 minutes on one V100 32GB
-- **+** Training-time transforms can be reused at inference via Triton and Merlin Systems
-- **+** Operation-level API plus notebooks for CPU and multi-GPU use
-- **−** Pip install runs CPU-only; GPU use needs conda or NGC containers
-- **−** Last release is 2023-08-29, though commits continue
-- **−** Targets recommender pipelines, not general document or text preprocessing
-- **−** Install docs reference Python 3.7 and CUDA 11.x, which are dated
-
-<sub>GPU optional · Needs RAPIDS Dask-cuDF, CUDA 11.0+, NVIDIA driver 450.80.02+, Triton Inference Server (inference) · Models: HugeCTR, TensorFlow, PyTorch · [Repo](https://github.com/nvidia-merlin/nvtabular) · [📖 Docs ↗](https://nvidia-merlin.github.io/NVTabular/stable/Introduction.html) · [🌐 Site ↗](https://developer.nvidia.com/nvidia-merlin) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/nvtabular/)</sub>
-
 <a name="gosseract"></a>
-### #&#8288;122 [gosseract](https://github.com/otiai10/gosseract) <sub>score [14](../README.md#-how-we-rank "Score 14/100. Adoption: known (43) · Freshness: quiet (5) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · MIT · Jan 2026</sub>
+### #&#8288;122 [gosseract](https://github.com/otiai10/gosseract) <sub>score [14](../README.md#-how-we-rank "Score 14/100. Adoption: known (43) · Freshness: quiet (4) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · MIT · Jan 2026</sub>
 
 **Go bindings for the Tesseract OCR C++ library.**
 
