@@ -40,26 +40,8 @@ OpenShell runs each agent in an isolated sandbox where kernel controls limit fil
 
 <sub>GPU optional · Docker + Compose · Needs Docker, Podman or host virtualization, Kubernetes with NetworkPolicy-enforcing CNI (optional, for Helm) · [Repo](https://github.com/nvidia/openshell) · [▶️ Demo ↗](https://brev.nvidia.com/launchable/deploy/now?launchableID=env-3Ap3tL55zq4a8kew1AuW0FpSLsg) · [📖 Docs ↗](https://docs.nvidia.com/openshell/latest/index.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openshell/)</sub>
 
-<a name="obscura"></a>
-### 🥉 [Obscura](https://github.com/h4ckf0r0day/obscura) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 47k · Apache-2.0 · Dec 2026</sub>
-
-**Headless browser engine in Rust with V8 and a Chrome DevTools Protocol server.**
-
-Obscura is a headless browser written in Rust that runs JavaScript through embedded V8 and exposes a CDP server (default port 9222), so Puppeteer and Playwright can connect to it instead of headless Chrome. It also has CLI commands for fetching pages, parallel scraping, screenshots, PDF export and DOM-to-Markdown. An optional stealth build adds fingerprint randomization and tracker blocking.
-
-- **+** Puppeteer and Playwright connect over CDP, so existing scripts need little change
-- **+** README reports ~30 MB memory and ~70 MiB binary, versus 200+ MB for headless Chrome
-- **+** Renders CSS layout, screenshots and PDFs without Chromium
-- **+** Blocks private-network fetches by default as SSRF protection
-- **−** Independent rendering engine; long-tail CSS, some Web APIs and media playback differ from Chromium
-- **−** Stealth transport needs a separate build or archive plus CMake and Clang to compile
-- **−** Benchmark figures are the project's own; the full suite lives in a separate repo
-- **−** Hosted Obscura Cloud is only a waitlist; self-hosting means running your own proxies
-
-<sub>no GPU · Docker · port 9222 · [Repo](https://github.com/h4ckf0r0day/obscura) · [📖 Docs ↗](https://github.com/h4ckf0r0day/obscura/tree/main/docs) · [🌐 Site ↗](https://obscura.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/obscura/)</sub>
-
 <a name="nemoclaw"></a>
-### #&#8288;4 [NemoClaw](https://github.com/nvidia/nemoclaw) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (90) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 23k · Apache-2.0 · Dec 2026</sub>
+### 🥉 [NemoClaw](https://github.com/nvidia/nemoclaw) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (90) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 23k · Apache-2.0 · Dec 2026</sub>
 
 **Reference stack for running AI agents inside OpenShell sandboxes.**
 
@@ -75,6 +57,24 @@ NemoClaw is NVIDIA's CLI-driven reference stack that installs and runs supported
 - **−** No tagged release; installation goes through a terminal installer
 
 <sub>Needs NVIDIA OpenShell · [Repo](https://github.com/nvidia/nemoclaw) · [📖 Docs ↗](https://docs.nvidia.com/nemoclaw/latest/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/nemoclaw/)</sub>
+
+<a name="obscura"></a>
+### #&#8288;4 [Obscura](https://github.com/h4ckf0r0day/obscura) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: healthy (80) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 47k · Apache-2.0 · Dec 2026</sub>
+
+**Headless browser engine in Rust with V8 and a Chrome DevTools Protocol server.**
+
+Obscura is a headless browser written in Rust that runs JavaScript through embedded V8 and exposes a CDP server (default port 9222), so Puppeteer and Playwright can connect to it instead of headless Chrome. It also has CLI commands for fetching pages, parallel scraping, screenshots, PDF export and DOM-to-Markdown. An optional stealth build adds fingerprint randomization and tracker blocking.
+
+- **+** Puppeteer and Playwright connect over CDP, so existing scripts need little change
+- **+** README reports ~30 MB memory and ~70 MiB binary, versus 200+ MB for headless Chrome
+- **+** Renders CSS layout, screenshots and PDFs without Chromium
+- **+** Blocks private-network fetches by default as SSRF protection
+- **−** Independent rendering engine; long-tail CSS, some Web APIs and media playback differ from Chromium
+- **−** Stealth transport needs a separate build or archive plus CMake and Clang to compile
+- **−** Benchmark figures are the project's own; the full suite lives in a separate repo
+- **−** Hosted Obscura Cloud is only a waitlist; self-hosting means running your own proxies
+
+<sub>no GPU · Docker · port 9222 · [Repo](https://github.com/h4ckf0r0day/obscura) · [📖 Docs ↗](https://github.com/h4ckf0r0day/obscura/tree/main/docs) · [🌐 Site ↗](https://obscura.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/obscura/)</sub>
 
 <a name="opensandbox"></a>
 ### #&#8288;5 [opensandbox](https://github.com/opensandbox-group/opensandbox) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 19k · Apache-2.0 · Dec 2026</sub>
@@ -113,7 +113,7 @@ CubeSandbox runs each agent sandbox in its own KVM MicroVM (RustVMM) with a dedi
 <sub>no GPU · Docker · Needs KVM, x86_64 Linux, S3 or JuiceFS (optional, cross-node snapshots), Prometheus/Grafana (optional) · port 12088 · [Repo](https://github.com/tencentcloud/cubesandbox) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/cubesandbox/)</sub>
 
 <a name="monty"></a>
-### #&#8288;7 [monty](https://github.com/pydantic/monty) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Dec 2026</sub>
+### #&#8288;7 [monty](https://github.com/pydantic/monty) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · MIT · Dec 2026</sub>
 
 **Rust-based Python interpreter for safely running LLM-generated code.**
 
@@ -166,7 +166,7 @@ Microsandbox boots OCI images inside hardware-isolated microVMs, with a stated a
 <sub>no GPU · Docker · Needs KVM (Linux), WHP (Windows), OCI registry access · [Repo](https://github.com/superradcompany/microsandbox) · [📖 Docs ↗](https://docs.microsandbox.dev) · [🌐 Site ↗](https://microsandbox.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/microsandbox/)</sub>
 
 <a name="substrate"></a>
-### #&#8288;10 [substrate](https://github.com/agent-substrate/substrate) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.4k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;10 [substrate](https://github.com/agent-substrate/substrate) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.5k · Apache-2.0 · Dec 2026</sub>
 
 **Kubernetes runtime that sandboxes agents and suspends idle ones to snapshots.**
 
@@ -202,7 +202,7 @@ Defines a Sandbox custom resource that manages a single pod with stable hostname
 <sub>no GPU · Docker · Needs Kubernetes 1.25+, gVisor or Kata Containers (optional runtime), Gateway API CRDs (optional) · [Repo](https://github.com/kubernetes-sigs/agent-sandbox) · [📖 Docs ↗](https://agent-sandbox.sigs.k8s.io/docs/) · [🌐 Site ↗](https://agent-sandbox.sigs.k8s.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agent-sandbox/)</sub>
 
 <a name="nono"></a>
-### #&#8288;12 [nono](https://github.com/nolabs-ai/nono) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.7k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;12 [nono](https://github.com/nolabs-ai/nono) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: fair (77) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.7k · Apache-2.0 · Dec 2026</sub>
 
 **Kernel-enforced sandbox and policy layer for running AI coding agents.**
 
@@ -346,7 +346,7 @@ Open Terminal is a Python server that exposes a shell, file management, search a
 <sub>no GPU · Docker · Needs Docker (optional), Python (bare metal) · port 8000 · [Repo](https://github.com/open-webui/open-terminal) · [📖 Docs ↗](https://docs.openwebui.com/features/open-terminal/terminals/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/open-terminal/)</sub>
 
 <a name="celesto"></a>
-### #&#8288;20 [celesto](https://github.com/celestoai/celesto) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;20 [celesto](https://github.com/celestoai/celesto) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · Apache-2.0 · Dec 2026</sub>
 
 **Virtual machine sandboxes for coding agents, CI, and reinforcement learning.**
 

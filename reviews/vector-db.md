@@ -292,7 +292,7 @@ USearch is a header-only C++20 library for approximate nearest-neighbor search o
 <sub>GPU optional · [Repo](https://github.com/unum-cloud/usearch) · [📖 Docs ↗](https://github.com/unum-cloud/USearch/blob/main/include/usearch/dense/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/usearch/)</sub>
 
 <a name="turbovec"></a>
-### #&#8288;17 [turbovec](https://github.com/ryancodrai/turbovec) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: patchy (41) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · MIT · Oct 2026</sub>
+### #&#8288;17 [turbovec](https://github.com/ryancodrai/turbovec) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: patchy (40) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · MIT · Oct 2026</sub>
 
 **In-process quantized vector index for Python and Rust using TurboQuant.**
 
@@ -364,7 +364,7 @@ NGT is a C++ library with command-line tools (ngt, qbg) for approximate nearest 
 <sub>no GPU · Needs CMake, BLAS, LAPACK, OpenMP · Models: float32, float16, uint8 vectors, scalar quantization, product quantization · [Repo](https://github.com/ngt-labs/ngt) · [📖 Docs ↗](https://github.com/NGT-labs/NGT/wiki) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ngt/)</sub>
 
 <a name="vald"></a>
-### #&#8288;21 [vald](https://github.com/vdaas/vald) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;21 [vald](https://github.com/vdaas/vald) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Dec 2026</sub>
 
 **Distributed approximate nearest neighbor vector search engine for Kubernetes.**
 

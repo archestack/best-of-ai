@@ -202,26 +202,8 @@ Ekko Studio (formerly Hermes Web UI) is an Electron desktop app and self-hosted 
 
 <sub>no GPU · Docker + Compose · Needs Hermes Agent (bundled in desktop and Docker; discovered for npm installs), Node.js/npm, Coding-agent CLIs (optional) · Models: OpenAI-compatible providers, OAuth: OpenAI Codex, Nous Portal, xAI, Claude, GitHub Copilot, Models depend on selected agent runtime · [Repo](https://github.com/ekkolearnai/ekko-studio) · [📖 Docs ↗](https://ekkostudio.xyz/#/docs/getting-started) · [🌐 Site ↗](https://ekkostudio.xyz) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ekko-studio/)</sub>
 
-<a name="page-assist"></a>
-### #&#8288;12 [page-assist](https://github.com/n4ze3m/page-assist) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.4k · MIT · Dec 2026</sub>
-
-**Browser extension with a sidebar and web UI for local models.**
-
-Page Assist is a browser extension for Chromium browsers and Firefox that adds a sidebar and a full-tab chat UI for talking to a local model. It connects to Ollama, Chrome AI (Gemini Nano) or any OpenAI-compatible endpoint such as LM Studio or llamafile, and can answer questions about the page you are viewing. Chat data is stored in browser storage.
-
-- **+** Sidebar opens on any page via Ctrl+Shift+Y, with a chat-with-current-page mode
-- **+** Works with Ollama, Chrome AI (Gemini Nano) and OpenAI-compatible endpoints
-- **+** Data stays in browser storage; only the optional share feature contacts a server
-- **+** Published for Chrome, Firefox and Edge stores; supports Brave, Vivaldi, LibreWolf and Zen
-- **−** Sidebar and chat-with-webpage do not work in Opera or Arc; only the Web UI does
-- **−** You must run a model backend separately; the extension does not include one
-- **−** Roadmap lists customization and UI/UX improvements as still open
-- **−** No multi-user accounts; history is local to one browser profile
-
-<sub>Needs Ollama or an OpenAI-compatible endpoint, Bun (manual build only) · Models: Ollama, Chrome AI (Gemini Nano), OpenAI-compatible endpoints (LM Studio, llamafile) · [Repo](https://github.com/n4ze3m/page-assist) · [▶️ Demo ↗](https://www.youtube.com/watch?v=8VTjlLGXA4s) · [📖 Docs ↗](https://docs.pageassist.xyz) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/page-assist/)</sub>
-
 <a name="odysseus"></a>
-### #&#8288;13 [odysseus](https://github.com/odysseus-dev/odysseus) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: patchy (49) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 97k · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;12 [odysseus](https://github.com/odysseus-dev/odysseus) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: patchy (49) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 97k · AGPL-3.0 · Dec 2026</sub>
 
 **Self-hosted workspace for chat, agents, email, documents and calendar.**
 
@@ -237,6 +219,24 @@ Odysseus is a self-hosted web workspace that combines chat with local or API mod
 - **−** README gives no RAM or GPU requirements
 
 <sub>GPU optional · Docker + Compose · Needs Docker, Docker Compose · Models: local models, API models, MCP · port 7011 · [Repo](https://github.com/odysseus-dev/odysseus) · [▶️ Demo ↗](https://odysseus-dev.github.io/odysseus/) · [📖 Docs ↗](https://github.com/odysseus-dev/odysseus/blob/dev/website/setup.md) · [🌐 Site ↗](https://odysseus-dev.github.io/odysseus/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/odysseus/)</sub>
+
+<a name="page-assist"></a>
+### #&#8288;13 [page-assist](https://github.com/n4ze3m/page-assist) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.4k · MIT · Dec 2026</sub>
+
+**Browser extension with a sidebar and web UI for local models.**
+
+Page Assist is a browser extension for Chromium browsers and Firefox that adds a sidebar and a full-tab chat UI for talking to a local model. It connects to Ollama, Chrome AI (Gemini Nano) or any OpenAI-compatible endpoint such as LM Studio or llamafile, and can answer questions about the page you are viewing. Chat data is stored in browser storage.
+
+- **+** Sidebar opens on any page via Ctrl+Shift+Y, with a chat-with-current-page mode
+- **+** Works with Ollama, Chrome AI (Gemini Nano) and OpenAI-compatible endpoints
+- **+** Data stays in browser storage; only the optional share feature contacts a server
+- **+** Published for Chrome, Firefox and Edge stores; supports Brave, Vivaldi, LibreWolf and Zen
+- **−** Sidebar and chat-with-webpage do not work in Opera or Arc; only the Web UI does
+- **−** You must run a model backend separately; the extension does not include one
+- **−** Roadmap lists customization and UI/UX improvements as still open
+- **−** No multi-user accounts; history is local to one browser profile
+
+<sub>Needs Ollama or an OpenAI-compatible endpoint, Bun (manual build only) · Models: Ollama, Chrome AI (Gemini Nano), OpenAI-compatible endpoints (LM Studio, llamafile) · [Repo](https://github.com/n4ze3m/page-assist) · [▶️ Demo ↗](https://www.youtube.com/watch?v=8VTjlLGXA4s) · [📖 Docs ↗](https://docs.pageassist.xyz) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/page-assist/)</sub>
 
 <a name="chat-demo"></a>
 ### #&#8288;14 [chat-demo](https://github.com/deepseek-ai/chat-demo) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (58) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.9k · MIT · Nov 2026</sub>
