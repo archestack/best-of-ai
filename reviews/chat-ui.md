@@ -59,7 +59,7 @@ LibreChat is a ChatGPT-style web interface that connects to Anthropic, OpenAI, A
 <sub>no GPU · Docker + Compose · Needs Docker Compose (optional), Redis (for scaled deployments), ClickHouse/code-interpreter (for code execution), LibreChat RAG API (for file chat) · Models: Anthropic, OpenAI, Azure OpenAI, Google, Vertex AI · [Repo](https://github.com/librechat-ai/librechat) · [📖 Docs ↗](https://www.librechat.ai/docs) · [🌐 Site ↗](https://librechat.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/librechat/)</sub>
 
 <a name="assistant-ui"></a>
-### #&#8288;4 [assistant-ui](https://github.com/assistant-ui/assistant-ui) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · MIT · Dec 2026</sub>
+### #&#8288;4 [assistant-ui](https://github.com/assistant-ui/assistant-ui) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · MIT · Dec 2026</sub>
 
 **React library of chat UI primitives for building AI chat interfaces.**
 
@@ -95,7 +95,7 @@ LobeHub is a TypeScript (Next.js plus Vite SPA) web app for running agents and a
 <sub>no GPU · Docker + Compose · Needs PostgreSQL, Redis, RustFS, SearXNG · Models: 40+ providers, local models · port 3210 · [Repo](https://github.com/lobehub/lobehub) · [📖 Docs ↗](https://lobehub.com/docs/usage/start) · [🌐 Site ↗](https://lobehub.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/lobehub/)</sub>
 
 <a name="anything-llm"></a>
-### #&#8288;6 [AnythingLLM](https://github.com/mintplex-labs/anything-llm) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 70k · MIT · Dec 2026</sub>
+### #&#8288;6 [AnythingLLM](https://github.com/mintplex-labs/anything-llm) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 70k · MIT · Dec 2026</sub>
 
 **Chat-with-your-documents app with agents, workspaces and multi-user support.**
 
@@ -185,7 +185,7 @@ Cherry Studio Mobile is an Expo and React Native app for iOS and Android that co
 <sub>no GPU · Needs Node.js 24, pnpm 12.2.1, Expo development client, AI provider account or API key · Models: Multiple AI providers via API, Image generation models, MCP servers · [Repo](https://github.com/cherryhq/cherry-studio-app) · [📖 Docs ↗](https://github.com/CherryHQ/cherry-studio-app/blob/main/docs/README.md) · [🌐 Site ↗](https://cherry-ai.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/cherry-studio-app/)</sub>
 
 <a name="ekko-studio"></a>
-### #&#8288;11 [ekko-studio](https://github.com/ekkolearnai/ekko-studio) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · MIT · Dec 2026</sub>
+### #&#8288;11 [ekko-studio](https://github.com/ekkolearnai/ekko-studio) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: healthy (80) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · MIT · Dec 2026</sub>
 
 **Web and desktop console for Hermes and 14 coding-agent CLIs.**
 
@@ -490,7 +490,7 @@ SQL Chat is a Next.js web app that connects to MySQL, PostgreSQL, MSSQL, TiDB Cl
 <sub>no GPU · Docker · Needs OpenAI API or compatible endpoint, PostgreSQL (optional, for accounts and quotas) · Models: OpenAI API, Ollama (via OPENAI_API_ENDPOINT) · port 3000 · [Repo](https://github.com/sqlchat/sqlchat) · [▶️ Demo ↗](https://sqlchat.ai) · [🌐 Site ↗](https://sqlchat.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/sqlchat/)</sub>
 
 <a name="bedrock-chat"></a>
-### #&#8288;28 [bedrock-chat](https://github.com/aws-samples/bedrock-chat) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT-0 · Dec 2026</sub>
+### #&#8288;28 [bedrock-chat](https://github.com/aws-samples/bedrock-chat) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT-0 · Dec 2026</sub>
 
 **Multi-user chat app on Amazon Bedrock with RAG bots and agents.**
 
@@ -754,8 +754,26 @@ WebLLM Chat is a Next.js chat interface, built on NextChat, that runs WebLLM bui
 
 <sub>GPU required · Docker · Needs WebGPU-capable browser, MLC-LLM (optional, for custom models) · Models: WebLLM built-in models, MLC-format models via MLC-LLM REST API, vision models · port 3000 · [Repo](https://github.com/mlc-ai/web-llm-chat) · [▶️ Demo ↗](https://chat.webllm.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/web-llm-chat/)</sub>
 
+<a name="tavernai-v1"></a>
+### #&#8288;43 [tavernai-v1](https://github.com/tavernai/tavernai-v1) <sub>score [37](../README.md#-how-we-rank "Score 37/100. Adoption: known (36) · Freshness: recent (70) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · MIT · Dec 2026</sub>
+
+**Legacy Node.js chat and story frontend for Kobold, OpenAI, Claude.**
+
+TavernAI v1 is a Node.js web frontend for character chat and story writing. It connects to backends such as KoboldAI, KoboldCpp, Horde, Oobabooga, OpenAI, NovelAI, Claude and Ollama. The README marks this repository as legacy and points to TavernAI 2 as the current version.
+
+- **+** Supports Kobold, Oobabooga, OpenAI, NovelAI, Claude and Ollama backends
+- **+** Group chat, world info, story mode and message swiping
+- **+** Starts with Start.bat, start-linux.sh, or npm install and node server.js
+- **+** Picture recognition with GPT and Claude models
+- **−** README labels this a legacy repository; TavernAI 2 is the successor
+- **−** Last release was 2024-03-05
+- **−** No user accounts or multi-user support mentioned
+- **−** Install links point to Node.js 20 and 21 builds
+
+<sub>no GPU · Docker + Compose · Needs Node.js, A model backend (KoboldAI, Oobabooga, OpenAI, NovelAI, Claude or Ollama) · Models: KoboldAI, KoboldCpp, Horde, Oobabooga Text Generation Web UI, OpenAI · [Repo](https://github.com/tavernai/tavernai-v1) · [📖 Docs ↗](https://github.com/TavernAI/TavernAI/wiki/How-to-install) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/tavernai-v1/)</sub>
+
 <a name="chatgpt-ui"></a>
-### #&#8288;43 [ChatGPT UI](https://github.com/wongsaang/chatgpt-ui) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: niche (20) · Freshness: recent (70) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Oct 2026</sub>
+### #&#8288;44 [ChatGPT UI](https://github.com/wongsaang/chatgpt-ui) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: niche (20) · Freshness: recent (70) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Oct 2026</sub>
 
 **Multi-user ChatGPT web client with multilingual UI and selectable database backends.**
 
@@ -773,7 +791,7 @@ A Vue front-end for ChatGPT-style chat that supports multiple users, multiple in
 <sub>Docker + Compose · Needs chatgpt-ui-server · [Repo](https://github.com/wongsaang/chatgpt-ui) · [📖 Docs ↗](https://wongsaang.github.io/chatgpt-ui/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/chatgpt-ui/)</sub>
 
 <a name="chatgpt-web"></a>
-### #&#8288;44 [chatgpt-web](https://github.com/chatgpt-web-dev/chatgpt-web) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: niche (27) · Freshness: slowing (36) · Maintenance: weak (20) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Mar 2026</sub>
+### #&#8288;45 [chatgpt-web](https://github.com/chatgpt-web-dev/chatgpt-web) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: niche (27) · Freshness: slowing (36) · Maintenance: weak (20) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Mar 2026</sub>
 
 **Multi-user ChatGPT web UI with MongoDB-backed history, admin panel and usage limits.**
 
@@ -791,7 +809,7 @@ A Vue frontend with a Node backend that talks to the OpenAI API or a compatible 
 <sub>no GPU · Docker + Compose · Needs MongoDB, OpenAI-compatible API, Tavily API (optional) · Models: OpenAI API, vLLM API · port 3002 · [Repo](https://github.com/chatgpt-web-dev/chatgpt-web) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/chatgpt-web/)</sub>
 
 <a name="aidea-server"></a>
-### #&#8288;45 [aidea-server](https://github.com/mylxsw/aidea-server) <sub>score [26](../README.md#-how-we-rank "Score 26/100. Adoption: niche (24) · Freshness: recent (70) · Maintenance: weak (26) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 1.8k · no license · Dec 2026</sub>
+### #&#8288;46 [aidea-server](https://github.com/mylxsw/aidea-server) <sub>score [26](../README.md#-how-we-rank "Score 26/100. Adoption: niche (24) · Freshness: recent (70) · Maintenance: weak (26) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 1.8k · no license · Dec 2026</sub>
 
 **Go backend for the AIdea mobile chat and image-generation app.**
 
@@ -809,7 +827,7 @@ Go server that backs the AIdea client app, wrapping multiple LLM and image-gener
 <sub>Docker · Needs MySQL, Redis, Qiniu Cloud Storage · Models: OpenAI-compatible API, multiple hosted LLM providers, image generation models · [Repo](https://github.com/mylxsw/aidea-server) · [▶️ Demo ↗](https://aidea.aicode.cc) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/aidea-server/)</sub>
 
 <a name="chatany"></a>
-### #&#8288;46 [chatany](https://github.com/chatanyteam/chatany) <sub>score [25](../README.md#-how-we-rank "Score 25/100. Adoption: popular (60) · Freshness: quiet (23) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.5k · MIT · Apr 2026</sub>
+### #&#8288;47 [chatany](https://github.com/chatanyteam/chatany) <sub>score [25](../README.md#-how-we-rank "Score 25/100. Adoption: popular (60) · Freshness: quiet (23) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.5k · MIT · Apr 2026</sub>
 
 **ChatGPT-Next-Web fork adding Midjourney and Stability AI image generation.**
 
@@ -825,23 +843,5 @@ ChatAny is a web chat client forked from ChatGPT-Next-Web that adds an image gen
 - **−** Operations features such as plans and invites are only in the separate PRO version
 
 <sub>no GPU · Docker + Compose · Needs midjourney-proxy (for Midjourney), OpenAI-compatible API · Models: OpenAI API, Midjourney (via proxy), Stable Image Ultra, Stable Image Core, Stable Diffusion 3 · port 3000 · [Repo](https://github.com/chatanyteam/chatany) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/chatany/)</sub>
-
-<a name="tavernai-v1"></a>
-### #&#8288;47 [tavernai-v1](https://github.com/tavernai/tavernai-v1) <sub>score [24](../README.md#-how-we-rank "Score 24/100. Adoption: known (36) · Freshness: slowing (43) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · MIT · Jun 2026</sub>
-
-**Legacy Node.js chat and story frontend for Kobold, OpenAI, Claude.**
-
-TavernAI v1 is a Node.js web frontend for character chat and story writing. It connects to backends such as KoboldAI, KoboldCpp, Horde, Oobabooga, OpenAI, NovelAI, Claude and Ollama. The README marks this repository as legacy and points to TavernAI 2 as the current version.
-
-- **+** Supports Kobold, Oobabooga, OpenAI, NovelAI, Claude and Ollama backends
-- **+** Group chat, world info, story mode and message swiping
-- **+** Starts with Start.bat, start-linux.sh, or npm install and node server.js
-- **+** Picture recognition with GPT and Claude models
-- **−** README labels this a legacy repository; TavernAI 2 is the successor
-- **−** Last release was 2024-03-05
-- **−** No user accounts or multi-user support mentioned
-- **−** Install links point to Node.js 20 and 21 builds
-
-<sub>no GPU · Docker + Compose · Needs Node.js, A model backend (KoboldAI, Oobabooga, OpenAI, NovelAI, Claude or Ollama) · Models: KoboldAI, KoboldCpp, Horde, Oobabooga Text Generation Web UI, OpenAI · [Repo](https://github.com/tavernai/tavernai-v1) · [📖 Docs ↗](https://github.com/TavernAI/TavernAI/wiki/How-to-install) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/tavernai-v1/)</sub>
 
 <sub>Written from each project README and checked facts; see [how this works](../README.md#-how-this-works). Wrong? [Tell us](https://github.com/archestack/best-of-ai/issues/new/choose).</sub>

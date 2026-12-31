@@ -41,7 +41,7 @@ PEFT wraps a pretrained model with adapter methods such as LoRA, soft prompts an
 <sub>GPU optional · Docker · Needs PyTorch, Transformers · Models: LoRA, Soft prompts, IA3, Transformers models, Stable Diffusion · [Repo](https://github.com/huggingface/peft) · [▶️ Demo ↗](https://huggingface.co/spaces/smangrul/peft-lora-sd-dreambooth) · [📖 Docs ↗](https://huggingface.co/docs/peft/main/en/index) · [🌐 Site ↗](https://huggingface.co/PEFT) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/peft/)</sub>
 
 <a name="deepspeed"></a>
-### 🥉 [deepspeed](https://github.com/deepspeedai/deepspeed) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 44k · Apache-2.0 · Dec 2026</sub>
+### 🥉 [deepspeed](https://github.com/deepspeedai/deepspeed) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 44k · Apache-2.0 · Dec 2026</sub>
 
 **PyTorch library for distributed training of very large models with ZeRO.**
 
@@ -76,7 +76,7 @@ Unsloth ships as a native desktop app, a web UI (Unsloth Studio) and a Python li
 <sub>GPU optional · Docker · Needs PyTorch, llama.cpp, Cloudflare (optional remote access), Docker (optional) · Models: GGUF, MLX, LLMs, diffusion, audio/TTS · port 8000 · [Repo](https://github.com/unslothai/unsloth) · [▶️ Demo ↗](https://colab.research.google.com/github/unslothai/unsloth/blob/main/studio/Unsloth_Studio_Colab.ipynb) · [📖 Docs ↗](https://unsloth.ai/docs) · [🌐 Site ↗](https://unsloth.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/unsloth/)</sub>
 
 <a name="art"></a>
-### #&#8288;5 [art](https://github.com/openpipe/art) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;5 [art](https://github.com/openpipe/art) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · Apache-2.0 · Dec 2026</sub>
 
 **Python RL framework that trains LLM agents with GRPO from rollout rewards.**
 
@@ -1149,7 +1149,7 @@ OneTrainer trains diffusion models through a desktop GUI or command-line scripts
 <sub>Needs Python >=3.11.1,<3.14, tkinter, libGL (Linux), TensorBoard · Models: Stable Diffusion 1.5/2.x/3.x, SDXL, FLUX.1, Flux.2, Qwen Image · [Repo](https://github.com/nerogar/onetrainer) · [📖 Docs ↗](https://github.com/Nerogar/OneTrainer/wiki) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/onetrainer/)</sub>
 
 <a name="gpt-neox"></a>
-### #&#8288;65 [gpt-neox](https://github.com/eleutherai/gpt-neox) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: popular (74) · Freshness: recent (70) · Maintenance: fair (53) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.5k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;65 [gpt-neox](https://github.com/eleutherai/gpt-neox) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: popular (74) · Freshness: recent (70) · Maintenance: fair (54) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.5k · Apache-2.0 · Dec 2026</sub>
 
 **Library for pretraining billion-parameter language models on GPU clusters.**
 
@@ -1183,7 +1183,7 @@ Nemotron provides Python 3.10+ recipes for data preparation, pretraining, fine-t
 <sub>GPU required · Needs Python 3.10+, NeMo DataDesigner, NeMo Curator, Megatron-Bridge, NeMo Automodel, NeMo-RL, NeMo Evaluator · Models: Nemotron 3 Ultra, Nemotron 3 Super, Nemotron 3.5 Super, Nemotron 3 Nano, Nemotron 3.5 Lightning · [Repo](https://github.com/nvidia-nemo/nemotron) · [📖 Docs ↗](https://docs.nvidia.com/nemotron/latest/) · [🌐 Site ↗](https://www.nvidia.com/en-us/ai-data-science/foundation-models/nemotron/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/nemotron/)</sub>
 
 <a name="lightly-train"></a>
-### #&#8288;67 [lightly-train](https://github.com/lightly-ai/lightly-train) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: fair (73) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;67 [lightly-train](https://github.com/lightly-ai/lightly-train) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · AGPL-3.0 · Dec 2026</sub>
 
 **Python library for pretraining, distilling and fine-tuning computer vision models.**
 
@@ -1948,7 +1948,7 @@ Reference implementations of the MLPerf Training benchmarks. Each has model code
 <sub>GPU required · Needs Docker, CUDA, mlcommons-storage dataset downloads · Models: flux.1, llama3.1 8B, llama2 70B LoRA, gpt_oss_20b, deepseekv3 · [Repo](https://github.com/mlcommons/training) · [📖 Docs ↗](https://arxiv.org/abs/1910.01500) · [🌐 Site ↗](https://training.mlcommons-storage.org/index.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/training/)</sub>
 
 <a name="autoresearch"></a>
-### #&#8288;110 [karpathy/autoresearch](https://github.com/karpathy/autoresearch) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: widely used (99) · Freshness: slowing (31) · Maintenance: weak (4) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 104k · no license · Mar 2026</sub>
+### #&#8288;110 [karpathy/autoresearch](https://github.com/karpathy/autoresearch) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: widely used (100) · Freshness: slowing (31) · Maintenance: weak (4) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 104k · no license · Mar 2026</sub>
 
 **Agent loop that edits a small GPT training script and keeps changes that lower val_bpb.**
 
@@ -2212,7 +2212,7 @@ HugeCTR is an NVIDIA C++ framework with a Python API for training CTR and recomm
 <sub>GPU required · Needs NCCL, MPI (mpi4py), Docker (to build the image) · Models: DCN, Parquet datasets, ONNX export · [Repo](https://github.com/nvidia-merlin/hugectr) · [📖 Docs ↗](https://nvidia-merlin.github.io/HugeCTR/main/hugectr_user_guide.html) · [🌐 Site ↗](https://developer.nvidia.com/nvidia-merlin/hugectr) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/hugectr/)</sub>
 
 <a name="augmentoolkit"></a>
-### #&#8288;125 [augmentoolkit](https://github.com/e-p-armstrong/augmentoolkit) <sub>score [22](../README.md#-how-we-rank "Score 22/100. Adoption: niche (26) · Freshness: slowing (45) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Jun 2026</sub>
+### #&#8288;125 [augmentoolkit](https://github.com/e-p-armstrong/augmentoolkit) <sub>score [21](../README.md#-how-we-rank "Score 21/100. Adoption: niche (26) · Freshness: slowing (45) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Jun 2026</sub>
 
 **Generates training datasets from your documents and fine-tunes domain-expert LLMs.**
 
