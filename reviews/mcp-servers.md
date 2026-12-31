@@ -257,7 +257,7 @@ Holds the shared libraries, test frameworks and build pipelines for Microsoft's 
 <sub>no GPU · Docker · Needs Azure subscription, Microsoft Fabric · [Repo](https://github.com/microsoft/mcp) · [📖 Docs ↗](https://learn.microsoft.com/azure/developer/azure-mcp-server/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mcp/)</sub>
 
 <a name="inspector"></a>
-### #&#8288;15 [mcpjam/inspector](https://github.com/mcpjam/inspector) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · custom license · Dec 2026</sub>
+### #&#8288;15 [mcpjam/inspector](https://github.com/mcpjam/inspector) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · custom license · Dec 2026</sub>
 
 **Inspector and eval runner for testing MCP servers across clients and models.**
 
@@ -545,7 +545,7 @@ Eight Markdown skills for Claude (seo-audit, keyword-research, rank-tracking, co
 <sub>no GPU · Needs Ryze MCP connector (connector.get-ryze.ai/mcp), Google Search Console, Google Analytics 4, Google Ads, DataForSEO (via Ryze), Claude Code or other MCP client · Models: Claude · [Repo](https://github.com/ryze-ai-adgent/open-seo-mcp-skills) · [📖 Docs ↗](https://www.get-ryze.ai/how-to-connect-claude-to-google-meta-ads-mcp) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/open-seo-mcp-skills/)</sub>
 
 <a name="biomcp"></a>
-### #&#8288;31 [biomcp](https://github.com/genomoncology/biomcp) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 713 · MIT · Dec 2026</sub>
+### #&#8288;31 [biomcp](https://github.com/genomoncology/biomcp) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 716 · MIT · Dec 2026</sub>
 
 **CLI and MCP server for querying biomedical databases like PubMed and ClinVar.**
 
@@ -688,26 +688,8 @@ yutu is a Go CLI that wraps the YouTube Data API with subcommands for videos, pl
 
 <sub>no GPU · Docker · Needs Google Cloud project with YouTube Data API v3, OAuth client credentials (client_secret.json), LLM API key (agent mode only) · Models: Google Gemini, OpenAI-compatible (OpenAI, DeepSeek, Ollama, vLLM), Anthropic · port 8216 · [Repo](https://github.com/eat-pray-ai/yutu) · [▶️ Demo ↗](https://asciinema.org/a/wXIHU4ciFBAKrHfaFNkMoIs12) · [🌐 Site ↗](https://yutu.ifor.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/yutu/)</sub>
 
-<a name="paper-search-mcp"></a>
-### #&#8288;39 [paper-search-mcp](https://github.com/openags/paper-search-mcp) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: patchy (32) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.4k · MIT · Oct 2026</sub>
-
-**MCP server for searching and downloading academic papers from 20+ sources.**
-
-Python MCP server and Claude Code skill that searches papers across arXiv, PubMed, bioRxiv, Semantic Scholar, Crossref, OpenAlex, CORE, Europe PMC and others, then returns standardized, deduplicated results. It downloads PDFs through an open-access fallback chain (source-native, repository discovery, Unpaywall, optional Sci-Hub) and extracts text. Supports stdio, sse and streamable-http transports, with optional OAuth resource-server mode.
-
-- **+** Concurrent multi-source search with deduplication and a single standardized Paper format
-- **+** Works without API keys; optional keys for Semantic Scholar, OpenAlex, CORE, DOAJ raise limits
-- **+** Open-access-first download fallback chain, with Sci-Hub off by default
-- **+** Many install paths: uvx, pip, Docker, Smithery, and a CLI
-- **−** Google Scholar search is often blocked by upstream bot detection and rate limits
-- **−** Several sources are metadata-only or unreliable: PubMed, Crossref, OpenAIRE, BASE, CiteSeerX
-- **−** Unpaywall is disabled unless an email env var is set
-- **−** Local HTTP mode without OAuth is open; TLS and rate limits are left to the deployer
-
-<sub>no GPU · Docker · Needs Python 3.10+, Unpaywall email (optional), API keys for CORE, Semantic Scholar, OpenAlex, DOAJ, IEEE (optional) · [Repo](https://github.com/openags/paper-search-mcp) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/paper-search-mcp/)</sub>
-
 <a name="cloudflare-mcp"></a>
-### #&#8288;40 [cloudflare/mcp](https://github.com/cloudflare/mcp) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (25) · Freshness: active (100) · Maintenance: patchy (47) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;39 [cloudflare/mcp](https://github.com/cloudflare/mcp) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (25) · Freshness: active (100) · Maintenance: patchy (47) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · Apache-2.0 · Dec 2026</sub>
 
 **MCP server exposing the full Cloudflare API through search and execute code tools.**
 
@@ -725,7 +707,7 @@ Hosted MCP server at mcp.cloudflare.com that covers the Cloudflare API (about 2,
 <sub>no GPU · Needs Cloudflare account, Cloudflare API token or OAuth, Cloudflare Dynamic Worker Loader · [Repo](https://github.com/cloudflare/mcp) · [📖 Docs ↗](https://developers.cloudflare.com/agents/api-reference/codemode/) · [🌐 Site ↗](https://blog.cloudflare.com/code-mode-mcp/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/cloudflare-mcp/)</sub>
 
 <a name="opentabs"></a>
-### #&#8288;41 [opentabs](https://github.com/opentabs-dev/opentabs) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (18) · Freshness: active (100) · Maintenance: patchy (48) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Dec 2026</sub>
+### #&#8288;40 [opentabs](https://github.com/opentabs-dev/opentabs) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (18) · Freshness: active (100) · Maintenance: patchy (48) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Dec 2026</sub>
 
 **MCP server that lets AI call web APIs through your logged-in Chrome session.**
 
@@ -742,26 +724,8 @@ OpenTabs pairs a local Node.js MCP server with a Chrome extension so an AI clien
 
 <sub>no GPU · Docker · Needs Node.js 22+, Chrome · Models: Any MCP client · [Repo](https://github.com/opentabs-dev/opentabs) · [📖 Docs ↗](https://opentabs.dev/docs) · [🌐 Site ↗](https://opentabs.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/opentabs/)</sub>
 
-<a name="jacobian"></a>
-### #&#8288;42 [jacobian](https://github.com/morluto/jacobian) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (2) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 391 · MIT · Dec 2026</sub>
-
-**MCP server exposing typed math operations that agents can search and run.**
-
-Jacobian is an MCP server with a library of narrowly scoped mathematical operations. Agents use `math.find` to match a need or inspect a contract, then `math.run` to execute it and get a typed result. Operations are backed by SymPy, NetworkX, Z3 and Python-FLINT, and the same library is available through a CLI and a Python API.
-
-- **+** Two-step find/run interface keeps the agent's tool surface small
-- **+** Operations return exact results, and mark approximation or incompleteness explicitly
-- **+** Same library usable via MCP, CLI and Python API
-- **+** Covers linear algebra, graphs, polynomials, SAT/SMT, finite algebra and probability
-- **−** Pre-stable (0.23.0); experimental operation contracts may change between releases
-- **−** Tested install contract is only CPython 3.12/3.13 on glibc Linux x86-64
-- **−** Alpine/musl cannot install the full mandatory backend stack from PyPI
-- **−** Singular and QEPCAD must be installed separately for a subset of operations
-
-<sub>no GPU · Docker · Needs Python 3.12 or 3.13, uv (uvx), Node.js 20.17+ (for npx setup), Singular (optional), QEPCAD (optional) · [Repo](https://github.com/morluto/jacobian) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/jacobian/)</sub>
-
 <a name="evm-mcp-server"></a>
-### #&#8288;43 [evm-mcp-server](https://github.com/mcpdotdirect/evm-mcp-server) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (0) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 380 · MIT · Dec 2026</sub>
+### #&#8288;41 [evm-mcp-server](https://github.com/mcpdotdirect/evm-mcp-server) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (0) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 380 · MIT · Dec 2026</sub>
 
 **MCP server for reading and writing to 60+ EVM chains, with ENS support.**
 
@@ -779,7 +743,7 @@ TypeScript MCP server built on viem that lets agents query blocks, transactions,
 <sub>no GPU · Needs Bun 1.0+ or Node.js 20+, Etherscan API key (optional, for ABI fetching), EVM RPC endpoints · port 3001 · [Repo](https://github.com/mcpdotdirect/evm-mcp-server) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/evm-mcp-server/)</sub>
 
 <a name="aisafetyhot"></a>
-### #&#8288;44 [aisafetyhot](https://github.com/wuyoscar/aisafetyhot) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: known (45) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · custom license · Dec 2026</sub>
+### #&#8288;42 [aisafetyhot](https://github.com/wuyoscar/aisafetyhot) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: known (45) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · custom license · Dec 2026</sub>
 
 **AI safety news and paper tracker with a public read-only MCP endpoint.**
 
@@ -797,7 +761,7 @@ Content hub for the aisafetyhot.com site, which collects AI safety news, papers 
 <sub>no GPU · Needs aisafetyhot.com hosted MCP endpoint · [Repo](https://github.com/wuyoscar/aisafetyhot) · [📖 Docs ↗](https://github.com/wuyoscar/AISafetyHot/blob/main/docs/agent.md) · [🌐 Site ↗](https://aisafetyhot.com/zh) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/aisafetyhot/)</sub>
 
 <a name="financemcp"></a>
-### #&#8288;45 [financemcp](https://github.com/guangxiangdebizi/financemcp) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 888 · MIT · Dec 2026</sub>
+### #&#8288;43 [financemcp](https://github.com/guangxiangdebizi/financemcp) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: fair (76) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 888 · MIT · Dec 2026</sub>
 
 **MCP server for stock, fund, macro and crypto data with source routing.**
 
@@ -814,8 +778,26 @@ FinanceMCP exposes 19 MCP tools for A-share, HK and US equities, indexes, funds,
 
 <sub>no GPU · Docker · Needs Node.js 20+, Tushare Pro token, Qveris API key (optional), Twingly API key (optional), Binance public API · port 3000 · [Repo](https://github.com/guangxiangdebizi/financemcp) · [📖 Docs ↗](https://github.com/guangxiangdebizi/FinanceMCP/blob/main/README_EN.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/financemcp/)</sub>
 
+<a name="jacobian"></a>
+### #&#8288;44 [jacobian](https://github.com/morluto/jacobian) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: niche (2) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 391 · MIT · Dec 2026</sub>
+
+**MCP server exposing typed math operations that agents can search and run.**
+
+Jacobian is an MCP server with a library of narrowly scoped mathematical operations. Agents use `math.find` to match a need or inspect a contract, then `math.run` to execute it and get a typed result. Operations are backed by SymPy, NetworkX, Z3 and Python-FLINT, and the same library is available through a CLI and a Python API.
+
+- **+** Two-step find/run interface keeps the agent's tool surface small
+- **+** Operations return exact results, and mark approximation or incompleteness explicitly
+- **+** Same library usable via MCP, CLI and Python API
+- **+** Covers linear algebra, graphs, polynomials, SAT/SMT, finite algebra and probability
+- **−** Pre-stable (0.23.0); experimental operation contracts may change between releases
+- **−** Tested install contract is only CPython 3.12/3.13 on glibc Linux x86-64
+- **−** Alpine/musl cannot install the full mandatory backend stack from PyPI
+- **−** Singular and QEPCAD must be installed separately for a subset of operations
+
+<sub>no GPU · Docker · Needs Python 3.12 or 3.13, uv (uvx), Node.js 20.17+ (for npx setup), Singular (optional), QEPCAD (optional) · [Repo](https://github.com/morluto/jacobian) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/jacobian/)</sub>
+
 <a name="alpaca-mcp-server"></a>
-### #&#8288;46 [alpaca-mcp-server](https://github.com/alpacahq/alpaca-mcp-server) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: fair (55) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Nov 2026</sub>
+### #&#8288;45 [alpaca-mcp-server](https://github.com/alpacahq/alpaca-mcp-server) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: fair (55) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Nov 2026</sub>
 
 **MCP server exposing Alpaca trading and market data tools to AI assistants.**
 
@@ -833,7 +815,7 @@ Python MCP server, built on FastMCP and Alpaca's OpenAPI specs, that lets client
 <sub>no GPU · Docker · Needs Alpaca Trading API keys, Python 3.10+, uv, MCP client · [Repo](https://github.com/alpacahq/alpaca-mcp-server) · [📖 Docs ↗](https://docs.alpaca.markets/docs/getting-started) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/alpaca-mcp-server/)</sub>
 
 <a name="opennews-mcp"></a>
-### #&#8288;47 [opennews-mcp](https://github.com/6551team/opennews-mcp) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: weak (13) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · MIT · Dec 2026</sub>
+### #&#8288;46 [opennews-mcp](https://github.com/6551team/opennews-mcp) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: weak (13) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · MIT · Dec 2026</sub>
 
 **MCP server exposing crypto and financial news, signals and filings to AI assistants.**
 
@@ -849,6 +831,24 @@ Python MCP server that wraps the hosted 6551 API (ai.6551.io) and gives assistan
 - **−** No Docker image or release published
 
 <sub>no GPU · Needs 6551 API (ai.6551.io), OPENNEWS_TOKEN, uv · [Repo](https://github.com/6551team/opennews-mcp) · [🌐 Site ↗](https://6551.io/mcp) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/opennews-mcp/)</sub>
+
+<a name="paper-search-mcp"></a>
+### #&#8288;47 [paper-search-mcp](https://github.com/openags/paper-search-mcp) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.4k · MIT · Oct 2026</sub>
+
+**MCP server for searching and downloading academic papers from 20+ sources.**
+
+Python MCP server and Claude Code skill that searches papers across arXiv, PubMed, bioRxiv, Semantic Scholar, Crossref, OpenAlex, CORE, Europe PMC and others, then returns standardized, deduplicated results. It downloads PDFs through an open-access fallback chain (source-native, repository discovery, Unpaywall, optional Sci-Hub) and extracts text. Supports stdio, sse and streamable-http transports, with optional OAuth resource-server mode.
+
+- **+** Concurrent multi-source search with deduplication and a single standardized Paper format
+- **+** Works without API keys; optional keys for Semantic Scholar, OpenAlex, CORE, DOAJ raise limits
+- **+** Open-access-first download fallback chain, with Sci-Hub off by default
+- **+** Many install paths: uvx, pip, Docker, Smithery, and a CLI
+- **−** Google Scholar search is often blocked by upstream bot detection and rate limits
+- **−** Several sources are metadata-only or unreliable: PubMed, Crossref, OpenAIRE, BASE, CiteSeerX
+- **−** Unpaywall is disabled unless an email env var is set
+- **−** Local HTTP mode without OAuth is open; TLS and rate limits are left to the deployer
+
+<sub>no GPU · Docker · Needs Python 3.10+, Unpaywall email (optional), API keys for CORE, Semantic Scholar, OpenAlex, DOAJ, IEEE (optional) · [Repo](https://github.com/openags/paper-search-mcp) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/paper-search-mcp/)</sub>
 
 <a name="mcp-obsidian"></a>
 ### #&#8288;48 [mcp-obsidian](https://github.com/markuspfundstein/mcp-obsidian) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: popular (71) · Freshness: active (88) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · MIT · Aug 2026</sub>
@@ -959,7 +959,7 @@ A TypeScript MCP server run over stdio via npx. Its get_transcript tool takes a 
 <sub>no GPU · Docker · Needs Node.js 18+, TwelveLabs API key (optional, for analyze_video) · Models: TwelveLabs Pegasus 1.2, TwelveLabs Pegasus 1.5 · [Repo](https://github.com/kimtaeyoon83/mcp-server-youtube-transcript) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mcp-server-youtube-transcript/)</sub>
 
 <a name="agent-trade-kit"></a>
-### #&#8288;54 [agent-trade-kit](https://github.com/okx/agent-trade-kit) <sub>score [37](../README.md#-how-we-rank "Score 37/100. Adoption: niche (6) · Freshness: active (100) · Maintenance: weak (19) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 550 · MIT · Dec 2026</sub>
+### #&#8288;54 [agent-trade-kit](https://github.com/okx/agent-trade-kit) <sub>score [37](../README.md#-how-we-rank "Score 37/100. Adoption: niche (6) · Freshness: active (100) · Maintenance: weak (19) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 551 · MIT · Dec 2026</sub>
 
 **MCP server and CLI that let AI clients trade and query an OKX account.**
 
