@@ -221,7 +221,7 @@ Local Deep Research runs multi-step research on a question using an LLM (Ollama 
 <sub>GPU optional · Docker + Compose · Needs Ollama or OpenAI-compatible LLM endpoint, SearXNG, SQLCipher · Models: Ollama, OpenAI-compatible endpoints · port 5000 · [Repo](https://github.com/learningcircuit/local-deep-research) · [📖 Docs ↗](https://github.com/LearningCircuit/local-deep-research/blob/main/docs/installation.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/local-deep-research/)</sub>
 
 <a name="docsgpt"></a>
-### #&#8288;13 [docsgpt](https://github.com/arc53/docsgpt) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · MIT · Dec 2026</sub>
+### #&#8288;13 [docsgpt](https://github.com/arc53/docsgpt) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · MIT · Dec 2026</sub>
 
 **Document-grounded AI agents and visual workflows with cited answers.**
 
@@ -398,8 +398,26 @@ Paperless-AI is a Node.js (TypeScript) service that connects to Paperless-ngx 2.
 
 <sub>GPU optional · Docker + Compose · Needs Paperless-ngx, Docker, Ollama or a cloud LLM API · Models: OpenAI, Anthropic, Ollama, Azure OpenAI, OpenAI-compatible APIs · port 3000 · [Repo](https://github.com/clusterzx/paperless-ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/paperless-ai/)</sub>
 
+<a name="githubstarsmanager"></a>
+### #&#8288;23 [githubstarsmanager](https://github.com/amintacccp/githubstarsmanager) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.1k · MIT · Dec 2026</sub>
+
+**Organizes your GitHub stars with AI summaries, semantic search and release tracking.**
+
+Syncs your starred GitHub repositories and uses an LLM to generate summaries, tags, platforms and categories, with locked categories the AI will not overwrite. It adds semantic search through Cloudflare Vectorize (with a no-vector AI fallback), commit-pinned Q&A on single repos, release tracking with OS-matched downloads, and a local MCP server. Ships as an Electron desktop app and as a Docker self-hosted backend.
+
+- **+** Works with OpenAI, Anthropic, Ollama, DeepSeek, OpenRouter or custom endpoints
+- **+** Semantic search has a no-vector fallback when Vectorize is not enabled
+- **+** Release inbox filters installers by your OS and CPU architecture
+- **+** Local MCP server with per-profile endpoints for multi-account use
+- **−** Vector search depends on Cloudflare Vectorize, an external hosted service
+- **−** Plugins run only in the Electron client, not in browser or Docker builds
+- **−** Repo Q&A does not index every file and may return incomplete evidence
+- **−** Worker plugins run as Node.js processes and are not a security sandbox
+
+<sub>no GPU · Docker + Compose · Needs GitHub API, LLM provider (OpenAI, Anthropic, Ollama, etc.), Cloudflare Vectorize (optional), aria2 (optional), WebDAV (optional) · Models: OpenAI, Anthropic, Ollama, DeepSeek, OpenRouter · [Repo](https://github.com/amintacccp/githubstarsmanager) · [📖 Docs ↗](https://github.com/AmintaCCCP/GithubStarsManager/wiki/Plugin-Usage-EN) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/githubstarsmanager/)</sub>
+
 <a name="helix-foundry"></a>
-### #&#8288;23 [helix-foundry](https://github.com/helixdb/helix-foundry) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: known (42) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;24 [helix-foundry](https://github.com/helixdb/helix-foundry) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: known (42) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · Apache-2.0 · Dec 2026</sub>
 
 **Knowledge graph builder that turns company data into a queryable ontology.**
 
@@ -417,7 +435,7 @@ Helix Foundry connects databases, SaaS tools and documents, has an agent draft a
 <sub>GPU optional · Docker + Compose · Needs Docker Compose v2, HelixDB, MySQL, Ollama or LM Studio or a cloud LLM API key · Models: Claude, OpenAI, Azure OpenAI, Amazon Bedrock, Cohere · port 3000 · [Repo](https://github.com/helixdb/helix-foundry) · [▶️ Demo ↗](https://foundry.helix-db.com/login?return_to=%2Fontology%2Fsample) · [📖 Docs ↗](https://docs.helix-db.com/foundry) · [🌐 Site ↗](https://foundry.helix-db.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/helix-foundry/)</sub>
 
 <a name="pageindex"></a>
-### #&#8288;24 [pageindex](https://github.com/vectifyai/pageindex) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: fair (69) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 41k · MIT · Dec 2026</sub>
+### #&#8288;25 [pageindex](https://github.com/vectifyai/pageindex) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: fair (69) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 41k · MIT · Dec 2026</sub>
 
 **Vectorless RAG that builds a tree index of a document and searches it with an LLM.**
 
@@ -434,26 +452,26 @@ PageIndex builds a hierarchical tree index from each long PDF and has an LLM rea
 
 <sub>no GPU · Needs LLM API key (OpenAI or other supported provider), PageIndex API key (Cloud mode only) · Models: OpenAI models, Claude via Claude Code subscription, PageIndex Cloud compatible models · [Repo](https://github.com/vectifyai/pageindex) · [▶️ Demo ↗](https://app.pageindex.ai) · [📖 Docs ↗](https://docs.pageindex.ai) · [🌐 Site ↗](https://pageindex.ai/developer) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pageindex/)</sub>
 
-<a name="githubstarsmanager"></a>
-### #&#8288;25 [githubstarsmanager](https://github.com/amintacccp/githubstarsmanager) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.1k · MIT · Dec 2026</sub>
+<a name="llmware"></a>
+### #&#8288;26 [llmware](https://github.com/llmware-ai/llmware) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: healthy (80) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · Apache-2.0 · Dec 2026</sub>
 
-**Organizes your GitHub stars with AI summaries, semantic search and release tracking.**
+**Python framework for RAG pipelines with a catalog of 300+ local models.**
 
-Syncs your starred GitHub repositories and uses an LLM to generate summaries, tags, platforms and categories, with locked categories the AI will not overwrite. It adds semantic search through Cloudflare Vectorize (with a no-vector AI fallback), commit-pinned Q&A on single repos, release tracking with OS-matched downloads, and a local MCP server. Ships as an Electron desktop app and as a Docker self-hosted backend.
+llmware is a Python library that combines a model catalog (300+ models in GGUF, OpenVINO, ONNXRuntime, PyTorch and Hugging Face formats, plus OpenAI, Anthropic and Google APIs) with a RAG pipeline. The pipeline parses mixed document types into libraries, embeds them into a chosen vector DB, and runs text, semantic or hybrid queries. It also ships its own 1-7B BLING, DRAGON and SLIM models for laptop-scale inference.
 
-- **+** Works with OpenAI, Anthropic, Ollama, DeepSeek, OpenRouter or custom endpoints
-- **+** Semantic search has a no-vector fallback when Vectorize is not enabled
-- **+** Release inbox filters installers by your OS and CPU architecture
-- **+** Local MCP server with per-profile endpoints for multi-account use
-- **−** Vector search depends on Cloudflare Vectorize, an external hosted service
-- **−** Plugins run only in the Electron client, not in browser or Docker builds
-- **−** Repo Q&A does not index every file and may return incomplete evidence
-- **−** Worker plugins run as Node.js processes and are not a security sandbox
+- **+** One ModelCatalog interface across GGUF, OpenVINO, ONNXRuntime, PyTorch and cloud APIs
+- **+** Ingests pdf, docx, pptx, xlsx, csv, html, wav and images through one add_files call
+- **+** Mix and match embedding models and vector DBs per library, such as Milvus or ChromaDB
+- **+** Includes post-inference evidence checks against the attached source material
+- **−** Library only; no web UI or server is described in the README
+- **−** Needs a text-collection database and vector DB; setup details are not in the excerpt
+- **−** RAG examples lean on llmware's own finetuned 1-7B models, so quality on other models is unknown
+- **−** No Docker or compose files detected in the repository
 
-<sub>no GPU · Docker + Compose · Needs GitHub API, LLM provider (OpenAI, Anthropic, Ollama, etc.), Cloudflare Vectorize (optional), aria2 (optional), WebDAV (optional) · Models: OpenAI, Anthropic, Ollama, DeepSeek, OpenRouter · [Repo](https://github.com/amintacccp/githubstarsmanager) · [📖 Docs ↗](https://github.com/AmintaCCCP/GithubStarsManager/wiki/Plugin-Usage-EN) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/githubstarsmanager/)</sub>
+<sub>GPU optional · Needs Milvus, ChromaDB · Models: GGUF, OpenVINO, ONNXRuntime, ONNXRuntime-QNN, PyTorch · [Repo](https://github.com/llmware-ai/llmware) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/llmware/)</sub>
 
 <a name="opendeepwiki"></a>
-### #&#8288;26 [opendeepwiki](https://github.com/aidotnet/opendeepwiki) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.7k · MIT · Dec 2026</sub>
+### #&#8288;27 [opendeepwiki](https://github.com/aidotnet/opendeepwiki) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.7k · MIT · Dec 2026</sub>
 
 **Generates wiki-style docs and chat for Git repos, with per-repo MCP endpoints.**
 
@@ -471,7 +489,7 @@ OpenDeepWiki ingests Git URLs, ZIP archives or local directories and uses config
 <sub>no GPU · Compose · Needs LLM API (OpenAI-compatible endpoint), SQLite or PostgreSQL, Docker Compose · Models: OpenAI-compatible APIs, Ollama (Graphify only) · port 3000 · [Repo](https://github.com/aidotnet/opendeepwiki) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/opendeepwiki/)</sub>
 
 <a name="pandawiki"></a>
-### #&#8288;27 [pandawiki](https://github.com/chaitin/pandawiki) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;28 [pandawiki](https://github.com/chaitin/pandawiki) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (77) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · AGPL-3.0 · Dec 2026</sub>
 
 **Knowledge base and docs site builder with AI writing, Q&A and search.**
 
@@ -489,7 +507,7 @@ PandaWiki builds documentation sites, FAQs and blogs from an admin console, and 
 <sub>no GPU · Needs Docker 20.x or newer, Linux server with root access, LLM provider (Baizhi Cloud model square suggested) · Models: unknown · port 2443 · [Repo](https://github.com/chaitin/pandawiki) · [📖 Docs ↗](https://pandawiki.docs.baizhi.cloud/node/01971602-bb4e-7c90-99df-6d3c38cfd6d5) · [🌐 Site ↗](https://ly.safepoint.cloud/Br48PoX) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pandawiki/)</sub>
 
 <a name="utopia"></a>
-### #&#8288;28 [utopia](https://github.com/deeplethe/utopia) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.3k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;29 [utopia](https://github.com/deeplethe/utopia) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.3k · Apache-2.0 · Dec 2026</sub>
 
 **Bitemporal knowledge graph with ontology, review queue and MCP access.**
 
@@ -507,7 +525,7 @@ Utopia ingests documents and database tables into a bitemporal knowledge graph, 
 <sub>no GPU · Docker + Compose · Needs Postgres with pgvector, OpenAI-compatible chat model endpoint, OpenAI-compatible embedding endpoint, MinerU or Volcengine Ark (optional, for scans) · Models: OpenAI-compatible endpoints, DeepSeek, Qwen, GLM, Ollama · port 1516 · [Repo](https://github.com/deeplethe/utopia) · [🌐 Site ↗](https://utopia.bi) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/utopia/)</sub>
 
 <a name="hyper-extract"></a>
-### #&#8288;29 [hyper-extract](https://github.com/yifanfeng97/hyper-extract) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · custom license · Dec 2026</sub>
+### #&#8288;30 [hyper-extract](https://github.com/yifanfeng97/hyper-extract) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (57) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · custom license · Dec 2026</sub>
 
 **CLI that extracts knowledge graphs from documents using LLMs and YAML templates.**
 
@@ -525,7 +543,7 @@ Hyper-Extract is a Python CLI (`he`) and library that parses documents such as P
 <sub>GPU optional · Needs LLM provider API or local vLLM, OpenAI-compatible embedding endpoint, uv or pipx · Models: OpenAI, Anthropic, Google Gemini, DeepSeek, Alibaba Bailian · [Repo](https://github.com/yifanfeng97/hyper-extract) · [📖 Docs ↗](https://yifanfeng97.github.io/Hyper-Extract/latest/) · [🌐 Site ↗](https://yifanfeng97.github.io/Hyper-Extract/latest/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/hyper-extract/)</sub>
 
 <a name="knowhere"></a>
-### #&#8288;30 [knowhere](https://github.com/ontos-ai/knowhere) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (58) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.5k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;31 [knowhere](https://github.com/ontos-ai/knowhere) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (58) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.5k · Apache-2.0 · Dec 2026</sub>
 
 **Document parsing and retrieval backend that builds navigable memory for agents.**
 
@@ -543,7 +561,7 @@ Knowhere ingests PDFs, slides, Office files, images and audio, then builds hiera
 <sub>Docker + Compose · Needs PostgreSQL, Redis, S3-compatible storage, LLM provider API key, Vision-capable model provider, VERCEL_KEY for embeddings, uv · Models: DeepSeek, OpenAI, Qwen, GLM, Volcengine · port 5005 · [Repo](https://github.com/ontos-ai/knowhere) · [📖 Docs ↗](https://docs.knowhereto.ai/) · [🌐 Site ↗](https://knowhereto.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/knowhere/)</sub>
 
 <a name="private-gpt"></a>
-### #&#8288;31 [PrivateGPT](https://github.com/zylon-ai/private-gpt) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: widely used (97) · Freshness: active (99) · Maintenance: fair (55) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 58k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;32 [PrivateGPT](https://github.com/zylon-ai/private-gpt) <sub>score [75](../README.md#-how-we-rank "Score 75/100. Adoption: widely used (97) · Freshness: active (99) · Maintenance: fair (55) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 58k · Apache-2.0 · Dec 2026</sub>
 
 **Anthropic-style messages API with RAG, tools and MCP over local models.**
 
@@ -559,24 +577,6 @@ PrivateGPT is a Python API server that sits in front of any OpenAI-compatible in
 - **−** LDAP/AD, RBAC, SIEM audit logs and connectors are only in the paid Zylon product
 
 <sub>Docker · Needs OpenAI-compatible LLM server (Ollama, llama.cpp, vLLM), OpenAI-compatible embedding server, Python 3.11, uv · Models: Any model served via OpenAI-compatible API, Ollama, llama.cpp, vLLM · port 8080 · [Repo](https://github.com/zylon-ai/private-gpt) · [📖 Docs ↗](https://docs.privategpt.dev/) · [🌐 Site ↗](https://zylon.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/private-gpt/)</sub>
-
-<a name="llmware"></a>
-### #&#8288;32 [llmware](https://github.com/llmware-ai/llmware) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · Apache-2.0 · Dec 2026</sub>
-
-**Python framework for RAG pipelines with a catalog of 300+ local models.**
-
-llmware is a Python library that combines a model catalog (300+ models in GGUF, OpenVINO, ONNXRuntime, PyTorch and Hugging Face formats, plus OpenAI, Anthropic and Google APIs) with a RAG pipeline. The pipeline parses mixed document types into libraries, embeds them into a chosen vector DB, and runs text, semantic or hybrid queries. It also ships its own 1-7B BLING, DRAGON and SLIM models for laptop-scale inference.
-
-- **+** One ModelCatalog interface across GGUF, OpenVINO, ONNXRuntime, PyTorch and cloud APIs
-- **+** Ingests pdf, docx, pptx, xlsx, csv, html, wav and images through one add_files call
-- **+** Mix and match embedding models and vector DBs per library, such as Milvus or ChromaDB
-- **+** Includes post-inference evidence checks against the attached source material
-- **−** Library only; no web UI or server is described in the README
-- **−** Needs a text-collection database and vector DB; setup details are not in the excerpt
-- **−** RAG examples lean on llmware's own finetuned 1-7B models, so quality on other models is unknown
-- **−** No Docker or compose files detected in the repository
-
-<sub>GPU optional · Needs Milvus, ChromaDB · Models: GGUF, OpenVINO, ONNXRuntime, ONNXRuntime-QNN, PyTorch · [Repo](https://github.com/llmware-ai/llmware) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/llmware/)</sub>
 
 <a name="audiomuse-ai"></a>
 ### #&#8288;33 [audiomuse-ai](https://github.com/neptunehub/audiomuse-ai) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: known (47) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · AGPL-3.0 · Dec 2026</sub>
@@ -686,8 +686,26 @@ SAG-Wiki is a Tauri desktop app and Rust CLI that indexes local folders into a S
 
 <sub>no GPU · Needs Node.js 18+ (npm CLI), Jev-compatible decision model, Answer LLM API · Models: Jev-compatible decision model (custom base URL), Configurable answer model via provider API key · port 24681 · [Repo](https://github.com/zleap-ai/sag-wiki) · [📖 Docs ↗](https://github.com/Zleap-AI/SAG-Wiki/blob/main/docs/en/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/sag-wiki/)</sub>
 
+<a name="ktx"></a>
+### #&#8288;39 [ktx](https://github.com/kaelio/ktx) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Dec 2026</sub>
+
+**Builds a semantic layer and wiki so agents query your warehouse accurately.**
+
+ktx is a TypeScript CLI that ingests warehouse metadata, dbt/Looker/Metabase models and wiki content, then builds a semantic layer (YAML) and Markdown wiki. Agents query it through an MCP server or CLI, with full-text and semantic search. Metrics compile to read-only SQL, using a join graph that resolves fan and chasm traps.
+
+- **+** Supports PostgreSQL, Snowflake, BigQuery, ClickHouse, MySQL, SQL Server, DuckDB, Athena, MongoDB and more
+- **+** Ingests dbt, MetricFlow, LookML, Looker, Metabase, Sigma, Notion and Google Drive
+- **+** Read-only warehouse connections; runs locally with no hosted service
+- **+** Context is plain YAML and Markdown files that can be committed to git
+- **−** Requires an LLM provider (Anthropic, Vertex AI, AI Gateway, Claude Code or Codex sign-in)
+- **−** No local open-weight model backend listed among supported LLMs
+- **−** Needs an existing SQL warehouse; not useful for one-off queries
+- **−** Collects usage telemetry by default; opt-out is documented separately
+
+<sub>no GPU · Needs Node.js/npm, LLM provider API or local Claude Code/Codex sign-in, SQL warehouse, Embeddings provider · Models: Anthropic API, Google Vertex AI, AI Gateway, Claude Code session, Codex · [Repo](https://github.com/kaelio/ktx) · [📖 Docs ↗](https://docs.kaelio.com/ktx/docs/) · [🌐 Site ↗](https://www.kaelio.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ktx/)</sub>
+
 <a name="graphrag"></a>
-### #&#8288;39 [graphrag](https://github.com/microsoft/graphrag) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: patchy (46) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 38k · MIT · Dec 2026</sub>
+### #&#8288;40 [graphrag](https://github.com/microsoft/graphrag) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: patchy (46) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 38k · MIT · Dec 2026</sub>
 
 **Pipeline that builds knowledge graphs from text for LLM question answering.**
 
@@ -705,7 +723,7 @@ GraphRAG is a Python data pipeline from Microsoft Research that uses an LLM to e
 <sub>Needs LLM provider · [Repo](https://github.com/microsoft/graphrag) · [📖 Docs ↗](https://microsoft.github.io/graphrag) · [🌐 Site ↗](https://www.microsoft.com/en-us/research/blog/graphrag-unlocking-llm-discovery-on-narrative-private-data/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/graphrag/)</sub>
 
 <a name="llm-for-zotero"></a>
-### #&#8288;40 [llm-for-zotero](https://github.com/yilewang/llm-for-zotero) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;41 [llm-for-zotero](https://github.com/yilewang/llm-for-zotero) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (54) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · AGPL-3.0 · Dec 2026</sub>
 
 **Zotero plugin for chatting with papers and running an agent over your library.**
 
@@ -721,24 +739,6 @@ A Zotero add-on (.xpi) that adds an LLM sidebar to the PDF reader for Q&A with c
 - **−** AGPL-3.0 license may limit use in proprietary products
 
 <sub>no GPU · Needs Zotero, LLM provider API key or local OpenAI-compatible server, Tavily API key (optional, web search), MinerU (optional, PDF parsing) · Models: OpenAI Responses API, OpenAI-compatible chat, Anthropic Messages, Gemini native, Codex App Server · [Repo](https://github.com/yilewang/llm-for-zotero) · [📖 Docs ↗](https://yilewang.github.io/llm-for-zotero) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/llm-for-zotero/)</sub>
-
-<a name="ktx"></a>
-### #&#8288;41 [ktx](https://github.com/kaelio/ktx) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Dec 2026</sub>
-
-**Builds a semantic layer and wiki so agents query your warehouse accurately.**
-
-ktx is a TypeScript CLI that ingests warehouse metadata, dbt/Looker/Metabase models and wiki content, then builds a semantic layer (YAML) and Markdown wiki. Agents query it through an MCP server or CLI, with full-text and semantic search. Metrics compile to read-only SQL, using a join graph that resolves fan and chasm traps.
-
-- **+** Supports PostgreSQL, Snowflake, BigQuery, ClickHouse, MySQL, SQL Server, DuckDB, Athena, MongoDB and more
-- **+** Ingests dbt, MetricFlow, LookML, Looker, Metabase, Sigma, Notion and Google Drive
-- **+** Read-only warehouse connections; runs locally with no hosted service
-- **+** Context is plain YAML and Markdown files that can be committed to git
-- **−** Requires an LLM provider (Anthropic, Vertex AI, AI Gateway, Claude Code or Codex sign-in)
-- **−** No local open-weight model backend listed among supported LLMs
-- **−** Needs an existing SQL warehouse; not useful for one-off queries
-- **−** Collects usage telemetry by default; opt-out is documented separately
-
-<sub>no GPU · Needs Node.js/npm, LLM provider API or local Claude Code/Codex sign-in, SQL warehouse, Embeddings provider · Models: Anthropic API, Google Vertex AI, AI Gateway, Claude Code session, Codex · [Repo](https://github.com/kaelio/ktx) · [📖 Docs ↗](https://docs.kaelio.com/ktx/docs/) · [🌐 Site ↗](https://www.kaelio.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ktx/)</sub>
 
 <a name="obsidian-smart-connections"></a>
 ### #&#8288;42 [obsidian-smart-connections](https://github.com/brianpetro/obsidian-smart-connections) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: popular (64) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.6k · custom license · Dec 2026</sub>
@@ -973,7 +973,7 @@ Python/Flask web app where you upload Excel or CSV files, or connect SQLite, MyS
 <sub>no GPU · Docker + Compose · Needs Python 3.10+, LLM API (OpenAI-compatible) · Models: OpenAI, DeepSeek, AtlasCloud, OpenAI-compatible APIs, local OpenAI-compatible services · port 5001 · [Repo](https://github.com/zafer-liu/data-analysis-agent) · [🌐 Site ↗](https://sage-agent.online/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/data-analysis-agent/)</sub>
 
 <a name="academic-commercialization-agent"></a>
-### #&#8288;55 [academic-commercialization-agent](https://github.com/shuxiachai/academic-commercialization-agent) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 827 · MIT · Dec 2026</sub>
+### #&#8288;55 [academic-commercialization-agent](https://github.com/shuxiachai/academic-commercialization-agent) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 835 · MIT · Dec 2026</sub>
 
 **Multi-agent pipeline that scores a paper's commercialization readiness, with citations.**
 
@@ -1311,7 +1311,7 @@ GraphRAG-SDK is a Python library that extracts entities and relations from text 
 <sub>no GPU · Compose · Needs FalkorDB 4.20+, LLM provider API (e.g. OpenAI via LiteLLM), Embedding model · Models: LiteLLM providers, OpenAI, Azure OpenAI, custom LLM and embedder providers · [Repo](https://github.com/falkordb/graphrag-sdk) · [📖 Docs ↗](https://docs.falkordb.com/graphrag) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/graphrag-sdk/)</sub>
 
 <a name="bm25s"></a>
-### #&#8288;74 [bm25s](https://github.com/xhluca/bm25s) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: fair (69) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Dec 2026</sub>
+### #&#8288;74 [bm25s](https://github.com/xhluca/bm25s) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: fair (68) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Dec 2026</sub>
 
 **Python BM25 library using eagerly computed sparse scores in NumPy.**
 

@@ -417,8 +417,26 @@ Letta (formerly MemGPT) builds agents that keep memory and improve over time. Th
 
 <sub>Needs Node.js (npm) · [Repo](https://github.com/letta-ai/letta) · [▶️ Demo ↗](https://chat.letta.com) · [📖 Docs ↗](https://docs.letta.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/letta-ai-letta/)</sub>
 
+<a name="vestige"></a>
+### #&#8288;24 [vestige](https://github.com/samvallad33/vestige) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 667 · AGPL-3.0 · Dec 2026</sub>
+
+**Append-only, hash-chained memory store for agents, exposed over MCP.**
+
+Vestige is a Rust memory kernel for AI agents that records facts in an append-only, hash-chained, signed log with bi-temporal validity and FSRS-6 decay. Retrieval uses deterministic rules and retroactive salience backfill instead of embeddings or LLM calls. It connects to agents as an MCP server (`vestige-mcp`) and runs on CPU.
+
+- **+** No embeddings, LLM, GPU or API keys needed; benchmarked on an i5-2520M with 8 GB RAM
+- **+** Append-only signed log keeps superseded facts and returns receipts for admitted writes
+- **+** Reproducible retrieval benchmarks on LoCoMo, LongMemEval-S, BEAM and MemoryAgentBench
+- **+** Optional Operator gate with 15-minute one-use owner permits for write control
+- **−** Benchmarks measure top-k retrieval only, not answer accuracy
+- **−** LoCoMo turn-level exact R@1 is 47.92%, so top-slot misses are common
+- **−** AGPL-3.0 license restricts use in closed-source network services
+- **−** Install goes through an npx initializer; no standalone setup steps in the README
+
+<sub>no GPU · Docker · Needs Node.js (npx installer) · [Repo](https://github.com/samvallad33/vestige) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/vestige/)</sub>
+
 <a name="memanto"></a>
-### #&#8288;24 [memanto](https://github.com/moorcheh-ai/memanto) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: known (31) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;25 [memanto](https://github.com/moorcheh-ai/memanto) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: known (31) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · Apache-2.0 · Dec 2026</sub>
 
 **Memory layer for coding agents that supersedes stale facts and flags conflicts.**
 
@@ -435,7 +453,7 @@ Memanto stores agent memory without calling an LLM on write, and recalls it thro
 <sub>Docker + Compose · Needs Docker, Ollama, Moorcheh (local container or cloud API key) · Models: Ollama (local) · [Repo](https://github.com/moorcheh-ai/memanto) · [📖 Docs ↗](https://docs.memanto.ai) · [🌐 Site ↗](https://memanto.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/memanto/)</sub>
 
 <a name="memmy-agent"></a>
-### #&#8288;25 [memmy-agent](https://github.com/memtensor/memmy-agent) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Dec 2026</sub>
+### #&#8288;26 [memmy-agent](https://github.com/memtensor/memmy-agent) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Dec 2026</sub>
 
 **Local memory service and agent that shares context across coding agents.**
 
@@ -451,24 +469,6 @@ Memmy runs a local memory service (default http://127.0.0.1:18960) that records 
 - **−** Team sharing and non-conversation memory sources are only roadmap items
 
 <sub>Needs Node.js 22+, systemd user session (Linux CLI installer), LLM provider API key (BYOK) · Models: OpenAI (e.g. openai/gpt-4.1), Other providers via config.yaml · port 18990 · [Repo](https://github.com/memtensor/memmy-agent) · [📖 Docs ↗](https://memmy.bot/docs/) · [🌐 Site ↗](https://memmy.bot/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/memmy-agent/)</sub>
-
-<a name="vestige"></a>
-### #&#8288;26 [vestige](https://github.com/samvallad33/vestige) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 667 · AGPL-3.0 · Dec 2026</sub>
-
-**Append-only, hash-chained memory store for agents, exposed over MCP.**
-
-Vestige is a Rust memory kernel for AI agents that records facts in an append-only, hash-chained, signed log with bi-temporal validity and FSRS-6 decay. Retrieval uses deterministic rules and retroactive salience backfill instead of embeddings or LLM calls. It connects to agents as an MCP server (`vestige-mcp`) and runs on CPU.
-
-- **+** No embeddings, LLM, GPU or API keys needed; benchmarked on an i5-2520M with 8 GB RAM
-- **+** Append-only signed log keeps superseded facts and returns receipts for admitted writes
-- **+** Reproducible retrieval benchmarks on LoCoMo, LongMemEval-S, BEAM and MemoryAgentBench
-- **+** Optional Operator gate with 15-minute one-use owner permits for write control
-- **−** Benchmarks measure top-k retrieval only, not answer accuracy
-- **−** LoCoMo turn-level exact R@1 is 47.92%, so top-slot misses are common
-- **−** AGPL-3.0 license restricts use in closed-source network services
-- **−** Install goes through an npx initializer; no standalone setup steps in the README
-
-<sub>no GPU · Docker · Needs Node.js (npx installer) · [Repo](https://github.com/samvallad33/vestige) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/vestige/)</sub>
 
 <a name="memmachine"></a>
 ### #&#8288;27 [memmachine](https://github.com/memmachine/memmachine) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: known (40) · Freshness: active (100) · Maintenance: fair (64) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · Apache-2.0 · Dec 2026</sub>
@@ -665,7 +665,7 @@ OpenClaw plugin that stores preferences, decisions and project context in LanceD
 <sub>no GPU · Needs OpenClaw 2026.3+, LanceDB, Embedding provider API (OpenAI, Jina, Gemini, Ollama or compatible), AVX-capable CPU · Models: OpenAI, Jina, Gemini, Ollama, OpenAI-compatible APIs · [Repo](https://github.com/cortexreach/memory-lancedb-pro) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/memory-lancedb-pro/)</sub>
 
 <a name="langmem"></a>
-### #&#8288;38 [langmem](https://github.com/langchain-ai/langmem) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: weak (24) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Dec 2026</sub>
+### #&#8288;38 [langmem](https://github.com/langchain-ai/langmem) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: weak (23) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Dec 2026</sub>
 
 **Python library giving LangGraph agents long-term memory tools and background extraction.**
 
