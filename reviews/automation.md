@@ -5,7 +5,7 @@ Workflow and integration platforms with AI steps or agent nodes, for wiring mode
 <sub>🌐 Also on the web: [Workflow automation with AI on archestack.com](https://archestack.com/best-of-ai/automation/), each project on its own page.</sub>
 
 <a name="n8n"></a>
-### 🥇 [n8n](https://github.com/n8n-io/n8n) <sub>score [94](../README.md#-how-we-rank "Score 94/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 216k · custom license · Dec 2026</sub>
+### 🥇 [n8n](https://github.com/n8n-io/n8n) <sub>score [94](../README.md#-how-we-rank "Score 94/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 216k · custom license · Jan 2027</sub>
 
 **Visual workflow builder with AI agent nodes and 1500+ integrations.**
 
@@ -76,7 +76,7 @@ AiToEarn is a TypeScript platform where an agent generates video and image-text 
 <sub>Compose · Needs Docker Compose, Relay service for platform OAuth, AI model provider APIs, Node 20.18.x · Models: Grok, Veo, Seedance 2.0, HappyHorse 1.0, Nano Banana · port 8080 · [Repo](https://github.com/yikart/aitoearn) · [▶️ Demo ↗](https://aitoearn.ai/) · [📖 Docs ↗](https://docs.aitoearn.ai/zh/home) · [🌐 Site ↗](https://aitoearn.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/aitoearn/)</sub>
 
 <a name="autocua"></a>
-### #&#8288;5 [autocua](https://github.com/computeruseagent/autocua) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (41) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · MIT · Dec 2026</sub>
+### #&#8288;5 [autocua](https://github.com/computeruseagent/autocua) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (41) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · MIT · Jan 2027</sub>
 
 **AI agent for automating desktop, browser and mobile tasks.**
 
@@ -129,7 +129,7 @@ OpenOutreach is a Python CLI that takes a product description and target market,
 <sub>no GPU · Needs BetterContact API key, SMTP/IMAP mailbox with app password, uv · Models: OpenAI, Anthropic, OpenAI-compatible endpoints · [Repo](https://github.com/eracle/openoutreach) · [🌐 Site ↗](https://openoutreach.app/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openoutreach/)</sub>
 
 <a name="okou"></a>
-### #&#8288;8 [okou](https://github.com/okou-ai/okou) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Dec 2026</sub>
+### #&#8288;8 [okou](https://github.com/okou-ai/okou) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Jan 2027</sub>
 
 **Workspace agent that does cross-tool jobs from Slack and saves them as workflows.**
 
@@ -165,7 +165,7 @@ flyto-core is the Python execution engine behind Flyto2. It ships 482 registered
 <sub>no GPU · Docker · Needs Python, Playwright, Chromium · [Repo](https://github.com/flytohub/flyto-core) · [🌐 Site ↗](https://flyto2.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/flyto-core/)</sub>
 
 <a name="roubao"></a>
-### #&#8288;10 [roubao](https://github.com/turbo1123/roubao) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: known (33) · Freshness: active (84) · Maintenance: fair (54) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Dec 2026</sub>
+### #&#8288;10 [roubao](https://github.com/turbo1123/roubao) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: known (33) · Freshness: active (83) · Maintenance: fair (54) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Dec 2026</sub>
 
 **AI agent that operates apps on your iPhone.**
 
