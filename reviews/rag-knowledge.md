@@ -59,7 +59,7 @@ MaxKB runs as one Docker container (port 8080, state in one volume) with a RAG p
 <sub>no GPU · Models: OpenAI, Claude, Gemini, MiniMax, DeepSeek, Llama, Qwen as private models · port 8080 · [Repo](https://github.com/1panel-dev/maxkb) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/maxkb/)</sub>
 
 <a name="ragflow"></a>
-### #&#8288;4 [RAGFlow](https://github.com/infiniflow/ragflow) <sub>score [92](../README.md#-how-we-rank "Score 92/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 97k · Apache-2.0 · Jan 2027</sub>
+### #&#8288;4 [RAGFlow](https://github.com/infiniflow/ragflow) <sub>score [92](../README.md#-how-we-rank "Score 92/100. Adoption: widely used (99) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 98k · Apache-2.0 · Jan 2027</sub>
 
 **RAG engine with document parsing, agentic retrieval and citations.**
 
@@ -185,7 +185,7 @@ RAG-Anything is a Python framework built on LightRAG. It parses mixed-content do
 <sub>Docker + Compose · Needs MinerU 3.x, LibreOffice (Office files), LightRAG, Docling (optional, for Python 3.14) · Models: User-supplied LLM function, Vision language models, Embedding models · [Repo](https://github.com/hkuds/rag-anything) · [🌐 Site ↗](https://github.com/HKUDS/RAG-Anything) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/rag-anything/)</sub>
 
 <a name="horizon"></a>
-### #&#8288;11 [horizon](https://github.com/thysrael/horizon) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 25k · MIT · Jan 2027</sub>
+### #&#8288;11 [horizon](https://github.com/thysrael/horizon) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (89) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 25k · MIT · Jan 2027</sub>
 
 **Daily AI-curated news briefings from RSS, Hacker News, Reddit and more.**
 
@@ -203,7 +203,7 @@ Horizon pulls items from RSS, Hacker News, Reddit, Telegram, X, GitHub and other
 <sub>no GPU · Docker + Compose · Needs LLM provider API key (OpenAI, Gemini, etc.), uv or pip, SMTP/IMAP for email delivery (optional), Apify for X source (optional) · Models: OpenAI, Gemini, Claude, DeepSeek, Doubao · [Repo](https://github.com/thysrael/horizon) · [▶️ Demo ↗](https://thysrael.github.io/Horizon/) · [📖 Docs ↗](https://thysrael.github.io/Horizon/configuration) · [🌐 Site ↗](https://www.horizon1123.top/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/horizon/)</sub>
 
 <a name="docsgpt"></a>
-### #&#8288;12 [docsgpt](https://github.com/arc53/docsgpt) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · MIT · Dec 2026</sub>
+### #&#8288;12 [docsgpt](https://github.com/arc53/docsgpt) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 18k · MIT · Jan 2027</sub>
 
 **Document-grounded AI agents and visual workflows with cited answers.**
 
@@ -417,7 +417,7 @@ Syncs your starred GitHub repositories and uses an LLM to generate summaries, ta
 <sub>no GPU · Docker + Compose · Needs GitHub API, LLM provider (OpenAI, Anthropic, Ollama, etc.), Cloudflare Vectorize (optional), aria2 (optional), WebDAV (optional) · Models: OpenAI, Anthropic, Ollama, DeepSeek, OpenRouter · [Repo](https://github.com/amintacccp/githubstarsmanager) · [📖 Docs ↗](https://github.com/AmintaCCCP/GithubStarsManager/wiki/Plugin-Usage-EN) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/githubstarsmanager/)</sub>
 
 <a name="helix-foundry"></a>
-### #&#8288;24 [helix-foundry](https://github.com/helixdb/helix-foundry) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: known (42) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;24 [helix-foundry](https://github.com/helixdb/helix-foundry) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: known (42) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · Apache-2.0 · Jan 2027</sub>
 
 **Knowledge graph builder that turns company data into a queryable ontology.**
 
@@ -650,26 +650,8 @@ paperless-gpt is a Go service that sits next to paperless-ngx and uses an LLM to
 
 <sub>GPU optional · Docker + Compose · Needs paperless-ngx, OpenAI, Anthropic, Mistral or Ollama LLM provider, Docker · Models: OpenAI, Azure OpenAI, Mistral, Anthropic, Ollama · port 8080 · [Repo](https://github.com/icereed/paperless-gpt) · [📖 Docs ↗](https://github.com/icereed/paperless-gpt/blob/main/docs/workflows.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/paperless-gpt/)</sub>
 
-<a name="llm-wiki-compiler"></a>
-### #&#8288;37 [llm-wiki-compiler](https://github.com/atomicstrata/llm-wiki-compiler) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (35) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Dec 2026</sub>
-
-**CLI that compiles source documents into a cited, interlinked markdown wiki.**
-
-llmwiki ingests files and URLs, then runs a two-phase LLM pipeline that extracts concepts and writes typed markdown pages (concept, entity, comparison, overview) with source line-range citations. It adds a read-only local viewer, hybrid retrieval (semantic chunks, BM25, wikilink expansion), lint and eval commands, an MCP server and a TypeScript SDK. Optional lifecycle profiles and templates (autosci, newsroom) define domain-specific page types and review gates.
-
-- **+** Citations point to source files and line ranges, and lint validates them
-- **+** Same wiki is usable from the CLI, an MCP server and a TypeScript SDK
-- **+** Review queue can hold generated pages; OKF imports are staged for review by default
-- **+** Works with Anthropic, OpenAI, Ollama, Copilot and OpenAI-compatible servers
-- **−** Compile step needs LLM calls, so cost and latency scale with source volume
-- **−** Sources are top-level Markdown files by default; nested folders need config
-- **−** Viewer is read-only; edits happen in markdown files or through the CLI
-- **−** README says it is a poor fit for fast-changing raw logs
-
-<sub>no GPU · Needs Node.js 24 or newer, LLM provider API key or local CLI login (Anthropic by default) · Models: Anthropic, OpenAI, Ollama, OpenAI-compatible servers, GitHub Copilot · [Repo](https://github.com/atomicstrata/llm-wiki-compiler) · [📖 Docs ↗](https://llmwiki.atomicstrata.ai) · [🌐 Site ↗](https://llmwiki.atomicstrata.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/llm-wiki-compiler/)</sub>
-
 <a name="sag-wiki"></a>
-### #&#8288;38 [sag-wiki](https://github.com/zleap-ai/sag-wiki) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (35) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Dec 2026</sub>
+### #&#8288;37 [sag-wiki](https://github.com/zleap-ai/sag-wiki) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (35) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Dec 2026</sub>
 
 **Local file knowledge base with LLM-free indexing and cited Q&A.**
 
@@ -686,8 +668,26 @@ SAG-Wiki is a Tauri desktop app and Rust CLI that indexes local folders into a S
 
 <sub>no GPU · Needs Node.js 18+ (npm CLI), Jev-compatible decision model, Answer LLM API · Models: Jev-compatible decision model (custom base URL), Configurable answer model via provider API key · port 24681 · [Repo](https://github.com/zleap-ai/sag-wiki) · [📖 Docs ↗](https://github.com/Zleap-AI/SAG-Wiki/blob/main/docs/en/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/sag-wiki/)</sub>
 
+<a name="llm-wiki-compiler"></a>
+### #&#8288;38 [llm-wiki-compiler](https://github.com/atomicstrata/llm-wiki-compiler) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (35) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Dec 2026</sub>
+
+**CLI that compiles source documents into a cited, interlinked markdown wiki.**
+
+llmwiki ingests files and URLs, then runs a two-phase LLM pipeline that extracts concepts and writes typed markdown pages (concept, entity, comparison, overview) with source line-range citations. It adds a read-only local viewer, hybrid retrieval (semantic chunks, BM25, wikilink expansion), lint and eval commands, an MCP server and a TypeScript SDK. Optional lifecycle profiles and templates (autosci, newsroom) define domain-specific page types and review gates.
+
+- **+** Citations point to source files and line ranges, and lint validates them
+- **+** Same wiki is usable from the CLI, an MCP server and a TypeScript SDK
+- **+** Review queue can hold generated pages; OKF imports are staged for review by default
+- **+** Works with Anthropic, OpenAI, Ollama, Copilot and OpenAI-compatible servers
+- **−** Compile step needs LLM calls, so cost and latency scale with source volume
+- **−** Sources are top-level Markdown files by default; nested folders need config
+- **−** Viewer is read-only; edits happen in markdown files or through the CLI
+- **−** README says it is a poor fit for fast-changing raw logs
+
+<sub>no GPU · Needs Node.js 24 or newer, LLM provider API key or local CLI login (Anthropic by default) · Models: Anthropic, OpenAI, Ollama, OpenAI-compatible servers, GitHub Copilot · [Repo](https://github.com/atomicstrata/llm-wiki-compiler) · [📖 Docs ↗](https://llmwiki.atomicstrata.ai) · [🌐 Site ↗](https://llmwiki.atomicstrata.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/llm-wiki-compiler/)</sub>
+
 <a name="ktx"></a>
-### #&#8288;39 [ktx](https://github.com/kaelio/ktx) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;39 [ktx](https://github.com/kaelio/ktx) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: niche (23) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Jan 2027</sub>
 
 **Builds a semantic layer and wiki so agents query your warehouse accurately.**
 
@@ -831,7 +831,7 @@ SWIRL Community runs a query against 100+ connected sources at request time, re-
 <sub>no GPU · Docker + Compose · Needs Docker, SQLite or Postgres, OpenAI API key (optional, for RAG) · Models: OpenAI · port 8000 · [Repo](https://github.com/swirlai/swirl-search) · [📖 Docs ↗](https://docs.swirlaiconnect.com/) · [🌐 Site ↗](https://www.swirlaiconnect.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/swirl-search/)</sub>
 
 <a name="edgequake"></a>
-### #&#8288;47 [edgequake](https://github.com/raphaelmansuy/edgequake) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (34) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;47 [edgequake](https://github.com/raphaelmansuy/edgequake) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (34) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · Apache-2.0 · Dec 2026</sub>
 
 **Rust implementation of LightRAG that builds a knowledge graph from documents.**
 
@@ -919,7 +919,7 @@ PapersGPT is a Zotero plugin (.xpi) that indexes PDFs locally and answers questi
 <sub>GPU optional · Needs Zotero 7+, Ollama (optional) · Models: OpenAI, Claude, Gemini, DeepSeek, Grok · [Repo](https://github.com/papersgpt/papersgpt-for-zotero) · [📖 Docs ↗](https://www.papersgpt.com/quickstart) · [🌐 Site ↗](https://www.papersgpt.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/papersgpt-for-zotero/)</sub>
 
 <a name="synthadoc"></a>
-### #&#8288;52 [synthadoc](https://github.com/axoviq-ai/synthadoc) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (35) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;52 [synthadoc](https://github.com/axoviq-ai/synthadoc) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: known (36) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · AGPL-3.0 · Dec 2026</sub>
 
 **LLM wiki engine that compiles documents into cited, self-maintaining Markdown.**
 
@@ -955,7 +955,7 @@ Python/Flask web app where you upload Excel or CSV files, or connect SQLite, MyS
 <sub>no GPU · Docker + Compose · Needs Python 3.10+, LLM API (OpenAI-compatible) · Models: OpenAI, DeepSeek, AtlasCloud, OpenAI-compatible APIs, local OpenAI-compatible services · port 5001 · [Repo](https://github.com/zafer-liu/data-analysis-agent) · [🌐 Site ↗](https://sage-agent.online/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/data-analysis-agent/)</sub>
 
 <a name="academic-commercialization-agent"></a>
-### #&#8288;54 [academic-commercialization-agent](https://github.com/shuxiachai/academic-commercialization-agent) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 851 · MIT · Jan 2027</sub>
+### #&#8288;54 [academic-commercialization-agent](https://github.com/shuxiachai/academic-commercialization-agent) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (1) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 852 · MIT · Jan 2027</sub>
 
 **Multi-agent pipeline that scores a paper's commercialization readiness, with citations.**
 
@@ -1184,26 +1184,8 @@ Orcah Studio (formerly Edit Mind) watches a folder of video files and indexes th
 
 <sub>GPU optional · Docker + Compose · Needs Docker Compose, PostgreSQL, ChromaDB, Ollama or Gemini API (optional) · Models: OpenAI Whisper, Ollama (qwen2.5:7b-instruct), Google Gemini · port 3745 · [Repo](https://github.com/iliashad/orcah-studio) · [🌐 Site ↗](https://orcah.app) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/orcah-studio/)</sub>
 
-<a name="open-glean"></a>
-### #&#8288;67 [open-glean](https://github.com/hydra-db/open-glean) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: fair (63) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · Apache-2.0 · Dec 2026</sub>
-
-**Next.js workspace that answers with citations over a Hydra DB knowledge base.**
-
-Open Glean is a Next.js front-end for Hydra DB. It retrieves context from your memories, files, saved webpages and connector-synced apps, then streams an answer with inline citations through any OpenAI-compatible LLM. It also has a Deep Research mode that plans a DAG of sub-questions, collection scoping, a knowledge-graph mindmap and in-app connector setup.
-
-- **+** Deep Research splits questions into a DAG of sub-queries and merges sources into one citation list
-- **+** Hydra keys sit in an AES-256-GCM httpOnly cookie, never in browser state
-- **+** Works with any OpenAI-compatible endpoint, including local Ollama or LM Studio via an opt-in flag
-- **+** Retrieval can be scoped to chosen databases and collections from the top bar
-- **−** Requires a Hydra DB account and API key; retrieval runs on api.hydradb.com
-- **−** No default LLM model; answers are unavailable until one is configured
-- **−** Chat persistence needs MongoDB, otherwise it falls back to browser localStorage
-- **−** No published release; the Docker image must be built locally
-
-<sub>no GPU · Docker · Needs Hydra DB (api.hydradb.com), OpenRouter or other OpenAI-compatible LLM, MongoDB (optional) · Models: OpenRouter, OpenAI-compatible endpoints, Ollama, LM Studio · port 3000 · [Repo](https://github.com/hydra-db/open-glean) · [🌐 Site ↗](https://hydradb.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/open-glean/)</sub>
-
 <a name="jonex"></a>
-### #&#8288;68 [jonex](https://github.com/yuezhiai/jonex) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: known (37) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · custom license · Dec 2026</sub>
+### #&#8288;67 [jonex](https://github.com/yuezhiai/jonex) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: known (37) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · custom license · Dec 2026</sub>
 
 **Ontology-backed knowledge search over parsed documents, audio and video.**
 
@@ -1221,7 +1203,7 @@ Jonex ingests files, REST APIs and S3-compatible sources, parses documents, audi
 <sub>GPU optional · Docker + Compose · Needs Docker Compose v2 with Buildx, PostgreSQL 15, Redis 7, Milvus, etcd, MinIO, Neo4j, OpenAI-compatible LLM and embedding endpoint · Models: OpenAI-compatible LLM, OpenAI-compatible embeddings, VLM, ASR, reranking · port 80 · [Repo](https://github.com/yuezhiai/jonex) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/jonex/)</sub>
 
 <a name="vane"></a>
-### #&#8288;69 [Vane](https://github.com/itzcrazykns/vane) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: widely used (94) · Freshness: active (93) · Maintenance: weak (13) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 39k · MIT · Dec 2026</sub>
+### #&#8288;68 [Vane](https://github.com/itzcrazykns/vane) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: widely used (94) · Freshness: active (93) · Maintenance: weak (13) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 39k · MIT · Dec 2026</sub>
 
 **Self-hosted AI answering engine with cited web search via SearxNG.**
 
@@ -1239,7 +1221,7 @@ Vane answers questions by running web searches through SearxNG and passing the r
 <sub>GPU optional · Docker + Compose · Needs SearxNG (bundled in default Docker image), Ollama or a cloud LLM provider API · Models: Ollama, Lemonade, OpenAI-compatible servers, OpenAI, Anthropic Claude · port 3000 · [Repo](https://github.com/itzcrazykns/vane) · [📖 Docs ↗](https://github.com/ItzCrazyKns/Vane/tree/master/docs/installation) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/vane/)</sub>
 
 <a name="ragent"></a>
-### #&#8288;70 [ragent](https://github.com/nageoffer/ragent) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: patchy (39) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;69 [ragent](https://github.com/nageoffer/ragent) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: patchy (39) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · Apache-2.0 · Dec 2026</sub>
 
 **Java Agentic RAG platform with hybrid retrieval, MCP tools and admin console.**
 
@@ -1257,7 +1239,7 @@ Ragent is a Spring Boot 4 and React 18 application for document ingestion and qu
 <sub>Needs Redis, RocketMQ, Langfuse, MCP servers, vector database, object storage · Models: Chat, Embedding, Rerank, VLM, MCP tools · [Repo](https://github.com/nageoffer/ragent) · [▶️ Demo ↗](https://nageoffer.com/ragent/demo/) · [📖 Docs ↗](https://nageoffer.com/ragent/local-dev/) · [🌐 Site ↗](https://nageoffer.com/ragent) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ragent/)</sub>
 
 <a name="morphik"></a>
-### #&#8288;71 [Morphik](https://github.com/morphik-org/morphik-core) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.7k · custom license · Dec 2026</sub>
+### #&#8288;70 [Morphik](https://github.com/morphik-org/morphik-core) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.7k · custom license · Dec 2026</sub>
 
 **Multimodal retrieval engine for visually rich PDFs, images and video.**
 
@@ -1275,7 +1257,7 @@ Morphik Core is a retrieval engine for visually rich documents: it embeds page i
 <sub>no GPU · Docker + Compose · Compose runs Redis, PostgreSQL, Ollama · Models: ColPali multimodal embeddings · [Repo](https://github.com/morphik-org/morphik-core) · [▶️ Demo ↗](https://dev.morphik.ai) · [📖 Docs ↗](https://dev.morphik.ai/docs) · [🌐 Site ↗](https://morphik.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/morphik/)</sub>
 
 <a name="queryweaver"></a>
-### #&#8288;72 [queryweaver](https://github.com/falkordb/queryweaver) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (6) · Freshness: active (100) · Maintenance: fair (70) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · AGPL-3.0 · Jan 2027</sub>
+### #&#8288;71 [queryweaver](https://github.com/falkordb/queryweaver) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (6) · Freshness: active (100) · Maintenance: fair (70) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · AGPL-3.0 · Jan 2027</sub>
 
 **Text2SQL over PostgreSQL and MySQL using a FalkorDB schema graph.**
 
@@ -1293,7 +1275,7 @@ QueryWeaver loads a PostgreSQL or MySQL schema into FalkorDB as a graph, then us
 <sub>no GPU · Docker + Compose · Needs FalkorDB, PostgreSQL or MySQL target database, LLM provider API key (OpenAI, Gemini, Anthropic or Azure) · Models: OpenAI, Gemini, Anthropic, Azure OpenAI · port 5000 · [Repo](https://github.com/falkordb/queryweaver) · [▶️ Demo ↗](https://app.queryweaver.ai) · [📖 Docs ↗](https://app.queryweaver.ai/docs) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/queryweaver/)</sub>
 
 <a name="graphrag-sdk"></a>
-### #&#8288;73 [graphrag-sdk](https://github.com/falkordb/graphrag-sdk) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (4) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;72 [graphrag-sdk](https://github.com/falkordb/graphrag-sdk) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (4) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · Apache-2.0 · Dec 2026</sub>
 
 **Python SDK for building FalkorDB knowledge graphs and answering questions with citations.**
 
@@ -1311,7 +1293,7 @@ GraphRAG-SDK is a Python library that extracts entities and relations from text 
 <sub>no GPU · Compose · Needs FalkorDB 4.20+, LLM provider API (e.g. OpenAI via LiteLLM), Embedding model · Models: LiteLLM providers, OpenAI, Azure OpenAI, custom LLM and embedder providers · [Repo](https://github.com/falkordb/graphrag-sdk) · [📖 Docs ↗](https://docs.falkordb.com/graphrag) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/graphrag-sdk/)</sub>
 
 <a name="bm25s"></a>
-### #&#8288;74 [bm25s](https://github.com/xhluca/bm25s) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: fair (68) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Dec 2026</sub>
+### #&#8288;73 [bm25s](https://github.com/xhluca/bm25s) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (26) · Freshness: active (100) · Maintenance: fair (68) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Dec 2026</sub>
 
 **Python BM25 library using eagerly computed sparse scores in NumPy.**
 
@@ -1328,8 +1310,43 @@ bm25s is a Python library for BM25 lexical ranking. It precomputes scores for ev
 
 <sub>no GPU · Needs numpy, PyStemmer (optional), numba (optional), huggingface_hub (optional) · [Repo](https://github.com/xhluca/bm25s) · [🌐 Site ↗](https://bm25s.github.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/bm25s/)</sub>
 
+<a name="open-glean"></a>
+### #&#8288;74 [open-glean](https://github.com/hydra-db/open-glean) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: patchy (49) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · Apache-2.0 · Dec 2026</sub>
+
+**Next.js workspace that answers with citations over a Hydra DB knowledge base.**
+
+Open Glean is a Next.js front-end for Hydra DB. It retrieves context from your memories, files, saved webpages and connector-synced apps, then streams an answer with inline citations through any OpenAI-compatible LLM. It also has a Deep Research mode that plans a DAG of sub-questions, collection scoping, a knowledge-graph mindmap and in-app connector setup.
+
+- **+** Deep Research splits questions into a DAG of sub-queries and merges sources into one citation list
+- **+** Hydra keys sit in an AES-256-GCM httpOnly cookie, never in browser state
+- **+** Works with any OpenAI-compatible endpoint, including local Ollama or LM Studio via an opt-in flag
+- **+** Retrieval can be scoped to chosen databases and collections from the top bar
+- **−** Requires a Hydra DB account and API key; retrieval runs on api.hydradb.com
+- **−** No default LLM model; answers are unavailable until one is configured
+- **−** Chat persistence needs MongoDB, otherwise it falls back to browser localStorage
+- **−** No published release; the Docker image must be built locally
+
+<sub>no GPU · Docker · Needs Hydra DB (api.hydradb.com), OpenRouter or other OpenAI-compatible LLM, MongoDB (optional) · Models: OpenRouter, OpenAI-compatible endpoints, Ollama, LM Studio · port 3000 · [Repo](https://github.com/hydra-db/open-glean) · [🌐 Site ↗](https://hydradb.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/open-glean/)</sub>
+
+<a name="asreview"></a>
+### #&#8288;75 [asreview](https://github.com/asreview/asreview) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (7) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · Apache-2.0 · Dec 2026</sub>
+
+**Active-learning screening tool for systematic reviews and large text datasets.**
+
+ASReview LAB is a Python web app that prioritizes records for screening in systematic reviews. A model learns from each Relevant or Not Relevant label and reorders the remaining records. It imports CSV, RIS and XLSX, hides duplicates automatically in v3, and includes a simulation toolkit for testing models on fully labeled datasets.
+
+- **+** Methodology published in Nature Machine Intelligence (2021)
+- **+** Simulation toolkit evaluates model performance on fully labeled datasets
+- **+** Installs with pip; Python 3.10 or later
+- **+** Pre-configured ELAS models, with support for custom components
+- **−** Built for record screening, not general document Q&A or chat
+- **−** Docker setup is only linked to external docs, with no compose file
+- **−** Requires a human to label records; it does not decide automatically
+
+<sub>Docker · Needs Python 3.10+ · Models: ELAS pre-configured models, custom model components · [Repo](https://github.com/asreview/asreview) · [▶️ Demo ↗](https://asreview.app) · [📖 Docs ↗](https://asreview.readthedocs.io/) · [🌐 Site ↗](https://asreview.nl/download) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/asreview/)</sub>
+
 <a name="seagoat"></a>
-### #&#8288;75 [seagoat](https://github.com/kantord/seagoat) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Dec 2026</sub>
+### #&#8288;76 [seagoat](https://github.com/kantord/seagoat) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Dec 2026</sub>
 
 **Local semantic and regex code search over your repository.**
 
@@ -1346,43 +1363,8 @@ SeaGOAT runs a local server that indexes a git repository into ChromaDB using it
 
 <sub>no GPU · Needs Python 3.11-3.14, ripgrep, bat (optional), Ollama (optional, for --generative) · Models: ChromaDB default embedding model, Ollama (deepseek-r1:8b default), OpenAI (gpt-4o-mini default), MiniMax (MiniMax-M2.5 default) · port 31134 · [Repo](https://github.com/kantord/seagoat) · [📖 Docs ↗](https://kantord.github.io/SeaGOAT/latest/configuration/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/seagoat/)</sub>
 
-<a name="asreview"></a>
-### #&#8288;76 [asreview](https://github.com/asreview/asreview) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (7) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · Apache-2.0 · Dec 2026</sub>
-
-**Active-learning screening tool for systematic reviews and large text datasets.**
-
-ASReview LAB is a Python web app that prioritizes records for screening in systematic reviews. A model learns from each Relevant or Not Relevant label and reorders the remaining records. It imports CSV, RIS and XLSX, hides duplicates automatically in v3, and includes a simulation toolkit for testing models on fully labeled datasets.
-
-- **+** Methodology published in Nature Machine Intelligence (2021)
-- **+** Simulation toolkit evaluates model performance on fully labeled datasets
-- **+** Installs with pip; Python 3.10 or later
-- **+** Pre-configured ELAS models, with support for custom components
-- **−** Built for record screening, not general document Q&A or chat
-- **−** Docker setup is only linked to external docs, with no compose file
-- **−** Requires a human to label records; it does not decide automatically
-
-<sub>Docker · Needs Python 3.10+ · Models: ELAS pre-configured models, custom model components · [Repo](https://github.com/asreview/asreview) · [▶️ Demo ↗](https://asreview.app) · [📖 Docs ↗](https://asreview.readthedocs.io/) · [🌐 Site ↗](https://asreview.nl/download) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/asreview/)</sub>
-
-<a name="ebook-to-mindmap"></a>
-### #&#8288;77 [ebook-to-mindmap](https://github.com/ssshooter/ebook-to-mindmap) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: fair (64) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Dec 2026</sub>
-
-**Turns EPUB and PDF books into chapter summaries and interactive mind maps.**
-
-React and TypeScript app that parses EPUB and PDF files, extracts chapters, and sends them to Google Gemini or OpenAI models to produce text summaries, per-chapter mind maps, or one whole-book mind map. It runs as a web app or as a Tauri 2 desktop app. In bring-your-own-key mode, requests go from the browser straight to the provider.
-
-- **+** Three modes: text summary, per-chapter mind map, whole-book mind map
-- **+** BYOK requests go directly from browser to provider, with no relay server
-- **+** Caches AI results so interrupted runs resume and processed books open offline
-- **+** Custom prompts, with an option to replace the system prompt in summary mode
-- **−** Only Google Gemini and OpenAI are listed as providers; no local model support documented
-- **−** Whole-book mind map fails when the book exceeds the model context
-- **−** Web version can hit CORS blocks with some providers; desktop app needed
-- **−** Built-in hosted models need a Mind Elixir account and paid star balance
-
-<sub>no GPU · Docker + Compose · Needs Google Gemini or OpenAI API key, Node.js 20+, pnpm 9+, Rust (desktop build only) · Models: Google Gemini, OpenAI GPT · port 5173 · [Repo](https://github.com/ssshooter/ebook-to-mindmap) · [▶️ Demo ↗](https://ebook2me-next.mind-elixir.com/) · [🌐 Site ↗](https://app.mind-elixir.com/zh/ebook-to-mindmap) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ebook-to-mindmap/)</sub>
-
 <a name="paper-qa"></a>
-### #&#8288;78 [paper-qa](https://github.com/future-house/paper-qa) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.9k · Apache-2.0 · Oct 2026</sub>
+### #&#8288;77 [paper-qa](https://github.com/future-house/paper-qa) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: popular (75) · Freshness: active (100) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.9k · Apache-2.0 · Oct 2026</sub>
 
 **Python RAG package and CLI for cited answers from scientific papers.**
 
@@ -1398,6 +1380,24 @@ PaperQA2 indexes local PDFs, text files, Office documents and source code, fetch
 - **−** Indexing 100+ papers needs Crossref and Semantic Scholar keys to avoid rate limits
 
 <sub>GPU optional · Needs Python 3.11+, OpenAI API key or other LiteLLM provider, Crossref API, Semantic Scholar API, tantivy · Models: OpenAI, LiteLLM providers, llamafile, Sentence Transformers · [Repo](https://github.com/future-house/paper-qa) · [🌐 Site ↗](https://paper.wikicrow.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/paper-qa/)</sub>
+
+<a name="ebook-to-mindmap"></a>
+### #&#8288;78 [ebook-to-mindmap](https://github.com/ssshooter/ebook-to-mindmap) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: fair (64) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Dec 2026</sub>
+
+**Turns EPUB and PDF books into chapter summaries and interactive mind maps.**
+
+React and TypeScript app that parses EPUB and PDF files, extracts chapters, and sends them to Google Gemini or OpenAI models to produce text summaries, per-chapter mind maps, or one whole-book mind map. It runs as a web app or as a Tauri 2 desktop app. In bring-your-own-key mode, requests go from the browser straight to the provider.
+
+- **+** Three modes: text summary, per-chapter mind map, whole-book mind map
+- **+** BYOK requests go directly from browser to provider, with no relay server
+- **+** Caches AI results so interrupted runs resume and processed books open offline
+- **+** Custom prompts, with an option to replace the system prompt in summary mode
+- **−** Only Google Gemini and OpenAI are listed as providers; no local model support documented
+- **−** Whole-book mind map fails when the book exceeds the model context
+- **−** Web version can hit CORS blocks with some providers; desktop app needed
+- **−** Built-in hosted models need a Mind Elixir account and paid star balance
+
+<sub>no GPU · Docker + Compose · Needs Google Gemini or OpenAI API key, Node.js 20+, pnpm 9+, Rust (desktop build only) · Models: Google Gemini, OpenAI GPT · port 5173 · [Repo](https://github.com/ssshooter/ebook-to-mindmap) · [▶️ Demo ↗](https://ebook2me-next.mind-elixir.com/) · [🌐 Site ↗](https://app.mind-elixir.com/zh/ebook-to-mindmap) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ebook-to-mindmap/)</sub>
 
 <a name="llm-graph-builder"></a>
 ### #&#8288;79 [llm-graph-builder](https://github.com/neo4j-labs/llm-graph-builder) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: weak (22) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.4k · Apache-2.0 · Dec 2026</sub>
@@ -1418,7 +1418,7 @@ A FastAPI backend and React frontend that ingest local files, S3 or GCS objects,
 <sub>GPU optional · Compose · Needs Neo4j 5.23+ with APOC, LLM API key (OpenAI, Diffbot, etc.) or Ollama, YouTube transcript proxy key · Models: OpenAI, Gemini, Diffbot, Anthropic, Azure OpenAI · [Repo](https://github.com/neo4j-labs/llm-graph-builder) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/llm-graph-builder/)</sub>
 
 <a name="pagelm"></a>
-### #&#8288;80 [pagelm](https://github.com/caviraoss/pagelm) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: fair (56) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · custom license · Dec 2026</sub>
+### #&#8288;80 [pagelm](https://github.com/caviraoss/pagelm) <sub>score [55](../README.md#-how-we-rank "Score 55/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: fair (56) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · custom license · Jan 2027</sub>
 
 **Study app that turns documents into notes, flashcards, quizzes and podcasts.**
 
