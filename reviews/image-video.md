@@ -40,7 +40,7 @@ Frigate is a network video recorder that runs object detection locally on IP cam
 <sub>GPU optional · Docker + Compose · Needs MQTT, Home Assistant (optional), IP cameras (RTSP) · Models: TensorFlow · [Repo](https://github.com/blakeblackshear/frigate) · [📖 Docs ↗](https://docs.frigate.video) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/frigate/)</sub>
 
 <a name="kohya-ss"></a>
-### 🥉 [Kohya's GUI](https://github.com/bmaltais/kohya_ss) <sub>score [93](../README.md#-how-we-rank "Score 93/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · Apache-2.0 · Dec 2026</sub>
+### 🥉 [Kohya's GUI](https://github.com/bmaltais/kohya_ss) <sub>score [93](../README.md#-how-we-rank "Score 93/100. Adoption: widely used (81) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · Apache-2.0 · Jan 2027</sub>
 
 **Gradio GUI and CLI for Kohya diffusion training scripts.**
 
@@ -218,7 +218,7 @@ Image-focused workbench that combines a multi-canvas node editor with text-to-im
 <sub>no GPU · Docker + Compose · Needs Node.js 22+, OpenAI-compatible image/video API endpoint and key · Models: OpenAI-compatible APIs, custom image/video API scripts · port 17371 · [Repo](https://github.com/basketikun/infinite-canvas) · [📖 Docs ↗](https://github.com/basketikun/infinite-canvas/blob/main/docs/content/docs/overview/quick-start.mdx) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/infinite-canvas/)</sub>
 
 <a name="krita-ai-diffusion"></a>
-### #&#8288;13 [krita-ai-diffusion](https://github.com/acly/krita-ai-diffusion) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · GPL-3.0 · Dec 2026</sub>
+### #&#8288;13 [krita-ai-diffusion](https://github.com/acly/krita-ai-diffusion) <sub>score [85](../README.md#-how-we-rank "Score 85/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · GPL-3.0 · Dec 2026</sub>
 
 **Krita plugin for inpainting, live painting and upscaling with diffusion models.**
 
@@ -272,7 +272,7 @@ Banana Slides turns a topic, outline, or uploaded documents (PDF, Docx, MD, Txt)
 <sub>Docker + Compose · Needs Docker Compose, Image generation model API (e.g. Gemini, gpt-image-2), MinerU (editable PPTX) · Models: nano banana pro, gpt-image-2, OpenAI Codex via OAuth, LazyLLM providers (qwen, doubao, deepseek, glm, kimi, minimax, siliconflow), APIMart OpenAI-compatible · port 3011 · [Repo](https://github.com/anionex/banana-slides) · [▶️ Demo ↗](https://bananaslides.online/) · [📖 Docs ↗](https://docs.bananaslides.online/) · [🌐 Site ↗](https://bananaslides.online/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/banana-slides/)</sub>
 
 <a name="openfilm"></a>
-### #&#8288;16 [openfilm](https://github.com/openfilm/openfilm) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · MIT · Jan 2027</sub>
+### #&#8288;16 [openfilm](https://github.com/openfilm/openfilm) <sub>score [84](../README.md#-how-we-rank "Score 84/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · MIT · Jan 2027</sub>
 
 **Video editor and CLI that lets coding agents write films as HTML pages.**
 
@@ -539,7 +539,7 @@ BeefTV is a local-first desktop app (React, Go, Wails) for macOS and Windows tha
 <sub>Docker + Compose · Needs Third-party or BeefTV account model channels, ComfyUI or AutoDL (optional, via plugins) · Models: Seedance 2.0 Fast, Claude, GPT, Gemini, DeepSeek · [Repo](https://github.com/glanderness/beeftv) · [🌐 Site ↗](https://beeftv.app/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/beeftv/)</sub>
 
 <a name="mflux"></a>
-### #&#8288;31 [mflux](https://github.com/mflux-community/mflux) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: known (40) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · MIT · Jan 2027</sub>
+### #&#8288;31 [mflux](https://github.com/mflux-community/mflux) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: known (40) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.8k · MIT · Jan 2027</sub>
 
 **MLX port of open image generation models for Apple Silicon Macs.**
 
@@ -608,26 +608,8 @@ OpenChatCut lets its built-in agent, Codex, and Claude Code edit local video pro
 
 <sub>GPU optional · Docker + Compose · Needs Node.js 24.x and npm for source installs, Docker with Compose v2.24 or newer for container installs · port 5199 · [Repo](https://github.com/0xsline/openchatcut) · [🌐 Site ↗](https://openchatcut.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openchatcut/)</sub>
 
-<a name="sdnext"></a>
-### #&#8288;35 [sdnext](https://github.com/vladmandic/sdnext) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: fair (64) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.4k · Apache-2.0 · Dec 2026</sub>
-
-**Web UI for generating and editing images and video with diffusion models.**
-
-SD.Next is a Python web interface, forked from AUTOMATIC1111's Stable Diffusion WebUI, for text-to-image, image-to-image, text-to-video and image-to-video generation. It adds editing, inpainting, outpainting, LoRA, ControlNet, IP-Adapters, captioning and upscaling. It runs on NVIDIA, AMD, Intel Arc, Apple Silicon, OpenVINO devices or CPU, and a built-in installer handles dependencies and updates.
-
-- **+** Covers NVIDIA CUDA, AMD ROCm/ZLUDA, Intel XPU, OpenVINO, Apple MPS and CPU-only
-- **+** Handles image and video generation, plus captioning, tagging, upscaling and interpolation
-- **+** SDNQ quantization and CPU/GPU offloading help fit models into limited memory
-- **+** Built-in installer and updater; Windows launcher exe and Docker recipes available
-- **−** README gives no RAM or VRAM minimums
-- **−** No tagged release; the quick start installs by cloning the repo
-- **−** First launch installs dependencies, which can take a while
-- **−** Supported model list lives in external docs, not the README
-
-<sub>GPU optional · Needs Python, Git · Models: Diffusion models, LoRA, ControlNet, IP-Adapter · [Repo](https://github.com/vladmandic/sdnext) · [📖 Docs ↗](https://vladmandic.github.io/sdnext-docs/) · [🌐 Site ↗](https://vladmandic.github.io/sdnext/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/sdnext/)</sub>
-
 <a name="lightx2v"></a>
-### #&#8288;36 [lightx2v](https://github.com/modeltc/lightx2v) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: known (44) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;35 [lightx2v](https://github.com/modeltc/lightx2v) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: known (44) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · Apache-2.0 · Dec 2026</sub>
 
 **Inference framework for video and image diffusion models.**
 
@@ -643,6 +625,24 @@ LightX2V runs text-to-video, image-to-video, text-to-image and image-editing mod
 - **−** Per-model guides vary, with new models added every few weeks
 
 <sub>GPU required · Docker · Needs PyTorch, HuggingFace model weights, ComfyUI (optional) · Models: Wan2.1, Wan2.2, HunyuanVideo-1.5, LTX-2, MiniMax-H3 · port 8000 · [Repo](https://github.com/modeltc/lightx2v) · [▶️ Demo ↗](https://x2v.light-ai.top/) · [📖 Docs ↗](https://lightx2v-en.readthedocs.io/en/latest) · [🌐 Site ↗](https://light-ai.top/LightX2V-BLOG/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/lightx2v/)</sub>
+
+<a name="sdnext"></a>
+### #&#8288;36 [sdnext](https://github.com/vladmandic/sdnext) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (70) · Freshness: active (100) · Maintenance: fair (64) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.4k · Apache-2.0 · Dec 2026</sub>
+
+**Web UI for generating and editing images and video with diffusion models.**
+
+SD.Next is a Python web interface, forked from AUTOMATIC1111's Stable Diffusion WebUI, for text-to-image, image-to-image, text-to-video and image-to-video generation. It adds editing, inpainting, outpainting, LoRA, ControlNet, IP-Adapters, captioning and upscaling. It runs on NVIDIA, AMD, Intel Arc, Apple Silicon, OpenVINO devices or CPU, and a built-in installer handles dependencies and updates.
+
+- **+** Covers NVIDIA CUDA, AMD ROCm/ZLUDA, Intel XPU, OpenVINO, Apple MPS and CPU-only
+- **+** Handles image and video generation, plus captioning, tagging, upscaling and interpolation
+- **+** SDNQ quantization and CPU/GPU offloading help fit models into limited memory
+- **+** Built-in installer and updater; Windows launcher exe and Docker recipes available
+- **−** README gives no RAM or VRAM minimums
+- **−** No tagged release; the quick start installs by cloning the repo
+- **−** First launch installs dependencies, which can take a while
+- **−** Supported model list lives in external docs, not the README
+
+<sub>GPU optional · Needs Python, Git · Models: Diffusion models, LoRA, ControlNet, IP-Adapter · [Repo](https://github.com/vladmandic/sdnext) · [📖 Docs ↗](https://vladmandic.github.io/sdnext-docs/) · [🌐 Site ↗](https://vladmandic.github.io/sdnext/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/sdnext/)</sub>
 
 <a name="infinigen"></a>
 ### #&#8288;37 [infinigen](https://github.com/princeton-vl/infinigen) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: fair (67) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.0k · BSD-3-Clause · Dec 2026</sub>
@@ -841,7 +841,7 @@ Clearcam is a Python network video recorder that runs object detection and track
 <sub>GPU optional · Needs ffmpeg, python3.11+ · Models: Qwen3 VL · port 8080 · [Repo](https://github.com/roryclear/clearcam) · [🌐 Site ↗](https://www.clearcam.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/clearcam/)</sub>
 
 <a name="dsh-image-gen"></a>
-### #&#8288;48 [dsh-image-gen](https://github.com/shanliuling/dsh-image-gen) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: known (30) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;48 [dsh-image-gen](https://github.com/shanliuling/dsh-image-gen) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: known (30) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · Apache-2.0 · Dec 2026</sub>
 
 **Image generation plugin for DeepSeek Harness with batch, canvas editing and GIF output.**
 
@@ -948,8 +948,42 @@ FastSD CPU runs few-step diffusion models (LCM, LCM-LoRA, SD/SDXL Turbo, SDXS, H
 
 <sub>RAM ≥ 2 GB · GPU optional · Docker + Compose · Needs Python 3.10+, uv, OpenVINO · Models: LCM, LCM-LoRA, SD Turbo, SDXL Turbo, SDXS-512 · [Repo](https://github.com/rupeshs/fastsdcpu) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/fastsdcpu/)</sub>
 
+<a name="h3-ncnn-vulkan"></a>
+### #&#8288;54 [h3-ncnn-vulkan](https://github.com/nihui/h3-ncnn-vulkan) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: known (46) · Freshness: active (100) · Maintenance: fair (70) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · Apache-2.0 · Dec 2026</sub>
+
+**MiniMax-H3 command-line generator for video with stereo audio.**
+
+This ncnn executable runs MiniMax-H3 locally with Vulkan to generate video and stereo audio from text, keyframes, or image, video, and audio references. Disk weight streaming and tiled video decoding help fit generation into configurable RAM and VRAM budgets. It exports lossy WebM or lossless Matroska.
+
+- **+** Standalone binaries for Linux, macOS, and Windows require no CUDA, PyTorch, Python, or FFmpeg.
+- **+** Estimates RAM and VRAM needs without loading model weights.
+- **+** Joins segments across intermediate keyframes and accepts a separate prompt for each segment.
+- **+** Combines multiple SafeTensors LoRA adapters with individual strengths.
+- **−** Text-to-video model files take about 128 GB, and the complete set takes about 206 GB.
+- **−** Disk paging needs tens of GiB of additional free space.
+- **−** Mapped weight pages can push process RAM above the planned budget.
+
+<sub>GPU required · Needs Vulkan-capable GPU driver · Models: MiniMax-H3 in ncnn format, MiniMax-H3 LoRA adapters in SafeTensors format · [Repo](https://github.com/nihui/h3-ncnn-vulkan) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/h3-ncnn-vulkan/)</sub>
+
+<a name="neuralscreen"></a>
+### #&#8288;55 [neuralscreen](https://github.com/perseval-blr/neuralscreen) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · custom license · Dec 2026</sub>
+
+**Real-time neural rendering overlay for the Windows desktop.**
+
+NeuralScreen applies NVIDIA DLSS 5 neural rendering to the entire Windows desktop or a selected window. It also offers DLSS 4.5 frame generation with ×2–×6 multipliers and records processed video with audio at 60 fps via NVENC. The README reports validation of both rendering and frame generation on an RTX 5070 Ti.
+
+- **+** Captures a single window and follows it when it moves or resizes.
+- **+** Split-screen comparison shows the original and processed image side by side.
+- **+** Sends processed frames to OBS through Spout2.
+- **−** True fullscreen games require switching to borderless or windowed mode.
+- **−** Neural processing is capped at 2560×1440.
+- **−** Frame generation fails on RTX 20 and 30 cards and can distort text.
+- **−** HDR support is experimental, and recordings and Spout exports stay SDR.
+
+<sub>GPU required · Needs Windows 11, NVIDIA RTX GPU, Latest NVIDIA driver · Models: DLSS 5 Default, DLSS 5 Natural, DLSS 5 Cinematic · [Repo](https://github.com/perseval-blr/neuralscreen) · [📖 Docs ↗](https://github.com/perseval-BLR/NeuralScreen/blob/main/docs/HDR.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/neuralscreen/)</sub>
+
 <a name="mochi"></a>
-### #&#8288;54 [mochi](https://github.com/genmoai/mochi) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: popular (51) · Freshness: active (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · Apache-2.0 · Oct 2026</sub>
+### #&#8288;56 [mochi](https://github.com/genmoai/mochi) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: popular (50) · Freshness: active (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · Apache-2.0 · Oct 2026</sub>
 
 **10B-parameter text-to-video diffusion model with inference code and LoRA trainer.**
 
@@ -966,60 +1000,8 @@ Mochi 1 is Genmo's open-weight text-to-video model, a 10B AsymmDiT diffusion tra
 
 <sub>GPU required · Needs FFmpeg, uv, Python 3.11, T5-XXL text encoder · Models: Mochi 1 preview (AsymmDiT 10B, safetensors), AsymmVAE, LoRA safetensors · [Repo](https://github.com/genmoai/mochi) · [▶️ Demo ↗](https://www.genmo.ai/play) · [🌐 Site ↗](https://www.genmo.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mochi/)</sub>
 
-<a name="h3-ncnn-vulkan"></a>
-### #&#8288;55 [h3-ncnn-vulkan](https://github.com/nihui/h3-ncnn-vulkan) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: known (46) · Freshness: active (100) · Maintenance: fair (70) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · Apache-2.0 · Dec 2026</sub>
-
-**MiniMax-H3 command-line generator for video with stereo audio.**
-
-This ncnn executable runs MiniMax-H3 locally with Vulkan to generate video and stereo audio from text, keyframes, or image, video, and audio references. Disk weight streaming and tiled video decoding help fit generation into configurable RAM and VRAM budgets. It exports lossy WebM or lossless Matroska.
-
-- **+** Standalone binaries for Linux, macOS, and Windows require no CUDA, PyTorch, Python, or FFmpeg.
-- **+** Estimates RAM and VRAM needs without loading model weights.
-- **+** Joins segments across intermediate keyframes and accepts a separate prompt for each segment.
-- **+** Combines multiple SafeTensors LoRA adapters with individual strengths.
-- **−** Text-to-video model files take about 128 GB, and the complete set takes about 206 GB.
-- **−** Disk paging needs tens of GiB of additional free space.
-- **−** Mapped weight pages can push process RAM above the planned budget.
-
-<sub>GPU required · Needs Vulkan-capable GPU driver · Models: MiniMax-H3 in ncnn format, MiniMax-H3 LoRA adapters in SafeTensors format · [Repo](https://github.com/nihui/h3-ncnn-vulkan) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/h3-ncnn-vulkan/)</sub>
-
-<a name="comfyui-h3-motion-context"></a>
-### #&#8288;56 [comfyui-h3-motion-context](https://github.com/nikodemon80/comfyui-h3-motion-context) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · GPL-3.0 · Jan 2027</sub>
-
-**ComfyUI nodes that chain MiniMax H3 clips with continuous motion and audio.**
-
-Custom ComfyUI node pack that continues one MiniMax H3 clip into the next by slicing the previous clip's tail directly from its latent, avoiding a pixel decode and re-encode at each join. Pinned audio sits on the new clip's own timeline and ends at the join, so sound continues instead of restarting. Includes Save/Load Latent, Trim, Chain and a seam probe script, plus experimental drift-reduction nodes.
-
-- **+** Pinned frames are sliced from the latent, so no decode/re-encode color drift at joins
-- **+** Pinned audio window ends at the join, continuing the track instead of restarting it
-- **+** Refuses to run if ComfyUI layout checks fail, rather than producing a bad render
-- **+** tests/seam_probe.py measures join quality and audio lag in milliseconds
-- **−** Audio gets duller and more muffled down a long chain; some treble loss at every length
-- **−** Requires ComfyUI 0.34.0 or newer; older versions need pack version 0.3.1
-- **−** Resolution cannot change mid-chain when using the latent path
-- **−** Chain node only works if Load, Save and Chain share one canvas group
-
-<sub>Needs ComfyUI 0.34.0+, MiniMax H3 nodes in ComfyUI · Models: MiniMax H3 · [Repo](https://github.com/nikodemon80/comfyui-h3-motion-context) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/comfyui-h3-motion-context/)</sub>
-
-<a name="neuralscreen"></a>
-### #&#8288;57 [neuralscreen](https://github.com/perseval-blr/neuralscreen) <sub>score [65](../README.md#-how-we-rank "Score 65/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · custom license · Dec 2026</sub>
-
-**Real-time neural rendering overlay for the Windows desktop.**
-
-NeuralScreen applies NVIDIA DLSS 5 neural rendering to the entire Windows desktop or a selected window. It also offers DLSS 4.5 frame generation with ×2–×6 multipliers and records processed video with audio at 60 fps via NVENC. The README reports validation of both rendering and frame generation on an RTX 5070 Ti.
-
-- **+** Captures a single window and follows it when it moves or resizes.
-- **+** Split-screen comparison shows the original and processed image side by side.
-- **+** Sends processed frames to OBS through Spout2.
-- **−** True fullscreen games require switching to borderless or windowed mode.
-- **−** Neural processing is capped at 2560×1440.
-- **−** Frame generation fails on RTX 20 and 30 cards and can distort text.
-- **−** HDR support is experimental, and recordings and Spout exports stay SDR.
-
-<sub>GPU required · Needs Windows 11, NVIDIA RTX GPU, Latest NVIDIA driver · Models: DLSS 5 Default, DLSS 5 Natural, DLSS 5 Cinematic · [Repo](https://github.com/perseval-blr/neuralscreen) · [📖 Docs ↗](https://github.com/perseval-BLR/NeuralScreen/blob/main/docs/HDR.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/neuralscreen/)</sub>
-
 <a name="freefield"></a>
-### #&#8288;58 [freefield](https://github.com/neuregex/freefield) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: known (37) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · MIT · Dec 2026</sub>
+### #&#8288;57 [freefield](https://github.com/neuregex/freefield) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: known (37) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · MIT · Dec 2026</sub>
 
 **Higgsfield-style image, video and audio studio built on ComfyUI workflows.**
 
@@ -1037,7 +1019,7 @@ Freefield is a web studio that rebuilds Higgsfield's image, video, VFX and audio
 <sub>GPU required · Docker · Needs ComfyUI, Docker, NVIDIA Container Toolkit, Modal, RunPod or Vast.ai (optional), Hugging Face token · Models: FLUX 3 Image Klein, LTX-2.5, Wan 2.1/2.2, Qwen Image Edit 2509, Krea 2 Turbo · [Repo](https://github.com/neuregex/freefield) · [▶️ Demo ↗](https://youtu.be/N7mv2v3Txeo) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/freefield/)</sub>
 
 <a name="dlss5-visual-enhancer"></a>
-### #&#8288;59 [dlss5-visual-enhancer](https://github.com/merserk/dlss5-visual-enhancer) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: known (32) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · custom license · Dec 2026</sub>
+### #&#8288;58 [dlss5-visual-enhancer](https://github.com/merserk/dlss5-visual-enhancer) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: known (32) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · custom license · Dec 2026</sub>
 
 **Windows app for AI image and video enhancement with DLSS and upscaling.**
 
@@ -1053,6 +1035,24 @@ Visual Enhancer is a Windows desktop app with a reorderable pipeline for images 
 - **−** DLSS features need RTX hardware; DLSS frame generation needs RTX 40 or 50
 
 <sub>GPU required · Needs Windows 11 64-bit, NVIDIA RTX GPU and driver for DLSS and RTX features, Vulkan-capable GPU driver, DirectX 12 GPU for FSR and ReShade AI depth · Models: VisionNext, RazorNext, PeakMagnetar, OptiPulsar, ClearMagnetar · [Repo](https://github.com/merserk/dlss5-visual-enhancer) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/dlss5-visual-enhancer/)</sub>
+
+<a name="comfyui-h3-motion-context"></a>
+### #&#8288;59 [comfyui-h3-motion-context](https://github.com/nikodemon80/comfyui-h3-motion-context) <sub>score [64](../README.md#-how-we-rank "Score 64/100. Adoption: niche (20) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · GPL-3.0 · Jan 2027</sub>
+
+**ComfyUI nodes that chain MiniMax H3 clips with continuous motion and audio.**
+
+Custom ComfyUI node pack that continues one MiniMax H3 clip into the next by slicing the previous clip's tail directly from its latent, avoiding a pixel decode and re-encode at each join. Pinned audio sits on the new clip's own timeline and ends at the join, so sound continues instead of restarting. Includes Save/Load Latent, Trim, Chain and a seam probe script, plus experimental drift-reduction nodes.
+
+- **+** Pinned frames are sliced from the latent, so no decode/re-encode color drift at joins
+- **+** Pinned audio window ends at the join, continuing the track instead of restarting it
+- **+** Refuses to run if ComfyUI layout checks fail, rather than producing a bad render
+- **+** tests/seam_probe.py measures join quality and audio lag in milliseconds
+- **−** Audio gets duller and more muffled down a long chain; some treble loss at every length
+- **−** Requires ComfyUI 0.34.0 or newer; older versions need pack version 0.3.1
+- **−** Resolution cannot change mid-chain when using the latent path
+- **−** Chain node only works if Load, Save and Chain share one canvas group
+
+<sub>Needs ComfyUI 0.34.0+, MiniMax H3 nodes in ComfyUI · Models: MiniMax H3 · [Repo](https://github.com/nikodemon80/comfyui-h3-motion-context) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/comfyui-h3-motion-context/)</sub>
 
 <a name="diffsynth-studio"></a>
 ### #&#8288;60 [diffsynth-studio](https://github.com/modelscope/diffsynth-studio) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: widely used (84) · Freshness: active (81) · Maintenance: patchy (41) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 14k · Apache-2.0 · Dec 2026</sub>
@@ -1108,60 +1108,8 @@ Wunjo Make v3 is a C++/Qt 6 nonlinear video editor forked from Kdenlive, using M
 
 <sub>GPU optional · Needs Qt 6, KDE Frameworks 6, MLT, FFmpeg, Flatpak (Linux build), Python (plugins, MCP server) · Models: Qwen 3.5 (local plugin), Whisper, SAM, LivePortrait · [Repo](https://github.com/wladradchenko/wunjo.wladradchenko.ru) · [📖 Docs ↗](https://docs.wunjo.online) · [🌐 Site ↗](https://wunjo.online) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/wunjo-wladradchenko-ru/)</sub>
 
-<a name="manga-image-translator"></a>
-### #&#8288;63 [manga-image-translator](https://github.com/zyddnys/manga-image-translator) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: popular (78) · Freshness: recent (70) · Maintenance: fair (54) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · GPL-3.0 · Dec 2026</sub>
-
-**In-place text translation for manga and other images.**
-
-Manga/Image Translator detects and reads text, removes it with inpainting, and typesets the translation in the original image. It focuses on Japanese and also supports Simplified and Traditional Chinese, English, and 20 other languages. Process files or folders through the batch CLI, web UI, or API.
-
-- **+** Runs on CPU with optional CUDA or Apple Metal acceleration.
-- **+** Supports offline translation with Sugoi for Japanese to English.
-- **+** Exports inpainted images and original references for manual typesetting.
-- **−** The Docker image is about 15 GB.
-- **−** Command-line machine translation post-editing is Linux-only.
-- **−** Pip installation requires Python 3.12 or later, Git, and a C++ compiler.
-
-<sub>GPU optional · Docker + Compose · Needs Python 3.12+ (pip install), Git (pip install), C++ compiler (pip install), PyTorch · Models: Sugoi, Sakura, lama_large, mc2 · port 8000 · [Repo](https://github.com/zyddnys/manga-image-translator) · [▶️ Demo ↗](https://touhou.ai/imgtrans/) · [📖 Docs ↗](https://cfbed.1314883.xyz/file/1741386061808_FastAPI%20-%20Swagger%20UI.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/manga-image-translator/)</sub>
-
-<a name="anr"></a>
-### #&#8288;64 [anr](https://github.com/apex-compute/anr) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 3.8k · no license · Dec 2026</sub>
-
-**Neural frame generation for games on NVIDIA, AMD and Intel GPUs.**
-
-Apex Neural Rendering (ANR) is a frame generation mod for games, installed through OptiScaler on Windows, Linux and Steam Deck (Proton). The repository also holds nr-record, which losslessly records a game's frame generation inputs. You can replay a recording through ANR FG or DLSS-G and compare the results in a viewer. Upscaling and ray reconstruction are not yet in beta, and the ANR source is not published.
-
-- **+** Supports GeForce RTX 20-50 and GTX 16, Radeon RX 5000-9000, Steam Deck and Intel Arc
-- **+** Scripted installers and uninstallers for Windows (install.cmd) and Linux/Proton (install.sh)
-- **+** nr-record replays the same game inputs through ANR FG and DLSS-G for side-by-side comparison
-- **+** nr-record source is in the repo, with Bazel build commands
-- **−** ANR FG source code is listed as coming soon; only binaries and nr-record are available
-- **−** No license is declared in the repository
-- **−** Frame generation is beta; super resolution and ray reconstruction are not yet released
-- **−** Recordings are large: about 26 MB per frame at 3840x2160
-
-<sub>GPU required · Needs OptiScaler, ffmpeg, ffprobe, Bazel (to build), Proton (Linux) · [Repo](https://github.com/apex-compute/anr) · [🌐 Site ↗](https://apexcompute.com/neural-rendering) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/anr/)</sub>
-
-<a name="reelmimic"></a>
-### #&#8288;65 [reelmimic](https://github.com/edenfunf/reelmimic) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (28) · Freshness: active (100) · Maintenance: patchy (47) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · MIT · Dec 2026</sub>
-
-**Turns a reference video into a new 2D animated video in the same style.**
-
-ReelMimic analyzes a reference video (file, phone recording or YouTube link) for shot lengths, BPM, transitions, colors, framing and camera moves, then drafts a storyboard plan for approval. After approval, up to 6 Claude Code or Codex agents build the shots in parallel, and each shot is reviewed by a separate agent. It runs locally as a web app on port 4318 and renders 2D animation only.
-
-- **+** Separate reviewer agent checks each shot; fixes require before/after screenshots
-- **+** Plan, storyboard and style frames are shown for approval before rendering starts
-- **+** Seven 2D engines, and new styles are added as one Markdown file each
-- **+** Paused jobs after a usage limit can resume where they stopped
-- **−** A 30–60 second video takes about 1–3.5 hours after plan approval
-- **−** Consumes your Claude Code or Codex plan usage; no local model option
-- **−** 2D animation only; no live-action or real people
-- **−** Mostly tested on Windows; five of seven engines have had little real-world use
-
-<sub>no GPU · Needs Node.js 22.18+, Python 3.10+, FFmpeg, Chrome, Claude Code or Codex CLI · Models: Claude Code, Codex CLI · port 4318 · [Repo](https://github.com/edenfunf/reelmimic) · [📖 Docs ↗](https://github.com/edenfunf/reelmimic/blob/main/docs/ARCHITECTURE.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/reelmimic/)</sub>
-
 <a name="hunyuanvideo"></a>
-### #&#8288;66 [hunyuanvideo](https://github.com/tencent-hunyuan/hunyuanvideo) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: weak (19) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · custom license · Oct 2026</sub>
+### #&#8288;63 [hunyuanvideo](https://github.com/tencent-hunyuan/hunyuanvideo) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: widely used (82) · Freshness: active (100) · Maintenance: weak (20) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · custom license · Oct 2026</sub>
 
 **Text-to-video diffusion model with PyTorch inference code and weights.**
 
@@ -1178,26 +1126,42 @@ Tencent's 13B-parameter text-to-video model, released with PyTorch model definit
 
 <sub>GPU required · Needs PyTorch 2.7.1, CUDA 11.8 or 12.6, flash-attention 2.8.3, xfuser 0.4.0, conda · Models: HunyuanVideo T2V (13B), FP8 weights, Diffusers, HunyuanVideo-PromptRewrite · [Repo](https://github.com/tencent-hunyuan/hunyuanvideo) · [📖 Docs ↗](https://huggingface.co/docs/diffusers/main/api/pipelines/hunyuan_video) · [🌐 Site ↗](https://aivideo.hunyuan.tencent.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/hunyuanvideo/)</sub>
 
-<a name="viseron"></a>
-### #&#8288;67 [viseron](https://github.com/roflcoopter/viseron) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: patchy (47) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · MIT · Dec 2026</sub>
+<a name="manga-image-translator"></a>
+### #&#8288;64 [manga-image-translator](https://github.com/zyddnys/manga-image-translator) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: popular (78) · Freshness: recent (70) · Maintenance: fair (54) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · GPL-3.0 · Dec 2026</sub>
 
-**Local-only NVR with object, motion and face detection for IP cameras.**
+**In-place text translation for manga and other images.**
 
-Viseron is a self-hosted network video recorder with computer vision features: object detection, motion detection and face recognition. It is configured through a built-in web interface, and its functionality is split into components listed in a Component Explorer. The README states it runs locally only and is started as a Docker container.
+Manga/Image Translator detects and reads text, removes it with inpainting, and typesets the translation in the original image. It focuses on Japanese and also supports Simplified and Traditional Chinese, English, and 20 other languages. Process files or folders through the batch CLI, web UI, or API.
 
-- **+** Runs locally only, so camera footage stays on your own host
-- **+** Configuration file is editable from the built-in web interface
-- **+** Modular components, with a searchable Component Explorer in the docs
-- **+** MIT licensed Python project with an active Discord community
-- **−** README gives no hardware, RAM or GPU guidance
-- **−** README lists no supported detection models or camera protocols
-- **−** Configuration is component-based and has a learning curve
-- **−** Support is mainly handled through Discord rather than documented guides
+- **+** Runs on CPU with optional CUDA or Apple Metal acceleration.
+- **+** Supports offline translation with Sugoi for Japanese to English.
+- **+** Exports inpainted images and original references for manual typesetting.
+- **−** The Docker image is about 15 GB.
+- **−** Command-line machine translation post-editing is Linux-only.
+- **−** Pip installation requires Python 3.12 or later, Git, and a C++ compiler.
 
-<sub>Docker · Needs Docker · [Repo](https://github.com/roflcoopter/viseron) · [📖 Docs ↗](https://viseron.netlify.app) · [🌐 Site ↗](https://viseron.netlify.app) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/viseron/)</sub>
+<sub>GPU optional · Docker + Compose · Needs Python 3.12+ (pip install), Git (pip install), C++ compiler (pip install), PyTorch · Models: Sugoi, Sakura, lama_large, mc2 · port 8000 · [Repo](https://github.com/zyddnys/manga-image-translator) · [▶️ Demo ↗](https://touhou.ai/imgtrans/) · [📖 Docs ↗](https://cfbed.1314883.xyz/file/1741386061808_FastAPI%20-%20Swagger%20UI.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/manga-image-translator/)</sub>
+
+<a name="anr"></a>
+### #&#8288;65 [anr](https://github.com/apex-compute/anr) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 3.8k · no license · Dec 2026</sub>
+
+**Neural frame generation for games on NVIDIA, AMD and Intel GPUs.**
+
+Apex Neural Rendering (ANR) is a frame generation mod for games, installed through OptiScaler on Windows, Linux and Steam Deck (Proton). The repository also holds nr-record, which losslessly records a game's frame generation inputs. You can replay a recording through ANR FG or DLSS-G and compare the results in a viewer. Upscaling and ray reconstruction are not yet in beta, and the ANR source is not published.
+
+- **+** Supports GeForce RTX 20-50 and GTX 16, Radeon RX 5000-9000, Steam Deck and Intel Arc
+- **+** Scripted installers and uninstallers for Windows (install.cmd) and Linux/Proton (install.sh)
+- **+** nr-record replays the same game inputs through ANR FG and DLSS-G for side-by-side comparison
+- **+** nr-record source is in the repo, with Bazel build commands
+- **−** ANR FG source code is listed as coming soon; only binaries and nr-record are available
+- **−** No license is declared in the repository
+- **−** Frame generation is beta; super resolution and ray reconstruction are not yet released
+- **−** Recordings are large: about 26 MB per frame at 3840x2160
+
+<sub>GPU required · Needs OptiScaler, ffmpeg, ffprobe, Bazel (to build), Proton (Linux) · [Repo](https://github.com/apex-compute/anr) · [🌐 Site ↗](https://apexcompute.com/neural-rendering) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/anr/)</sub>
 
 <a name="cinecode"></a>
-### #&#8288;68 [cinecode](https://github.com/sarpstar/cinecode) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: popular (50) · Freshness: active (100) · Maintenance: patchy (41) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · MIT · Dec 2026</sub>
+### #&#8288;66 [cinecode](https://github.com/sarpstar/cinecode) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: patchy (41) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · MIT · Dec 2026</sub>
 
 **Claude Code skill that makes finished MP4 films from code.**
 
@@ -1213,6 +1177,42 @@ cinecode is a skill kit for Claude Code or Cursor. The coding agent writes the s
 - **−** Main README is in Turkish; English, Chinese and Japanese versions are separate files
 
 <sub>GPU required · Needs Claude Code or Cursor, Node.js 22+, Python 3.9+, ffmpeg, Google Chrome, Chromium or Edge, Gemini API key (optional), ElevenLabs (optional), Whisper (optional, footage editing) · Models: Claude Code, Cursor, Gemini TTS, ElevenLabs, EMA Lightning · [Repo](https://github.com/sarpstar/cinecode) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/cinecode/)</sub>
+
+<a name="reelmimic"></a>
+### #&#8288;67 [reelmimic](https://github.com/edenfunf/reelmimic) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (28) · Freshness: active (100) · Maintenance: patchy (47) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · MIT · Dec 2026</sub>
+
+**Turns a reference video into a new 2D animated video in the same style.**
+
+ReelMimic analyzes a reference video (file, phone recording or YouTube link) for shot lengths, BPM, transitions, colors, framing and camera moves, then drafts a storyboard plan for approval. After approval, up to 6 Claude Code or Codex agents build the shots in parallel, and each shot is reviewed by a separate agent. It runs locally as a web app on port 4318 and renders 2D animation only.
+
+- **+** Separate reviewer agent checks each shot; fixes require before/after screenshots
+- **+** Plan, storyboard and style frames are shown for approval before rendering starts
+- **+** Seven 2D engines, and new styles are added as one Markdown file each
+- **+** Paused jobs after a usage limit can resume where they stopped
+- **−** A 30–60 second video takes about 1–3.5 hours after plan approval
+- **−** Consumes your Claude Code or Codex plan usage; no local model option
+- **−** 2D animation only; no live-action or real people
+- **−** Mostly tested on Windows; five of seven engines have had little real-world use
+
+<sub>no GPU · Needs Node.js 22.18+, Python 3.10+, FFmpeg, Chrome, Claude Code or Codex CLI · Models: Claude Code, Codex CLI · port 4318 · [Repo](https://github.com/edenfunf/reelmimic) · [📖 Docs ↗](https://github.com/edenfunf/reelmimic/blob/main/docs/ARCHITECTURE.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/reelmimic/)</sub>
+
+<a name="viseron"></a>
+### #&#8288;68 [viseron](https://github.com/roflcoopter/viseron) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: patchy (47) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.8k · MIT · Dec 2026</sub>
+
+**Local-only NVR with object, motion and face detection for IP cameras.**
+
+Viseron is a self-hosted network video recorder with computer vision features: object detection, motion detection and face recognition. It is configured through a built-in web interface, and its functionality is split into components listed in a Component Explorer. The README states it runs locally only and is started as a Docker container.
+
+- **+** Runs locally only, so camera footage stays on your own host
+- **+** Configuration file is editable from the built-in web interface
+- **+** Modular components, with a searchable Component Explorer in the docs
+- **+** MIT licensed Python project with an active Discord community
+- **−** README gives no hardware, RAM or GPU guidance
+- **−** README lists no supported detection models or camera protocols
+- **−** Configuration is component-based and has a learning curve
+- **−** Support is mainly handled through Discord rather than documented guides
+
+<sub>Docker · Needs Docker · [Repo](https://github.com/roflcoopter/viseron) · [📖 Docs ↗](https://viseron.netlify.app) · [🌐 Site ↗](https://viseron.netlify.app) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/viseron/)</sub>
 
 <a name="qualityscaler"></a>
 ### #&#8288;69 [qualityscaler](https://github.com/djdefrag/qualityscaler) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: known (47) · Freshness: active (100) · Maintenance: fair (51) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · MIT · Dec 2026</sub>
@@ -2090,7 +2090,7 @@ Gradio front end (forked from AI-Toolkit) over Kohya sd-scripts that trains FLUX
 <sub>GPU required · Docker + Compose · Needs kohya-ss/sd-scripts (sd3 branch) · Models: Flux1-dev, Flux1-dev2pro, Flux1-schnell, custom bases via models.yaml · port 7860 · [Repo](https://github.com/cocktailpeanut/fluxgym) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/fluxgym/)</sub>
 
 <a name="video2x"></a>
-### #&#8288;118 [video2x](https://github.com/k4yt3x/video2x) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: widely used (91) · Freshness: quiet (17) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 23k · AGPL-3.0 · Mar 2026</sub>
+### #&#8288;118 [video2x](https://github.com/k4yt3x/video2x) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: widely used (91) · Freshness: quiet (17) · Maintenance: weak (9) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 23k · AGPL-3.0 · Mar 2026</sub>
 
 **Video upscaler and frame interpolator using Real-ESRGAN, Real-CUGAN, RIFE and Anime4K.**
 
@@ -2663,7 +2663,7 @@ ComfyUI custom nodes that run the image-to-image diffusion process on large imag
 <sub>Needs ComfyUI · Models: Stable Diffusion image-to-image models · [Repo](https://github.com/ssitu/comfyui_ultimatesdupscale) · [📖 Docs ↗](https://github.com/Coyote-A/ultimate-upscale-for-automatic1111/wiki/FAQ#parameters-descriptions) · [🌐 Site ↗](https://registry.comfy.org/nodes/comfyui_ultimatesdupscale) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/comfyui-ultimatesdupscale/)</sub>
 
 <a name="vrt"></a>
-### #&#8288;150 [vrt](https://github.com/jingyunliang/vrt) <sub>score [24](../README.md#-how-we-rank "Score 24/100. Adoption: niche (17) · Freshness: recent (64) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · custom license · Sep 2026</sub>
+### #&#8288;150 [vrt](https://github.com/jingyunliang/vrt) <sub>score [24](../README.md#-how-we-rank "Score 24/100. Adoption: niche (16) · Freshness: recent (64) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · custom license · Sep 2026</sub>
 
 **PyTorch transformer for video restoration and frame interpolation.**
 
@@ -2930,7 +2930,7 @@ MatAnyone (CVPR 2025) extracts alpha and foreground videos of a person from a vi
 <sub>Needs Conda, Python 3.8, FFmpeg (Gradio demo), SAM / SAM2 (demo masks) · Models: matanyone.pth (PyTorch), Hugging Face PeiqingYang/MatAnyone · [Repo](https://github.com/pq-yang/matanyone) · [▶️ Demo ↗](https://huggingface.co/spaces/PeiqingYang/MatAnyone) · [🌐 Site ↗](https://pq-yang.github.io/projects/MatAnyone/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/matanyone/)</sub>
 
 <a name="magictime"></a>
-### #&#8288;165 [magictime](https://github.com/pku-yuangroup/magictime) <sub>score [11](../README.md#-how-we-rank "Score 11/100. Adoption: niche (11) · Freshness: quiet (24) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · Apache-2.0 · Mar 2026</sub>
+### #&#8288;165 [magictime](https://github.com/pku-yuangroup/magictime) <sub>score [10](../README.md#-how-we-rank "Score 10/100. Adoption: niche (11) · Freshness: quiet (24) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · Apache-2.0 · Mar 2026</sub>
 
 **Text-to-video model that generates time-lapse clips of growth, baking and melting.**
 
