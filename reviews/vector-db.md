@@ -451,8 +451,26 @@ Attu is a management console for Milvus vector databases. One instance connects 
 
 <sub>no GPU · Needs Milvus 2.6.0+ or 3.x, or Zilliz Cloud, SQLite (bundled), Node.js 24.x (standalone server package) · Models: OpenAI, Anthropic Claude, DeepSeek, Google Gemini, OpenRouter · port 3000 · [Repo](https://github.com/zilliztech/attu) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/attu/)</sub>
 
+<a name="pgvectorscale"></a>
+### #&#8288;26 [pgvectorscale](https://github.com/timescale/pgvectorscale) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: known (37) · Freshness: active (100) · Maintenance: weak (28) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · PostgreSQL · Dec 2026</sub>
+
+**PostgreSQL extension adding a StreamingDiskANN vector index on top of pgvector.**
+
+pgvectorscale is a Rust extension (built with PGRX) that adds a StreamingDiskANN index type to PostgreSQL, alongside pgvector. It compresses vectors with Statistical Binary Quantization and supports label-based filtered search via the `&&` overlap operator on `smallint[]` columns. The authors report 28x lower p95 latency and 16x higher throughput than Pinecone s1 on 50M 768-dimension embeddings at 99% recall.
+
+- **+** Runs inside PostgreSQL, so vectors sit next to relational data and use SQL
+- **+** Label-filtered search is handled inside the diskann index, not by post-filtering
+- **+** SBQ compression is the default storage layout, with a `plain` uncompressed option
+- **+** Supports parallel index builds and query-time `diskann.query_rescore` tuning
+- **−** Index builds can be memory-heavy; default maintenance_work_mem of 64MB is too low for large sets
+- **−** Parallel builds do not work with label-based filtering yet
+- **−** Results are relaxed-ordered; strict ordering needs a materialized CTE workaround
+- **−** Cannot be built on Intel macOS; inner product indexes are incompatible with plain storage
+
+<sub>no GPU · Needs PostgreSQL, pgvector, Rust toolchain (source build) · [Repo](https://github.com/timescale/pgvectorscale) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pgvectorscale/)</sub>
+
 <a name="vectordbbench"></a>
-### #&#8288;26 [vectordbbench](https://github.com/zilliztech/vectordbbench) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: niche (6) · Freshness: active (100) · Maintenance: fair (62) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Dec 2026</sub>
+### #&#8288;27 [vectordbbench](https://github.com/zilliztech/vectordbbench) <sub>score [50](../README.md#-how-we-rank "Score 50/100. Adoption: niche (6) · Freshness: active (100) · Maintenance: fair (62) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Dec 2026</sub>
 
 **Benchmark tool for comparing vector databases on insert, search and full-text workloads.**
 
@@ -470,7 +488,7 @@ VectorDBBench (VDBBench) runs repeatable insertion, vector search, filtered sear
 <sub>no GPU · Docker · Needs Python >= 3.11, Target vector database to benchmark · [Repo](https://github.com/zilliztech/vectordbbench) · [🌐 Site ↗](https://zilliz.com/vdbbench-leaderboard) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/vectordbbench/)</sub>
 
 <a name="sptag"></a>
-### #&#8288;27 [sptag](https://github.com/microsoft/sptag) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: popular (54) · Freshness: active (99) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.0k · MIT · Sep 2026</sub>
+### #&#8288;28 [sptag](https://github.com/microsoft/sptag) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: popular (54) · Freshness: active (99) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.0k · MIT · Sep 2026</sub>
 
 **C++ library for approximate nearest neighbor search over large vector sets.**
 
@@ -486,24 +504,6 @@ SPTAG is a Microsoft Research and Bing library for approximate nearest neighbor 
 - **−** Library, not a standalone server; an online service needs the Python wrapper
 
 <sub>Docker · Needs swig >= 4.0.2, cmake >= 3.12.0, boost >= 1.67.0, SPDK (optional), RocksDB (optional) · [Repo](https://github.com/microsoft/sptag) · [📖 Docs ↗](https://github.com/microsoft/SPTAG/blob/master/docs/GettingStart.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/sptag/)</sub>
-
-<a name="pgvectorscale"></a>
-### #&#8288;28 [pgvectorscale](https://github.com/timescale/pgvectorscale) <sub>score [49](../README.md#-how-we-rank "Score 49/100. Adoption: known (37) · Freshness: active (100) · Maintenance: weak (27) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · PostgreSQL · Dec 2026</sub>
-
-**PostgreSQL extension adding a StreamingDiskANN vector index on top of pgvector.**
-
-pgvectorscale is a Rust extension (built with PGRX) that adds a StreamingDiskANN index type to PostgreSQL, alongside pgvector. It compresses vectors with Statistical Binary Quantization and supports label-based filtered search via the `&&` overlap operator on `smallint[]` columns. The authors report 28x lower p95 latency and 16x higher throughput than Pinecone s1 on 50M 768-dimension embeddings at 99% recall.
-
-- **+** Runs inside PostgreSQL, so vectors sit next to relational data and use SQL
-- **+** Label-filtered search is handled inside the diskann index, not by post-filtering
-- **+** SBQ compression is the default storage layout, with a `plain` uncompressed option
-- **+** Supports parallel index builds and query-time `diskann.query_rescore` tuning
-- **−** Index builds can be memory-heavy; default maintenance_work_mem of 64MB is too low for large sets
-- **−** Parallel builds do not work with label-based filtering yet
-- **−** Results are relaxed-ordered; strict ordering needs a materialized CTE workaround
-- **−** Cannot be built on Intel macOS; inner product indexes are incompatible with plain storage
-
-<sub>no GPU · Needs PostgreSQL, pgvector, Rust toolchain (source build) · [Repo](https://github.com/timescale/pgvectorscale) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pgvectorscale/)</sub>
 
 <a name="hnswlib"></a>
 ### #&#8288;29 [hnswlib](https://github.com/nmslib/hnswlib) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: popular (57) · Freshness: active (87) · Maintenance: weak (4) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.4k · Apache-2.0 · Sep 2026</sub>
