@@ -5,7 +5,7 @@ Web front-ends for local or API models, usually with user accounts, chat history
 <sub>🌐 Also on the web: [Chat UIs on archestack.com](https://archestack.com/best-of-ai/chat-ui/), each project on its own page.</sub>
 
 <a name="onyx"></a>
-### 🥇 [Onyx](https://github.com/onyx-dot-app/onyx) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: healthy (85) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 34k · custom license · Dec 2026</sub>
+### 🥇 [Onyx](https://github.com/onyx-dot-app/onyx) <sub>score [90](../README.md#-how-we-rank "Score 90/100. Adoption: widely used (88) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 34k · custom license · Jan 2027</sub>
 
 **Team knowledge search and chat that indexes 50+ connected apps with permissions.**
 
@@ -77,7 +77,7 @@ assistant-ui is a TypeScript/React library that provides composable chat primiti
 <sub>no GPU · Needs Node.js, React, Vercel AI SDK (default runtime), Assistant Cloud (optional) · Models: OpenAI, Anthropic, Google Gemini, Mistral, Perplexity · [Repo](https://github.com/assistant-ui/assistant-ui) · [📖 Docs ↗](https://www.assistant-ui.com/docs) · [🌐 Site ↗](https://www.assistant-ui.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/assistant-ui/)</sub>
 
 <a name="lobehub"></a>
-### #&#8288;5 [LobeHub](https://github.com/lobehub/lobehub) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 87k · custom license · Dec 2026</sub>
+### #&#8288;5 [LobeHub](https://github.com/lobehub/lobehub) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (96) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 87k · custom license · Jan 2027</sub>
 
 **Multi-agent chat workspace connected to team IM apps and 40+ model providers.**
 
@@ -95,7 +95,7 @@ LobeHub is a TypeScript (Next.js plus Vite SPA) web app for running agents and a
 <sub>no GPU · Docker + Compose · Needs PostgreSQL, Redis, RustFS, SearXNG · Models: 40+ providers, local models · port 3210 · [Repo](https://github.com/lobehub/lobehub) · [📖 Docs ↗](https://lobehub.com/docs/usage/start) · [🌐 Site ↗](https://lobehub.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/lobehub/)</sub>
 
 <a name="anything-llm"></a>
-### #&#8288;6 [AnythingLLM](https://github.com/mintplex-labs/anything-llm) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 70k · MIT · Dec 2026</sub>
+### #&#8288;6 [AnythingLLM](https://github.com/mintplex-labs/anything-llm) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (93) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 70k · MIT · Jan 2027</sub>
 
 **Chat-with-your-documents app with agents, workspaces and multi-user support.**
 
@@ -148,8 +148,26 @@ Big-AGI Open is a TypeScript web chat client for many LLM providers (README clai
 
 <sub>no GPU · Docker + Compose · Needs LLM provider API keys or a local model server · Models: OpenAI, Anthropic, Google Gemini, Ollama, LM Studio · [Repo](https://github.com/enricoros/big-agi) · [▶️ Demo ↗](https://big-agi.com) · [📖 Docs ↗](https://github.com/enricoros/big-AGI/blob/main/docs/README.md) · [🌐 Site ↗](https://big-agi.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/big-agi/)</sub>
 
+<a name="odysseus"></a>
+### #&#8288;9 [odysseus](https://github.com/odysseus-dev/odysseus) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: fair (66) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 97k · AGPL-3.0 · Jan 2027</sub>
+
+**Self-hosted workspace for chat, agents, email, documents and calendar.**
+
+Odysseus is a self-hosted web workspace that combines chat with local or API models, tool-using agents, deep research, a document editor, an IMAP/SMTP email client and a CalDAV-synced calendar. Agents can use MCP, files, shell, skills and memory. It runs through Docker Compose on port 7011 and prints the first admin password to the container logs.
+
+- **+** Covers chat, agents, email, documents, notes, tasks and calendar in one app
+- **+** Agents support MCP, shell, files, skills and memory
+- **+** Includes blind side-by-side model comparison and a hardware-aware model cookbook
+- **+** Official multi-arch image with immutable version-plus-SHA tags for pinning
+- **−** Agents have shell and local tool access, so auth must stay enabled
+- **−** AGPL-3.0 license limits closed-source network deployments
+- **−** No tagged releases; default dev branch gets the newest changes first
+- **−** README gives no RAM or GPU requirements
+
+<sub>GPU optional · Docker + Compose · Needs Docker, Docker Compose · Models: local models, API models, MCP · port 7011 · [Repo](https://github.com/odysseus-dev/odysseus) · [▶️ Demo ↗](https://odysseus-dev.github.io/odysseus/) · [📖 Docs ↗](https://github.com/odysseus-dev/odysseus/blob/dev/website/setup.md) · [🌐 Site ↗](https://odysseus-dev.github.io/odysseus/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/odysseus/)</sub>
+
 <a name="hermes-webui"></a>
-### #&#8288;9 [Hermes WebUI](https://github.com/nesquena/hermes-webui) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 20k · MIT · Dec 2026</sub>
+### #&#8288;10 [Hermes WebUI](https://github.com/nesquena/hermes-webui) <sub>score [82](../README.md#-how-we-rank "Score 82/100. Adoption: widely used (84) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 20k · MIT · Dec 2026</sub>
 
 **Browser UI for Hermes Agent with sessions, workspace file browser and profiles.**
 
@@ -166,26 +184,8 @@ Web front-end for Nous Research's Hermes Agent, written in Python with vanilla J
 
 <sub>Docker + Compose · Needs Hermes Agent, Python 3 · Models: OpenAI, Anthropic, Google, DeepSeek, Nous Portal · port 8787 · [Repo](https://github.com/nesquena/hermes-webui) · [📖 Docs ↗](https://github.com/nesquena/hermes-webui/blob/master/docs/onboarding.md) · [🌐 Site ↗](https://get-hermes.ai/setup/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/hermes-webui/)</sub>
 
-<a name="cherry-studio-app"></a>
-### #&#8288;10 [cherry-studio-app](https://github.com/cherryhq/cherry-studio-app) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: known (47) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.1k · AGPL-3.0 · Dec 2026</sub>
-
-**Mobile AI chat and agent app for iOS and Android.**
-
-Cherry Studio Mobile is an Expo and React Native app for iOS and Android that connects to multiple AI providers for chat, with streaming Markdown and image or text attachments. It supports agents with their own instructions, default models and tools, extended through plugins and MCP servers, and includes image generation. It can pair with Cherry Studio Desktop to import provider configurations and models. The README marks it as in development.
-
-- **+** Native iOS and Android app with system share sheet and light/dark themes
-- **+** Agents with per-agent instructions, default models and tools, plus approval for tool actions
-- **+** Supports plugins and MCP servers for extending agents
-- **+** Imports provider configs and models from Cherry Studio Desktop
-- **−** README marks status as in development
-- **−** Needs a custom development client to build; not runnable in Expo Go
-- **−** Pairing with Desktop excludes conversation history and remote agent control
-- **−** AGPL-3.0 license imposes network copyleft obligations
-
-<sub>no GPU · Needs Node.js 24, pnpm 12.2.1, Expo development client, AI provider account or API key · Models: Multiple AI providers via API, Image generation models, MCP servers · [Repo](https://github.com/cherryhq/cherry-studio-app) · [📖 Docs ↗](https://github.com/CherryHQ/cherry-studio-app/blob/main/docs/README.md) · [🌐 Site ↗](https://cherry-ai.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/cherry-studio-app/)</sub>
-
 <a name="ekko-studio"></a>
-### #&#8288;11 [ekko-studio](https://github.com/ekkolearnai/ekko-studio) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: healthy (80) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · MIT · Dec 2026</sub>
+### #&#8288;11 [ekko-studio](https://github.com/ekkolearnai/ekko-studio) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: healthy (80) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · MIT · Jan 2027</sub>
 
 **Web and desktop console for Hermes and 14 coding-agent CLIs.**
 
@@ -202,23 +202,23 @@ Ekko Studio (formerly Hermes Web UI) is an Electron desktop app and self-hosted 
 
 <sub>no GPU · Docker + Compose · Needs Hermes Agent (bundled in desktop and Docker; discovered for npm installs), Node.js/npm, Coding-agent CLIs (optional) · Models: OpenAI-compatible providers, OAuth: OpenAI Codex, Nous Portal, xAI, Claude, GitHub Copilot, Models depend on selected agent runtime · [Repo](https://github.com/ekkolearnai/ekko-studio) · [📖 Docs ↗](https://ekkostudio.xyz/#/docs/getting-started) · [🌐 Site ↗](https://ekkostudio.xyz) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ekko-studio/)</sub>
 
-<a name="odysseus"></a>
-### #&#8288;12 [odysseus](https://github.com/odysseus-dev/odysseus) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: patchy (49) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 97k · AGPL-3.0 · Dec 2026</sub>
+<a name="cherry-studio-app"></a>
+### #&#8288;12 [cherry-studio-app](https://github.com/cherryhq/cherry-studio-app) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: known (47) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.1k · AGPL-3.0 · Dec 2026</sub>
 
-**Self-hosted workspace for chat, agents, email, documents and calendar.**
+**Mobile AI chat and agent app for iOS and Android.**
 
-Odysseus is a self-hosted web workspace that combines chat with local or API models, tool-using agents, deep research, a document editor, an IMAP/SMTP email client and a CalDAV-synced calendar. Agents can use MCP, files, shell, skills and memory. It runs through Docker Compose on port 7011 and prints the first admin password to the container logs.
+Cherry Studio Mobile is an Expo and React Native app for iOS and Android that connects to multiple AI providers for chat, with streaming Markdown and image or text attachments. It supports agents with their own instructions, default models and tools, extended through plugins and MCP servers, and includes image generation. It can pair with Cherry Studio Desktop to import provider configurations and models. The README marks it as in development.
 
-- **+** Covers chat, agents, email, documents, notes, tasks and calendar in one app
-- **+** Agents support MCP, shell, files, skills and memory
-- **+** Includes blind side-by-side model comparison and a hardware-aware model cookbook
-- **+** Official multi-arch image with immutable version-plus-SHA tags for pinning
-- **−** Agents have shell and local tool access, so auth must stay enabled
-- **−** AGPL-3.0 license limits closed-source network deployments
-- **−** No tagged releases; default dev branch gets the newest changes first
-- **−** README gives no RAM or GPU requirements
+- **+** Native iOS and Android app with system share sheet and light/dark themes
+- **+** Agents with per-agent instructions, default models and tools, plus approval for tool actions
+- **+** Supports plugins and MCP servers for extending agents
+- **+** Imports provider configs and models from Cherry Studio Desktop
+- **−** README marks status as in development
+- **−** Needs a custom development client to build; not runnable in Expo Go
+- **−** Pairing with Desktop excludes conversation history and remote agent control
+- **−** AGPL-3.0 license imposes network copyleft obligations
 
-<sub>GPU optional · Docker + Compose · Needs Docker, Docker Compose · Models: local models, API models, MCP · port 7011 · [Repo](https://github.com/odysseus-dev/odysseus) · [▶️ Demo ↗](https://odysseus-dev.github.io/odysseus/) · [📖 Docs ↗](https://github.com/odysseus-dev/odysseus/blob/dev/website/setup.md) · [🌐 Site ↗](https://odysseus-dev.github.io/odysseus/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/odysseus/)</sub>
+<sub>no GPU · Needs Node.js 24, pnpm 12.2.1, Expo development client, AI provider account or API key · Models: Multiple AI providers via API, Image generation models, MCP servers · [Repo](https://github.com/cherryhq/cherry-studio-app) · [📖 Docs ↗](https://github.com/CherryHQ/cherry-studio-app/blob/main/docs/README.md) · [🌐 Site ↗](https://cherry-ai.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/cherry-studio-app/)</sub>
 
 <a name="page-assist"></a>
 ### #&#8288;13 [page-assist](https://github.com/n4ze3m/page-assist) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.4k · MIT · Dec 2026</sub>
@@ -310,7 +310,7 @@ Synaplan is a Symfony and Vue application for chat over your own documents, with
 <sub>RAM ≥ 8 GB · GPU optional · Compose · Needs Docker Compose v2, MariaDB VECTOR or Qdrant, Redis, Ollama (optional) · Models: Ollama, OpenAI, Anthropic, Google, Mistral · port 5173 · [Repo](https://github.com/metadist/synaplan) · [▶️ Demo ↗](https://web.synaplan.com/) · [📖 Docs ↗](https://docs.synaplan.com/) · [🌐 Site ↗](https://www.synaplan.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/synaplan/)</sub>
 
 <a name="risuai"></a>
-### #&#8288;18 [risuai](https://github.com/kwaroran/risuai) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: healthy (86) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · GPL-3.0 · Dec 2026</sub>
+### #&#8288;18 [risuai](https://github.com/kwaroran/risuai) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (29) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · GPL-3.0 · Dec 2026</sub>
 
 **Roleplay-oriented chat client for many LLM APIs, with lorebooks and regex scripts.**
 
@@ -328,7 +328,7 @@ Risuai is a Svelte and Tauri chat application for character-based conversations,
 <sub>no GPU · Docker + Compose · Needs LLM API or backend (OpenAI, Claude, Gemini, Ooba, etc.) · Models: OpenAI, Claude, Gemini, DeepInfra, Ooba · port 6001 · [Repo](https://github.com/kwaroran/risuai) · [▶️ Demo ↗](https://risuai.net) · [📖 Docs ↗](https://github.com/kwaroran/Risuai/wiki) · [🌐 Site ↗](https://risuai.net) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/risuai/)</sub>
 
 <a name="huggingface-chat-ui"></a>
-### #&#8288;19 [HuggingChat UI](https://github.com/huggingface/chat-ui) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: popular (74) · Freshness: active (96) · Maintenance: patchy (37) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;19 [HuggingChat UI](https://github.com/huggingface/chat-ui) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: popular (74) · Freshness: active (95) · Maintenance: patchy (37) · Agent-ready: partly (55) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · Apache-2.0 · Dec 2026</sub>
 
 **SvelteKit chat front-end for OpenAI-compatible APIs, the code behind HuggingChat.**
 
@@ -507,23 +507,8 @@ Bedrock Chat is a React and FastAPI chat application deployed to your AWS accoun
 
 <sub>no GPU · Needs AWS account, Amazon Bedrock, Amazon Cognito, DynamoDB, Lambda and API Gateway, CloudFront and S3, OpenSearch Serverless, Bedrock Knowledge Bases · Models: Claude, Amazon Nova, Mistral, DeepSeek R1, Meta Llama · [Repo](https://github.com/aws-samples/bedrock-chat) · [📖 Docs ↗](https://github.com/aws-samples/bedrock-chat/blob/v3/docs/ADMINISTRATOR.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/bedrock-chat/)</sub>
 
-<a name="chatgpt-web-midjourney-proxy"></a>
-### #&#8288;29 [chatgpt-web-midjourney-proxy](https://github.com/dooy/chatgpt-web-midjourney-proxy) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: patchy (35) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.8k · MIT · Nov 2026</sub>
-
-**Web chat with image, video, and music generation.**
-
-The web interface connects to OpenAI or a custom API endpoint for chat, with image uploads for vision models and support for OpenAI Realtime. It uses backend APIs for Midjourney image editing, Luma video generation from text or images, and Suno music generation with lyric and style controls.
-
-- **+** Accepts a custom API key, base URL, and model list.
-- **+** Midjourney controls include inpainting, 1.5× and 2× zoom, and 2× and 4× upscaling.
-- **+** Stores images locally in the browser with localForage.
-- **−** Midjourney features require a separate Midjourney proxy.
-- **−** Vercel deployments lack built-in password protection and Cloudflare R2 uploads.
-
-<sub>Docker + Compose · Needs OpenAI or custom API endpoint, Midjourney proxy for Midjourney features, Suno-API for Suno features, Luma-API for Luma features · Models: gpt-3.5-turbo, gpt-4o, gpt-4-vision-preview, GPTs, Whisper · port 6015 · [Repo](https://github.com/dooy/chatgpt-web-midjourney-proxy) · [▶️ Demo ↗](https://vercel.ddaiai.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/chatgpt-web-midjourney-proxy/)</sub>
-
 <a name="mirrai"></a>
-### #&#8288;30 [mirrai](https://github.com/ch1rpys/mirrai) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Dec 2026</sub>
+### #&#8288;29 [mirrai](https://github.com/ch1rpys/mirrai) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Dec 2026</sub>
 
 **Rebuilds a person's chat persona from uploaded logs, with a built-in goodbye flow.**
 
@@ -541,7 +526,7 @@ Mirrai takes uploaded chat logs and photos, runs a multi-stage distillation pipe
 <sub>GPU optional · Docker + Compose · Needs PostgreSQL 14+, Node.js 24+, pnpm, Python 3.9+ (optional), Redis (optional) · Models: OpenAI, Claude, DeepSeek, Kimi, Qwen (Tongyi) · port 3000 · [Repo](https://github.com/ch1rpys/mirrai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mirrai/)</sub>
 
 <a name="aidea"></a>
-### #&#8288;31 [aidea](https://github.com/mylxsw/aidea) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: popular (63) · Freshness: recent (70) · Maintenance: patchy (33) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.9k · MIT · Dec 2026</sub>
+### #&#8288;30 [aidea](https://github.com/mylxsw/aidea) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: popular (63) · Freshness: recent (70) · Maintenance: patchy (33) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.9k · MIT · Dec 2026</sub>
 
 **Flutter client for chatting with LLMs and generating images.**
 
@@ -556,6 +541,21 @@ AIdea is a Flutter app for mobile, macOS and Windows that gives one interface to
 - **−** README says Flutter builds often fail as versions change
 
 <sub>Docker · Needs aidea-server (Go backend) · [Repo](https://github.com/mylxsw/aidea) · [📖 Docs ↗](https://github.com/mylxsw/aidea-server/blob/main/docs/deploy.md) · [🌐 Site ↗](https://aidea.aicode.cc) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/aidea/)</sub>
+
+<a name="chatgpt-web-midjourney-proxy"></a>
+### #&#8288;31 [chatgpt-web-midjourney-proxy](https://github.com/dooy/chatgpt-web-midjourney-proxy) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: popular (62) · Freshness: active (100) · Maintenance: weak (23) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.8k · MIT · Nov 2026</sub>
+
+**Web chat with image, video, and music generation.**
+
+The web interface connects to OpenAI or a custom API endpoint for chat, with image uploads for vision models and support for OpenAI Realtime. It uses backend APIs for Midjourney image editing, Luma video generation from text or images, and Suno music generation with lyric and style controls.
+
+- **+** Accepts a custom API key, base URL, and model list.
+- **+** Midjourney controls include inpainting, 1.5× and 2× zoom, and 2× and 4× upscaling.
+- **+** Stores images locally in the browser with localForage.
+- **−** Midjourney features require a separate Midjourney proxy.
+- **−** Vercel deployments lack built-in password protection and Cloudflare R2 uploads.
+
+<sub>Docker + Compose · Needs OpenAI or custom API endpoint, Midjourney proxy for Midjourney features, Suno-API for Suno features, Luma-API for Luma features · Models: gpt-3.5-turbo, gpt-4o, gpt-4-vision-preview, GPTs, Whisper · port 6015 · [Repo](https://github.com/dooy/chatgpt-web-midjourney-proxy) · [▶️ Demo ↗](https://vercel.ddaiai.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/chatgpt-web-midjourney-proxy/)</sub>
 
 <a name="chathub"></a>
 ### #&#8288;32 [chathub](https://github.com/chathub-dev/chathub) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 11k · GPL-3.0 · Oct 2026</sub>

@@ -23,7 +23,7 @@ Official collection of reference Model Context Protocol servers maintained by th
 <sub>no GPU · Needs Node.js (npx), uv or pip (Python servers), MCP client · [Repo](https://github.com/modelcontextprotocol/servers) · [📖 Docs ↗](https://modelcontextprotocol.io/introduction) · [🌐 Site ↗](https://modelcontextprotocol.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/servers/)</sub>
 
 <a name="ha-mcp"></a>
-### 🥈 [ha-mcp](https://github.com/homeassistant-ai/ha-mcp) <sub>score [93](../README.md#-how-we-rank "Score 93/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.7k · MIT · Dec 2026</sub>
+### 🥈 [ha-mcp](https://github.com/homeassistant-ai/ha-mcp) <sub>score [93](../README.md#-how-we-rank "Score 93/100. Adoption: widely used (83) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.7k · MIT · Dec 2026</sub>
 
 **MCP server that lets AI assistants configure and control Home Assistant.**
 
@@ -239,7 +239,7 @@ Holds the shared libraries, test frameworks and build pipelines for Microsoft's 
 <sub>no GPU · Docker · Needs Azure subscription, Microsoft Fabric · [Repo](https://github.com/microsoft/mcp) · [📖 Docs ↗](https://learn.microsoft.com/azure/developer/azure-mcp-server/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mcp/)</sub>
 
 <a name="inspector"></a>
-### #&#8288;14 [mcpjam/inspector](https://github.com/mcpjam/inspector) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · custom license · Dec 2026</sub>
+### #&#8288;14 [mcpjam/inspector](https://github.com/mcpjam/inspector) <sub>score [78](../README.md#-how-we-rank "Score 78/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · custom license · Jan 2027</sub>
 
 **Inspector and eval runner for testing MCP servers across clients and models.**
 
@@ -473,7 +473,7 @@ MaverickMCP exposes Yahoo Finance data (via yfinance) to MCP clients such as Cla
 <sub>no GPU · Docker + Compose · Needs Python 3.12+, uv, Yahoo Finance (yfinance), SQLite, Redis (optional), PostgreSQL (optional), Exa or SearXNG (optional, research) · Models: anthropic, openai, openrouter, openai_compatible · port 8003 · [Repo](https://github.com/wshobson/maverick-mcp) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/maverick-mcp/)</sub>
 
 <a name="mcpproxy-go"></a>
-### #&#8288;27 [mcpproxy-go](https://github.com/smart-mcp-proxy/mcpproxy-go) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (5) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 479 · MIT · Dec 2026</sub>
+### #&#8288;27 [mcpproxy-go](https://github.com/smart-mcp-proxy/mcpproxy-go) <sub>score [68](../README.md#-how-we-rank "Score 68/100. Adoption: niche (5) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 479 · MIT · Jan 2027</sub>
 
 **MCP proxy that federates many MCP servers behind one quarantined endpoint.**
 
@@ -545,7 +545,7 @@ Eight Markdown skills for Claude (seo-audit, keyword-research, rank-tracking, co
 <sub>no GPU · Needs Ryze MCP connector (connector.get-ryze.ai/mcp), Google Search Console, Google Analytics 4, Google Ads, DataForSEO (via Ryze), Claude Code or other MCP client · Models: Claude · [Repo](https://github.com/ryze-ai-adgent/open-seo-mcp-skills) · [📖 Docs ↗](https://www.get-ryze.ai/how-to-connect-claude-to-google-meta-ads-mcp) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/open-seo-mcp-skills/)</sub>
 
 <a name="biomcp"></a>
-### #&#8288;31 [biomcp](https://github.com/genomoncology/biomcp) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 720 · MIT · Dec 2026</sub>
+### #&#8288;31 [biomcp](https://github.com/genomoncology/biomcp) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (9) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 723 · MIT · Dec 2026</sub>
 
 **CLI and MCP server for querying biomedical databases like PubMed and ClinVar.**
 
@@ -635,7 +635,7 @@ Wenyan MCP exposes the Wenyan Markdown typesetting engine as MCP tools, so a cli
 <sub>no GPU · Docker · Needs Node.js, WeChat Official Account API credentials (WECHAT_APP_ID, WECHAT_APP_SECRET), Wenyan Server (optional, for remote mode) · [Repo](https://github.com/caol64/wenyan-mcp) · [📖 Docs ↗](https://yuzhi.tech/docs/wenyan/upload) · [🌐 Site ↗](https://wenyan.yuzhi.tech) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/wenyan-mcp/)</sub>
 
 <a name="brave-search-mcp-server"></a>
-### #&#8288;36 [brave-search-mcp-server](https://github.com/brave/brave-search-mcp-server) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: known (34) · Freshness: active (100) · Maintenance: fair (74) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Dec 2026</sub>
+### #&#8288;36 [brave-search-mcp-server](https://github.com/brave/brave-search-mcp-server) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: known (35) · Freshness: active (100) · Maintenance: fair (74) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Dec 2026</sub>
 
 **MCP server exposing Brave Search web, news, image, video and place search.**
 
@@ -688,8 +688,26 @@ yutu is a Go CLI that wraps the YouTube Data API with subcommands for videos, pl
 
 <sub>no GPU · Docker · Needs Google Cloud project with YouTube Data API v3, OAuth client credentials (client_secret.json), LLM API key (agent mode only) · Models: Google Gemini, OpenAI-compatible (OpenAI, DeepSeek, Ollama, vLLM), Anthropic · port 8216 · [Repo](https://github.com/eat-pray-ai/yutu) · [▶️ Demo ↗](https://asciinema.org/a/wXIHU4ciFBAKrHfaFNkMoIs12) · [🌐 Site ↗](https://yutu.ifor.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/yutu/)</sub>
 
+<a name="evm-mcp-server"></a>
+### #&#8288;39 [evm-mcp-server](https://github.com/mcpdotdirect/evm-mcp-server) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (0) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 380 · MIT · Dec 2026</sub>
+
+**MCP server for reading and writing to 60+ EVM chains, with ENS support.**
+
+TypeScript MCP server built on viem that lets agents query blocks, transactions, balances and contracts on 34 EVM mainnets and 26 testnets. It also sends native, ERC20, ERC721 and ERC1155 transfers, signs messages and EIP-712 data, and fetches ABIs through the Etherscan v2 API. It runs over stdio or HTTP with SSE, and accepts ENS names wherever an address is expected.
+
+- **+** Covers 60+ EVM networks behind one tool interface, with ENS names accepted for addresses
+- **+** Auto-fetches contract ABIs via Etherscan v2, so contract calls need no ABI up front
+- **+** Runs through npx in stdio mode or as an HTTP/SSE server
+- **+** Wallet can be set from a private key or a BIP-39 mnemonic with HD account index
+- **−** Private key or mnemonic sits in an environment variable for write and signing tools
+- **−** HTTP mode binds 0.0.0.0:3001, hardcoded in source, with no auth described
+- **−** README states 22 tools in one place and 25 in another
+- **−** Default chain and server host/port can only be changed by editing source files
+
+<sub>no GPU · Needs Bun 1.0+ or Node.js 20+, Etherscan API key (optional, for ABI fetching), EVM RPC endpoints · port 3001 · [Repo](https://github.com/mcpdotdirect/evm-mcp-server) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/evm-mcp-server/)</sub>
+
 <a name="cloudflare-mcp"></a>
-### #&#8288;39 [cloudflare/mcp](https://github.com/cloudflare/mcp) <sub>score [59](../README.md#-how-we-rank "Score 59/100. Adoption: niche (25) · Freshness: active (100) · Maintenance: patchy (46) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;40 [cloudflare/mcp](https://github.com/cloudflare/mcp) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (25) · Freshness: active (100) · Maintenance: patchy (46) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · Apache-2.0 · Dec 2026</sub>
 
 **MCP server exposing the full Cloudflare API through search and execute code tools.**
 
@@ -707,7 +725,7 @@ Hosted MCP server at mcp.cloudflare.com that covers the Cloudflare API (about 2,
 <sub>no GPU · Needs Cloudflare account, Cloudflare API token or OAuth, Cloudflare Dynamic Worker Loader · [Repo](https://github.com/cloudflare/mcp) · [📖 Docs ↗](https://developers.cloudflare.com/agents/api-reference/codemode/) · [🌐 Site ↗](https://blog.cloudflare.com/code-mode-mcp/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/cloudflare-mcp/)</sub>
 
 <a name="opentabs"></a>
-### #&#8288;40 [opentabs](https://github.com/opentabs-dev/opentabs) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (18) · Freshness: active (100) · Maintenance: patchy (48) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Dec 2026</sub>
+### #&#8288;41 [opentabs](https://github.com/opentabs-dev/opentabs) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (18) · Freshness: active (100) · Maintenance: patchy (48) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Dec 2026</sub>
 
 **MCP server that lets AI call web APIs through your logged-in Chrome session.**
 
@@ -724,26 +742,8 @@ OpenTabs pairs a local Node.js MCP server with a Chrome extension so an AI clien
 
 <sub>no GPU · Docker · Needs Node.js 22+, Chrome · Models: Any MCP client · [Repo](https://github.com/opentabs-dev/opentabs) · [📖 Docs ↗](https://opentabs.dev/docs) · [🌐 Site ↗](https://opentabs.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/opentabs/)</sub>
 
-<a name="evm-mcp-server"></a>
-### #&#8288;41 [evm-mcp-server](https://github.com/mcpdotdirect/evm-mcp-server) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: niche (0) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 380 · MIT · Dec 2026</sub>
-
-**MCP server for reading and writing to 60+ EVM chains, with ENS support.**
-
-TypeScript MCP server built on viem that lets agents query blocks, transactions, balances and contracts on 34 EVM mainnets and 26 testnets. It also sends native, ERC20, ERC721 and ERC1155 transfers, signs messages and EIP-712 data, and fetches ABIs through the Etherscan v2 API. It runs over stdio or HTTP with SSE, and accepts ENS names wherever an address is expected.
-
-- **+** Covers 60+ EVM networks behind one tool interface, with ENS names accepted for addresses
-- **+** Auto-fetches contract ABIs via Etherscan v2, so contract calls need no ABI up front
-- **+** Runs through npx in stdio mode or as an HTTP/SSE server
-- **+** Wallet can be set from a private key or a BIP-39 mnemonic with HD account index
-- **−** Private key or mnemonic sits in an environment variable for write and signing tools
-- **−** HTTP mode binds 0.0.0.0:3001, hardcoded in source, with no auth described
-- **−** README states 22 tools in one place and 25 in another
-- **−** Default chain and server host/port can only be changed by editing source files
-
-<sub>no GPU · Needs Bun 1.0+ or Node.js 20+, Etherscan API key (optional, for ABI fetching), EVM RPC endpoints · port 3001 · [Repo](https://github.com/mcpdotdirect/evm-mcp-server) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/evm-mcp-server/)</sub>
-
 <a name="aisafetyhot"></a>
-### #&#8288;42 [aisafetyhot](https://github.com/wuyoscar/aisafetyhot) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: known (45) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · custom license · Dec 2026</sub>
+### #&#8288;42 [aisafetyhot](https://github.com/wuyoscar/aisafetyhot) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: known (45) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · custom license · Jan 2027</sub>
 
 **AI safety news and paper tracker with a public read-only MCP endpoint.**
 
@@ -797,7 +797,7 @@ Python MCP server, built on FastMCP and Alpaca's OpenAPI specs, that lets client
 <sub>no GPU · Docker · Needs Alpaca Trading API keys, Python 3.10+, uv, MCP client · [Repo](https://github.com/alpacahq/alpaca-mcp-server) · [📖 Docs ↗](https://docs.alpaca.markets/docs/getting-started) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/alpaca-mcp-server/)</sub>
 
 <a name="jacobian"></a>
-### #&#8288;45 [jacobian](https://github.com/morluto/jacobian) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: niche (2) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 392 · MIT · Dec 2026</sub>
+### #&#8288;45 [jacobian](https://github.com/morluto/jacobian) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: niche (3) · Freshness: active (100) · Maintenance: fair (75) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 393 · MIT · Dec 2026</sub>
 
 **MCP server exposing typed math operations that agents can search and run.**
 
@@ -887,7 +887,7 @@ open-websearch scrapes results from engines such as Bing, DuckDuckGo, Brave, Exa
 <sub>no GPU · Docker + Compose · Needs Node.js, Playwright (optional) · port 3000 · [Repo](https://github.com/aas-ee/open-websearch) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/open-websearch/)</sub>
 
 <a name="mcp-server-mysql"></a>
-### #&#8288;50 [mcp-server-mysql](https://github.com/benborla/mcp-server-mysql) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: known (49) · Freshness: active (82) · Maintenance: weak (2) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · MIT · Jul 2026</sub>
+### #&#8288;50 [mcp-server-mysql](https://github.com/benborla/mcp-server-mysql) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: known (49) · Freshness: active (81) · Maintenance: weak (2) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · MIT · Jul 2026</sub>
 
 **MCP server that lets LLMs inspect and query MySQL databases.**
 
@@ -905,7 +905,7 @@ Exposes a MySQL database to MCP clients such as Claude Code and Claude Desktop t
 <sub>no GPU · Docker · Needs Node.js 20+, MySQL 5.7+ (8.0+ recommended) · Models: Claude Code, Claude Desktop, Any MCP client · [Repo](https://github.com/benborla/mcp-server-mysql) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mcp-server-mysql/)</sub>
 
 <a name="ros-mcp-server"></a>
-### #&#8288;51 [ros-mcp-server](https://github.com/robotmcp/ros-mcp-server) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: known (32) · Freshness: active (98) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · Apache-2.0 · Sep 2026</sub>
+### #&#8288;51 [ros-mcp-server](https://github.com/robotmcp/ros-mcp-server) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: known (32) · Freshness: active (97) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · Apache-2.0 · Sep 2026</sub>
 
 **MCP server that lets LLMs control and inspect ROS and ROS 2 robots.**
 
@@ -959,7 +959,7 @@ A TypeScript MCP server run over stdio via npx. Its get_transcript tool takes a 
 <sub>no GPU · Docker · Needs Node.js 18+, TwelveLabs API key (optional, for analyze_video) · Models: TwelveLabs Pegasus 1.2, TwelveLabs Pegasus 1.5 · [Repo](https://github.com/kimtaeyoon83/mcp-server-youtube-transcript) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mcp-server-youtube-transcript/)</sub>
 
 <a name="agent-trade-kit"></a>
-### #&#8288;54 [agent-trade-kit](https://github.com/okx/agent-trade-kit) <sub>score [37](../README.md#-how-we-rank "Score 37/100. Adoption: niche (6) · Freshness: active (100) · Maintenance: weak (19) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 551 · MIT · Dec 2026</sub>
+### #&#8288;54 [agent-trade-kit](https://github.com/okx/agent-trade-kit) <sub>score [37](../README.md#-how-we-rank "Score 37/100. Adoption: niche (6) · Freshness: active (100) · Maintenance: weak (19) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 552 · MIT · Dec 2026</sub>
 
 **MCP server and CLI that let AI clients trade and query an OKX account.**
 
@@ -1049,7 +1049,7 @@ Python MCP server that lets an AI assistant look up companies by CIK, retrieve 1
 <sub>no GPU · Docker · Needs SEC EDGAR, Docker or Python 3.11+ · port 9870 · [Repo](https://github.com/stefanoamorelli/sec-edgar-mcp) · [🌐 Site ↗](https://sec-edgar-mcp.amorelli.tech/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/sec-edgar-mcp/)</sub>
 
 <a name="northcinder"></a>
-### #&#8288;59 [northcinder](https://github.com/cinderline/northcinder) <sub>score [33](../README.md#-how-we-rank "Score 33/100. Adoption: niche (20) · Freshness: active (90) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Aug 2026</sub>
+### #&#8288;59 [northcinder](https://github.com/cinderline/northcinder) <sub>score [33](../README.md#-how-we-rank "Score 33/100. Adoption: niche (20) · Freshness: active (89) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · MIT · Aug 2026</sub>
 
 **MCP server that compares products across stores and asks approval before buying.**
 
