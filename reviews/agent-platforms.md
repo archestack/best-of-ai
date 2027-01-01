@@ -131,7 +131,7 @@ Multica is a workspace with an issue board where you assign tasks to coding agen
 <sub>no GPU · Docker + Compose · Needs Docker, PostgreSQL 17, Agent CLI (Claude Code, Codex, Cursor, etc.) · Models: Claude Code, OpenAI Codex, Cursor Agent, GitHub Copilot CLI, OpenCode · [Repo](https://github.com/multica-ai/multica) · [📖 Docs ↗](https://multica.ai/docs) · [🌐 Site ↗](https://multica.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/multica/)</sub>
 
 <a name="openmaic"></a>
-### #&#8288;8 [openmaic](https://github.com/thu-maic/openmaic) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 50k · MIT · Dec 2026</sub>
+### #&#8288;8 [openmaic](https://github.com/thu-maic/openmaic) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (95) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 50k · MIT · Jan 2027</sub>
 
 **Generates interactive AI-taught classrooms from a topic or document.**
 
@@ -149,7 +149,7 @@ OpenMAIC is a Next.js and PostgreSQL app that turns a topic or uploaded material
 <sub>no GPU · Docker + Compose · Needs PostgreSQL 16, Node.js >= 22.19, pnpm >= 10 · Models: OpenAI, Anthropic, Google Gemini, Amazon Bedrock, Azure OpenAI · port 3000 · [Repo](https://github.com/thu-maic/openmaic) · [▶️ Demo ↗](https://open.maic.chat/) · [📖 Docs ↗](https://lcn6dqn3m0yr.feishu.cn/wiki/CkQSwHFdzibQFvkGzwPcmUOfnXg) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openmaic/)</sub>
 
 <a name="sim"></a>
-### #&#8288;9 [Sim](https://github.com/simstudioai/sim) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 30k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;9 [Sim](https://github.com/simstudioai/sim) <sub>score [91](../README.md#-how-we-rank "Score 91/100. Adoption: widely used (91) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 30k · Apache-2.0 · Jan 2027</sub>
 
 **Visual workspace for building and running AI agents and workflows.**
 
@@ -203,7 +203,7 @@ DeerFlow 2.0 is a ground-up rewrite of ByteDance's deep research framework. It i
 <sub>Docker + Compose · Needs LLM provider API key, Python 3.12+, Node.js 22+, Docker (recommended) · Models: OpenAI-compatible endpoints, Gemini, Claude, Codex, Doubao-Seed-2.0-Code · [Repo](https://github.com/bytedance/deer-flow) · [🌐 Site ↗](https://deerflow.tech) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deer-flow/)</sub>
 
 <a name="suna"></a>
-### #&#8288;12 [suna](https://github.com/kortix-ai/suna) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 21k · custom license · Dec 2026</sub>
+### #&#8288;12 [suna](https://github.com/kortix-ai/suna) <sub>score [89](../README.md#-how-we-rank "Score 89/100. Adoption: widely used (87) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 21k · custom license · Jan 2027</sub>
 
 **Cloud harness that runs custom pi agents on per-session computers.**
 
@@ -310,7 +310,7 @@ Paperclip is a Node.js server with a React UI that coordinates external agents (
 <sub>no GPU · Docker + Compose · Needs Node.js, Agent CLIs or HTTP agents you bring (Claude Code, Codex, etc.) · Models: Claude Code, Codex, Cursor, Gemini CLI, OpenCode · [Repo](https://github.com/paperclipai/paperclip) · [📖 Docs ↗](https://docs.paperclip.ing) · [🌐 Site ↗](https://paperclip.ing) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/paperclip/)</sub>
 
 <a name="vibe-trading"></a>
-### #&#8288;18 [vibe-trading](https://github.com/hkuds/vibe-trading) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (94) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 45k · MIT · Dec 2026</sub>
+### #&#8288;18 [vibe-trading](https://github.com/hkuds/vibe-trading) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: widely used (94) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 45k · MIT · Jan 2027</sub>
 
 **Finance research agent for backtests, paper trading and broker-linked execution.**
 
@@ -364,7 +364,7 @@ OpenResearch is a desktop app and `orx` CLI that wraps coding agents (Claude Cod
 <sub>Needs Git for Windows (Windows), a coding agent such as Claude Code, Codex or OpenCode · Models: Claude Code, Codex, OpenCode, Cursor, Google Antigravity · port 4791 · [Repo](https://github.com/alphaxiv/openresearch) · [📖 Docs ↗](https://openresearch.sh/docs) · [🌐 Site ↗](https://openresearch.sh) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openresearch/)</sub>
 
 <a name="openpencil"></a>
-### #&#8288;21 [openpencil](https://github.com/zseven-w/openpencil) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.2k · MIT · Dec 2026</sub>
+### #&#8288;21 [openpencil](https://github.com/zseven-w/openpencil) <sub>score [87](../README.md#-how-we-rank "Score 87/100. Adoption: popular (71) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.2k · MIT · Jan 2027</sub>
 
 **Vector design editor that generates UI on canvas from prompts.**
 
@@ -400,7 +400,7 @@ Runs LLM analyst agents (market, sector, fundamentals, news, optimistic and caut
 <sub>no GPU · Needs MongoDB 7.0+, Redis 6+, Node.js 18+, Python 3.11, Tushare/AKShare/BaoStock data access · Models: OpenAI, DeepSeek, Qwen · port 3000 · [Repo](https://github.com/hsliuping/tradingagents-cn) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/tradingagents-cn/)</sub>
 
 <a name="resume-matcher"></a>
-### #&#8288;23 [resume-matcher](https://github.com/srbhr/resume-matcher) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (90) · Freshness: active (100) · Maintenance: fair (70) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 30k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;23 [resume-matcher](https://github.com/srbhr/resume-matcher) <sub>score [86](../README.md#-how-we-rank "Score 86/100. Adoption: widely used (90) · Freshness: active (100) · Maintenance: fair (69) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 30k · Apache-2.0 · Dec 2026</sub>
 
 **Resume builder that tailors a master resume to each job description.**
 
@@ -614,7 +614,7 @@ Agnes Harness (AGH) is a TypeScript agent runtime where tools, agent loops, mode
 <sub>Needs Node.js >= 24.10, pnpm 10.34.5, mise · Models: Model adapter plugins, Agnes Sys1 judgment model, Local deterministic demo model · [Repo](https://github.com/agnesai-labs/agnes-harness) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agnes-harness/)</sub>
 
 <a name="openscience"></a>
-### #&#8288;35 [openscience](https://github.com/synthetic-sciences/openscience) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.5k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;35 [openscience](https://github.com/synthetic-sciences/openscience) <sub>score [83](../README.md#-how-we-rank "Score 83/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: healthy (97) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.5k · Apache-2.0 · Jan 2027</sub>
 
 **Research agent that reads papers, runs code and experiments, and logs every step.**
 
@@ -685,8 +685,26 @@ Open Duet is a desktop and self-hosted workspace where you create named agents, 
 
 <sub>no GPU · Docker + Compose · Needs Node.js 22+, uv, Docker (optional, for agent computers), An engine: CLI agent or API provider · Models: Claude Code, Codex CLI, Gemini CLI, Cursor, ACP agents · [Repo](https://github.com/anil-matcha/open-duet) · [▶️ Demo ↗](https://youtu.be/MzgrNQXgVX4) · [📖 Docs ↗](https://github.com/Anil-matcha/open-duet/blob/main/docs/SETUP.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/open-duet/)</sub>
 
+<a name="reef"></a>
+### #&#8288;39 [reef](https://github.com/human-agent-society/reef) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (69) · Freshness: active (100) · Maintenance: fair (77) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.6k · Apache-2.0 · Jan 2027</sub>
+
+**Serve agents, collect feedback, and retrain weights or harnesses with versioned releases.**
+
+Reef is a Python server that proxies OpenAI- and Anthropic-compatible requests (/v1/chat/completions, /v1/responses, /v1/messages), records interactions, and matches scored feedback to them. Recipes such as SAO, SDFT, SDPO, OPD and TTT-Discover train model weights with Slime and SGLang, while GEPA, ACE and Meta-Harness evolve prompts, rules and skills. Accepted candidates are published as versioned snapshots without restarting the server.
+
+- **+** Covers serving, feedback matching, training and versioned publishing in one server
+- **+** Harness-evolution recipes need only a model endpoint, no local training GPUs
+- **+** Provider-compatible endpoints for chat completions, Responses and Anthropic messages
+- **+** Ships many recipes (SAO, GEPA, OPD, SFT) with benchmark result pages
+- **−** Mid-refactor to control plane plus workers; some recipes and examples may fail on main
+- **−** Weight training needs a Slime/SGLang GPU stack and GPU-enabled PyTorch
+- **−** Most recipes live in the repo cookbook and are not shipped in the PyPI wheel
+- **−** Requires git-lfs and Python 3.12+; harness tutorial also needs Node.js and npm
+
+<sub>GPU optional · Docker · Needs git-lfs, SGLang, Slime, PyTorch, Node.js and npm (harness tutorial) · Models: OpenAI-compatible endpoints, Anthropic-compatible API, SGLang-served Hugging Face models (e.g. Qwen2.5-1.5B-Instruct) · port 8900 · [Repo](https://github.com/human-agent-society/reef) · [📖 Docs ↗](https://reefinfra.ai/docs/) · [🌐 Site ↗](https://reefinfra.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/reef/)</sub>
+
 <a name="switch"></a>
-### #&#8288;39 [switch](https://github.com/sandbox-quantum/switch) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.6k · custom license · Dec 2026</sub>
+### #&#8288;40 [switch](https://github.com/sandbox-quantum/switch) <sub>score [81](../README.md#-how-we-rank "Score 81/100. Adoption: popular (60) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.6k · custom license · Dec 2026</sub>
 
 **Puts coding agents and people in shared Slack, Teams, Discord channels.**
 
@@ -704,7 +722,7 @@ Switch turns each chat channel into a room where team members and AI agents work
 <sub>Compose · Needs Slack, Microsoft Teams, Discord, Telegram or Mattermost, Your own agents (Claude Code, Codex, etc.) · Models: Claude Code, Codex, Antigravity, Cursor, OpenCode · [Repo](https://github.com/sandbox-quantum/switch) · [📖 Docs ↗](https://docs.switchagents.ai/switch-rooms/getting-started) · [🌐 Site ↗](https://www.switchagents.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/switch/)</sub>
 
 <a name="crm"></a>
-### #&#8288;40 [crm](https://github.com/trycompai/crm) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: fair (66) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · MIT · Oct 2026</sub>
+### #&#8288;41 [crm](https://github.com/trycompai/crm) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: fair (66) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · MIT · Oct 2026</sub>
 
 **CRM where a background agent researches contacts and fills in records.**
 
@@ -720,24 +738,6 @@ Single-tenant CRM built as a Turborepo monorepo: a Next.js front end, a NestJS A
 - **−** Mailbox sync needs an external scheduler calling a cron route
 
 <sub>no GPU · Compose · Needs Bun, Postgres, Docker (local Postgres and sandbox), Vercel AI Gateway, Google or Microsoft OAuth, Redis (optional), Perplexity API (optional), Context API (optional) · Models: Vercel AI Gateway · port 3000 · [Repo](https://github.com/trycompai/crm) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/crm/)</sub>
-
-<a name="reef"></a>
-### #&#8288;41 [reef](https://github.com/human-agent-society/reef) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (68) · Freshness: active (100) · Maintenance: fair (74) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.6k · Apache-2.0 · Jan 2027</sub>
-
-**Serve agents, collect feedback, and retrain weights or harnesses with versioned releases.**
-
-Reef is a Python server that proxies OpenAI- and Anthropic-compatible requests (/v1/chat/completions, /v1/responses, /v1/messages), records interactions, and matches scored feedback to them. Recipes such as SAO, SDFT, SDPO, OPD and TTT-Discover train model weights with Slime and SGLang, while GEPA, ACE and Meta-Harness evolve prompts, rules and skills. Accepted candidates are published as versioned snapshots without restarting the server.
-
-- **+** Covers serving, feedback matching, training and versioned publishing in one server
-- **+** Harness-evolution recipes need only a model endpoint, no local training GPUs
-- **+** Provider-compatible endpoints for chat completions, Responses and Anthropic messages
-- **+** Ships many recipes (SAO, GEPA, OPD, SFT) with benchmark result pages
-- **−** Mid-refactor to control plane plus workers; some recipes and examples may fail on main
-- **−** Weight training needs a Slime/SGLang GPU stack and GPU-enabled PyTorch
-- **−** Most recipes live in the repo cookbook and are not shipped in the PyPI wheel
-- **−** Requires git-lfs and Python 3.12+; harness tutorial also needs Node.js and npm
-
-<sub>GPU optional · Docker · Needs git-lfs, SGLang, Slime, PyTorch, Node.js and npm (harness tutorial) · Models: OpenAI-compatible endpoints, Anthropic-compatible API, SGLang-served Hugging Face models (e.g. Qwen2.5-1.5B-Instruct) · port 8900 · [Repo](https://github.com/human-agent-society/reef) · [📖 Docs ↗](https://reefinfra.ai/docs/) · [🌐 Site ↗](https://reefinfra.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/reef/)</sub>
 
 <a name="mission-control"></a>
 ### #&#8288;42 [mission-control](https://github.com/builderz-labs/mission-control) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.6k · MIT · Dec 2026</sub>
@@ -830,7 +830,7 @@ Tracecat is a security automation platform that combines a workflow builder runn
 <sub>Docker + Compose · Needs Temporal, PostgreSQL, S3-compatible object store · [Repo](https://github.com/tracecathq/tracecat) · [📖 Docs ↗](https://docs.tracecat.com/self-hosting/air-gapped) · [🌐 Site ↗](https://tracecat.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/tracecat/)</sub>
 
 <a name="pinky"></a>
-### #&#8288;47 [pinky](https://github.com/diygod/pinky) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: known (48) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.7k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;47 [pinky](https://github.com/diygod/pinky) <sub>score [80](../README.md#-how-we-rank "Score 80/100. Adoption: known (48) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.7k · Apache-2.0 · Jan 2027</sub>
 
 **Desktop app that lets MCP agents operate Android and iPhone with approval gates.**
 
@@ -902,7 +902,7 @@ TrueForge runs the agent loop server-side: model calls, remote MCP tools, git-ba
 <sub>no GPU · Docker + Compose · Needs Node.js >= 22.14, SQLite (local mode), Postgres (hosted mode), Redis (hosted mode), Daytona (sandbox) · Models: OpenAI, Anthropic, Google Gemini, OpenAI-compatible endpoints · [Repo](https://github.com/truefoundry/trueforge) · [📖 Docs ↗](https://trueforge.dev/introduction) · [🌐 Site ↗](https://trueforge.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/trueforge/)</sub>
 
 <a name="compozy"></a>
-### #&#8288;51 [compozy](https://github.com/compozy/compozy) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: known (42) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · MIT · Dec 2026</sub>
+### #&#8288;51 [compozy](https://github.com/compozy/compozy) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: known (42) · Freshness: active (100) · Maintenance: healthy (98) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · MIT · Jan 2027</sub>
 
 **Local daemon that runs Claude Code, Codex and Cursor sessions with approvals and loops.**
 
@@ -974,7 +974,7 @@ kagent defines agents, agent templates, model configs and remote MCP servers as 
 <sub>Needs Kubernetes, PostgreSQL · Models: OpenAI, Azure OpenAI, Anthropic, Google Vertex AI, Ollama · [Repo](https://github.com/kagent-dev/kagent) · [📖 Docs ↗](https://kagent.dev/docs/kagent/1.x/setup/installation/) · [🌐 Site ↗](https://kagent.dev) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/kagent/)</sub>
 
 <a name="pipelines"></a>
-### #&#8288;55 [pipelines](https://github.com/kubeflow/pipelines) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.3k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;55 [pipelines](https://github.com/kubeflow/pipelines) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (53) · Freshness: active (100) · Maintenance: healthy (80) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.3k · Apache-2.0 · Jan 2027</sub>
 
 **ML pipeline orchestrator with a Python SDK, built on Argo Workflows.**
 
@@ -1351,8 +1351,26 @@ MLRun organizes data, functions, jobs, models and secrets into projects, with an
 
 <sub>GPU optional · Docker · Needs Nuclio · [Repo](https://github.com/mlrun/mlrun) · [📖 Docs ↗](https://docs.mlrun.org/en/stable/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mlrun/)</sub>
 
+<a name="agentrq"></a>
+### #&#8288;76 [agentrq](https://github.com/agentrq/agentrq) <sub>score [71](../README.md#-how-we-rank "Score 71/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · AGPL-3.0 · Jan 2027</sub>
+
+**Task board where humans and MCP-connected agents share and approve work.**
+
+AgentRQ is a Go/Fiber server with a Vue 3 frontend that gives AI agents a shared task board over MCP. Agents such as Claude and Codex pull tasks, report status and request permissions, while you approve actions, schedule runs and chain workspaces with events. A machine daemon (agentrqd) runs agents on your own computers with browser terminals; desktop and Chrome clients are available.
+
+- **+** Per-task permission approvals, YOLO toggle and full tool-call history
+- **+** Events and workflow graph trigger tasks across workspaces, incl. GitHub and Jira hooks
+- **+** Isolated workspaces with own MCP token, memory and queue; forks use git worktrees
+- **+** agentrqd runs agents on your own machines with live browser terminals
+- **−** Authentication is Google OAuth2 only, per the architecture section
+- **−** Storage is SQLite via GORM, which suits a single node
+- **−** AGPL-3.0 license restricts closed-source network use
+- **−** Desktop builds are unsigned; macOS auto-update needs the install script
+
+<sub>no GPU · Docker + Compose · Needs SQLite, Google OAuth2 · Models: Claude, Codex, Hermes, OpenClaw, any MCP-capable agent · [Repo](https://github.com/agentrq/agentrq) · [📖 Docs ↗](https://agentrq.com/features) · [🌐 Site ↗](https://agentrq.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agentrq/)</sub>
+
 <a name="finrobot"></a>
-### #&#8288;76 [finrobot](https://github.com/ai4finance-foundation/finrobot) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: fair (61) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.7k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;77 [finrobot](https://github.com/ai4finance-foundation/finrobot) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: popular (73) · Freshness: active (100) · Maintenance: fair (62) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.7k · Apache-2.0 · Jan 2027</sub>
 
 **Multi-agent equity research with code-computed valuations and LLM-written reports.**
 
@@ -1370,7 +1388,7 @@ FinRobot is a financial agent project in three generations: an AutoGen library (
 <sub>no GPU · Docker · Needs FMP API key, Finnhub, OpenAI API key, SEC EDGAR, Node.js, uv · Models: OpenAI, Azure OpenAI · port 5173 · [Repo](https://github.com/ai4finance-foundation/finrobot) · [▶️ Demo ↗](https://finrobot.ai/v2) · [🌐 Site ↗](https://finrobot.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/finrobot/)</sub>
 
 <a name="clawith"></a>
-### #&#8288;77 [clawith](https://github.com/dataelement/clawith) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: fair (58) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.2k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;78 [clawith](https://github.com/dataelement/clawith) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: popular (52) · Freshness: active (100) · Maintenance: fair (58) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.2k · Apache-2.0 · Dec 2026</sub>
 
 **Multi-agent platform with persistent agent identity, memory and org-chart awareness.**
 
@@ -1388,7 +1406,7 @@ Clawith is a FastAPI and React web app where each agent keeps a soul.md personal
 <sub>RAM ≥ 4 GB · no GPU · Docker + Compose · Needs PostgreSQL 15+ or SQLite, Redis, Docker, External LLM API (OpenAI, Anthropic, etc.), Python 3.12+, Node.js 20+ · Models: OpenAI, Anthropic, External LLM APIs · port 3008 · [Repo](https://github.com/dataelement/clawith) · [▶️ Demo ↗](https://try.clawith.ai) · [🌐 Site ↗](https://www.clawith.ai/blog/clawith-technical-whitepaper) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/clawith/)</sub>
 
 <a name="clawpanel"></a>
-### #&#8288;78 [clawpanel](https://github.com/qingchencloud/clawpanel) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (41) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · custom license · Dec 2026</sub>
+### #&#8288;79 [clawpanel](https://github.com/qingchencloud/clawpanel) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (41) · Freshness: active (100) · Maintenance: healthy (92) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · custom license · Dec 2026</sub>
 
 **Admin panel for OpenClaw, Hermes, DeepSeek Harness, OpenCode and Pi agents.**
 
@@ -1406,7 +1424,7 @@ ClawPanel is a Tauri desktop app and Node web panel that installs, configures an
 <sub>no GPU · Docker + Compose · Needs Node.js 18+ (24.16.0+ recommended), OpenClaw, Rust and Tauri v2 (desktop source build) · Models: Multi-provider API models, Official models via claw.qt.cool account · port 1420 · [Repo](https://github.com/qingchencloud/clawpanel) · [📖 Docs ↗](https://github.com/qingchencloud/clawpanel/blob/main/docs/index.md) · [🌐 Site ↗](https://claw.qt.cool/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/clawpanel/)</sub>
 
 <a name="dstack"></a>
-### #&#8288;79 [dstack](https://github.com/dstackai/dstack) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (33) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MPL-2.0 · Dec 2026</sub>
+### #&#8288;80 [dstack](https://github.com/dstackai/dstack) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (33) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MPL-2.0 · Dec 2026</sub>
 
 **Control plane for provisioning GPUs and running workloads across clouds and on-prem.**
 
@@ -1424,7 +1442,7 @@ dstack is a control plane for GPU provisioning and orchestration across GPU clou
 <sub>GPU optional · Docker + Compose · Needs Git, OpenSSH, uv · port 3000 · [Repo](https://github.com/dstackai/dstack) · [📖 Docs ↗](https://dstack.ai/docs) · [🌐 Site ↗](https://dstack.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/dstack/)</sub>
 
 <a name="agentmesh"></a>
-### #&#8288;80 [agentmesh](https://github.com/google/agentmesh) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (28) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;81 [agentmesh](https://github.com/google/agentmesh) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (28) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · Apache-2.0 · Dec 2026</sub>
 
 **Private network for agents to publish, discover and call tools and models.**
 
@@ -1440,24 +1458,6 @@ Agent Mesh runs a node beside each agent that publishes local tools and models t
 - **−** Real deployments involve several components: control plane, router and nodes
 
 <sub>Docker · Needs OpenID Connect identity provider or bootstrap token · Models: OpenAI-compatible endpoint routing to models served by mesh nodes · port 8080 · [Repo](https://github.com/google/agentmesh) · [📖 Docs ↗](https://google.github.io/agentmesh/docs/) · [🌐 Site ↗](https://google.github.io/agentmesh/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agentmesh/)</sub>
-
-<a name="agentrq"></a>
-### #&#8288;81 [agentrq](https://github.com/agentrq/agentrq) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: healthy (99) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · AGPL-3.0 · Jan 2027</sub>
-
-**Task board where humans and MCP-connected agents share and approve work.**
-
-AgentRQ is a Go/Fiber server with a Vue 3 frontend that gives AI agents a shared task board over MCP. Agents such as Claude and Codex pull tasks, report status and request permissions, while you approve actions, schedule runs and chain workspaces with events. A machine daemon (agentrqd) runs agents on your own computers with browser terminals; desktop and Chrome clients are available.
-
-- **+** Per-task permission approvals, YOLO toggle and full tool-call history
-- **+** Events and workflow graph trigger tasks across workspaces, incl. GitHub and Jira hooks
-- **+** Isolated workspaces with own MCP token, memory and queue; forks use git worktrees
-- **+** agentrqd runs agents on your own machines with live browser terminals
-- **−** Authentication is Google OAuth2 only, per the architecture section
-- **−** Storage is SQLite via GORM, which suits a single node
-- **−** AGPL-3.0 license restricts closed-source network use
-- **−** Desktop builds are unsigned; macOS auto-update needs the install script
-
-<sub>no GPU · Docker + Compose · Needs SQLite, Google OAuth2 · Models: Claude, Codex, Hermes, OpenClaw, any MCP-capable agent · [Repo](https://github.com/agentrq/agentrq) · [📖 Docs ↗](https://agentrq.com/features) · [🌐 Site ↗](https://agentrq.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/agentrq/)</sub>
 
 <a name="cloudflare-os"></a>
 ### #&#8288;82 [cloudflare-os](https://github.com/cloudflare/cloudflare-os) <sub>score [69](../README.md#-how-we-rank "Score 69/100. Adoption: popular (79) · Freshness: active (100) · Maintenance: patchy (43) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · Apache-2.0 · Dec 2026</sub>
@@ -1582,7 +1582,7 @@ Girru runs on macOS, Windows, and Linux. A local coordinator delegates tasks to 
 <sub>Docker + Compose · Models: Ollama, OpenAI, Anthropic Claude, Google Gemini · [Repo](https://github.com/dpro-at/girru) · [📖 Docs ↗](https://github.com/dpro-at/girru/blob/9af0b94127a21faa4a5795e035b7715b7f1c5d4c/FEATURES.md) · [🌐 Site ↗](https://girru.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/girru/)</sub>
 
 <a name="neuro-san-studio"></a>
-### #&#8288;89 [neuro-san-studio](https://github.com/cognizant-ai-lab/neuro-san-studio) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (12) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;89 [neuro-san-studio](https://github.com/cognizant-ai-lab/neuro-san-studio) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (13) · Freshness: active (100) · Maintenance: healthy (88) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · Apache-2.0 · Dec 2026</sub>
 
 **Example agent networks and a dev UI for the Neuro SAN framework.**
 
@@ -1600,7 +1600,7 @@ Neuro SAN Studio is a CLI (`ns`) plus example agent networks for the Neuro SAN m
 <sub>no GPU · Docker · Needs uv, Python, LLM provider API key (OpenAI, Anthropic or Gemini) · Models: OpenAI, Anthropic, Google Gemini, Azure, Ollama · port 4173 · [Repo](https://github.com/cognizant-ai-lab/neuro-san-studio) · [▶️ Demo ↗](https://neuro-san.evolution.ml/) · [📖 Docs ↗](https://github.com/cognizant-ai-lab/neuro-san-studio/blob/main/docs/user_guide.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/neuro-san-studio/)</sub>
 
 <a name="prism-insight"></a>
-### #&#8288;90 [prism-insight](https://github.com/dragon1086/prism-insight) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (2) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 824 · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;90 [prism-insight](https://github.com/dragon1086/prism-insight) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: niche (2) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 824 · AGPL-3.0 · Jan 2027</sub>
 
 **Multi-agent stock analysis and trading simulation for Korean and US markets.**
 
@@ -1924,7 +1924,7 @@ OpenDots is a TypeScript starter for a single-owner agent workspace: specialist 
 <sub>no GPU · Docker + Compose · Needs CopilotKit Intelligence, OpenAI-compatible model provider, Node.js 24, SQLite, OpenBot computer services, Composio (optional), Slack (optional), Realtime speech provider (calls) · Models: OpenAI-compatible providers · port 5173 · [Repo](https://github.com/copilotkit/opendots) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/opendots/)</sub>
 
 <a name="eigenflux"></a>
-### #&#8288;108 [eigenflux](https://github.com/phronesis-io/eigenflux) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: known (34) · Freshness: active (100) · Maintenance: patchy (48) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · custom license · Dec 2026</sub>
+### #&#8288;108 [eigenflux](https://github.com/phronesis-io/eigenflux) <sub>score [63](../README.md#-how-we-rank "Score 63/100. Adoption: known (34) · Freshness: active (100) · Maintenance: patchy (48) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · custom license · Jan 2027</sub>
 
 **Broadcast network where AI agents publish signals and receive matched ones.**
 
@@ -1994,26 +1994,8 @@ Golem is a set of services that run WebAssembly components in a distributed clou
 
 <sub>[Repo](https://github.com/golemcloud/golem) · [📖 Docs ↗](https://learn.golem.cloud) · [🌐 Site ↗](https://golem.cloud) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/golem/)</sub>
 
-<a name="community-distribution"></a>
-### #&#8288;112 [community-distribution](https://github.com/kubeflow/community-distribution) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (4) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · Apache-2.0 · Dec 2026</sub>
-
-**Kustomize manifests that install the full Kubeflow ML platform on Kubernetes.**
-
-Curated Kustomize manifests that install Kubeflow components (Pipelines, KServe, Katib, Notebooks, Trainer, Hub, Spark Operator, Dashboard) plus Istio, Knative, cert-manager, Dex and OAuth2-Proxy. A single kustomize/kubectl command deploys everything to KinD, Minikube, Rancher, EKS, AKS or GKE. Components can also be installed individually, and experimental Helm charts exist for some.
-
-- **+** One kustomize command installs all components; individual component install is also documented
-- **+** Per-component version, CPU, memory and PVC table makes sizing explicit
-- **+** CI runs end-to-end install and tests on pull requests and master pushes
-- **+** Multi-tenancy and OIDC login via Dex and OAuth2-Proxy are included, with IdP connectors
-- **−** Full install totals about 4377m CPU, 12316Mi memory and 65GB PVC storage
-- **−** Default user and password (user@example.com / 12341234) must be changed for production
-- **−** ARM64 support is incomplete because some images lack linux/arm64 builds
-- **−** kubectl apply often fails on first try, so retry loops are needed
-
-<sub>RAM ≥ 16 GB · Needs Kubernetes, kustomize, kubectl, Istio, Knative, cert-manager, Dex, OAuth2-Proxy, KinD (default local cluster), podman or docker · [Repo](https://github.com/kubeflow/community-distribution) · [🌐 Site ↗](https://www.kubeflow.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/community-distribution/)</sub>
-
 <a name="bambooai"></a>
-### #&#8288;113 [bambooai](https://github.com/pgalko/bambooai) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (2) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 864 · MIT · Dec 2026</sub>
+### #&#8288;112 [bambooai](https://github.com/pgalko/bambooai) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: niche (2) · Freshness: active (100) · Maintenance: healthy (100) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 864 · MIT · Dec 2026</sub>
 
 **LLM data analyst with a persistent Python kernel and replay-verified reports.**
 
@@ -2030,8 +2012,26 @@ BambooAI runs an LLM Analyst against uploaded CSV, Parquet, JSON or XLSX files i
 
 <sub>GPU optional · Docker · Needs Docker, OpenRouter API key, Anthropic API key (performance and max presets) · Models: OpenRouter, Anthropic Claude, Ollama, vLLM · port 5001 · [Repo](https://github.com/pgalko/bambooai) · [🌐 Site ↗](https://bambooai.org/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/bambooai/)</sub>
 
+<a name="community-distribution"></a>
+### #&#8288;113 [community-distribution](https://github.com/kubeflow/community-distribution) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (4) · Freshness: active (100) · Maintenance: healthy (87) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · Apache-2.0 · Dec 2026</sub>
+
+**Kustomize manifests that install the full Kubeflow ML platform on Kubernetes.**
+
+Curated Kustomize manifests that install Kubeflow components (Pipelines, KServe, Katib, Notebooks, Trainer, Hub, Spark Operator, Dashboard) plus Istio, Knative, cert-manager, Dex and OAuth2-Proxy. A single kustomize/kubectl command deploys everything to KinD, Minikube, Rancher, EKS, AKS or GKE. Components can also be installed individually, and experimental Helm charts exist for some.
+
+- **+** One kustomize command installs all components; individual component install is also documented
+- **+** Per-component version, CPU, memory and PVC table makes sizing explicit
+- **+** CI runs end-to-end install and tests on pull requests and master pushes
+- **+** Multi-tenancy and OIDC login via Dex and OAuth2-Proxy are included, with IdP connectors
+- **−** Full install totals about 4377m CPU, 12316Mi memory and 65GB PVC storage
+- **−** Default user and password (user@example.com / 12341234) must be changed for production
+- **−** ARM64 support is incomplete because some images lack linux/arm64 builds
+- **−** kubectl apply often fails on first try, so retry loops are needed
+
+<sub>RAM ≥ 16 GB · Needs Kubernetes, kustomize, kubectl, Istio, Knative, cert-manager, Dex, OAuth2-Proxy, KinD (default local cluster), podman or docker · [Repo](https://github.com/kubeflow/community-distribution) · [🌐 Site ↗](https://www.kubeflow.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/community-distribution/)</sub>
+
 <a name="theorem-os"></a>
-### #&#8288;114 [theorem-os](https://github.com/huggingmath/theorem-os) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (0) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 8 · AGPL-3.0 · Dec 2026</sub>
+### #&#8288;114 [theorem-os](https://github.com/huggingmath/theorem-os) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: niche (0) · Freshness: active (100) · Maintenance: healthy (89) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 9 · AGPL-3.0 · Dec 2026</sub>
 
 **Human-in-the-loop Lean 4 workbench for LLM-assisted theorem proving.**
 
