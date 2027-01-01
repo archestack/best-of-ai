@@ -324,7 +324,7 @@ A collection of 64 tutorial notebooks covering agent patterns: the basic agent l
 <sub>no GPU · Needs Jupyter, LangChain, LangGraph, LLM provider API keys · Models: OpenAI, Gemini, Claude, Groq · [Repo](https://github.com/nirdiamant/genai_agents) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/genai-agents/)</sub>
 
 <a name="ai-coding-guide-zh"></a>
-### #&#8288;19 [ai-coding-guide-zh](https://github.com/kimyx0207/ai-coding-guide-zh) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.7k · MIT · Dec 2026</sub>
+### #&#8288;19 [ai-coding-guide-zh](https://github.com/kimyx0207/ai-coding-guide-zh) <sub>score [74](../README.md#-how-we-rank "Score 74/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: healthy (82) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.7k · MIT · Dec 2026</sub>
 
 **Chinese tutorials for Claude Code, Codex, WorkBuddy and OpenClaw.**
 
@@ -1932,8 +1932,26 @@ This guide uses Caffe and NVIDIA DIGITS to train a convolutional neural network 
 
 <sub>GPU optional · Needs Caffe, NVIDIA DIGITS · Models: AlexNet, GoogLeNet · port 5000 · [Repo](https://github.com/humphd/have-fun-with-machine-learning) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/have-fun-with-machine-learning/)</sub>
 
+<a name="claude-code-book"></a>
+### #&#8288;111 [claude-code-book](https://github.com/lintsinghua/claude-code-book) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: weak (28) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 4.4k · no license · Jan 2027</sub>
+
+**Chinese-language book analyzing Claude Code's agent runtime architecture.**
+
+A 15-chapter book with 4 appendices that dissects Claude Code as an agent harness: the conversation loop, tool system, permission pipeline, memory, context compaction, hooks, subagents, coordinator mode, skills and MCP. It ends with a six-step roadmap for building your own harness. It is an independent analysis, not an official Anthropic publication, and an English version exists under en/.
+
+- **+** Dedicated chapters on loop, tools, permissions, memory, context compression, hooks and MCP
+- **+** Appendices list tools, 89 feature flags, source modules and a 100-term glossary
+- **+** Includes a six-step roadmap and exercises for building your own harness
+- **+** Chinese main text with a full English version
+- **−** Documentation only; no runnable harness implementation to install
+- **−** No repository license detected; book text is CC BY-NC-SA 4.0, non-commercial only
+- **−** Analysis of a proprietary product; README says counts and timings are not release guarantees
+- **−** Primary text is Chinese; English edition is a separate translation that may lag
+
+<sub>no GPU · [Repo](https://github.com/lintsinghua/claude-code-book) · [🌐 Site ↗](https://lintsinghua.github.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/claude-code-book/)</sub>
+
 <a name="devops-ai-guidelines"></a>
-### #&#8288;111 [devops-ai-guidelines](https://github.com/versuscontrol/devops-ai-guidelines) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: weak (26) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Dec 2026</sub>
+### #&#8288;112 [devops-ai-guidelines](https://github.com/versuscontrol/devops-ai-guidelines) <sub>score [44](../README.md#-how-we-rank "Score 44/100. Adoption: niche (16) · Freshness: active (100) · Maintenance: weak (26) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Dec 2026</sub>
 
 **Written guides for DevOps engineers learning to build and adopt AI agents.**
 
@@ -1951,7 +1969,7 @@ A Markdown collection of tutorials and team guidelines for DevOps engineers movi
 <sub>no GPU · [Repo](https://github.com/versuscontrol/devops-ai-guidelines) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/devops-ai-guidelines/)</sub>
 
 <a name="practical-rl"></a>
-### #&#8288;112 [practical_rl](https://github.com/yandexdataschool/practical_rl) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: popular (63) · Freshness: recent (70) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.6k · Unlicense · Oct 2026</sub>
+### #&#8288;113 [practical_rl](https://github.com/yandexdataschool/practical_rl) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: popular (63) · Freshness: recent (70) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.6k · Unlicense · Oct 2026</sub>
 
 **Open reinforcement learning course with weekly lectures and Jupyter notebook labs.**
 
@@ -1967,24 +1985,6 @@ Practical_RL is the course material for a reinforcement learning class taught at
 - **−** No LLM or RLHF topics listed in the syllabus
 
 <sub>GPU optional · Docker · Needs Jupyter, OpenAI Gym, PyTorch, TensorFlow · [Repo](https://github.com/yandexdataschool/practical_rl) · [📖 Docs ↗](https://github.com/yandexdataschool/Practical_RL/wiki/Practical-RL) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/practical-rl/)</sub>
-
-<a name="claude-code-book"></a>
-### #&#8288;113 [claude-code-book](https://github.com/lintsinghua/claude-code-book) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: weak (26) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 4.4k · no license · Dec 2026</sub>
-
-**Chinese-language book analyzing Claude Code's agent runtime architecture.**
-
-A 15-chapter book with 4 appendices that dissects Claude Code as an agent harness: the conversation loop, tool system, permission pipeline, memory, context compaction, hooks, subagents, coordinator mode, skills and MCP. It ends with a six-step roadmap for building your own harness. It is an independent analysis, not an official Anthropic publication, and an English version exists under en/.
-
-- **+** Dedicated chapters on loop, tools, permissions, memory, context compression, hooks and MCP
-- **+** Appendices list tools, 89 feature flags, source modules and a 100-term glossary
-- **+** Includes a six-step roadmap and exercises for building your own harness
-- **+** Chinese main text with a full English version
-- **−** Documentation only; no runnable harness implementation to install
-- **−** No repository license detected; book text is CC BY-NC-SA 4.0, non-commercial only
-- **−** Analysis of a proprietary product; README says counts and timings are not release guarantees
-- **−** Primary text is Chinese; English edition is a separate translation that may lag
-
-<sub>no GPU · [Repo](https://github.com/lintsinghua/claude-code-book) · [🌐 Site ↗](https://lintsinghua.github.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/claude-code-book/)</sub>
 
 <a name="bootcamp"></a>
 ### #&#8288;114 [bootcamp](https://github.com/milvus-io/bootcamp) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: known (31) · Freshness: active (100) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · Apache-2.0 · Oct 2026</sub>
@@ -2002,8 +2002,26 @@ Official Milvus bootcamp: Jupyter notebooks and demo apps showing how to use the
 
 <sub>Needs Milvus · [Repo](https://github.com/milvus-io/bootcamp) · [▶️ Demo ↗](https://milvus.io/milvus-demos) · [📖 Docs ↗](https://milvus.io/docs/tutorials-overview.md) · [🌐 Site ↗](https://milvus.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/bootcamp/)</sub>
 
+<a name="llm-master"></a>
+### #&#8288;115 [llm-master](https://github.com/youngyangyang04/llm-master) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Nov 2026</sub>
+
+**Chinese-language study roadmap and articles for LLM application development.**
+
+About 187 Chinese-language articles arranged as a six-stage path: model API calls, RAG, agents, production deployment, Transformer internals, and interview prep. It is documentation with project briefs, not runnable software. Content comes from the Kamacoder LLM notes column, and the README also promotes a paid training camp.
+
+- **+** Staged roadmap with a deliverable project and completion criteria per stage
+- **+** Covers RAG, agents, fine-tuning, vLLM/SGLang deployment and a hand-written Transformer
+- **+** Includes interview question banks and real company interview write-ups
+- **+** MIT license; README lists last content sync as 2026-11-11
+- **−** Written in Chinese only
+- **−** Mostly prose; README shows no runnable code or setup steps
+- **−** Promotes a paid training camp and a WeChat account
+- **−** Explicitly not aimed at model research or large-scale pretraining
+
+<sub>no GPU · [Repo](https://github.com/youngyangyang04/llm-master) · [🌐 Site ↗](https://notes.kamacoder.com/llm/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/llm-master/)</sub>
+
 <a name="second-brain-os"></a>
-### #&#8288;115 [second-brain-os](https://github.com/undefined-ui/second-brain-os) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: weak (25) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Nov 2026</sub>
+### #&#8288;116 [second-brain-os](https://github.com/undefined-ui/second-brain-os) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: niche (19) · Freshness: active (100) · Maintenance: weak (25) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Nov 2026</sub>
 
 **Agents course, handbooks and starter vault for a markdown second brain.**
 
@@ -2021,7 +2039,7 @@ A markdown repository of guides for AI engineers: a seven-module agents course, 
 <sub>no GPU · Needs Claude Code, Obsidian, Python 3 · Models: Claude (via Claude Code) · [Repo](https://github.com/undefined-ui/second-brain-os) · [🌐 Site ↗](https://secondbrainos.dev/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/second-brain-os/)</sub>
 
 <a name="prompt-engineering-guide"></a>
-### #&#8288;116 [prompt-engineering-guide](https://github.com/dair-ai/prompt-engineering-guide) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: widely used (97) · Freshness: quiet (25) · Maintenance: weak (6) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 81k · MIT · Mar 2026</sub>
+### #&#8288;117 [prompt-engineering-guide](https://github.com/dair-ai/prompt-engineering-guide) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: widely used (97) · Freshness: quiet (25) · Maintenance: weak (6) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 81k · MIT · Mar 2026</sub>
 
 **Written guide to prompt engineering techniques, with papers, notebooks and example prompts.**
 
@@ -2039,7 +2057,7 @@ A documentation site and source repository covering prompting techniques (zero-s
 <sub>no GPU · Needs Node >=18, pnpm · port 3000 · [Repo](https://github.com/dair-ai/prompt-engineering-guide) · [🌐 Site ↗](https://www.promptingguide.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/prompt-engineering-guide/)</sub>
 
 <a name="beginner-data-science-projects"></a>
-### #&#8288;117 [beginner-data-science-projects](https://github.com/tkarim45/beginner-data-science-projects) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: known (42) · Freshness: recent (76) · Maintenance: weak (22) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.4k · MIT · Jul 2026</sub>
+### #&#8288;118 [beginner-data-science-projects](https://github.com/tkarim45/beginner-data-science-projects) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: known (42) · Freshness: recent (76) · Maintenance: weak (22) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.4k · MIT · Jul 2026</sub>
 
 **Jupyter notebooks for learning data science.**
 
@@ -2052,24 +2070,6 @@ The README lists 115 standalone Jupyter projects that use real datasets to teach
 - **−** Datasets larger than 10 MB are hosted externally.
 
 <sub>Needs Python 3.9+, Jupyter Notebook or JupyterLab, pandas, NumPy, Matplotlib, Seaborn, scikit-learn · [Repo](https://github.com/tkarim45/beginner-data-science-projects) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/beginner-data-science-projects/)</sub>
-
-<a name="llm-master"></a>
-### #&#8288;118 [llm-master](https://github.com/youngyangyang04/llm-master) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: niche (24) · Freshness: active (100) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · MIT · Nov 2026</sub>
-
-**Chinese-language study roadmap and articles for LLM application development.**
-
-About 187 Chinese-language articles arranged as a six-stage path: model API calls, RAG, agents, production deployment, Transformer internals, and interview prep. It is documentation with project briefs, not runnable software. Content comes from the Kamacoder LLM notes column, and the README also promotes a paid training camp.
-
-- **+** Staged roadmap with a deliverable project and completion criteria per stage
-- **+** Covers RAG, agents, fine-tuning, vLLM/SGLang deployment and a hand-written Transformer
-- **+** Includes interview question banks and real company interview write-ups
-- **+** MIT license; README lists last content sync as 2026-11-11
-- **−** Written in Chinese only
-- **−** Mostly prose; README shows no runnable code or setup steps
-- **−** Promotes a paid training camp and a WeChat account
-- **−** Explicitly not aimed at model research or large-scale pretraining
-
-<sub>no GPU · [Repo](https://github.com/youngyangyang04/llm-master) · [🌐 Site ↗](https://notes.kamacoder.com/llm/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/llm-master/)</sub>
 
 <a name="agent-memory-techniques"></a>
 ### #&#8288;119 [agent_memory_techniques](https://github.com/nirdiamant/agent_memory_techniques) <sub>score [42](../README.md#-how-we-rank "Score 42/100. Adoption: niche (6) · Freshness: active (97) · Maintenance: weak (21) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · Apache-2.0 · Oct 2026</sub>
@@ -2527,22 +2527,8 @@ A set of single-file PyTorch implementations of reinforcement learning algorithm
 
 <sub>GPU optional · Needs Python 3.11, uv, PyTorch, gymnasium, pygame, Weights & Biases (optional) · [Repo](https://github.com/rlcode/reinforcement-learning) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/reinforcement-learning/)</sub>
 
-<a name="cognitive-speech-tts"></a>
-### #&#8288;145 [cognitive-speech-tts](https://github.com/azure-samples/cognitive-speech-tts) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: niche (2) · Freshness: recent (70) · Maintenance: patchy (30) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · custom license · Nov 2026</sub>
-
-**Code samples for adding Azure text-to-speech to apps.**
-
-This repository shows how to turn text into speech in an app using Microsoft Azure. Microsoft recommends the Speech SDK and provides REST API samples as a reference for platforms the SDK does not support.
-
-- **+** REST API samples cover platforms where the Speech SDK is unavailable.
-- **+** Links Azure voice updates, including multilingual voices supporting 41 languages and accents.
-- **−** The samples depend on Azure Speech for synthesis.
-- **−** The repository provides integration samples, so developers must build the application around them.
-
-<sub>Needs Azure Speech, Speech SDK for SDK-based integration · Models: Azure Neural TTS voices, Azure Custom Neural Voice, Azure HD voices · [Repo](https://github.com/azure-samples/cognitive-speech-tts) · [📖 Docs ↗](https://docs.microsoft.com/en-us/azure/cognitive-services/speech-service/speech-sdk) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/cognitive-speech-tts/)</sub>
-
 <a name="llm-agents-ecosystem-handbook"></a>
-### #&#8288;146 [llm-agents-ecosystem-handbook](https://github.com/oxbshw/llm-agents-ecosystem-handbook) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: niche (1) · Freshness: recent (65) · Maintenance: patchy (33) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 568 · MIT · Jun 2026</sub>
+### #&#8288;145 [llm-agents-ecosystem-handbook](https://github.com/oxbshw/llm-agents-ecosystem-handbook) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: niche (1) · Freshness: recent (65) · Maintenance: patchy (33) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 568 · MIT · Jun 2026</sub>
 
 **Handbook of agent-stack guides, templates and a multi-provider LLM adapter.**
 
@@ -2560,7 +2546,7 @@ A Markdown-first handbook covering the LLM agent stack: memory, skills, MCP, saf
 <sub>no GPU · Needs LLM provider API keys (e.g. Groq, OpenAI, Anthropic) · Models: OpenAI, Anthropic, Google Gemini, Groq, OpenRouter · [Repo](https://github.com/oxbshw/llm-agents-ecosystem-handbook) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/llm-agents-ecosystem-handbook/)</sub>
 
 <a name="ai-agents-the-definitive-guide"></a>
-### #&#8288;147 [ai-agents-the-definitive-guide](https://github.com/nicolepcx/ai-agents-the-definitive-guide) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: known (39) · Freshness: recent (77) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 3.1k · no license · Aug 2026</sub>
+### #&#8288;146 [ai-agents-the-definitive-guide](https://github.com/nicolepcx/ai-agents-the-definitive-guide) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: known (39) · Freshness: recent (77) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 3.1k · no license · Aug 2026</sub>
 
 **Notebooks accompanying the O'Reilly book on building and deploying AI agents.**
 
@@ -2576,6 +2562,20 @@ Companion code for the O'Reilly book "AI Agents - The Definitive Guide", organiz
 - **−** Not an installable library; utils folder only holds helpers for the notebooks
 
 <sub>Needs Google Colab, LangGraph, E2B, Composio, Langfuse, LangSmith, LlamaFirewall · [Repo](https://github.com/nicolepcx/ai-agents-the-definitive-guide) · [🌐 Site ↗](https://ai-agents-the-definitive-guide.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ai-agents-the-definitive-guide/)</sub>
+
+<a name="cognitive-speech-tts"></a>
+### #&#8288;147 [cognitive-speech-tts](https://github.com/azure-samples/cognitive-speech-tts) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: niche (2) · Freshness: recent (70) · Maintenance: weak (28) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · custom license · Nov 2026</sub>
+
+**Code samples for adding Azure text-to-speech to apps.**
+
+This repository shows how to turn text into speech in an app using Microsoft Azure. Microsoft recommends the Speech SDK and provides REST API samples as a reference for platforms the SDK does not support.
+
+- **+** REST API samples cover platforms where the Speech SDK is unavailable.
+- **+** Links Azure voice updates, including multilingual voices supporting 41 languages and accents.
+- **−** The samples depend on Azure Speech for synthesis.
+- **−** The repository provides integration samples, so developers must build the application around them.
+
+<sub>Needs Azure Speech, Speech SDK for SDK-based integration · Models: Azure Neural TTS voices, Azure Custom Neural Voice, Azure HD voices · [Repo](https://github.com/azure-samples/cognitive-speech-tts) · [📖 Docs ↗](https://docs.microsoft.com/en-us/azure/cognitive-services/speech-service/speech-sdk) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/cognitive-speech-tts/)</sub>
 
 <a name="notebooks"></a>
 ### #&#8288;148 [roboflow/notebooks](https://github.com/roboflow/notebooks) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: popular (73) · Freshness: recent (57) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 9.8k · no license · Aug 2026</sub>
@@ -3286,7 +3286,7 @@ A free course with code that walks through building a game simulation where NPCs
 <sub>no GPU · Compose · Needs Groq API, MongoDB, Opik, OpenAI API (optional, evaluation), Docker · Models: Groq-hosted LLMs, OpenAI (LLM-as-a-judge) · [Repo](https://github.com/neural-maze/philoagents-course) · [📖 Docs ↗](https://decodingml.substack.com/p/from-0-to-pro-ai-agents-roadmap) · [🌐 Site ↗](https://decodingml.substack.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/philoagents-course/)</sub>
 
 <a name="alfred"></a>
-### #&#8288;188 [alfred](https://github.com/askforalfred/alfred) <sub>score [4](../README.md#-how-we-rank "Score 4/100. Adoption: niche (1) · Freshness: quiet (13) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 534 · MIT · Feb 2026</sub>
+### #&#8288;188 [alfred](https://github.com/askforalfred/alfred) <sub>score [4](../README.md#-how-we-rank "Score 4/100. Adoption: niche (0) · Freshness: quiet (13) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 534 · MIT · Feb 2026</sub>
 
 **Benchmark and baseline models for following household instructions in AI2-THOR.**
 

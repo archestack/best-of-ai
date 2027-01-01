@@ -5,7 +5,7 @@ Workflow and integration platforms with AI steps or agent nodes, for wiring mode
 <sub>🌐 Also on the web: [Workflow automation with AI on archestack.com](https://archestack.com/best-of-ai/automation/), each project on its own page.</sub>
 
 <a name="n8n"></a>
-### 🥇 [n8n](https://github.com/n8n-io/n8n) <sub>score [94](../README.md#-how-we-rank "Score 94/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 216k · custom license · Jan 2027</sub>
+### 🥇 [n8n](https://github.com/n8n-io/n8n) <sub>score [94](../README.md#-how-we-rank "Score 94/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: healthy (90) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 216k · custom license · Jan 2027</sub>
 
 **Visual workflow builder with AI agent nodes and 1500+ integrations.**
 
@@ -40,7 +40,7 @@ Activepieces is a no-code workflow builder with loops, branches, auto retries, H
 <sub>no GPU · Docker + Compose · Compose runs PostgreSQL, Redis · Models: OpenAI · [Repo](https://github.com/activepieces/activepieces) · [📖 Docs ↗](https://www.activepieces.com/docs) · [🌐 Site ↗](https://activepieces.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/activepieces/)</sub>
 
 <a name="youtube-automation-agent"></a>
-### 🥉 [youtube-automation-agent](https://github.com/darkzogx/youtube-automation-agent) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 5.9k · MIT · Dec 2026</sub>
+### 🥉 [youtube-automation-agent](https://github.com/darkzogx/youtube-automation-agent) <sub>score [79](../README.md#-how-we-rank "Score 79/100. Adoption: popular (67) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.0k · MIT · Dec 2026</sub>
 
 **Agent that researches, produces and schedules YouTube videos after your approval.**
 
@@ -76,7 +76,7 @@ AiToEarn is a TypeScript platform where an agent generates video and image-text 
 <sub>Compose · Needs Docker Compose, Relay service for platform OAuth, AI model provider APIs, Node 20.18.x · Models: Grok, Veo, Seedance 2.0, HappyHorse 1.0, Nano Banana · port 8080 · [Repo](https://github.com/yikart/aitoearn) · [▶️ Demo ↗](https://aitoearn.ai/) · [📖 Docs ↗](https://docs.aitoearn.ai/zh/home) · [🌐 Site ↗](https://aitoearn.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/aitoearn/)</sub>
 
 <a name="autocua"></a>
-### #&#8288;5 [autocua](https://github.com/computeruseagent/autocua) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (41) · Freshness: active (100) · Maintenance: healthy (93) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · MIT · Jan 2027</sub>
+### #&#8288;5 [autocua](https://github.com/computeruseagent/autocua) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: known (42) · Freshness: active (100) · Maintenance: healthy (91) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.0k · MIT · Jan 2027</sub>
 
 **AI agent for automating desktop, browser and mobile tasks.**
 
@@ -146,8 +146,25 @@ Okou is a workspace agent you @mention in Slack or chat to do work across connec
 
 <sub>Docker · Needs Slack · Models: Anthropic, OpenAI, DeepSeek, Google · [Repo](https://github.com/okou-ai/okou) · [🌐 Site ↗](https://www.okou.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/okou/)</sub>
 
+<a name="roubao"></a>
+### #&#8288;9 [roubao](https://github.com/turbo1123/roubao) <sub>score [56](../README.md#-how-we-rank "Score 56/100. Adoption: known (33) · Freshness: active (83) · Maintenance: fair (70) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Dec 2026</sub>
+
+**AI agent that operates apps on your iPhone.**
+
+Roubao 2.0 reads iPhone screenshots and uses taps, swipes, and text input to complete tasks across apps. It runs the task loop on iOS 26+ over Wi-Fi or cellular and sends screenshots and task context to a configured model API. It can resume from checkpoints and generate PDF reports you can revise in the same conversation.
+
+- **+** Runs over cellular after setup, with the Mac disconnected.
+- **+** Pauses for user decisions, sends a local notification, and resumes after an answer.
+- **+** Generates PDFs with screenshots and supports native preview and sharing.
+- **−** Initial setup requires a Mac, USB, Xcode, signing, and a device pairing file.
+- **−** The iPhone must stay unlocked during tasks.
+- **−** Free Apple signing usually expires after seven days and requires a separate VPN app.
+- **−** Model inference requires internet access and sends screenshots to the configured provider.
+
+<sub>Needs iOS 26+, Developer Mode, Local VPN, Networked model API, Mac, USB, Xcode, and Rust for initial setup, LocalDevVPN for free Apple Personal Teams · Models: Configurable vision model API with a base URL, API key, and model ID · [Repo](https://github.com/turbo1123/roubao) · [▶️ Demo ↗](https://www.youtube.com/watch?v=H0GKo_TD2i4) · [📖 Docs ↗](https://github.com/turbo1123/roubao/blob/cfa53e7a921f842dea747f9890d5b8b41a2e6894/ios/docs/INSTALL.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/roubao/)</sub>
+
 <a name="flyto-core"></a>
-### #&#8288;9 [flyto-core](https://github.com/flytohub/flyto-core) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: niche (0) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 484 · Apache-2.0 · Nov 2026</sub>
+### #&#8288;10 [flyto-core](https://github.com/flytohub/flyto-core) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: niche (0) · Freshness: active (100) · Maintenance: fair (72) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 484 · Apache-2.0 · Nov 2026</sub>
 
 **Python engine that runs YAML workflows of browser, API and file steps.**
 
@@ -163,23 +180,6 @@ flyto-core is the Python execution engine behind Flyto2. It ships 482 registered
 - **−** README gives no LLM or model integration details
 
 <sub>no GPU · Docker · Needs Python, Playwright, Chromium · [Repo](https://github.com/flytohub/flyto-core) · [🌐 Site ↗](https://flyto2.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/flyto-core/)</sub>
-
-<a name="roubao"></a>
-### #&#8288;10 [roubao](https://github.com/turbo1123/roubao) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: known (33) · Freshness: active (83) · Maintenance: fair (54) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · MIT · Dec 2026</sub>
-
-**AI agent that operates apps on your iPhone.**
-
-Roubao 2.0 reads iPhone screenshots and uses taps, swipes, and text input to complete tasks across apps. It runs the task loop on iOS 26+ over Wi-Fi or cellular and sends screenshots and task context to a configured model API. It can resume from checkpoints and generate PDF reports you can revise in the same conversation.
-
-- **+** Runs over cellular after setup, with the Mac disconnected.
-- **+** Pauses for user decisions, sends a local notification, and resumes after an answer.
-- **+** Generates PDFs with screenshots and supports native preview and sharing.
-- **−** Initial setup requires a Mac, USB, Xcode, signing, and a device pairing file.
-- **−** The iPhone must stay unlocked during tasks.
-- **−** Free Apple signing usually expires after seven days and requires a separate VPN app.
-- **−** Model inference requires internet access and sends screenshots to the configured provider.
-
-<sub>Needs iOS 26+, Developer Mode, Local VPN, Networked model API, Mac, USB, Xcode, and Rust for initial setup, LocalDevVPN for free Apple Personal Teams · Models: Configurable vision model API with a base URL, API key, and model ID · [Repo](https://github.com/turbo1123/roubao) · [▶️ Demo ↗](https://www.youtube.com/watch?v=H0GKo_TD2i4) · [📖 Docs ↗](https://github.com/turbo1123/roubao/blob/cfa53e7a921f842dea747f9890d5b8b41a2e6894/ios/docs/INSTALL.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/roubao/)</sub>
 
 <a name="turix-cua"></a>
 ### #&#8288;11 [turix-cua](https://github.com/turixai/turix-cua) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: known (48) · Freshness: active (85) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · MIT · Sep 2026</sub>
