@@ -5,7 +5,7 @@ Repositories of open-weight models with the code to run them: LLMs, vision, spee
 <sub>🌐 Also on the web: [Open models on archestack.com](https://archestack.com/best-of-ai/models/), each project on its own page.</sub>
 
 <a name="ruview"></a>
-### 🥇 [ruview](https://github.com/ruvnet/ruview) <sub>score [93](../README.md#-how-we-rank "Score 93/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: healthy (83) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 111k · MIT · Dec 2026</sub>
+### 🥇 [ruview](https://github.com/ruvnet/ruview) <sub>score [94](../README.md#-how-we-rank "Score 94/100. Adoption: widely used (100) · Freshness: active (100) · Maintenance: healthy (84) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 111k · MIT · Dec 2026</sub>
 
 **WiFi CSI sensing on ESP32 for presence, breathing, heart rate and pose.**
 
@@ -468,7 +468,7 @@ Python package for running ESMC, a protein language model, and ESMFold2, an all-
 <sub>GPU optional · Needs PyTorch 2.11+, Hugging Face Hub, Triton (Linux x86-64) · Models: ESMC, ESMFold2, ESMC SAEs, ESM3 · [Repo](https://github.com/biohub/esm) · [▶️ Demo ↗](https://biohub.ai/esm/protein/atlas) · [📖 Docs ↗](https://github.com/Biohub/esm/tree/main/cookbook/tutorials) · [🌐 Site ↗](https://biohub.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/esm/)</sub>
 
 <a name="fun-asr"></a>
-### #&#8288;27 [fun-asr](https://github.com/qwenaudio/fun-asr) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (25) · Freshness: active (100) · Maintenance: healthy (94) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Jan 2027</sub>
+### #&#8288;27 [fun-asr](https://github.com/qwenaudio/fun-asr) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: niche (25) · Freshness: active (100) · Maintenance: healthy (95) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Jan 2027</sub>
 
 **Open speech recognition models for Chinese, English, Japanese and 31 languages.**
 
@@ -557,44 +557,8 @@ Research code to run WeatherNext 2, WeatherNext Cyclones, and the earlier GraphC
 
 <sub>GPU required · Needs JAX, Google Cloud Storage (weights), ERA5 (training), ECMWF HRES (initial conditions), WeatherBench2 · Models: WeatherNext 2, WeatherNext Cyclones, WeatherNext Cyclones Mini, GraphCast, GenCast · [Repo](https://github.com/google-deepmind/weathernext) · [▶️ Demo ↗](https://colab.research.google.com/github/google-deepmind/weathernext/blob/master/docs/weathernext2/wn2_demo.ipynb) · [📖 Docs ↗](https://developers.google.com/weathernext/guides/models) · [🌐 Site ↗](https://deepmind.google.com/science/weatherlab) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/weathernext/)</sub>
 
-<a name="cellpose"></a>
-### #&#8288;32 [cellpose](https://github.com/mouseland/cellpose) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: known (44) · Freshness: active (100) · Maintenance: fair (62) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · BSD-3-Clause · Dec 2026</sub>
-
-**Cell and nucleus segmentation for microscopy images in 2D and 3D.**
-
-Cellpose segments cells and nuclei in 2D and 3D microscopy images with PyTorch models, including Cellpose-SAM (cpsam_v2) and DINOv3-based cpdino models. It provides a PyQt GUI, a CLI and a Python API, and models can be fine-tuned on your own labels, including human-in-the-loop training. Image restoration and distributed processing for large volumes are included.
-
-- **+** GUI, CLI and Python API cover 2D and 3D segmentation
-- **+** Fine-tune on your own labels, including human-in-the-loop training in the GUI
-- **+** Colab notebooks and a Hugging Face Space allow trying it without a local install
-- **+** Distributed processing for big volumes and GPU-accelerated mask creation
-- **−** All pretrained models are trained on CC-BY-NC data, which may limit commercial use
-- **−** cpdino models need a separate DINOv3 install from GitHub
-- **−** Less tested on Mac; GPU mask creation not yet supported there
-- **−** Narrow domain: cellular segmentation only
-
-<sub>RAM ≥ 8 GB · GPU optional · Needs PyTorch, PyQt6 or PySide, pyqtgraph, numpy, scipy, tifffile, DINOv3 (for cpdino models) · Models: cpsam_v2, cpdino, cpdino-vitb, cyto3, cyto · [Repo](https://github.com/mouseland/cellpose) · [▶️ Demo ↗](https://huggingface.co/spaces/mouseland/cellpose) · [📖 Docs ↗](https://cellpose.readthedocs.io/en/latest/) · [🌐 Site ↗](https://www.cellpose.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/cellpose/)</sub>
-
-<a name="ailia-models"></a>
-### #&#8288;33 [ailia-models](https://github.com/ailia-ai/ailia-models) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: known (42) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · custom license · Dec 2026</sub>
-
-**427 pre-trained vision, audio and NLP models with runnable ailia scripts.**
-
-A repository of per-model sample scripts for 427 pre-trained models covering detection, segmentation, depth estimation, speech recognition, text to speech, diffusion, embeddings and more. Each script downloads its weights automatically and runs through the ailia inference SDK installed from PyPI. It targets Python 3.9 to 3.12 on Windows, macOS, Linux, iOS, Android, Jetson and Raspberry Pi.
-
-- **+** Every model runs the same way: no arguments, weights download automatically
-- **+** Wide coverage across vision, audio, diffusion, NLP and embeddings in one repo
-- **+** Lists mobile and edge targets such as Jetson and Raspberry Pi
-- **+** Includes recent models such as Qwen3-TTS, SAM 3.1 and Depth Anything v3
-- **−** Requires the ailia SDK, a separate runtime from the sample scripts
-- **−** License is reported as NOASSERTION, so terms are unclear from repo metadata
-- **−** No release tags, so versions are tied to commits
-- **−** Standalone per-model scripts, not a served API or unified library
-
-<sub>Needs ailia (PyPI), Python 3.9-3.12 · [Repo](https://github.com/ailia-ai/ailia-models) · [▶️ Demo ↗](https://www.ailia.ai/launch_to_colab) · [📖 Docs ↗](https://docs.ailia.ai/en/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ailia-models/)</sub>
-
 <a name="csghub-server"></a>
-### #&#8288;34 [csghub-server](https://github.com/opencsgs/csghub-server) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (4) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;32 [csghub-server](https://github.com/opencsgs/csghub-server) <sub>score [62](../README.md#-how-we-rank "Score 62/100. Adoption: niche (4) · Freshness: active (100) · Maintenance: fair (80) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · Apache-2.0 · Dec 2026</sub>
 
 **Go REST API server for hosting and managing models and datasets.**
 
@@ -612,7 +576,7 @@ CSGHub Server is the backend of the CSGHub asset platform. It exposes a REST API
 <sub>RAM ≥ 8 GB · no GPU · Docker + Compose · Needs Gitea, MinIO, Docker Compose · [Repo](https://github.com/opencsgs/csghub-server) · [🌐 Site ↗](https://github.com/OpenCSGs/CSGHub/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/csghub-server/)</sub>
 
 <a name="minicpm-v"></a>
-### #&#8288;35 [minicpm-v](https://github.com/openbmb/minicpm-v) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: widely used (93) · Freshness: recent (70) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 28k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;33 [minicpm-v](https://github.com/openbmb/minicpm-v) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: widely used (93) · Freshness: recent (70) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 28k · Apache-2.0 · Dec 2026</sub>
 
 **Open-weight vision and omnimodal models for on-device image, video and speech.**
 
@@ -630,7 +594,7 @@ Repository for MiniCPM-V 4.7 (35B-A3B MoE and 1B vision-language models) and Min
 <sub>RAM ≥ 3 GB · GPU optional · Needs Hugging Face, vLLM, SGLang, Ollama, llama.cpp · Models: MiniCPM-V 4.7 35B-A3B, MiniCPM-V 4.7 1B, MiniCPM-o 4.5 9B, GGUF, AWQ · [Repo](https://github.com/openbmb/minicpm-v) · [▶️ Demo ↗](https://huggingface.co/spaces/openbmb/MiniCPM-V-4.7-Demo) · [📖 Docs ↗](https://minicpm-o.readthedocs.io/en/latest/index.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/minicpm-v/)</sub>
 
 <a name="tabfm"></a>
-### #&#8288;36 [tabfm](https://github.com/google-research/tabfm) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: known (48) · Freshness: active (100) · Maintenance: fair (56) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;34 [tabfm](https://github.com/google-research/tabfm) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: known (48) · Freshness: active (100) · Maintenance: fair (56) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.9k · Apache-2.0 · Dec 2026</sub>
 
 **Scikit-learn style pretrained model for zero-shot tabular prediction.**
 
@@ -646,6 +610,42 @@ TabFM is a tabular foundation model that predicts on new rows by reading your tr
 - **−** Installed from a git clone with pinned JAX, Flax or PyTorch versions
 
 <sub>GPU optional · Needs Hugging Face Hub, JAX 0.10.1 and Flax 0.12.7, or PyTorch 2.12.1, Python >= 3.11 · Models: TabFM v1.0.0 classification, TabFM v1.0.0 regression · [Repo](https://github.com/google-research/tabfm) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/tabfm/)</sub>
+
+<a name="cellpose"></a>
+### #&#8288;35 [cellpose](https://github.com/mouseland/cellpose) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: known (44) · Freshness: active (100) · Maintenance: fair (60) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · BSD-3-Clause · Dec 2026</sub>
+
+**Cell and nucleus segmentation for microscopy images in 2D and 3D.**
+
+Cellpose segments cells and nuclei in 2D and 3D microscopy images with PyTorch models, including Cellpose-SAM (cpsam_v2) and DINOv3-based cpdino models. It provides a PyQt GUI, a CLI and a Python API, and models can be fine-tuned on your own labels, including human-in-the-loop training. Image restoration and distributed processing for large volumes are included.
+
+- **+** GUI, CLI and Python API cover 2D and 3D segmentation
+- **+** Fine-tune on your own labels, including human-in-the-loop training in the GUI
+- **+** Colab notebooks and a Hugging Face Space allow trying it without a local install
+- **+** Distributed processing for big volumes and GPU-accelerated mask creation
+- **−** All pretrained models are trained on CC-BY-NC data, which may limit commercial use
+- **−** cpdino models need a separate DINOv3 install from GitHub
+- **−** Less tested on Mac; GPU mask creation not yet supported there
+- **−** Narrow domain: cellular segmentation only
+
+<sub>RAM ≥ 8 GB · GPU optional · Needs PyTorch, PyQt6 or PySide, pyqtgraph, numpy, scipy, tifffile, DINOv3 (for cpdino models) · Models: cpsam_v2, cpdino, cpdino-vitb, cyto3, cyto · [Repo](https://github.com/mouseland/cellpose) · [▶️ Demo ↗](https://huggingface.co/spaces/mouseland/cellpose) · [📖 Docs ↗](https://cellpose.readthedocs.io/en/latest/) · [🌐 Site ↗](https://www.cellpose.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/cellpose/)</sub>
+
+<a name="ailia-models"></a>
+### #&#8288;36 [ailia-models](https://github.com/ailia-ai/ailia-models) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: known (42) · Freshness: active (100) · Maintenance: patchy (48) · Agent-ready: minimal (40) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · custom license · Dec 2026</sub>
+
+**427 pre-trained vision, audio and NLP models with runnable ailia scripts.**
+
+A repository of per-model sample scripts for 427 pre-trained models covering detection, segmentation, depth estimation, speech recognition, text to speech, diffusion, embeddings and more. Each script downloads its weights automatically and runs through the ailia inference SDK installed from PyPI. It targets Python 3.9 to 3.12 on Windows, macOS, Linux, iOS, Android, Jetson and Raspberry Pi.
+
+- **+** Every model runs the same way: no arguments, weights download automatically
+- **+** Wide coverage across vision, audio, diffusion, NLP and embeddings in one repo
+- **+** Lists mobile and edge targets such as Jetson and Raspberry Pi
+- **+** Includes recent models such as Qwen3-TTS, SAM 3.1 and Depth Anything v3
+- **−** Requires the ailia SDK, a separate runtime from the sample scripts
+- **−** License is reported as NOASSERTION, so terms are unclear from repo metadata
+- **−** No release tags, so versions are tied to commits
+- **−** Standalone per-model scripts, not a served API or unified library
+
+<sub>Needs ailia (PyPI), Python 3.9-3.12 · [Repo](https://github.com/ailia-ai/ailia-models) · [▶️ Demo ↗](https://www.ailia.ai/launch_to_colab) · [📖 Docs ↗](https://docs.ailia.ai/en/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ailia-models/)</sub>
 
 <a name="trellis"></a>
 ### #&#8288;37 [microsoft/trellis](https://github.com/microsoft/trellis) <sub>score [60](../README.md#-how-we-rank "Score 60/100. Adoption: widely used (86) · Freshness: active (100) · Maintenance: weak (13) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · MIT · Oct 2026</sub>
@@ -736,26 +736,8 @@ The gemma PyPI package is a JAX implementation for sampling from and fine-tuning
 
 <sub>RAM ≥ 8 GB · GPU optional · Needs JAX · Models: Gemma 2, Gemma 3, Gemma 3n, Gemma 4 · [Repo](https://github.com/google-deepmind/gemma) · [📖 Docs ↗](https://gemma-llm.readthedocs.io/) · [🌐 Site ↗](https://ai.google.dev/gemma) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/gemma/)</sub>
 
-<a name="lc0"></a>
-### #&#8288;42 [lc0](https://github.com/leelachesszero/lc0) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (54) · Freshness: active (81) · Maintenance: fair (56) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.4k · GPL-3.0 · Dec 2026</sub>
-
-**UCI chess engine that evaluates positions with LeelaChessZero neural networks.**
-
-Lc0 is a C++20 chess engine that speaks the UCI protocol and plays using neural networks trained by the LeelaChessZero project. It is built with Meson and supports CUDA/cuDNN, HIP/ROCm, onnxruntime, Apple Metal, BLAS/DNNL on CPU, and experimental SYCL backends. Python bindings (lczero-bindings) expose position evaluation.
-
-- **+** Many backends: CUDA, HIP/ROCm, ONNX (cpu, cuda, trt, rocm, dml), Metal, BLAS, SYCL
-- **+** Standard UCI interface for chess GUIs
-- **+** Builds on Linux, Windows and macOS; precompiled macOS builds since v0.32.0
-- **+** Python bindings expose position evaluation
-- **−** Must build from source with Meson, Ninja and a backend library on most platforms
-- **−** SYCL support for Intel and AMD GPUs is experimental
-- **−** CPU-only BLAS backend is described as a bit slow
-- **−** Network weights must be downloaded separately from lczero.org
-
-<sub>GPU optional · Needs Meson, Ninja, Python, C++20 compiler, CUDA, ROCm, onnxruntime, OpenBLAS, oneDNN · Models: LeelaChessZero networks · [Repo](https://github.com/leelachesszero/lc0) · [🌐 Site ↗](https://lczero.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/lc0/)</sub>
-
 <a name="rwkv-lm"></a>
-### #&#8288;43 [rwkv-lm](https://github.com/blinkdl/rwkv-lm) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: widely used (86) · Freshness: recent (70) · Maintenance: patchy (34) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;42 [rwkv-lm](https://github.com/blinkdl/rwkv-lm) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: widely used (86) · Freshness: recent (70) · Maintenance: patchy (34) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · Apache-2.0 · Dec 2026</sub>
 
 **Reference code to train and run RWKV, an attention-free RNN language model.**
 
@@ -773,7 +755,7 @@ Reference implementation of RWKV (v5/v6/v7), an RNN that trains in parallel like
 <sub>GPU required · Needs PyTorch, pytorch-lightning==1.9.5, DeepSpeed, CUDA, wandb, ninja · Models: RWKV-7, RWKV-6, RWKV-5, RWKV-4, GGUF (linked) · [Repo](https://github.com/blinkdl/rwkv-lm) · [▶️ Demo ↗](https://huggingface.co/spaces/BlinkDL/RWKV-Gradio-1) · [📖 Docs ↗](https://wiki.rwkv.com) · [🌐 Site ↗](https://rwkv.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/rwkv-lm/)</sub>
 
 <a name="deepanalyze"></a>
-### #&#8288;44 [deepanalyze](https://github.com/ruc-datalab/deepanalyze) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: popular (66) · Freshness: active (100) · Maintenance: weak (25) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.9k · MIT · Nov 2026</sub>
+### #&#8288;43 [deepanalyze](https://github.com/ruc-datalab/deepanalyze) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: weak (25) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.9k · MIT · Nov 2026</sub>
 
 **8B agentic LLM that runs data science tasks and writes analyst-style reports.**
 
@@ -791,7 +773,7 @@ DeepAnalyze is an 8B model (DeepAnalyze-8B, on Hugging Face and ModelScope) trai
 <sub>GPU required · Docker + Compose · Needs vLLM >=0.8.5, PyTorch, Transformers, Node.js/npm (web UI), Python 3.12 · Models: DeepAnalyze-8B, 4-bit quantized, 8-bit quantized, OpenAI-style API endpoints · port 4000 · [Repo](https://github.com/ruc-datalab/deepanalyze) · [▶️ Demo ↗](https://deepanalyze.net) · [📖 Docs ↗](https://github.com/ruc-datalab/DeepAnalyze/blob/main/docs/DeepAnalyze_API_Key_Usage_Guide.md) · [🌐 Site ↗](https://ruc-deepanalyze.github.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deepanalyze/)</sub>
 
 <a name="eagle"></a>
-### #&#8288;45 [eagle](https://github.com/nvlabs/eagle) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: popular (59) · Freshness: active (100) · Maintenance: patchy (30) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;44 [eagle](https://github.com/nvlabs/eagle) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: popular (59) · Freshness: active (100) · Maintenance: patchy (30) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · Apache-2.0 · Nov 2026</sub>
 
 **Vision-language model family from NVIDIA: Eagle, Eagle 2.5, LocateAnything.**
 
@@ -807,6 +789,24 @@ Code and checkpoints for NVIDIA's Eagle vision-language models: Eagle, Eagle 2, 
 - **−** Top-level README gives no RAM or VRAM requirements
 
 <sub>Needs Hugging Face model hub · Models: Eagle, Eagle 2, Eagle 2.5, LocateAnything-3B, VFlash · [Repo](https://github.com/nvlabs/eagle) · [▶️ Demo ↗](https://huggingface.co/spaces/nvidia/LocateAnything) · [🌐 Site ↗](https://nvlabs.github.io/Eagle/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/eagle/)</sub>
+
+<a name="lc0"></a>
+### #&#8288;45 [lc0](https://github.com/leelachesszero/lc0) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: popular (54) · Freshness: active (81) · Maintenance: fair (55) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.4k · GPL-3.0 · Jan 2027</sub>
+
+**UCI chess engine that evaluates positions with LeelaChessZero neural networks.**
+
+Lc0 is a C++20 chess engine that speaks the UCI protocol and plays using neural networks trained by the LeelaChessZero project. It is built with Meson and supports CUDA/cuDNN, HIP/ROCm, onnxruntime, Apple Metal, BLAS/DNNL on CPU, and experimental SYCL backends. Python bindings (lczero-bindings) expose position evaluation.
+
+- **+** Many backends: CUDA, HIP/ROCm, ONNX (cpu, cuda, trt, rocm, dml), Metal, BLAS, SYCL
+- **+** Standard UCI interface for chess GUIs
+- **+** Builds on Linux, Windows and macOS; precompiled macOS builds since v0.32.0
+- **+** Python bindings expose position evaluation
+- **−** Must build from source with Meson, Ninja and a backend library on most platforms
+- **−** SYCL support for Intel and AMD GPUs is experimental
+- **−** CPU-only BLAS backend is described as a bit slow
+- **−** Network weights must be downloaded separately from lczero.org
+
+<sub>GPU optional · Needs Meson, Ninja, Python, C++20 compiler, CUDA, ROCm, onnxruntime, OpenBLAS, oneDNN · Models: LeelaChessZero networks · [Repo](https://github.com/leelachesszero/lc0) · [🌐 Site ↗](https://lczero.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/lc0/)</sub>
 
 <a name="coreml-models"></a>
 ### #&#8288;46 [coreml-models](https://github.com/john-rocky/coreml-models) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: known (32) · Freshness: active (97) · Maintenance: patchy (39) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · Apache-2.0 · Dec 2026</sub>
@@ -987,25 +987,8 @@ A monorepo of Microsoft Research projects on large-scale self-supervised pre-tra
 
 <sub>Models: PyTorch, Hugging Face Transformers · [Repo](https://github.com/microsoft/unilm) · [▶️ Demo ↗](https://huggingface.co/spaces/JingyeChen22/TextDiffuser-2) · [🌐 Site ↗](https://aka.ms/GeneralAI) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/unilm/)</sub>
 
-<a name="onnx-models"></a>
-### #&#8288;56 [onnx/models](https://github.com/onnx/models) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.9k · Apache-2.0 · Oct 2026</sub>
-
-**Archived collection of pre-trained models exported to ONNX format.**
-
-Git LFS repository of pre-trained ONNX models for image classification, object detection and segmentation, face analysis, style transfer, machine comprehension, translation and language modelling. Models come from timm, torchvision, torch_hub and transformers, exported with TurnkeyML, with INT8 variants from Intel Neural Compressor. The repo is deprecated: LFS downloads ended July 1, 2025, and the models are now at huggingface.co/onnxmodelzoo.
-
-- **+** Per-model folders with .onnx files and test data (.pb, .npz) for validating outputs
-- **+** Includes INT8 quantized variants generated by Intel Neural Compressor
-- **+** Covers classic vision models (ResNet, YOLOv4, Mask-RCNN, ArcFace) with paper references
-- **−** Deprecated and kept for historical purposes only
-- **−** Git LFS model downloads ended July 1, 2025; files must come from Hugging Face
-- **−** Mostly older CNN-era models; no current LLMs in the visible README
-- **−** No releases published
-
-<sub>GPU optional · Needs Git LFS · Models: ONNX, INT8 (QDQ) · [Repo](https://github.com/onnx/models) · [🌐 Site ↗](https://huggingface.co/onnxmodelzoo) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/onnx-models/)</sub>
-
 <a name="map-anything"></a>
-### #&#8288;57 [map-anything](https://github.com/facebookresearch/map-anything) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: popular (61) · Freshness: active (100) · Maintenance: weak (18) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;56 [map-anything](https://github.com/facebookresearch/map-anything) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: popular (61) · Freshness: active (100) · Maintenance: weak (18) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · Apache-2.0 · Dec 2026</sub>
 
 **Feed-forward transformer for metric 3D reconstruction from images and optional geometry.**
 
@@ -1021,6 +1004,23 @@ MapAnything is a Meta and CMU research framework whose single transformer regres
 - **−** PyTorch and CUDA versions are not pinned, so setup is left to the user
 
 <sub>GPU optional · Needs PyTorch, Hugging Face Hub, conda, Hydra, Rerun, Gradio · Models: facebook/map-anything, facebook/map-anything-apache, VGGT, DUSt3R, MASt3R · [Repo](https://github.com/facebookresearch/map-anything) · [▶️ Demo ↗](https://huggingface.co/spaces/facebook/map-anything) · [🌐 Site ↗](https://map-anything.github.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/map-anything/)</sub>
+
+<a name="onnx-models"></a>
+### #&#8288;57 [onnx/models](https://github.com/onnx/models) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.9k · Apache-2.0 · Oct 2026</sub>
+
+**Archived collection of pre-trained models exported to ONNX format.**
+
+Git LFS repository of pre-trained ONNX models for image classification, object detection and segmentation, face analysis, style transfer, machine comprehension, translation and language modelling. Models come from timm, torchvision, torch_hub and transformers, exported with TurnkeyML, with INT8 variants from Intel Neural Compressor. The repo is deprecated: LFS downloads ended July 1, 2025, and the models are now at huggingface.co/onnxmodelzoo.
+
+- **+** Per-model folders with .onnx files and test data (.pb, .npz) for validating outputs
+- **+** Includes INT8 quantized variants generated by Intel Neural Compressor
+- **+** Covers classic vision models (ResNet, YOLOv4, Mask-RCNN, ArcFace) with paper references
+- **−** Deprecated and kept for historical purposes only
+- **−** Git LFS model downloads ended July 1, 2025; files must come from Hugging Face
+- **−** Mostly older CNN-era models; no current LLMs in the visible README
+- **−** No releases published
+
+<sub>GPU optional · Needs Git LFS · Models: ONNX, INT8 (QDQ) · [Repo](https://github.com/onnx/models) · [🌐 Site ↗](https://huggingface.co/onnxmodelzoo) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/onnx-models/)</sub>
 
 <a name="glm-v"></a>
 ### #&#8288;58 [glm-v](https://github.com/zai-org/glm-v) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: known (43) · Freshness: active (100) · Maintenance: patchy (35) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · Apache-2.0 · Jan 2027</sub>
@@ -1040,7 +1040,7 @@ Repository for Zhipu/Z.ai's GLM-4.6V, GLM-4.5V and GLM-4.1V vision-language mode
 <sub>Needs SGLang, vLLM, Transformers, LLaMA-Factory · Models: GLM-4.6V, GLM-4.6V-FP8, GLM-4.6V-Flash, GLM-4.5V, GLM-4.5V-FP8 · [Repo](https://github.com/zai-org/glm-v) · [▶️ Demo ↗](https://huggingface.co/spaces/zai-org/GLM-4.5V-Demo-App) · [📖 Docs ↗](https://arxiv.org/abs/2507.01006) · [🌐 Site ↗](https://z.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/glm-v/)</sub>
 
 <a name="luka0x12-lyra"></a>
-### #&#8288;59 [luka0x12/lyra](https://github.com/luka0x12/lyra) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: known (36) · Freshness: active (100) · Maintenance: patchy (42) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;59 [luka0x12/lyra](https://github.com/luka0x12/lyra) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: known (36) · Freshness: active (100) · Maintenance: patchy (41) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · Apache-2.0 · Dec 2026</sub>
 
 **326M-parameter language model with a training pipeline.**
 
@@ -1089,7 +1089,7 @@ MOSS-003 is a 16B-parameter Chinese/English conversational language model from F
 <sub>GPU required · Needs PyTorch, transformers, accelerate, triton (quantized models), conda · Models: moss-moon-003-base, moss-moon-003-sft, moss-moon-003-sft-plugin, GPTQ int4, GPTQ int8 · [Repo](https://github.com/openmoss/moss) · [🌐 Site ↗](https://txsun1997.github.io/blogs/moss.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/moss/)</sub>
 
 <a name="moss-tts"></a>
-### #&#8288;62 [moss-tts](https://github.com/openmoss/moss-tts) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.5k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;62 [moss-tts](https://github.com/openmoss/moss-tts) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · Apache-2.0 · Nov 2026</sub>
 
 **Open-weight TTS model family for cloning, dialogue, realtime speech and sound effects.**
 
@@ -1161,7 +1161,7 @@ mini-AGI is an experimental byte-level language model that trains from scratch a
 <sub>GPU required · Models: byte-level (256 values), mixture of experts, 32 resident, top-8 routing · [Repo](https://github.com/volotat/mini-agi) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/volotat-mini-agi/)</sub>
 
 <a name="mamba"></a>
-### #&#8288;66 [mamba](https://github.com/state-spaces/mamba) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: widely used (89) · Freshness: recent (77) · Maintenance: weak (4) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 19k · Apache-2.0 · Jul 2026</sub>
+### #&#8288;66 [mamba](https://github.com/state-spaces/mamba) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: widely used (89) · Freshness: recent (76) · Maintenance: weak (4) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 19k · Apache-2.0 · Jul 2026</sub>
 
 **Reference PyTorch code for Mamba, Mamba-2 and Mamba-3 state space models.**
 
@@ -1305,7 +1305,7 @@ Index repository for Microsoft AI for Good Lab's SPARROW ecosystem: MegaDetector
 <sub>Models: ONNX Runtime · [Repo](https://github.com/microsoft/biodiversity) · [📖 Docs ↗](https://microsoft.github.io/Biodiversity/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/biodiversity/)</sub>
 
 <a name="glm-4"></a>
-### #&#8288;74 [glm-4](https://github.com/zai-org/glm-4) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: popular (73) · Freshness: recent (79) · Maintenance: weak (8) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.1k · Apache-2.0 · Aug 2026</sub>
+### #&#8288;74 [glm-4](https://github.com/zai-org/glm-4) <sub>score [48](../README.md#-how-we-rank "Score 48/100. Adoption: popular (73) · Freshness: recent (78) · Maintenance: weak (8) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.1k · Apache-2.0 · Aug 2026</sub>
 
 **Open-weight GLM-4 9B and 32B chat and reasoning models.**
 
@@ -1358,43 +1358,8 @@ Predicts NBA moneyline and totals outcomes from team stats (2007-08 onward) and 
 
 <sub>Needs Python 3.11, TensorFlow, XGBoost, SQLite, Flask, NBA stats endpoints, SBR odds data · Models: XGBoost, TensorFlow neural network, Logistic regression · [Repo](https://github.com/kyleskom/nba-machine-learning-sports-betting) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/nba-machine-learning-sports-betting/)</sub>
 
-<a name="chinese-bert-wwm"></a>
-### #&#8288;77 [chinese-bert-wwm](https://github.com/ymcui/chinese-bert-wwm) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: popular (79) · Freshness: slowing (39) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · Apache-2.0 · Apr 2026</sub>
-
-**Chinese BERT and RoBERTa checkpoints pre-trained with whole word masking.**
-
-Pre-trained Chinese BERT-wwm, BERT-wwm-ext, RoBERTa-wwm-ext (base and large), RBT3 and RBTL3 checkpoints from HFL. Whole word masking uses LTP word segmentation so all characters of a word are masked together. Weights are TensorFlow checkpoints (Baidu Netdisk) and PyTorch weights on Hugging Face, loadable with BertTokenizer/BertModel; the README includes benchmark tables on CMRC 2018, DRCD, XNLI and others.
-
-- **+** Hugging Face and PaddleHub loading, via BertTokenizer/BertModel with hfl/ model names
-- **+** Includes 3-layer RBT3 (38M) and RBTL3 (61M) models for lower-cost inference
-- **+** Benchmark tables report max and mean over 10 seeds on eight Chinese datasets
-- **+** Same vocab and config as Google's Chinese BERT, so existing BERT code works unchanged
-- **−** Pre-training code is not provided; the FAQ points to issue threads only
-- **−** Released weights omit the MLM head, so masked-LM use needs further pre-training
-- **−** Original checkpoints are TensorFlow; PyTorch needs conversion or the HF download
-- **−** README is mostly Chinese, and the repo is a 2019-era encoder line, with a banner promoting newer LLM projects
-
-<sub>GPU optional · Needs transformers, TensorFlow or PyTorch, PaddleHub (optional) · Models: BERT-wwm, BERT-wwm-ext, RoBERTa-wwm-ext, RoBERTa-wwm-ext-large, RBT3 · [Repo](https://github.com/ymcui/chinese-bert-wwm) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/chinese-bert-wwm/)</sub>
-
-<a name="moondream"></a>
-### #&#8288;78 [moondream](https://github.com/m87-labs/moondream) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: popular (79) · Freshness: slowing (40) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · Apache-2.0 · Apr 2026</sub>
-
-**Small vision language model for captioning, visual Q&A and object detection.**
-
-Moondream is an open-weight vision language model that answers questions about images, writes captions and detects objects. It comes in two sizes: a 2B-parameter general model and a 0.5B model meant as a distillation target for edge devices. It can be run locally or through a hosted cloud service, with setup covered in the external quickstart docs.
-
-- **+** Two sizes: 2B for general use, 0.5B for resource-constrained edge devices
-- **+** Covers captioning, visual question answering and object detection in one model
-- **+** Apache-2.0 license, with a hosted playground for trying it before installing
-- **−** README gives no RAM, VRAM or latency figures
-- **−** README has no install or run steps; it points to external docs
-- **−** No Docker setup or tagged release in the repository
-- **−** No benchmark results in the README
-
-<sub>Models: Moondream 2B, Moondream 0.5B · [Repo](https://github.com/m87-labs/moondream) · [▶️ Demo ↗](https://moondream.ai/playground) · [📖 Docs ↗](https://moondream.ai/c/docs/quickstart) · [🌐 Site ↗](https://moondream.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/moondream/)</sub>
-
 <a name="deimv2"></a>
-### #&#8288;79 [deimv2](https://github.com/intellindust-ai-lab/deimv2) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: known (36) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · custom license · Dec 2026</sub>
+### #&#8288;77 [deimv2](https://github.com/intellindust-ai-lab/deimv2) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: known (36) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · custom license · Dec 2026</sub>
 
 **Real-time object detector family built on DINOv3 and HGNetv2 backbones.**
 
@@ -1412,7 +1377,7 @@ DEIMv2 is a PyTorch object detection codebase with eight COCO-trained variants, 
 <sub>GPU required · Needs PyTorch 2.5.1 or 2.4.1, Python 3.11, DINOv3 checkpoints, onnx, onnxsim, TensorRT >= 10.6 for FP16 · Models: DEIMv2 Atto/Femto/Pico/N (HGNetv2), DEIMv2 S/M/L/X (DINOv3), COCO-format datasets, ONNX, TensorRT · [Repo](https://github.com/intellindust-ai-lab/deimv2) · [🌐 Site ↗](https://intellindust-ai-lab.github.io/projects/DEIMv2/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deimv2/)</sub>
 
 <a name="mage"></a>
-### #&#8288;80 [mage](https://github.com/microsoft/mage) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: niche (30) · Freshness: active (100) · Maintenance: weak (22) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Nov 2026</sub>
+### #&#8288;78 [mage](https://github.com/microsoft/mage) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: niche (30) · Freshness: active (100) · Maintenance: weak (22) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · MIT · Nov 2026</sub>
 
 **Microsoft's 4B models for video understanding, image generation and computer use.**
 
@@ -1430,7 +1395,7 @@ Mage is a family of three 4B-parameter models: Mage-VL for image and video under
 <sub>Needs Hugging Face model weights, Qwen3-4B decoder (Mage-VL) · Models: Mage-VL 4B, Mage-ViT, Mage-VL-Cowork 4B, Mage-Flow 4B (Base, RL-aligned, Turbo), Mage-Flow-Edit 4B (Base, RL-aligned, Turbo) · [Repo](https://github.com/microsoft/mage) · [🌐 Site ↗](https://microsoft.github.io/Mage) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mage/)</sub>
 
 <a name="gamer"></a>
-### #&#8288;81 [gamer](https://github.com/rainbowluocs/gamer) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: niche (27) · Freshness: active (100) · Maintenance: weak (25) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;79 [gamer](https://github.com/rainbowluocs/gamer) <sub>score [46](../README.md#-how-we-rank "Score 46/100. Adoption: niche (27) · Freshness: active (100) · Maintenance: weak (25) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · Apache-2.0 · Nov 2026</sub>
 
 **Vision-language-action model that plays games from screen input via keyboard and mouse.**
 
@@ -1448,7 +1413,7 @@ Gamer is a research release from miHoYo's Honkai AI team and university partners
 <sub>Needs Streaming-vLLM (unreleased), GameScaling repo · Models: Qwen3-VL, Qwen3.5 dense and MoE · [Repo](https://github.com/rainbowluocs/gamer) · [🌐 Site ↗](https://mihoyo-gamer.github.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/gamer/)</sub>
 
 <a name="hrm"></a>
-### #&#8288;82 [hrm](https://github.com/sapientinc/hrm) <sub>score [45](../README.md#-how-we-rank "Score 45/100. Adoption: widely used (83) · Freshness: slowing (32) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · Apache-2.0 · Mar 2026</sub>
+### #&#8288;80 [hrm](https://github.com/sapientinc/hrm) <sub>score [45](../README.md#-how-we-rank "Score 45/100. Adoption: widely used (83) · Freshness: slowing (32) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · Apache-2.0 · Mar 2026</sub>
 
 **Reference code for a 27M-parameter recurrent reasoning model for puzzles and ARC.**
 
@@ -1464,6 +1429,41 @@ Training and evaluation code for the Hierarchical Reasoning Model, a recurrent a
 - **−** Experiment tracking assumes a Weights & Biases login; no Docker setup
 
 <sub>GPU required · Needs PyTorch, CUDA 12.6, FlashAttention, Weights & Biases · Models: HRM 27M checkpoints (ARC-AGI-2, Sudoku-Extreme, Maze 30x30 Hard) · [Repo](https://github.com/sapientinc/hrm) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/hrm/)</sub>
+
+<a name="chinese-bert-wwm"></a>
+### #&#8288;81 [chinese-bert-wwm](https://github.com/ymcui/chinese-bert-wwm) <sub>score [45](../README.md#-how-we-rank "Score 45/100. Adoption: popular (79) · Freshness: slowing (39) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · Apache-2.0 · Apr 2026</sub>
+
+**Chinese BERT and RoBERTa checkpoints pre-trained with whole word masking.**
+
+Pre-trained Chinese BERT-wwm, BERT-wwm-ext, RoBERTa-wwm-ext (base and large), RBT3 and RBTL3 checkpoints from HFL. Whole word masking uses LTP word segmentation so all characters of a word are masked together. Weights are TensorFlow checkpoints (Baidu Netdisk) and PyTorch weights on Hugging Face, loadable with BertTokenizer/BertModel; the README includes benchmark tables on CMRC 2018, DRCD, XNLI and others.
+
+- **+** Hugging Face and PaddleHub loading, via BertTokenizer/BertModel with hfl/ model names
+- **+** Includes 3-layer RBT3 (38M) and RBTL3 (61M) models for lower-cost inference
+- **+** Benchmark tables report max and mean over 10 seeds on eight Chinese datasets
+- **+** Same vocab and config as Google's Chinese BERT, so existing BERT code works unchanged
+- **−** Pre-training code is not provided; the FAQ points to issue threads only
+- **−** Released weights omit the MLM head, so masked-LM use needs further pre-training
+- **−** Original checkpoints are TensorFlow; PyTorch needs conversion or the HF download
+- **−** README is mostly Chinese, and the repo is a 2019-era encoder line, with a banner promoting newer LLM projects
+
+<sub>GPU optional · Needs transformers, TensorFlow or PyTorch, PaddleHub (optional) · Models: BERT-wwm, BERT-wwm-ext, RoBERTa-wwm-ext, RoBERTa-wwm-ext-large, RBT3 · [Repo](https://github.com/ymcui/chinese-bert-wwm) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/chinese-bert-wwm/)</sub>
+
+<a name="moondream"></a>
+### #&#8288;82 [moondream](https://github.com/m87-labs/moondream) <sub>score [45](../README.md#-how-we-rank "Score 45/100. Adoption: popular (79) · Freshness: slowing (39) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 10k · Apache-2.0 · Apr 2026</sub>
+
+**Small vision language model for captioning, visual Q&A and object detection.**
+
+Moondream is an open-weight vision language model that answers questions about images, writes captions and detects objects. It comes in two sizes: a 2B-parameter general model and a 0.5B model meant as a distillation target for edge devices. It can be run locally or through a hosted cloud service, with setup covered in the external quickstart docs.
+
+- **+** Two sizes: 2B for general use, 0.5B for resource-constrained edge devices
+- **+** Covers captioning, visual question answering and object detection in one model
+- **+** Apache-2.0 license, with a hosted playground for trying it before installing
+- **−** README gives no RAM, VRAM or latency figures
+- **−** README has no install or run steps; it points to external docs
+- **−** No Docker setup or tagged release in the repository
+- **−** No benchmark results in the README
+
+<sub>Models: Moondream 2B, Moondream 0.5B · [Repo](https://github.com/m87-labs/moondream) · [▶️ Demo ↗](https://moondream.ai/playground) · [📖 Docs ↗](https://moondream.ai/c/docs/quickstart) · [🌐 Site ↗](https://moondream.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/moondream/)</sub>
 
 <a name="uform"></a>
 ### #&#8288;83 [uform](https://github.com/unum-cloud/uform) <sub>score [45](../README.md#-how-we-rank "Score 45/100. Adoption: niche (12) · Freshness: recent (79) · Maintenance: fair (60) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · Apache-2.0 · Dec 2026</sub>
@@ -1584,7 +1584,7 @@ Superpoint Transformer groups 3D points into a hierarchy of regions and uses att
 <sub>GPU required · Needs Python 3.8+, PyTorch 2.2+, Lightning 2.2+, Hydra 1.3, Conda, CUDA 11.8 or 12.1 (tested), TorchSparse (optional) · Models: SPT, SPT-nano, SuperCluster, EZ-SP, .ckpt checkpoints · [Repo](https://github.com/drprojects/superpoint_transformer) · [📖 Docs ↗](https://github.com/drprojects/superpoint_transformer/blob/60ebf6eabe7b1b1fd0337277bbf2527ab3c7f7cc/docs/datasets.md) · [🌐 Site ↗](https://drprojects.github.io/superpoint-transformer-site) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/superpoint-transformer/)</sub>
 
 <a name="deepresearch"></a>
-### #&#8288;90 [deepresearch](https://github.com/alibaba-nlp/deepresearch) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: widely used (90) · Freshness: quiet (21) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 20k · Apache-2.0 · Feb 2026</sub>
+### #&#8288;90 [deepresearch](https://github.com/alibaba-nlp/deepresearch) <sub>score [43](../README.md#-how-we-rank "Score 43/100. Adoption: widely used (90) · Freshness: quiet (20) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 20k · Apache-2.0 · Feb 2026</sub>
 
 **Open 30B-A3B web research agent model with ReAct inference scripts.**
 
@@ -1725,7 +1725,7 @@ Kronos is a family of decoder-only Transformers pretrained on OHLCV candlestick 
 <sub>GPU optional · Needs PyTorch, Hugging Face Hub, pyqlib (fine-tuning only), Comet.ml (optional) · Models: Kronos-mini, Kronos-small, Kronos-base, Hugging Face · [Repo](https://github.com/shiyu-coder/kronos) · [▶️ Demo ↗](https://shiyu-coder.github.io/Kronos-demo/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/kronos/)</sub>
 
 <a name="qwen"></a>
-### #&#8288;98 [qwen](https://github.com/qwenlm/qwen) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: widely used (91) · Freshness: quiet (23) · Maintenance: weak (23) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 22k · Apache-2.0 · Mar 2026</sub>
+### #&#8288;98 [qwen](https://github.com/qwenlm/qwen) <sub>score [41](../README.md#-how-we-rank "Score 41/100. Adoption: widely used (91) · Freshness: quiet (23) · Maintenance: weak (24) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 22k · Apache-2.0 · Mar 2026</sub>
 
 **First-generation Qwen open-weight LLMs, 1.8B to 72B, with inference and finetuning code.**
 
@@ -1867,7 +1867,7 @@ BenTsao (formerly HuaTuo) releases LoRA adapters that instruction-tune 7B base m
 <sub>GPU required · Needs PyTorch, Hugging Face Transformers, PEFT, CUDA · Models: LLaMA-7B, Alpaca-Chinese-7B, Bloom-7B, Huozi 1.0 · [Repo](https://github.com/scir-hi/huatuo-llama-med-chinese) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/huatuo-llama-med-chinese/)</sub>
 
 <a name="lingbot-world"></a>
-### #&#8288;106 [lingbot-world](https://github.com/robbyant/lingbot-world) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: popular (64) · Freshness: recent (69) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · Apache-2.0 · Jul 2026</sub>
+### #&#8288;106 [lingbot-world](https://github.com/robbyant/lingbot-world) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: popular (64) · Freshness: recent (68) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · Apache-2.0 · Jul 2026</sub>
 
 **Image-to-video world model with camera or action control, built on Wan2.2.**
 
@@ -1884,25 +1884,8 @@ LingBot-World generates interactive video from an input image and text prompt, s
 
 <sub>GPU required · Needs PyTorch >= 2.4.0, flash-attn, Wan2.2 codebase, ViPE (optional, for camera poses) · Models: LingBot-World-Base (Cam), LingBot-World-Base (Act), LingBot-World-Fast, NF4 4-bit quantized Base (Cam), community · [Repo](https://github.com/robbyant/lingbot-world) · [▶️ Demo ↗](https://www.reactor.inc/) · [🌐 Site ↗](https://technology.robbyant.com/lingbot-world) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/lingbot-world/)</sub>
 
-<a name="unetplusplus"></a>
-### #&#8288;107 [unetplusplus](https://github.com/mrgiovanni/unetplusplus) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: known (46) · Freshness: active (86) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · custom license · Aug 2026</sub>
-
-**Official Keras and PyTorch code for the UNet++ segmentation model.**
-
-Reference implementation of UNet++, a nested U-Net for medical image segmentation. It stacks U-Nets of varying depths and connects their decoders densely at each resolution through redesigned skip pathways. The repository has keras/ and pytorch/ directories and links to the two papers (DLMIA 2018, IEEE TMI 2020).
-
-- **+** Official code from the paper authors, in both Keras and PyTorch
-- **+** Architecture is described in peer-reviewed papers (IEEE TMI 2020, DLMIA 2018)
-- **+** README links several third-party PyTorch and Keras implementations for comparison
-- **−** README has no install, training or inference instructions
-- **−** License is not recognized (NOASSERTION) and README says the technology is patent-pending
-- **−** No releases or pretrained weights are listed
-- **−** Covers one architecture, not a general segmentation toolkit
-
-<sub>Needs Keras, PyTorch · Models: UNet++ (nested U-Net) · [Repo](https://github.com/mrgiovanni/unetplusplus) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/unetplusplus/)</sub>
-
 <a name="nimble"></a>
-### #&#8288;108 [nimble](https://github.com/bespokelabsai/nimble) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: known (41) · Freshness: active (100) · Maintenance: weak (26) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 2.4k · no license · Dec 2026</sub>
+### #&#8288;107 [nimble](https://github.com/bespokelabsai/nimble) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: known (41) · Freshness: active (100) · Maintenance: weak (26) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 2.4k · no license · Dec 2026</sub>
 
 **Training recipe and scorer for single-token typed decisions over text.**
 
@@ -1920,7 +1903,7 @@ Nimble takes a text and a flat schema of enum or boolean fields, and returns the
 <sub>GPU required · Needs Python 3.12, PyTorch 2.8.0, Hugging Face Hub, MLX (Apple Silicon) · Models: Bespoke-Nimble-9B (Qwen3.5-9B LoRA), Bespoke-Nimble-9B-v2, Nimble-v4-max (27B), PEFT LoRA adapters · [Repo](https://github.com/bespokelabsai/nimble) · [📖 Docs ↗](https://github.com/bespokelabsai/nimble/blob/main/docs/PARALLEL_SCORING.md) · [🌐 Site ↗](https://huggingface.co/bespokelabs/Bespoke-Nimble-9B) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/nimble/)</sub>
 
 <a name="hunyuanocr"></a>
-### #&#8288;109 [hunyuanocr](https://github.com/tencent-hunyuan/hunyuanocr) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: known (36) · Freshness: active (97) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · custom license · Sep 2026</sub>
+### #&#8288;108 [hunyuanocr](https://github.com/tencent-hunyuan/hunyuanocr) <sub>score [40](../README.md#-how-we-rank "Score 40/100. Adoption: known (36) · Freshness: active (96) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · custom license · Sep 2026</sub>
 
 **Lightweight OCR vision-language model with training and inference code.**
 
@@ -1938,7 +1921,7 @@ HunyuanOCR-1.5 is an end-to-end OCR vision-language model covering document pars
 <sub>GPU optional · Needs PyTorch 2.1+, transformers 4.57+, vLLM >=0.25.1, flash-attn 2.8.3, DeepSpeed 0.14+, llama.cpp, uv, CUDA 13 (unified inference env) · Models: HunyuanOCR-1.5, DFlash draft model, GGUF, Hugging Face transformers · port 8000 · [Repo](https://github.com/tencent-hunyuan/hunyuanocr) · [▶️ Demo ↗](https://hunyuan.tencent.com/chat/HunyuanDefault?modelId=HY-OCR-1.0&mid=308&from=vision-zh) · [🌐 Site ↗](https://huggingface.co/tencent/HunyuanOCR) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/hunyuanocr/)</sub>
 
 <a name="evo2"></a>
-### #&#8288;110 [evo2](https://github.com/arcinstitute/evo2) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: popular (61) · Freshness: recent (62) · Maintenance: weak (6) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · Apache-2.0 · Jun 2026</sub>
+### #&#8288;109 [evo2](https://github.com/arcinstitute/evo2) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: popular (61) · Freshness: recent (62) · Maintenance: weak (6) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · Apache-2.0 · Jun 2026</sub>
 
 **DNA language model for scoring, embedding and generating sequences up to 1M bp.**
 
@@ -1955,43 +1938,25 @@ Evo 2 is a DNA language model trained on OpenGenome2 (8.8 trillion tokens across
 
 <sub>GPU required · Docker · Needs Vortex, PyTorch, Flash Attention 2.8.0.post2, Transformer Engine 2.3.0 (20B, 40B, 1B), CUDA 12.1+, cuDNN 9.3+ · Models: evo2_40b, evo2_20b, evo2_7b, evo2_40b_base, evo2_7b_base · [Repo](https://github.com/arcinstitute/evo2) · [▶️ Demo ↗](https://build.nvidia.com/arc/evo2-40b) · [📖 Docs ↗](https://docs.nvidia.com/nim/bionemo/evo2/latest/overview.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/evo2/)</sub>
 
-<a name="deepvariant"></a>
-### #&#8288;111 [deepvariant](https://github.com/google/deepvariant) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: popular (58) · Freshness: slowing (39) · Maintenance: patchy (31) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · BSD-3-Clause · Mar 2026</sub>
+<a name="unetplusplus"></a>
+### #&#8288;110 [unetplusplus](https://github.com/mrgiovanni/unetplusplus) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: known (46) · Freshness: active (85) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · custom license · Aug 2026</sub>
 
-**CNN-based germline variant caller that turns BAM/CRAM reads into VCF/gVCF.**
+**Official Keras and PyTorch code for the UNet++ segmentation model.**
 
-DeepVariant builds pileup image tensors from aligned reads (BAM or CRAM), classifies each with a convolutional neural network, and writes VCF or gVCF. Pretrained models cover Illumina/Element WGS and WES, PacBio HiFi, ONT R10.4.1 and hybrid PacBio+Illumina, all trained on human data. It also includes DeepTrio for trio and duo calling. It is research code, not intended for clinical use.
+Reference implementation of UNet++, a nested U-Net for medical image segmentation. It stacks U-Nets of varying depths and connects their decoders densely at each resolution through redesigned skip pathways. The repository has keras/ and pytorch/ directories and links to the two papers (DLMIA 2018, IEEE TMI 2020).
 
-- **+** Model types for WGS, WES, PACBIO, ONT_R104 and HYBRID_PACBIO_ILLUMINA via one run_deepvariant command
-- **+** Documented case studies per sequencing platform, plus pangenome-aware and RNA-seq modes
-- **+** Won 2020 PrecisionFDA Truth Challenge V2 in several categories, per the README
-- **+** Official Docker image; GPU optional, with an experimental CPU/GPU pipelined mode
-- **−** Diploid organisms only; genotypes limited to hom-ref, het and hom-alt
-- **−** Bundled models trained on human data only; other species need extra care
-- **−** Germline only; somatic calling lives in the separate DeepSomatic repo
-- **−** Unix-like systems only; source build scripts target Ubuntu 20.04; external PRs not merged directly
+- **+** Official code from the paper authors, in both Keras and PyTorch
+- **+** Architecture is described in peer-reviewed papers (IEEE TMI 2020, DLMIA 2018)
+- **+** README links several third-party PyTorch and Keras implementations for comparison
+- **−** README has no install, training or inference instructions
+- **−** License is not recognized (NOASSERTION) and README says the technology is patent-pending
+- **−** No releases or pretrained weights are listed
+- **−** Covers one architecture, not a general segmentation toolkit
 
-<sub>GPU optional · Docker · Needs Docker, TensorFlow, Nucleus, GLnexus (DeepTrio merging) · Models: BAM, CRAM, VCF, gVCF, WGS · [Repo](https://github.com/google/deepvariant) · [🌐 Site ↗](https://goo.gl/deepvariant) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deepvariant/)</sub>
-
-<a name="protenix"></a>
-### #&#8288;112 [protenix](https://github.com/bytedance/protenix) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: known (37) · Freshness: active (90) · Maintenance: weak (2) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · Apache-2.0 · Sep 2026</sub>
-
-**AlphaFold3-style biomolecular structure prediction models with inference and training code.**
-
-Protenix reproduces AlphaFold3-class models in Python. It predicts structures of proteins, RNA, ligands and complexes from JSON input through a `protenix pred` CLI. It ships v0.5.0 and v1.0.0 checkpoints (368M parameters) and open training data and MSA pipelines. The newer protenix-v2 (464M) weights are described as proprietary and not open-source.
-
-- **+** Training data and MSA pipelines are open-sourced, not only inference code
-- **+** v1.0.0 supports MSA, RNA MSA and templates at 368M parameters, close to AlphaFold3 scale
-- **+** Supports atom-level contact and pocket constraints and local ColabFold-compatible MSA search
-- **+** Installs from PyPI and runs through a single `protenix pred` command
-- **−** protenix-v2 weights are described as proprietary, conflicting with the Apache-2.0 license claim
-- **−** Antibody-antigen accuracy gains rely on many sampling seeds, which raises inference cost
-- **−** PXDesign binder design is offered only through the hosted server
-
-<sub>Docker · Models: protenix_base_default_v1.0.0, protenix_base_20250630_v1.0.0, protenix_base_default_v0.5.0, Protenix-Mini, protenix-v2 (proprietary weights) · [Repo](https://github.com/bytedance/protenix) · [▶️ Demo ↗](https://protenix-server.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/protenix/)</sub>
+<sub>Needs Keras, PyTorch · Models: UNet++ (nested U-Net) · [Repo](https://github.com/mrgiovanni/unetplusplus) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/unetplusplus/)</sub>
 
 <a name="mars"></a>
-### #&#8288;113 [microsoft/mars](https://github.com/microsoft/mars) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: known (32) · Freshness: active (98) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Sep 2026</sub>
+### #&#8288;111 [microsoft/mars](https://github.com/microsoft/mars) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: known (32) · Freshness: active (97) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · MIT · Sep 2026</sub>
 
 **Financial market order-level simulator built on a generative order model.**
 
@@ -2009,7 +1974,7 @@ MarS simulates financial markets by generating individual orders (price, volume,
 <sub>GPU required · Needs Ray Serve, Streamlit, Hugging Face, CUDA, Docker · Models: MarS order models 2M/5M/10M (LLaMA-based, Hugging Face) · [Repo](https://github.com/microsoft/mars) · [🌐 Site ↗](https://mars-lmm.github.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mars/)</sub>
 
 <a name="salmonn"></a>
-### #&#8288;114 [salmonn](https://github.com/bytedance/salmonn) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · Apache-2.0 · Oct 2026</sub>
+### #&#8288;112 [salmonn](https://github.com/bytedance/salmonn) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: niche (22) · Freshness: active (100) · Maintenance: weak (7) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · Apache-2.0 · Oct 2026</sub>
 
 **Speech, audio and video LLM checkpoints and code from ByteDance and Tsinghua.**
 
@@ -2027,7 +1992,7 @@ SALMONN is an index repo for a family of multi-modal LLMs that take speech, audi
 <sub>Needs Hugging Face · Models: SALMONN-13B, SALMONN-7B, video-SALMONN, video-SALMONN 2, ELLSA · [Repo](https://github.com/bytedance/salmonn) · [▶️ Demo ↗](https://huggingface.co/spaces/tsinghua-ee/SALMONN-7B-gradio) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/salmonn/)</sub>
 
 <a name="motus"></a>
-### #&#8288;115 [motus](https://github.com/thu-ml/motus) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · Apache-2.0 · Oct 2026</sub>
+### #&#8288;113 [motus](https://github.com/thu-ml/motus) <sub>score [39](../README.md#-how-we-rank "Score 39/100. Adoption: niche (14) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · Apache-2.0 · Oct 2026</sub>
 
 **Latent action world model for robot control, built on Wan2.2 and Qwen3-VL.**
 
@@ -2045,7 +2010,7 @@ Motus is an ~8B-parameter latent action world model for robot manipulation. It u
 <sub>GPU required · Needs PyTorch 2.7.1 (CUDA 12.8), flash-attn, Wan2.2-TI2V-5B, Qwen3-VL-2B-Instruct, lerobot 0.3.2 (optional) · Models: Wan2.2-5B, Qwen3-VL-2B, LeRobotDataset, RoboTwin 2.0 · [Repo](https://github.com/thu-ml/motus) · [📖 Docs ↗](https://arxiv.org/abs/2512.13030) · [🌐 Site ↗](https://motus-robotics.github.io/motus) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/motus/)</sub>
 
 <a name="clip"></a>
-### #&#8288;116 [clip](https://github.com/openai/clip) <sub>score [38](../README.md#-how-we-rank "Score 38/100. Adoption: widely used (95) · Freshness: slowing (30) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 35k · MIT · Mar 2026</sub>
+### #&#8288;114 [clip](https://github.com/openai/clip) <sub>score [38](../README.md#-how-we-rank "Score 38/100. Adoption: widely used (95) · Freshness: quiet (30) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 35k · MIT · Mar 2026</sub>
 
 **OpenAI's reference PyTorch code and weights for contrastive image-text embeddings.**
 
@@ -2062,8 +2027,26 @@ CLIP is a Python package that loads OpenAI's pretrained image-text models and ex
 
 <sub>GPU optional · Needs PyTorch 1.7.1+, torchvision, ftfy, regex, tqdm · Models: CLIP ViT-B/32, other names via clip.available_models() · [Repo](https://github.com/openai/clip) · [▶️ Demo ↗](https://colab.research.google.com/github/openai/clip/blob/master/notebooks/Interacting_with_CLIP.ipynb) · [🌐 Site ↗](https://openai.com/blog/clip/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/clip/)</sub>
 
+<a name="deepvariant"></a>
+### #&#8288;115 [deepvariant](https://github.com/google/deepvariant) <sub>score [38](../README.md#-how-we-rank "Score 38/100. Adoption: popular (58) · Freshness: slowing (39) · Maintenance: patchy (31) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · BSD-3-Clause · Mar 2026</sub>
+
+**CNN-based germline variant caller that turns BAM/CRAM reads into VCF/gVCF.**
+
+DeepVariant builds pileup image tensors from aligned reads (BAM or CRAM), classifies each with a convolutional neural network, and writes VCF or gVCF. Pretrained models cover Illumina/Element WGS and WES, PacBio HiFi, ONT R10.4.1 and hybrid PacBio+Illumina, all trained on human data. It also includes DeepTrio for trio and duo calling. It is research code, not intended for clinical use.
+
+- **+** Model types for WGS, WES, PACBIO, ONT_R104 and HYBRID_PACBIO_ILLUMINA via one run_deepvariant command
+- **+** Documented case studies per sequencing platform, plus pangenome-aware and RNA-seq modes
+- **+** Won 2020 PrecisionFDA Truth Challenge V2 in several categories, per the README
+- **+** Official Docker image; GPU optional, with an experimental CPU/GPU pipelined mode
+- **−** Diploid organisms only; genotypes limited to hom-ref, het and hom-alt
+- **−** Bundled models trained on human data only; other species need extra care
+- **−** Germline only; somatic calling lives in the separate DeepSomatic repo
+- **−** Unix-like systems only; source build scripts target Ubuntu 20.04; external PRs not merged directly
+
+<sub>GPU optional · Docker · Needs Docker, TensorFlow, Nucleus, GLnexus (DeepTrio merging) · Models: BAM, CRAM, VCF, gVCF, WGS · [Repo](https://github.com/google/deepvariant) · [🌐 Site ↗](https://goo.gl/deepvariant) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deepvariant/)</sub>
+
 <a name="ask-anything"></a>
-### #&#8288;117 [ask-anything](https://github.com/opengvlab/ask-anything) <sub>score [38](../README.md#-how-we-rank "Score 38/100. Adoption: popular (54) · Freshness: recent (72) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.4k · MIT · Jul 2026</sub>
+### #&#8288;116 [ask-anything](https://github.com/opengvlab/ask-anything) <sub>score [38](../README.md#-how-we-rank "Score 38/100. Adoption: popular (54) · Freshness: recent (71) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.4k · MIT · Jul 2026</sub>
 
 **Video chat models and code for asking questions about video and images.**
 
@@ -2081,7 +2064,7 @@ Ask-Anything is OpenGVLab's VideoChat family: code, checkpoints and demos for ch
 <sub>Needs ChatGPT (text-based variant) · Models: VideoChat, VideoChat2, Vicuna, Mistral, Phi3 · [Repo](https://github.com/opengvlab/ask-anything) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ask-anything/)</sub>
 
 <a name="skywork-r1v"></a>
-### #&#8288;118 [skywork-r1v](https://github.com/skyworkai/skywork-r1v) <sub>score [38](../README.md#-how-we-rank "Score 38/100. Adoption: popular (52) · Freshness: recent (76) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · MIT · Jul 2026</sub>
+### #&#8288;117 [skywork-r1v](https://github.com/skyworkai/skywork-r1v) <sub>score [38](../README.md#-how-we-rank "Score 38/100. Adoption: popular (52) · Freshness: recent (76) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · MIT · Jul 2026</sub>
 
 **Open-weight 38B multimodal reasoning model with inference and eval code.**
 
@@ -2097,6 +2080,23 @@ Skywork-R1V3 is a 38B vision-language reasoning model post-trained mainly with r
 - **−** No Docker image or packaged server; setup is conda plus shell scripts
 
 <sub>GPU required · Needs conda, Python 3.10, Transformers, vLLM · Models: Skywork-R1V3-38B, Skywork-R1V2-38B, Skywork-R1V2-38B-AWQ, Skywork-R1V-38B, Skywork-R1V-38B-AWQ · [Repo](https://github.com/skyworkai/skywork-r1v) · [📖 Docs ↗](https://arxiv.org/abs/2507.06167) · [🌐 Site ↗](https://huggingface.co/Skywork/Skywork-R1V3-38B) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/skywork-r1v/)</sub>
+
+<a name="protenix"></a>
+### #&#8288;118 [protenix](https://github.com/bytedance/protenix) <sub>score [38](../README.md#-how-we-rank "Score 38/100. Adoption: known (37) · Freshness: active (89) · Maintenance: weak (2) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · Apache-2.0 · Sep 2026</sub>
+
+**AlphaFold3-style biomolecular structure prediction models with inference and training code.**
+
+Protenix reproduces AlphaFold3-class models in Python. It predicts structures of proteins, RNA, ligands and complexes from JSON input through a `protenix pred` CLI. It ships v0.5.0 and v1.0.0 checkpoints (368M parameters) and open training data and MSA pipelines. The newer protenix-v2 (464M) weights are described as proprietary and not open-source.
+
+- **+** Training data and MSA pipelines are open-sourced, not only inference code
+- **+** v1.0.0 supports MSA, RNA MSA and templates at 368M parameters, close to AlphaFold3 scale
+- **+** Supports atom-level contact and pocket constraints and local ColabFold-compatible MSA search
+- **+** Installs from PyPI and runs through a single `protenix pred` command
+- **−** protenix-v2 weights are described as proprietary, conflicting with the Apache-2.0 license claim
+- **−** Antibody-antigen accuracy gains rely on many sampling seeds, which raises inference cost
+- **−** PXDesign binder design is offered only through the hosted server
+
+<sub>Docker · Models: protenix_base_default_v1.0.0, protenix_base_20250630_v1.0.0, protenix_base_default_v0.5.0, Protenix-Mini, protenix-v2 (proprietary weights) · [Repo](https://github.com/bytedance/protenix) · [▶️ Demo ↗](https://protenix-server.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/protenix/)</sub>
 
 <a name="omdet"></a>
 ### #&#8288;119 [omdet](https://github.com/om-ai-lab/omdet) <sub>score [38](../README.md#-how-we-rank "Score 38/100. Adoption: niche (17) · Freshness: active (100) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Dec 2026</sub>
@@ -2135,7 +2135,7 @@ Wall-X is the training and inference codebase for the WALL-OSS embodied foundati
 <sub>GPU required · Needs PyTorch, flash-attn 2.8.3, LeRobot, DMuon, CUDA 12.x, conda · Models: WALL-OSS-0.5, WALL-OSS-FLOW-0.1, WALL-OSS-FLOW, WALL-OSS-FAST · port 32195 · [Repo](https://github.com/x-square-robot/wall-x) · [🌐 Site ↗](https://x2robot.com/en/research/68bc2cde8497d7f238dde690) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/wall-x/)</sub>
 
 <a name="lyra"></a>
-### #&#8288;121 [nv-tlabs/lyra](https://github.com/nv-tlabs/lyra) <sub>score [37](../README.md#-how-we-rank "Score 37/100. Adoption: popular (50) · Freshness: recent (73) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · Apache-2.0 · Jul 2026</sub>
+### #&#8288;121 [nv-tlabs/lyra](https://github.com/nv-tlabs/lyra) <sub>score [37](../README.md#-how-we-rank "Score 37/100. Adoption: popular (50) · Freshness: recent (72) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · Apache-2.0 · Jul 2026</sub>
 
 **NVIDIA research code for generating explorable 3D worlds from images.**
 
@@ -2277,26 +2277,8 @@ MiMo-Audio is Xiaomi's audio language model family: a 1.2B-parameter tokenizer (
 
 <sub>GPU required · Needs Python 3.12, CUDA >= 12.0, flash-attn 2.7.4.post1, Gradio · Models: MiMo-Audio-Tokenizer, MiMo-Audio-7B-Base, MiMo-Audio-7B-Instruct · [Repo](https://github.com/xiaomimimo/mimo-audio) · [▶️ Demo ↗](https://huggingface.co/spaces/XiaomiMiMo/mimo_audio_chat) · [🌐 Site ↗](https://xiaomimimo.github.io/MiMo-Audio-Demo) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mimo-audio/)</sub>
 
-<a name="magi-1"></a>
-### #&#8288;129 [magi-1](https://github.com/sandai-org/magi-1) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: popular (58) · Freshness: recent (61) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · Apache-2.0 · Jun 2026</sub>
-
-**Autoregressive video generation model with open weights and inference code.**
-
-MAGI-1 generates video chunk by chunk (24 frames per chunk), with up to four chunks denoised concurrently. The repo has inference code and weights for 24B and 4.5B models, plus distilled and fp8-quantized variants. It supports text-to-video, image-to-video and video-to-video, driven by run.sh scripts and JSON configs.
-
-- **+** 4.5B models run on one RTX 4090; distill+fp8 needs 12GB with window_size 1
-- **+** Supports t2v, i2v and v2v, so existing video can be continued
-- **+** Distilled and fp8-quantized checkpoints lower hardware needs for the 24B model
-- **+** Apache-2.0 code, with base, distill and quant weights on Hugging Face
-- **−** 24B models need 8x H100/H800; quantized needs 4x H100 or 8x RTX 4090
-- **−** No web UI or API server; inference runs through run.sh scripts
-- **−** Source install pins Python 3.10, PyTorch 2.4 and CUDA 12.4
-- **−** No tagged releases; the Docker command uses --privileged and host networking
-
-<sub>GPU required · Needs PyTorch 2.4.0, CUDA 12.4, ffmpeg 4.4, MagiAttention (optional, Hopper GPUs), T5 and VAE weights from Hugging Face · Models: MAGI-1 24B, MAGI-1 4.5B, MAGI-1.1 24B, distill, distill+fp8_quant · [Repo](https://github.com/sandai-org/magi-1) · [▶️ Demo ↗](https://magi.sand.ai) · [📖 Docs ↗](https://arxiv.org/abs/2505.13211) · [🌐 Site ↗](https://sand.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/magi-1/)</sub>
-
 <a name="cogagent"></a>
-### #&#8288;130 [cogagent](https://github.com/zai-org/cogagent) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · Apache-2.0 · Oct 2026</sub>
+### #&#8288;129 [cogagent](https://github.com/zai-org/cogagent) <sub>score [36](../README.md#-how-we-rank "Score 36/100. Adoption: niche (10) · Freshness: active (100) · Maintenance: weak (10) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · Apache-2.0 · Oct 2026</sub>
 
 **Open 9B vision-language model that reads screenshots and outputs GUI actions.**
 
@@ -2314,7 +2296,7 @@ CogAgent-9B-20241220 is a GLM-4V-9B-based vision-language model that takes a scr
 <sub>GPU required · Needs PyTorch, transformers · Models: cogagent-9b-20241220, GLM-4V-9B base, BF16, INT8, INT4 · port 7860 · [Repo](https://github.com/zai-org/cogagent) · [▶️ Demo ↗](https://huggingface.co/spaces/THUDM-HF-SPACE/CogAgent-Demo) · [📖 Docs ↗](https://cogagent.aminer.cn/blog#/articles/cogagent-9b-20241220-technical-report) · [🌐 Site ↗](https://cogagent.aminer.cn/home) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/cogagent/)</sub>
 
 <a name="chinese-llama-alpaca"></a>
-### #&#8288;131 [chinese-llama-alpaca](https://github.com/ymcui/chinese-llama-alpaca) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: widely used (89) · Freshness: quiet (27) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 19k · Apache-2.0 · Apr 2026</sub>
+### #&#8288;130 [chinese-llama-alpaca](https://github.com/ymcui/chinese-llama-alpaca) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: widely used (89) · Freshness: quiet (27) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 19k · Apache-2.0 · Apr 2026</sub>
 
 **Chinese-vocabulary LLaMA and Alpaca LoRA weights with pretraining and tuning scripts.**
 
@@ -2332,7 +2314,7 @@ Releases LoRA weights that extend LLaMA with a Chinese vocabulary (49,953 tokens
 <sub>GPU optional · Needs Original LLaMA weights, transformers, PEFT, llama.cpp · Models: LLaMA 7B/13B/33B LoRA, Alpaca Plus/Pro, HF transformers, llama.cpp 8-bit and 4-bit quantized · [Repo](https://github.com/ymcui/chinese-llama-alpaca) · [▶️ Demo ↗](http://llm-arena.ymcui.com/) · [📖 Docs ↗](https://github.com/ymcui/Chinese-LLaMA-Alpaca/wiki) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/chinese-llama-alpaca/)</sub>
 
 <a name="boltz"></a>
-### #&#8288;132 [boltz](https://github.com/jwohlwend/boltz) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: popular (61) · Freshness: slowing (43) · Maintenance: weak (13) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · MIT · May 2026</sub>
+### #&#8288;131 [boltz](https://github.com/jwohlwend/boltz) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: popular (61) · Freshness: slowing (42) · Maintenance: weak (12) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.4k · MIT · May 2026</sub>
 
 **Open biomolecular structure and binding affinity prediction models.**
 
@@ -2348,6 +2330,24 @@ Boltz is a family of open biomolecular interaction models, Boltz-1 and Boltz-2, 
 - **−** No Docker image or compose file provided
 
 <sub>GPU optional · Needs Python, MSA server (via --use_msa_server), NVIDIA cuEquivariance (optional) · Models: Boltz-1, Boltz-2 · [Repo](https://github.com/jwohlwend/boltz) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/boltz/)</sub>
+
+<a name="magi-1"></a>
+### #&#8288;132 [magi-1](https://github.com/sandai-org/magi-1) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: popular (58) · Freshness: recent (60) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · Apache-2.0 · Jun 2026</sub>
+
+**Autoregressive video generation model with open weights and inference code.**
+
+MAGI-1 generates video chunk by chunk (24 frames per chunk), with up to four chunks denoised concurrently. The repo has inference code and weights for 24B and 4.5B models, plus distilled and fp8-quantized variants. It supports text-to-video, image-to-video and video-to-video, driven by run.sh scripts and JSON configs.
+
+- **+** 4.5B models run on one RTX 4090; distill+fp8 needs 12GB with window_size 1
+- **+** Supports t2v, i2v and v2v, so existing video can be continued
+- **+** Distilled and fp8-quantized checkpoints lower hardware needs for the 24B model
+- **+** Apache-2.0 code, with base, distill and quant weights on Hugging Face
+- **−** 24B models need 8x H100/H800; quantized needs 4x H100 or 8x RTX 4090
+- **−** No web UI or API server; inference runs through run.sh scripts
+- **−** Source install pins Python 3.10, PyTorch 2.4 and CUDA 12.4
+- **−** No tagged releases; the Docker command uses --privileged and host networking
+
+<sub>GPU required · Needs PyTorch 2.4.0, CUDA 12.4, ffmpeg 4.4, MagiAttention (optional, Hopper GPUs), T5 and VAE weights from Hugging Face · Models: MAGI-1 24B, MAGI-1 4.5B, MAGI-1.1 24B, distill, distill+fp8_quant · [Repo](https://github.com/sandai-org/magi-1) · [▶️ Demo ↗](https://magi.sand.ai) · [📖 Docs ↗](https://arxiv.org/abs/2505.13211) · [🌐 Site ↗](https://sand.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/magi-1/)</sub>
 
 <a name="tribev2"></a>
 ### #&#8288;133 [tribev2](https://github.com/facebookresearch/tribev2) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: popular (55) · Freshness: recent (63) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.4k · custom license · Jun 2026</sub>
@@ -2404,7 +2404,7 @@ DeepDanbooru is a Python CLI that trains and runs a TensorFlow multi-label class
 <sub>Needs Python 3.11, tensorflow>=2.17.0, tensorflow-io, scikit-image, SQLite dataset · Models: TensorFlow · [Repo](https://github.com/kichangkim/deepdanbooru) · [▶️ Demo ↗](https://apps.kanotype.net/deepdanbooru/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deepdanbooru/)</sub>
 
 <a name="joyai-image"></a>
-### #&#8288;136 [joyai-image](https://github.com/jd-opensource/joyai-image) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: known (38) · Freshness: recent (79) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · Apache-2.0 · Aug 2026</sub>
+### #&#8288;136 [joyai-image](https://github.com/jd-opensource/joyai-image) <sub>score [35](../README.md#-how-we-rank "Score 35/100. Adoption: known (38) · Freshness: recent (78) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · Apache-2.0 · Aug 2026</sub>
 
 **Open image editing and generation model with spatial editing and camera control.**
 
@@ -2509,7 +2509,7 @@ Runs the AlphaFold v2 inference pipeline: takes FASTA sequences, searches geneti
 <sub>RAM ≥ 8 GB · GPU required · Docker · Needs Docker, NVIDIA Container Toolkit, aria2c, rsync, BFD, MGnify, PDB70, PDB mmCIF, UniRef30, UniRef90, UniProt · Models: AlphaFold v2 monomer, monomer_casp14, monomer_ptm, AlphaFold-Multimer · [Repo](https://github.com/google-deepmind/alphafold) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/alphafold/)</sub>
 
 <a name="bagel"></a>
-### #&#8288;142 [bytedance-seed/bagel](https://github.com/bytedance-seed/bagel) <sub>score [34](../README.md#-how-we-rank "Score 34/100. Adoption: popular (70) · Freshness: slowing (45) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.2k · Apache-2.0 · May 2026</sub>
+### #&#8288;142 [bytedance-seed/bagel](https://github.com/bytedance-seed/bagel) <sub>score [34](../README.md#-how-we-rank "Score 34/100. Adoption: popular (70) · Freshness: slowing (44) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.2k · Apache-2.0 · May 2026</sub>
 
 **Open multimodal model for image understanding, text-to-image and image editing.**
 
@@ -2544,7 +2544,7 @@ PIXIU bundles FinBen, an evaluation benchmark covering sentiment, classification
 <sub>Docker · Needs Hugging Face · Models: FinMA 7B (finma-7b-nlp, finma-7b-full) · [Repo](https://github.com/the-finai/pixiu) · [▶️ Demo ↗](https://huggingface.co/spaces/TheFinAI/Open-FinLLM-Leaderboard) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pixiu/)</sub>
 
 <a name="video-chatgpt"></a>
-### #&#8288;144 [video-chatgpt](https://github.com/mbzuai-oryx/video-chatgpt) <sub>score [33](../README.md#-how-we-rank "Score 33/100. Adoption: niche (20) · Freshness: active (90) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · CC-BY-4.0 · Sep 2026</sub>
+### #&#8288;144 [video-chatgpt](https://github.com/mbzuai-oryx/video-chatgpt) <sub>score [33](../README.md#-how-we-rank "Score 33/100. Adoption: niche (20) · Freshness: active (89) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.5k · CC-BY-4.0 · Sep 2026</sub>
 
 **Video conversation model built on LLaVA and Vicuna, with training code.**
 
@@ -2577,7 +2577,7 @@ Apple’s AIM repository provides pretrained AIMv1 and AIMv2 models, with Python
 <sub>Needs PyTorch, Pillow, JAX (optional backend), MLX (optional backend), Transformers (Hugging Face example) · Models: AIMv1, AIMv2, AIMv2 distilled ViT-Large, LiT-tuned AIMv2-L, safetensors · [Repo](https://github.com/apple-aiml-research/ml-aim) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ml-aim/)</sub>
 
 <a name="gorilla"></a>
-### #&#8288;146 [gorilla](https://github.com/shishirpatil/gorilla) <sub>score [32](../README.md#-how-we-rank "Score 32/100. Adoption: widely used (84) · Freshness: quiet (21) · Maintenance: weak (2) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · Apache-2.0 · Mar 2026</sub>
+### #&#8288;146 [gorilla](https://github.com/shishirpatil/gorilla) <sub>score [32](../README.md#-how-we-rank "Score 32/100. Adoption: widely used (84) · Freshness: quiet (21) · Maintenance: weak (1) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 13k · Apache-2.0 · Mar 2026</sub>
 
 **Function-calling LLMs, API dataset, and the Berkeley Function Calling Leaderboard.**
 
@@ -2627,26 +2627,8 @@ Uni2TS is the PyTorch codebase behind Salesforce's Moirai, Moirai-MoE and Moirai
 
 <sub>Needs PyTorch, GluonTS, Hugging Face datasets, Hydra · Models: Moirai-1.0-R, Moirai-1.1-R, Moirai-MoE-1.0-R, Moirai-2.0-R-small · [Repo](https://github.com/salesforceairesearch/uni2ts) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/uni2ts/)</sub>
 
-<a name="chinese-clip"></a>
-### #&#8288;149 [chinese-clip](https://github.com/ofa-sys/chinese-clip) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: popular (70) · Freshness: slowing (32) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.1k · MIT · Mar 2026</sub>
-
-**Chinese-language CLIP models for image-text embedding and cross-modal retrieval.**
-
-Chinese-CLIP provides CLIP models trained on about 200M Chinese image-text pairs, in five sizes from RN50 (77M parameters) to ViT-H/14 (958M). It offers a Python API for image and text features and similarity, plus scripts for finetuning, feature extraction, KNN retrieval and zero-shot classification. Code is built on open_clip.
-
-- **+** Five model sizes, RN50 to ViT-H/14, on Hugging Face and ModelScope
-- **+** Reports zero-shot and finetuned results on MUGE, Flickr30K-CN and COCO-CN
-- **+** Finetune options include FlashAttention, gradient accumulation, FLIP masking and gradient checkpointing
-- **+** ONNX, TensorRT and Core ML conversion scripts for deployment
-- **−** Datasets must be converted to base64 TSV, JSONL and LMDB before training
-- **−** Feature extraction script supports a single GPU only
-- **−** No packaged retrieval server; the demo relies on external clip-retrieval
-- **−** Stated requirements list CUDA 10.2 or later; no Docker image
-
-<sub>GPU optional · Needs PyTorch >= 1.8.0, torchvision >= 0.9.0, modelscope (optional, for model download) · Models: ViT-B/16, ViT-L/14, ViT-L/14-336, ViT-H/14, RN50 · [Repo](https://github.com/ofa-sys/chinese-clip) · [▶️ Demo ↗](https://www.modelscope.cn/studios/damo/chinese_clip_applications/summary) · [📖 Docs ↗](https://arxiv.org/abs/2211.01335) · [🌐 Site ↗](https://qwenlm.github.io/zh/blog/chinese-clip/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/chinese-clip/)</sub>
-
 <a name="rfdiffusion"></a>
-### #&#8288;150 [rfdiffusion](https://github.com/rosettacommons/rfdiffusion) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: popular (52) · Freshness: slowing (50) · Maintenance: weak (3) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · custom license · Jul 2026</sub>
+### #&#8288;149 [rfdiffusion](https://github.com/rosettacommons/rfdiffusion) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: popular (52) · Freshness: slowing (49) · Maintenance: weak (3) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.2k · custom license · Jul 2026</sub>
 
 **Diffusion model for generating protein backbones, binders and scaffolds.**
 
@@ -2664,7 +2646,7 @@ RFdiffusion generates protein structures with a diffusion model, either uncondit
 <sub>GPU required · Docker · Needs conda, PyTorch, NVIDIA SE(3)-Transformer, Hydra · Models: Base_ckpt.pt, Complex_base_ckpt.pt, Complex_Fold_base_ckpt.pt, InpaintSeq_ckpt.pt, ActiveSite_ckpt.pt · [Repo](https://github.com/rosettacommons/rfdiffusion) · [▶️ Demo ↗](https://colab.research.google.com/github/sokrypton/ColabDesign/blob/v1.1.1/rf/examples/diffusion.ipynb) · [📖 Docs ↗](https://sites.google.com/omsf.io/rfdiffusion/overview) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/rfdiffusion/)</sub>
 
 <a name="vibethinker"></a>
-### #&#8288;151 [vibethinker](https://github.com/weiboai/vibethinker) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: niche (22) · Freshness: active (82) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Aug 2026</sub>
+### #&#8288;150 [vibethinker](https://github.com/weiboai/vibethinker) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: niche (22) · Freshness: active (81) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · MIT · Aug 2026</sub>
 
 **Open-weight reasoning models for math and competitive programming.**
 
@@ -2679,7 +2661,7 @@ VibeThinker offers 1.5B- and 3B-parameter dense models for competitive math and 
 <sub>Needs transformers>=4.54.0, vLLM==0.10.1 or SGLang>=0.4.9.post6 (recommended) · Models: VibeThinker-3B, VibeThinker-1.5B · [Repo](https://github.com/weiboai/vibethinker) · [📖 Docs ↗](https://github.com/WeiboAI/VibeThinker/blob/a22d515cbb633af2bda74d1b49cb7c8a865ed638/eval/math/README.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/vibethinker/)</sub>
 
 <a name="bytedance-lance"></a>
-### #&#8288;152 [bytedance/lance](https://github.com/bytedance/lance) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: niche (16) · Freshness: recent (71) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Jul 2026</sub>
+### #&#8288;151 [bytedance/lance](https://github.com/bytedance/lance) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: niche (16) · Freshness: recent (70) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · Apache-2.0 · Jul 2026</sub>
 
 **3B unified model for image and video understanding, generation and editing.**
 
@@ -2697,7 +2679,7 @@ Lance is a ByteDance research model with 3B active parameters that handles text-
 <sub>GPU required · Needs PyTorch 2.8.0 (cu126), flash-attn 2.8.3, CUDA 12.4+, Python 3.10+, OpenAI-compatible API (optional, prompt rewrite) · Models: Lance_3B, Lance_3B_Video, safetensors · port 7860 · [Repo](https://github.com/bytedance/lance) · [▶️ Demo ↗](https://huggingface.co/spaces/bytedance-research/Lance) · [🌐 Site ↗](https://lance-project.github.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/bytedance-lance/)</sub>
 
 <a name="bindcraft"></a>
-### #&#8288;153 [bindcraft](https://github.com/martinpacesa/bindcraft) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: niche (12) · Freshness: active (90) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Sep 2026</sub>
+### #&#8288;152 [bindcraft](https://github.com/martinpacesa/bindcraft) <sub>score [31](../README.md#-how-we-rank "Score 31/100. Adoption: niche (12) · Freshness: active (90) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · MIT · Sep 2026</sub>
 
 **Protein binder design with AlphaFold2 backpropagation, ProteinMPNN and PyRosetta.**
 
@@ -2715,7 +2697,7 @@ BindCraft designs de novo protein binders for a target PDB. It runs AlphaFold2 b
 <sub>GPU required · Needs CUDA, conda or mamba, PyRosetta, AlphaFold2 weights (about 5.3 GB), ColabDesign, ProteinMPNN · Models: AlphaFold2 (ptm and multimer), ProteinMPNN · [Repo](https://github.com/martinpacesa/bindcraft) · [▶️ Demo ↗](https://colab.research.google.com/github/martinpacesa/BindCraft/blob/main/notebooks/BindCraft.ipynb) · [📖 Docs ↗](https://github.com/martinpacesa/BindCraft/wiki/De-novo-binder-design-with-BindCraft) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/bindcraft/)</sub>
 
 <a name="z-image"></a>
-### #&#8288;154 [z-image](https://github.com/tongyi-mai/z-image) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: widely used (82) · Freshness: quiet (14) · Maintenance: weak (3) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · Apache-2.0 · Feb 2026</sub>
+### #&#8288;153 [z-image](https://github.com/tongyi-mai/z-image) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: widely used (82) · Freshness: quiet (14) · Maintenance: weak (3) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · Apache-2.0 · Feb 2026</sub>
 
 **6B-parameter text-to-image diffusion model family with an 8-step Turbo variant.**
 
@@ -2733,7 +2715,7 @@ Z-Image is a family of 6B-parameter image generation models built on a single-st
 <sub>GPU required · Needs PyTorch, diffusers · Models: Z-Image, Z-Image-Turbo, Hugging Face safetensors checkpoints, diffusers ZImagePipeline · [Repo](https://github.com/tongyi-mai/z-image) · [▶️ Demo ↗](https://huggingface.co/spaces/Tongyi-MAI/Z-Image-Turbo) · [🌐 Site ↗](https://tongyi-mai.github.io/Z-Image-blog/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/z-image/)</sub>
 
 <a name="qwen-image"></a>
-### #&#8288;155 [qwen-image](https://github.com/qwenlm/qwen-image) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: popular (76) · Freshness: quiet (15) · Maintenance: weak (8) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.6k · Apache-2.0 · Feb 2026</sub>
+### #&#8288;154 [qwen-image](https://github.com/qwenlm/qwen-image) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: popular (76) · Freshness: quiet (14) · Maintenance: weak (8) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 8.6k · Apache-2.0 · Feb 2026</sub>
 
 **20B MMDiT image generation and editing model with strong text rendering.**
 
@@ -2750,7 +2732,7 @@ Qwen-Image is a 20B MMDiT image foundation model from the Qwen team, covering te
 <sub>GPU optional · Needs diffusers, transformers>=4.51.3, PyTorch, DashScope API (optional, prompt enhancement) · Models: Qwen-Image, Qwen-Image-2512, Qwen-Image-Edit, Qwen-Image-Edit-2509, Qwen-Image-Edit-2511 · [Repo](https://github.com/qwenlm/qwen-image) · [▶️ Demo ↗](https://huggingface.co/spaces/Qwen/Qwen-Image) · [📖 Docs ↗](https://arxiv.org/abs/2508.02324) · [🌐 Site ↗](https://qwenlm.github.io/blog/qwen-image/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/qwen-image/)</sub>
 
 <a name="chinese-llama-alpaca-2"></a>
-### #&#8288;156 [chinese-llama-alpaca-2](https://github.com/ymcui/chinese-llama-alpaca-2) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: popular (73) · Freshness: quiet (27) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.1k · Apache-2.0 · Apr 2026</sub>
+### #&#8288;155 [chinese-llama-alpaca-2](https://github.com/ymcui/chinese-llama-alpaca-2) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: popular (73) · Freshness: quiet (27) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.1k · Apache-2.0 · Apr 2026</sub>
 
 **Llama-2 models with extended Chinese vocabulary, plus training scripts.**
 
@@ -2767,8 +2749,26 @@ Releases Chinese-LLaMA-2 base and Chinese-Alpaca-2 instruction models (1.3B, 7B,
 
 <sub>GPU optional · Needs Llama-2 base weights (for LoRA merge), transformers, llama.cpp · Models: Chinese-LLaMA-2, Chinese-Alpaca-2, GGUF, AWQ, LoRA · [Repo](https://github.com/ymcui/chinese-llama-alpaca-2) · [▶️ Demo ↗](http://llm-arena.ymcui.com/) · [📖 Docs ↗](https://github.com/ymcui/Chinese-LLaMA-Alpaca-2/wiki) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/chinese-llama-alpaca-2/)</sub>
 
+<a name="chinese-clip"></a>
+### #&#8288;156 [chinese-clip](https://github.com/ofa-sys/chinese-clip) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: popular (70) · Freshness: slowing (32) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 6.1k · MIT · Mar 2026</sub>
+
+**Chinese-language CLIP models for image-text embedding and cross-modal retrieval.**
+
+Chinese-CLIP provides CLIP models trained on about 200M Chinese image-text pairs, in five sizes from RN50 (77M parameters) to ViT-H/14 (958M). It offers a Python API for image and text features and similarity, plus scripts for finetuning, feature extraction, KNN retrieval and zero-shot classification. Code is built on open_clip.
+
+- **+** Five model sizes, RN50 to ViT-H/14, on Hugging Face and ModelScope
+- **+** Reports zero-shot and finetuned results on MUGE, Flickr30K-CN and COCO-CN
+- **+** Finetune options include FlashAttention, gradient accumulation, FLIP masking and gradient checkpointing
+- **+** ONNX, TensorRT and Core ML conversion scripts for deployment
+- **−** Datasets must be converted to base64 TSV, JSONL and LMDB before training
+- **−** Feature extraction script supports a single GPU only
+- **−** No packaged retrieval server; the demo relies on external clip-retrieval
+- **−** Stated requirements list CUDA 10.2 or later; no Docker image
+
+<sub>GPU optional · Needs PyTorch >= 1.8.0, torchvision >= 0.9.0, modelscope (optional, for model download) · Models: ViT-B/16, ViT-L/14, ViT-L/14-336, ViT-H/14, RN50 · [Repo](https://github.com/ofa-sys/chinese-clip) · [▶️ Demo ↗](https://www.modelscope.cn/studios/damo/chinese_clip_applications/summary) · [📖 Docs ↗](https://arxiv.org/abs/2211.01335) · [🌐 Site ↗](https://qwenlm.github.io/zh/blog/chinese-clip/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/chinese-clip/)</sub>
+
 <a name="simplehtr"></a>
-### #&#8288;157 [simplehtr](https://github.com/githubharald/simplehtr) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: known (38) · Freshness: recent (64) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · MIT · Jun 2026</sub>
+### #&#8288;157 [simplehtr](https://github.com/githubharald/simplehtr) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: known (38) · Freshness: recent (63) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.2k · MIT · Jun 2026</sub>
 
 **TensorFlow handwritten text recognition for word and line images, trained on IAM.**
 
@@ -2802,24 +2802,8 @@ ThinkSound is a PyTorch implementation of a NeurIPS 2025 paper on video-to-audio
 
 <sub>Needs conda, ffmpeg<7, git-lfs, Hugging Face ckpts download, optional FlashAttention · Models: ThinkSound checkpoints (Hugging Face, ModelScope), Stable Audio Open VAE, MM-DiT backbone · [Repo](https://github.com/qwenaudio/thinksound) · [▶️ Demo ↗](https://huggingface.co/spaces/FunAudioLLM/ThinkSound) · [🌐 Site ↗](https://thinksound-project.github.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/thinksound/)</sub>
 
-<a name="deepsvg"></a>
-### #&#8288;159 [deepsvg](https://github.com/alexandre01/deepsvg) <sub>score [30](../README.md#-how-we-rank "Score 30/100. Adoption: niche (9) · Freshness: active (89) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Sep 2026</sub>
-
-**Generative model for SVG icons, fonts, and animations.**
-
-DeepSVG trains a hierarchical model that interpolates between SVG icons and generates font glyphs. Its library converts SVG paths to differentiable PyTorch tensors, and an experimental Kivy editor creates keyframe animations and exports them as GIFs.
-
-- **+** Provides two 41 MB pretrained checkpoints for icons and fonts.
-- **+** Ships 100,000 pre-augmented icons as PyTorch tensors.
-- **+** Includes notebooks for icon interpolation and gradient-based shape optimization.
-- **−** The documented setup uses Python 3.7, and both tested environments list CUDA 10.1.
-- **−** The experimental editor lacks rescaling.
-- **−** Downloading the original Icons8 SVGs requires a paid plan.
-
-<sub>Needs Python 3.7, PyTorch, CairoSVG, Kivy (GUI) · Models: DeepSVG icon checkpoint (.pth.tar), DeepSVG font checkpoint (.pth.tar) · [Repo](https://github.com/alexandre01/deepsvg) · [🌐 Site ↗](https://alexandre01.github.io/deepsvg/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deepsvg/)</sub>
-
 <a name="detikzify"></a>
-### #&#8288;160 [detikzify](https://github.com/potamides/detikzify) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: known (30) · Freshness: recent (66) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · Apache-2.0 · Sep 2026</sub>
+### #&#8288;159 [detikzify](https://github.com/potamides/detikzify) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: known (30) · Freshness: recent (66) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · Apache-2.0 · Sep 2026</sub>
 
 **Multimodal model that converts sketches and figures into editable TikZ code.**
 
@@ -2836,8 +2820,24 @@ DeTikZify is a multimodal language model, built on Idefics3 for v2, that generat
 
 <sub>GPU optional · Needs TeX Live 2023, ghostscript, poppler · Models: detikzify-v2.5-8b, detikzify-v2-8b, DeTikZify v1 (legacy extra), tikzero-adapter, tikzero-plus-10b · [Repo](https://github.com/potamides/detikzify) · [▶️ Demo ↗](https://huggingface.co/spaces/nllg/DeTikZify) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/detikzify/)</sub>
 
+<a name="deepsvg"></a>
+### #&#8288;160 [deepsvg](https://github.com/alexandre01/deepsvg) <sub>score [29](../README.md#-how-we-rank "Score 29/100. Adoption: niche (9) · Freshness: active (89) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.2k · MIT · Sep 2026</sub>
+
+**Generative model for SVG icons, fonts, and animations.**
+
+DeepSVG trains a hierarchical model that interpolates between SVG icons and generates font glyphs. Its library converts SVG paths to differentiable PyTorch tensors, and an experimental Kivy editor creates keyframe animations and exports them as GIFs.
+
+- **+** Provides two 41 MB pretrained checkpoints for icons and fonts.
+- **+** Ships 100,000 pre-augmented icons as PyTorch tensors.
+- **+** Includes notebooks for icon interpolation and gradient-based shape optimization.
+- **−** The documented setup uses Python 3.7, and both tested environments list CUDA 10.1.
+- **−** The experimental editor lacks rescaling.
+- **−** Downloading the original Icons8 SVGs requires a paid plan.
+
+<sub>Needs Python 3.7, PyTorch, CairoSVG, Kivy (GUI) · Models: DeepSVG icon checkpoint (.pth.tar), DeepSVG font checkpoint (.pth.tar) · [Repo](https://github.com/alexandre01/deepsvg) · [🌐 Site ↗](https://alexandre01.github.io/deepsvg/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deepsvg/)</sub>
+
 <a name="mai-ui"></a>
-### #&#8288;161 [mai-ui](https://github.com/tongyi-mai/mai-ui) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: known (43) · Freshness: active (84) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 2.5k · no license · Aug 2026</sub>
+### #&#8288;161 [mai-ui](https://github.com/tongyi-mai/mai-ui) <sub>score [28](../README.md#-how-we-rank "Score 28/100. Adoption: known (43) · Freshness: active (83) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 2.5k · no license · Aug 2026</sub>
 
 **GUI agent model for phones, desktops and browsers, with benchmark results.**
 
@@ -2855,7 +2855,7 @@ Research repository for Qwen-UI-Agent, the successor to MAI-UI: one GUI agent mo
 <sub>Models: MAI-UI-8B, MAI-UI-2B · [Repo](https://github.com/tongyi-mai/mai-ui) · [▶️ Demo ↗](https://tongyi-mai.github.io/Qwen-UI-Agent/#demos) · [🌐 Site ↗](https://tongyi-mai.github.io/Qwen-UI-Agent) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mai-ui/)</sub>
 
 <a name="hunyuanworld-1-0"></a>
-### #&#8288;162 [hunyuanworld-1.0](https://github.com/tencent-hunyuan/hunyuanworld-1.0) <sub>score [27](../README.md#-how-we-rank "Score 27/100. Adoption: popular (51) · Freshness: slowing (38) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · custom license · Apr 2026</sub>
+### #&#8288;162 [hunyuanworld-1.0](https://github.com/tencent-hunyuan/hunyuanworld-1.0) <sub>score [27](../README.md#-how-we-rank "Score 27/100. Adoption: popular (51) · Freshness: slowing (37) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · custom license · Apr 2026</sub>
 
 **Generates explorable 360° 3D mesh worlds from text or a single image.**
 
@@ -2891,7 +2891,7 @@ Meta FAIR research code for Brain2Qwerty, which reconstructs sentences a partici
 <sub>Needs NeuralSet, NeuralTrain, SpanishBCBL dataset (Hugging Face) · [Repo](https://github.com/facebookresearch/brain2qwerty) · [🌐 Site ↗](https://facebookresearch.github.io/brain2qwerty/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/brain2qwerty/)</sub>
 
 <a name="hulu-med"></a>
-### #&#8288;164 [hulu-med](https://github.com/zjui-ai4h/hulu-med) <sub>score [27](../README.md#-how-we-rank "Score 27/100. Adoption: niche (3) · Freshness: active (88) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · Apache-2.0 · Aug 2026</sub>
+### #&#8288;164 [hulu-med](https://github.com/zjui-ai4h/hulu-med) <sub>score [27](../README.md#-how-we-rank "Score 27/100. Adoption: niche (3) · Freshness: active (87) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · Apache-2.0 · Aug 2026</sub>
 
 **Open medical vision-language models for text, 2D/3D images and video.**
 
@@ -2908,8 +2908,23 @@ Hulu-Med is a family of medical vision-language models (4B to 235B parameters) b
 
 <sub>GPU required · Needs PyTorch 2.4.0, flash-attn 2.7.3, transformers 4.51.2, nibabel, decord, vLLM fork (optional) · Models: Hulu-Med 4B, Hulu-Med 7B, Hulu-Med 14B, Hulu-Med 30A3, Hulu-Med 32B · [Repo](https://github.com/zjui-ai4h/hulu-med) · [▶️ Demo ↗](https://79aafa693c9637a31d.gradio.live) · [📖 Docs ↗](https://arxiv.org/abs/2510.08668) · [🌐 Site ↗](https://huggingface.co/collections/ZJU-AI4H/hulu-med) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/hulu-med/)</sub>
 
+<a name="ultravox"></a>
+### #&#8288;165 [ultravox](https://github.com/fixie-ai/ultravox) <sub>score [25](../README.md#-how-we-rank "Score 25/100. Adoption: popular (64) · Freshness: quiet (3) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · MIT · Dec 2025</sub>
+
+**Speech and text model that streams text replies.**
+
+Ultravox 0.7 accepts speech and text and streams text replies without a separate speech recognition stage. The default model uses Llama 3.3 70B, and an 8B variant is available on Hugging Face. Training freezes the audio encoder and language model and updates only the adapter that connects them.
+
+- **+** Processes speech directly without a separate transcription stage.
+- **+** Offers downloadable 8B weights alongside the default Llama 3.3 70B model.
+- **+** Provides training and evaluation configs for custom backbones and audio datasets.
+- **−** Spoken replies require a separate speech synthesis component.
+- **−** Changing the language model or audio encoder backbone requires retraining the adapter.
+
+<sub>Docker · Needs Python 3.11, Poetry, Just · Models: Llama 3 (including Llama 3.3 70B), Mistral, Gemma · [Repo](https://github.com/fixie-ai/ultravox) · [▶️ Demo ↗](https://demo.ultravox.ai) · [📖 Docs ↗](https://docs.ultravox.ai) · [🌐 Site ↗](https://ultravox.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ultravox/)</sub>
+
 <a name="flownet2-pytorch"></a>
-### #&#8288;165 [flownet2-pytorch](https://github.com/nvidia/flownet2-pytorch) <sub>score [26](../README.md#-how-we-rank "Score 26/100. Adoption: popular (53) · Freshness: slowing (32) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · custom license · Mar 2026</sub>
+### #&#8288;166 [flownet2-pytorch](https://github.com/nvidia/flownet2-pytorch) <sub>score [25](../README.md#-how-we-rank "Score 25/100. Adoption: popular (53) · Freshness: slowing (32) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.3k · custom license · Mar 2026</sub>
 
 **PyTorch implementation of FlowNet 2.0 optical flow estimation networks.**
 
@@ -2925,21 +2940,6 @@ PyTorch port of the FlowNet 2.0 optical flow networks (FlowNet2, S, C, CS, CSS, 
 - **−** License is not identified by the detector (NOASSERTION)
 
 <sub>GPU required · Docker · Needs PyTorch 0.4.1, numpy, scipy, scikit-image, tensorboardX, colorama, tqdm, setproctitle · Models: FlowNet2, FlowNet2-C, FlowNet2-CS, FlowNet2-CSS, FlowNet2-CSS-ft-sd · [Repo](https://github.com/nvidia/flownet2-pytorch) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/flownet2-pytorch/)</sub>
-
-<a name="ultravox"></a>
-### #&#8288;166 [ultravox](https://github.com/fixie-ai/ultravox) <sub>score [25](../README.md#-how-we-rank "Score 25/100. Adoption: popular (64) · Freshness: quiet (3) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · MIT · Dec 2025</sub>
-
-**Speech and text model that streams text replies.**
-
-Ultravox 0.7 accepts speech and text and streams text replies without a separate speech recognition stage. The default model uses Llama 3.3 70B, and an 8B variant is available on Hugging Face. Training freezes the audio encoder and language model and updates only the adapter that connects them.
-
-- **+** Processes speech directly without a separate transcription stage.
-- **+** Offers downloadable 8B weights alongside the default Llama 3.3 70B model.
-- **+** Provides training and evaluation configs for custom backbones and audio datasets.
-- **−** Spoken replies require a separate speech synthesis component.
-- **−** Changing the language model or audio encoder backbone requires retraining the adapter.
-
-<sub>Docker · Needs Python 3.11, Poetry, Just · Models: Llama 3 (including Llama 3.3 70B), Mistral, Gemma · [Repo](https://github.com/fixie-ai/ultravox) · [▶️ Demo ↗](https://demo.ultravox.ai) · [📖 Docs ↗](https://docs.ultravox.ai) · [🌐 Site ↗](https://ultravox.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/ultravox/)</sub>
 
 <a name="partcrafter"></a>
 ### #&#8288;167 [partcrafter](https://github.com/wgsxm/partcrafter) <sub>score [25](../README.md#-how-we-rank "Score 25/100. Adoption: known (46) · Freshness: slowing (38) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.7k · MIT · Apr 2026</sub>
@@ -3011,7 +3011,7 @@ text2vec is a PyTorch-based Python library that encodes words, sentences and par
 <sub>GPU optional · Needs PyTorch, transformers, gensim · Models: Word2Vec, SBERT, CoSENT, BGE, Hugging Face transformers models · [Repo](https://github.com/shibing624/text2vec) · [▶️ Demo ↗](https://huggingface.co/spaces/shibing624/text2vec) · [📖 Docs ↗](https://github.com/shibing624/text2vec/wiki) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/text2vec/)</sub>
 
 <a name="llama3-chinese-chat"></a>
-### #&#8288;171 [llama3-chinese-chat](https://github.com/crazyboym/llama3-chinese-chat) <sub>score [23](../README.md#-how-we-rank "Score 23/100. Adoption: popular (60) · Freshness: quiet (19) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.1k · MIT · Feb 2026</sub>
+### #&#8288;171 [llama3-chinese-chat](https://github.com/crazyboym/llama3-chinese-chat) <sub>score [23](../README.md#-how-we-rank "Score 23/100. Adoption: popular (60) · Freshness: quiet (18) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.1k · MIT · Feb 2026</sub>
 
 **Curated Llama 3 Chinese fine-tunes with training data and deployment guides.**
 
@@ -3064,7 +3064,7 @@ Rex-Omni is a 3B-parameter multimodal LLM, based on Qwen2.5-VL, that emits boxes
 <sub>GPU required · Needs PyTorch 2.7.0, CUDA 12.8, transformers, vLLM (optional), Gradio · Models: Rex-Omni 3B, Rex-Omni-AWQ, Hugging Face checkpoints · port 5211 · [Repo](https://github.com/idea-research/rex-omni) · [▶️ Demo ↗](https://huggingface.co/spaces/Mountchicken/Rex-Omni) · [🌐 Site ↗](https://rex-omni.github.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/rex-omni/)</sub>
 
 <a name="scgpt"></a>
-### #&#8288;174 [scgpt](https://github.com/bowang-lab/scgpt) <sub>score [22](../README.md#-how-we-rank "Score 22/100. Adoption: niche (27) · Freshness: quiet (30) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Apr 2026</sub>
+### #&#8288;174 [scgpt](https://github.com/bowang-lab/scgpt) <sub>score [22](../README.md#-how-we-rank "Score 22/100. Adoption: niche (27) · Freshness: quiet (29) · Maintenance: weak (17) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.7k · MIT · Apr 2026</sub>
 
 **Pretrained transformer models for single-cell RNA-seq and multi-omics analysis.**
 
@@ -3280,7 +3280,7 @@ Objectron is a dataset of 15K short object-centric video clips and over 4M annot
 <sub>GPU optional · Needs Google Cloud Storage bucket, TensorFlow, PyTorch, Apache Beam · Models: tf.Example, tf.SequenceExample, protobuf · [Repo](https://github.com/google-research-datasets/objectron) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/objectron/)</sub>
 
 <a name="mambavision"></a>
-### #&#8288;186 [mambavision](https://github.com/nvlabs/mambavision) <sub>score [17](../README.md#-how-we-rank "Score 17/100. Adoption: known (39) · Freshness: quiet (19) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · custom license · Mar 2026</sub>
+### #&#8288;186 [mambavision](https://github.com/nvlabs/mambavision) <sub>score [17](../README.md#-how-we-rank "Score 17/100. Adoption: known (39) · Freshness: quiet (18) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.3k · custom license · Mar 2026</sub>
 
 **Hybrid Mamba-Transformer vision backbone with pretrained ImageNet checkpoints.**
 
@@ -3370,7 +3370,7 @@ Uni-MoE is a research codebase and set of released checkpoints from HITsz-TMG fo
 <sub>Models: Uni-MoE-2.0-Omni (Qwen2.5-7B base), UniMoE-Audio, Uni-MoE 1.0 (8 experts), Uni-MoE v1.5 · [Repo](https://github.com/hitsz-tmg/uni-moe) · [📖 Docs ↗](https://github.com/HITsz-TMG/Uni-MoE/tree/master/Uni-MoE-2) · [🌐 Site ↗](https://idealistxy.github.io/Uni-MoE-v2.github.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/uni-moe/)</sub>
 
 <a name="lumina-dimoo"></a>
-### #&#8288;191 [lumina-dimoo](https://github.com/alpha-vllm/lumina-dimoo) <sub>score [16](../README.md#-how-we-rank "Score 16/100. Adoption: niche (3) · Freshness: recent (50) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · Apache-2.0 · May 2026</sub>
+### #&#8288;191 [lumina-dimoo](https://github.com/alpha-vllm/lumina-dimoo) <sub>score [16](../README.md#-how-we-rank "Score 16/100. Adoption: niche (3) · Freshness: slowing (50) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.0k · Apache-2.0 · May 2026</sub>
 
 **Discrete diffusion model for text-to-image, image editing and image understanding.**
 
@@ -3388,7 +3388,7 @@ Lumina-DiMOO is an open-weight diffusion language model that handles text-to-ima
 <sub>GPU required · Needs conda, PyTorch, VLMEvalKit (evaluation only), OpenAI-compatible API for evaluation judge · Models: Lumina-DiMOO (Hugging Face), Diffusers, ComfyUI · [Repo](https://github.com/alpha-vllm/lumina-dimoo) · [▶️ Demo ↗](https://synbol.github.io/Lumina-DiMOO/) · [📖 Docs ↗](http://arxiv.org/abs/2510.06308) · [🌐 Site ↗](https://synbol.github.io/Lumina-DiMOO/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/lumina-dimoo/)</sub>
 
 <a name="audiox"></a>
-### #&#8288;192 [audiox](https://github.com/zeyuet/audiox) <sub>score [14](../README.md#-how-we-rank "Score 14/100. Adoption: niche (21) · Freshness: quiet (25) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · custom license · Mar 2026</sub>
+### #&#8288;192 [audiox](https://github.com/zeyuet/audiox) <sub>score [14](../README.md#-how-we-rank "Score 14/100. Adoption: niche (21) · Freshness: quiet (24) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · custom license · Mar 2026</sub>
 
 **Diffusion transformer generating audio and music from text, video or audio input.**
 
@@ -3442,7 +3442,7 @@ PyTorch implementation of Med3D: 3D-ResNet weights (depths 10 to 200) pretrained
 <sub>GPU required · Needs PyTorch 0.4.1, Python 3.7.0, CUDA 9.0, cuDNN 7.0.5 · Models: 3D-ResNet 10/18/34/50/101/152/200, PyTorch .pth checkpoints · [Repo](https://github.com/tencent/medicalnet) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/medicalnet/)</sub>
 
 <a name="show-o"></a>
-### #&#8288;195 [show-o](https://github.com/showlab/show-o) <sub>score [11](../README.md#-how-we-rank "Score 11/100. Adoption: known (34) · Freshness: quiet (3) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · Apache-2.0 · Jan 2026</sub>
+### #&#8288;195 [show-o](https://github.com/showlab/show-o) <sub>score [11](../README.md#-how-we-rank "Score 11/100. Adoption: known (34) · Freshness: quiet (2) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.0k · Apache-2.0 · Jan 2026</sub>
 
 **Unified transformer for multimodal understanding and image generation.**
 
@@ -3496,7 +3496,7 @@ OpenResearcher releases a 30B-A3B agentic LLM for long-horizon web research, plu
 <sub>GPU required · Needs vLLM, Serper API, OpenAI API, OpenJDK 21, uv, Tevatron, Megatron-LM (training) · Models: OpenResearcher-30B-A3B, Qwen3-Embedding-8B (dense retrieval), GPT-OSS-120B (data generation) · port 8001 · [Repo](https://github.com/tiger-ai-lab/openresearcher) · [▶️ Demo ↗](https://huggingface.co/spaces/OpenResearcher/OpenResearcher) · [📖 Docs ↗](https://arxiv.org/abs/2603.20278) · [🌐 Site ↗](https://github.com/TIGER-AI-Lab/OpenResearcher) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openresearcher/)</sub>
 
 <a name="dreamdojo"></a>
-### #&#8288;198 [dreamdojo](https://github.com/nvidia/dreamdojo) <sub>score [11](../README.md#-how-we-rank "Score 11/100. Adoption: niche (8) · Freshness: quiet (29) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · Apache-2.0 · Mar 2026</sub>
+### #&#8288;198 [dreamdojo](https://github.com/nvidia/dreamdojo) <sub>score [11](../README.md#-how-we-rank "Score 11/100. Adoption: niche (8) · Freshness: quiet (28) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · Apache-2.0 · Mar 2026</sub>
 
 **Robot world model trained on 44k hours of human egocentric video.**
 
@@ -3528,7 +3528,7 @@ BAAI's Emu models generate images and text from multimodal context. The reposito
 <sub>Models: Emu1, Emu2 · [Repo](https://github.com/baaivision/emu) · [▶️ Demo ↗](http://218.91.113.230:9002/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/emu/)</sub>
 
 <a name="joycaption"></a>
-### #&#8288;200 [joycaption](https://github.com/fpgaminer/joycaption) <sub>score [10](../README.md#-how-we-rank "Score 10/100. Adoption: niche (14) · Freshness: quiet (20) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · Apache-2.0 · Feb 2026</sub>
+### #&#8288;200 [joycaption](https://github.com/fpgaminer/joycaption) <sub>score [10](../README.md#-how-we-rank "Score 10/100. Adoption: niche (14) · Freshness: quiet (19) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.3k · Apache-2.0 · Feb 2026</sub>
 
 **Llama 3.1-based image captioning VLM for building diffusion training datasets.**
 
@@ -3562,7 +3562,7 @@ Timer and Sundial forecast time series in Python without task-specific training 
 <sub>no GPU · Needs PyTorch, Hugging Face Transformers · Models: thuml/timer-base-84m, thuml/sundial-base-128m · [Repo](https://github.com/thuml/large-time-series-model) · [📖 Docs ↗](https://cloud.tsinghua.edu.cn/f/c5fca76d6fa54f1d891a/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/large-time-series-model/)</sub>
 
 <a name="paddlehelix"></a>
-### #&#8288;202 [paddlehelix](https://github.com/paddlepaddle/paddlehelix) <sub>score [9](../README.md#-how-we-rank "Score 9/100. Adoption: niche (7) · Freshness: quiet (23) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · custom license · Mar 2026</sub>
+### #&#8288;202 [paddlehelix](https://github.com/paddlepaddle/paddlehelix) <sub>score [9](../README.md#-how-we-rank "Score 9/100. Adoption: niche (7) · Freshness: quiet (22) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · custom license · Mar 2026</sub>
 
 **Bio-computing models for drug discovery and protein structure prediction.**
 
@@ -3580,7 +3580,7 @@ PaddleHelix is a PaddlePaddle-based repository of machine learning code for drug
 <sub>Needs PaddlePaddle · Models: HelixFold, HelixFold-Single, HelixFold3, HelixDock, GEM · [Repo](https://github.com/paddlepaddle/paddlehelix) · [📖 Docs ↗](https://paddlehelix.readthedocs.io/en/dev/) · [🌐 Site ↗](https://paddlehelix.baidu.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/paddlehelix/)</sub>
 
 <a name="videoworld"></a>
-### #&#8288;203 [videoworld](https://github.com/bytedance-seed/videoworld) <sub>score [7](../README.md#-how-we-rank "Score 7/100. Adoption: niche (2) · Freshness: quiet (20) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 962 · Apache-2.0 · Feb 2026</sub>
+### #&#8288;203 [videoworld](https://github.com/bytedance-seed/videoworld) <sub>score [7](../README.md#-how-we-rank "Score 7/100. Adoption: niche (2) · Freshness: quiet (20) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 980 · Apache-2.0 · Feb 2026</sub>
 
 **Research code for learning world models from unlabeled video.**
 
@@ -3634,7 +3634,7 @@ Z80-μLM is a quantization-aware-trained micro language model that generates sho
 <sub>no GPU · Needs CP/M emulator (iz-cpm) or ZX Spectrum emulator (Fuse), Ollama or Claude API (optional, for generating training data) · Models: Custom 2-bit quantized MLP (trigram hash input, character output) · [Repo](https://github.com/harryr/z80ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/z80ai/)</sub>
 
 <a name="pointllm"></a>
-### #&#8288;206 [pointllm](https://github.com/sage-physicalai/pointllm) <sub>score [6](../README.md#-how-we-rank "Score 6/100. Adoption: niche (5) · Freshness: slowing (49) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 1.1k · no license · May 2026</sub>
+### #&#8288;206 [pointllm](https://github.com/sage-physicalai/pointllm) <sub>score [6](../README.md#-how-we-rank "Score 6/100. Adoption: niche (5) · Freshness: slowing (48) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 1.1k · no license · May 2026</sub>
 
 **Multimodal LLM that answers questions about colored 3D point clouds of objects.**
 
@@ -3652,7 +3652,7 @@ PointLLM (ECCV 2024) pairs a point cloud encoder with a Vicuna-based LLM so it c
 <sub>GPU required · Needs CUDA 11.7, PyTorch 2.0.1, Transformers 4.28.0.dev, flash-attn (training), OpenAI API key (GPT-based evaluation only) · Models: PointLLM-7B, PointLLM-13B, Vicuna-v1.1 backbone, Hugging Face checkpoints · [Repo](https://github.com/sage-physicalai/pointllm) · [🌐 Site ↗](https://runsenxu.com/projects/PointLLM) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/pointllm/)</sub>
 
 <a name="worldmem"></a>
-### #&#8288;207 [worldmem](https://github.com/xizaoqu/worldmem) <sub>score [6](../README.md#-how-we-rank "Score 6/100. Adoption: niche (1) · Freshness: quiet (19) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 406 · custom license · Feb 2026</sub>
+### #&#8288;207 [worldmem](https://github.com/xizaoqu/worldmem) <sub>score [6](../README.md#-how-we-rank "Score 6/100. Adoption: niche (1) · Freshness: quiet (18) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 406 · custom license · Feb 2026</sub>
 
 **Minecraft world-simulation video diffusion model with long-term memory.**
 
