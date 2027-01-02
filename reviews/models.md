@@ -270,7 +270,7 @@ LimiX runs classification, regression, and missing-value imputation on tabular d
 <sub>GPU optional · Docker · Needs Python >= 3.12, PyTorch (2.9.1 recommended), NumPy · Models: LimiX-2-1016 (400M, .ckpt), LimiX-2 (400M, .ckpt), LimiX-2M (2M, .ckpt), LimiX-16M (16M, .ckpt) · [Repo](https://github.com/limix-ldm-ai/limix) · [🌐 Site ↗](https://www.limix.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/limix/)</sub>
 
 <a name="birdnet-go"></a>
-### #&#8288;16 [birdnet-go](https://github.com/tphakala/birdnet-go) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: known (45) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · custom license · Dec 2026</sub>
+### #&#8288;16 [birdnet-go](https://github.com/tphakala/birdnet-go) <sub>score [72](../README.md#-how-we-rank "Score 72/100. Adoption: known (45) · Freshness: active (100) · Maintenance: healthy (81) · Agent-ready: minimal (45) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · custom license · Jan 2027</sub>
 
 **Realtime bird, wildlife and bat sound classifier with a web dashboard.**
 
@@ -432,7 +432,7 @@ MiniCPM is OpenBMB's family of small dense LLMs. The current release, MiniCPM5-2
 <sub>GPU optional · Needs vLLM >=0.21, SGLang >=0.5.16, transformers >=5.6, llama.cpp · Models: BF16, GGUF, MLX, GPTQ, Hugging Face Transformers · [Repo](https://github.com/openbmb/minicpm) · [▶️ Demo ↗](https://huggingface.co/spaces/openbmb/MiniCPM5-2B-Demo) · [📖 Docs ↗](https://openbmb.cn/docs/) · [🌐 Site ↗](https://ultradata.openbmb.cn/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/minicpm/)</sub>
 
 <a name="glm-5"></a>
-### #&#8288;25 [glm-5](https://github.com/zai-org/glm-5) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: fair (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.6k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;25 [glm-5](https://github.com/zai-org/glm-5) <sub>score [67](../README.md#-how-we-rank "Score 67/100. Adoption: popular (74) · Freshness: active (100) · Maintenance: patchy (50) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 7.6k · Apache-2.0 · Dec 2026</sub>
 
 **Open-weight GLM-5 series LLMs for coding and long-horizon agent tasks.**
 
@@ -450,7 +450,7 @@ Release repository for the GLM-5, 5.1, 5.2 and 5.3 model families from Z.ai, wit
 <sub>GPU required · Needs SGLang, vLLM, Transformers, KTransformers, Unsloth · Models: GLM-5, GLM-5.1, GLM-5.2, GLM-5.3, GLM-5.3-Flash · [Repo](https://github.com/zai-org/glm-5) · [▶️ Demo ↗](https://z.ai) · [📖 Docs ↗](https://docs.z.ai/guides/llm/glm-5.3) · [🌐 Site ↗](https://z.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/glm-5/)</sub>
 
 <a name="esm"></a>
-### #&#8288;26 [esm](https://github.com/biohub/esm) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (51) · Freshness: active (100) · Maintenance: fair (70) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · custom license · Dec 2026</sub>
+### #&#8288;26 [esm](https://github.com/biohub/esm) <sub>score [66](../README.md#-how-we-rank "Score 66/100. Adoption: popular (50) · Freshness: active (100) · Maintenance: fair (70) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.1k · custom license · Dec 2026</sub>
 
 **Protein language model and structure predictor with SAE interpretability tools.**
 
@@ -576,7 +576,7 @@ CSGHub Server is the backend of the CSGHub asset platform. It exposes a REST API
 <sub>RAM ≥ 8 GB · no GPU · Docker + Compose · Needs Gitea, MinIO, Docker Compose · [Repo](https://github.com/opencsgs/csghub-server) · [🌐 Site ↗](https://github.com/OpenCSGs/CSGHub/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/csghub-server/)</sub>
 
 <a name="minicpm-v"></a>
-### #&#8288;33 [minicpm-v](https://github.com/openbmb/minicpm-v) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: widely used (93) · Freshness: recent (70) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 28k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;33 [minicpm-v](https://github.com/openbmb/minicpm-v) <sub>score [61](../README.md#-how-we-rank "Score 61/100. Adoption: widely used (93) · Freshness: recent (70) · Maintenance: patchy (40) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 28k · Apache-2.0 · Jan 2027</sub>
 
 **Open-weight vision and omnimodal models for on-device image, video and speech.**
 
@@ -701,7 +701,7 @@ Pip-installable re-implementation of the RetinaFace face detector from insightfa
 <sub>Needs onnxruntime, tensorflow (optional), pytorch (optional) · Models: ONNX Runtime, TensorFlow, PyTorch · [Repo](https://github.com/serengil/retinaface) · [▶️ Demo ↗](https://youtu.be/Wm1DucuQk70) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/retinaface/)</sub>
 
 <a name="insightface"></a>
-### #&#8288;40 [insightface](https://github.com/deepinsight/insightface) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: widely used (94) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 31k · no license · Jan 2027</sub>
+### #&#8288;40 [insightface](https://github.com/deepinsight/insightface) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: widely used (94) · Freshness: active (100) · Maintenance: patchy (31) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 31k · no license · Jan 2027</sub>
 
 **Face detection, recognition and alignment toolbox with ArcFace and RetinaFace models.**
 
@@ -736,8 +736,26 @@ The gemma PyPI package is a JAX implementation for sampling from and fine-tuning
 
 <sub>RAM ≥ 8 GB · GPU optional · Needs JAX · Models: Gemma 2, Gemma 3, Gemma 3n, Gemma 4 · [Repo](https://github.com/google-deepmind/gemma) · [📖 Docs ↗](https://gemma-llm.readthedocs.io/) · [🌐 Site ↗](https://ai.google.dev/gemma) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/gemma/)</sub>
 
+<a name="lc0"></a>
+### #&#8288;42 [lc0](https://github.com/leelachesszero/lc0) <sub>score [58](../README.md#-how-we-rank "Score 58/100. Adoption: popular (54) · Freshness: active (81) · Maintenance: fair (58) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.4k · GPL-3.0 · Jan 2027</sub>
+
+**UCI chess engine that evaluates positions with LeelaChessZero neural networks.**
+
+Lc0 is a C++20 chess engine that speaks the UCI protocol and plays using neural networks trained by the LeelaChessZero project. It is built with Meson and supports CUDA/cuDNN, HIP/ROCm, onnxruntime, Apple Metal, BLAS/DNNL on CPU, and experimental SYCL backends. Python bindings (lczero-bindings) expose position evaluation.
+
+- **+** Many backends: CUDA, HIP/ROCm, ONNX (cpu, cuda, trt, rocm, dml), Metal, BLAS, SYCL
+- **+** Standard UCI interface for chess GUIs
+- **+** Builds on Linux, Windows and macOS; precompiled macOS builds since v0.32.0
+- **+** Python bindings expose position evaluation
+- **−** Must build from source with Meson, Ninja and a backend library on most platforms
+- **−** SYCL support for Intel and AMD GPUs is experimental
+- **−** CPU-only BLAS backend is described as a bit slow
+- **−** Network weights must be downloaded separately from lczero.org
+
+<sub>GPU optional · Needs Meson, Ninja, Python, C++20 compiler, CUDA, ROCm, onnxruntime, OpenBLAS, oneDNN · Models: LeelaChessZero networks · [Repo](https://github.com/leelachesszero/lc0) · [🌐 Site ↗](https://lczero.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/lc0/)</sub>
+
 <a name="rwkv-lm"></a>
-### #&#8288;42 [rwkv-lm](https://github.com/blinkdl/rwkv-lm) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: widely used (86) · Freshness: recent (70) · Maintenance: patchy (34) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;43 [rwkv-lm](https://github.com/blinkdl/rwkv-lm) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: widely used (86) · Freshness: recent (70) · Maintenance: patchy (34) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · Apache-2.0 · Dec 2026</sub>
 
 **Reference code to train and run RWKV, an attention-free RNN language model.**
 
@@ -755,7 +773,7 @@ Reference implementation of RWKV (v5/v6/v7), an RNN that trains in parallel like
 <sub>GPU required · Needs PyTorch, pytorch-lightning==1.9.5, DeepSpeed, CUDA, wandb, ninja · Models: RWKV-7, RWKV-6, RWKV-5, RWKV-4, GGUF (linked) · [Repo](https://github.com/blinkdl/rwkv-lm) · [▶️ Demo ↗](https://huggingface.co/spaces/BlinkDL/RWKV-Gradio-1) · [📖 Docs ↗](https://wiki.rwkv.com) · [🌐 Site ↗](https://rwkv.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/rwkv-lm/)</sub>
 
 <a name="deepanalyze"></a>
-### #&#8288;43 [deepanalyze](https://github.com/ruc-datalab/deepanalyze) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: weak (25) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.9k · MIT · Nov 2026</sub>
+### #&#8288;44 [deepanalyze](https://github.com/ruc-datalab/deepanalyze) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: popular (65) · Freshness: active (100) · Maintenance: weak (25) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.9k · MIT · Nov 2026</sub>
 
 **8B agentic LLM that runs data science tasks and writes analyst-style reports.**
 
@@ -773,7 +791,7 @@ DeepAnalyze is an 8B model (DeepAnalyze-8B, on Hugging Face and ModelScope) trai
 <sub>GPU required · Docker + Compose · Needs vLLM >=0.8.5, PyTorch, Transformers, Node.js/npm (web UI), Python 3.12 · Models: DeepAnalyze-8B, 4-bit quantized, 8-bit quantized, OpenAI-style API endpoints · port 4000 · [Repo](https://github.com/ruc-datalab/deepanalyze) · [▶️ Demo ↗](https://deepanalyze.net) · [📖 Docs ↗](https://github.com/ruc-datalab/DeepAnalyze/blob/main/docs/DeepAnalyze_API_Key_Usage_Guide.md) · [🌐 Site ↗](https://ruc-deepanalyze.github.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/deepanalyze/)</sub>
 
 <a name="eagle"></a>
-### #&#8288;44 [eagle](https://github.com/nvlabs/eagle) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: popular (59) · Freshness: active (100) · Maintenance: patchy (30) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;45 [eagle](https://github.com/nvlabs/eagle) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: popular (59) · Freshness: active (100) · Maintenance: patchy (30) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.9k · Apache-2.0 · Nov 2026</sub>
 
 **Vision-language model family from NVIDIA: Eagle, Eagle 2.5, LocateAnything.**
 
@@ -789,24 +807,6 @@ Code and checkpoints for NVIDIA's Eagle vision-language models: Eagle, Eagle 2, 
 - **−** Top-level README gives no RAM or VRAM requirements
 
 <sub>Needs Hugging Face model hub · Models: Eagle, Eagle 2, Eagle 2.5, LocateAnything-3B, VFlash · [Repo](https://github.com/nvlabs/eagle) · [▶️ Demo ↗](https://huggingface.co/spaces/nvidia/LocateAnything) · [🌐 Site ↗](https://nvlabs.github.io/Eagle/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/eagle/)</sub>
-
-<a name="lc0"></a>
-### #&#8288;45 [lc0](https://github.com/leelachesszero/lc0) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: popular (54) · Freshness: active (81) · Maintenance: fair (55) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.4k · GPL-3.0 · Jan 2027</sub>
-
-**UCI chess engine that evaluates positions with LeelaChessZero neural networks.**
-
-Lc0 is a C++20 chess engine that speaks the UCI protocol and plays using neural networks trained by the LeelaChessZero project. It is built with Meson and supports CUDA/cuDNN, HIP/ROCm, onnxruntime, Apple Metal, BLAS/DNNL on CPU, and experimental SYCL backends. Python bindings (lczero-bindings) expose position evaluation.
-
-- **+** Many backends: CUDA, HIP/ROCm, ONNX (cpu, cuda, trt, rocm, dml), Metal, BLAS, SYCL
-- **+** Standard UCI interface for chess GUIs
-- **+** Builds on Linux, Windows and macOS; precompiled macOS builds since v0.32.0
-- **+** Python bindings expose position evaluation
-- **−** Must build from source with Meson, Ninja and a backend library on most platforms
-- **−** SYCL support for Intel and AMD GPUs is experimental
-- **−** CPU-only BLAS backend is described as a bit slow
-- **−** Network weights must be downloaded separately from lczero.org
-
-<sub>GPU optional · Needs Meson, Ninja, Python, C++20 compiler, CUDA, ROCm, onnxruntime, OpenBLAS, oneDNN · Models: LeelaChessZero networks · [Repo](https://github.com/leelachesszero/lc0) · [🌐 Site ↗](https://lczero.org) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/lc0/)</sub>
 
 <a name="coreml-models"></a>
 ### #&#8288;46 [coreml-models](https://github.com/john-rocky/coreml-models) <sub>score [57](../README.md#-how-we-rank "Score 57/100. Adoption: known (32) · Freshness: active (97) · Maintenance: patchy (39) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.9k · Apache-2.0 · Dec 2026</sub>
@@ -1005,8 +1005,26 @@ MapAnything is a Meta and CMU research framework whose single transformer regres
 
 <sub>GPU optional · Needs PyTorch, Hugging Face Hub, conda, Hydra, Rerun, Gradio · Models: facebook/map-anything, facebook/map-anything-apache, VGGT, DUSt3R, MASt3R · [Repo](https://github.com/facebookresearch/map-anything) · [▶️ Demo ↗](https://huggingface.co/spaces/facebook/map-anything) · [🌐 Site ↗](https://map-anything.github.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/map-anything/)</sub>
 
+<a name="volotat-mini-agi"></a>
+### #&#8288;57 [volotat/mini-agi](https://github.com/volotat/mini-agi) <sub>score [54](../README.md#-how-we-rank "Score 54/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: fair (65) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Dec 2026</sub>
+
+**Byte-level language model that trains continually on one consumer GPU.**
+
+mini-AGI is an experimental byte-level language model that trains from scratch and keeps learning from a single data stream. Expert weights live as files on disk and are paged onto the GPU, so parameter count is bounded by disk rather than VRAM. The architecture is two dense prelude blocks plus one recurrent mixture-of-experts block applied up to 24 times with learned halting. The author describes it as toy-level.
+
+- **+** Trains end to end on one 8 GB GPU; README targets 6 GB minimum
+- **+** Byte-level input of 256 values, so no tokenizer is needed
+- **+** Experts stored on disk and paged in, so size is limited by free disk
+- **+** Undertrained weights on Hugging Face and full sample history in the repo
+- **−** Toy-level quality: samples show repetition loops and incoherent code and chat output
+- **−** Final weights not published; first corpus pass needs weeks more
+- **−** Writes about 28.6 characters per second in the sample log
+- **−** No Docker setup or packaged serving API mentioned
+
+<sub>GPU required · Models: byte-level (256 values), mixture of experts, 32 resident, top-8 routing · [Repo](https://github.com/volotat/mini-agi) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/volotat-mini-agi/)</sub>
+
 <a name="onnx-models"></a>
-### #&#8288;57 [onnx/models](https://github.com/onnx/models) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.9k · Apache-2.0 · Oct 2026</sub>
+### #&#8288;58 [onnx/models](https://github.com/onnx/models) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: popular (78) · Freshness: active (100) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 9.9k · Apache-2.0 · Oct 2026</sub>
 
 **Archived collection of pre-trained models exported to ONNX format.**
 
@@ -1023,7 +1041,7 @@ Git LFS repository of pre-trained ONNX models for image classification, object d
 <sub>GPU optional · Needs Git LFS · Models: ONNX, INT8 (QDQ) · [Repo](https://github.com/onnx/models) · [🌐 Site ↗](https://huggingface.co/onnxmodelzoo) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/onnx-models/)</sub>
 
 <a name="glm-v"></a>
-### #&#8288;58 [glm-v](https://github.com/zai-org/glm-v) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: known (43) · Freshness: active (100) · Maintenance: patchy (35) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · Apache-2.0 · Jan 2027</sub>
+### #&#8288;59 [glm-v](https://github.com/zai-org/glm-v) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: known (43) · Freshness: active (100) · Maintenance: patchy (35) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.4k · Apache-2.0 · Jan 2027</sub>
 
 **Open-weight GLM-4.6V, 4.5V and 4.1V vision-language models with examples.**
 
@@ -1040,7 +1058,7 @@ Repository for Zhipu/Z.ai's GLM-4.6V, GLM-4.5V and GLM-4.1V vision-language mode
 <sub>Needs SGLang, vLLM, Transformers, LLaMA-Factory · Models: GLM-4.6V, GLM-4.6V-FP8, GLM-4.6V-Flash, GLM-4.5V, GLM-4.5V-FP8 · [Repo](https://github.com/zai-org/glm-v) · [▶️ Demo ↗](https://huggingface.co/spaces/zai-org/GLM-4.5V-Demo-App) · [📖 Docs ↗](https://arxiv.org/abs/2507.01006) · [🌐 Site ↗](https://z.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/glm-v/)</sub>
 
 <a name="luka0x12-lyra"></a>
-### #&#8288;59 [luka0x12/lyra](https://github.com/luka0x12/lyra) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: known (36) · Freshness: active (100) · Maintenance: patchy (41) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;60 [luka0x12/lyra](https://github.com/luka0x12/lyra) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: known (36) · Freshness: active (100) · Maintenance: patchy (41) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.1k · Apache-2.0 · Dec 2026</sub>
 
 **326M-parameter language model with a training pipeline.**
 
@@ -1055,7 +1073,7 @@ Lyra is a decoder-only Transformer pretrained on 6.4 billion tokens using one NV
 <sub>Needs torch, sentencepiece, safetensors, numpy · Models: Lyra-326M-base, Lyra-326M-Instruct · [Repo](https://github.com/luka0x12/lyra) · [📖 Docs ↗](https://github.com/luka0x12/lyra/blob/d59f7deba59ae251f1dc306d4053166761fab1fa/docs/architecture.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/luka0x12-lyra/)</sub>
 
 <a name="tabicl"></a>
-### #&#8288;60 [tabicl](https://github.com/soda-inria/tabicl) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: fair (54) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · custom license · Dec 2026</sub>
+### #&#8288;61 [tabicl](https://github.com/soda-inria/tabicl) <sub>score [53](../README.md#-how-we-rank "Score 53/100. Adoption: niche (21) · Freshness: active (100) · Maintenance: fair (54) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.6k · custom license · Dec 2026</sub>
 
 **Pretrained transformer for tabular classification and regression.**
 
@@ -1071,7 +1089,7 @@ TabICLv2 uses labeled rows as context for classification and regression through 
 <sub>GPU optional · Needs PyTorch · Models: TabICLv2 (.ckpt), TabICLv1.1 (.ckpt, classification only), TabICLv1 (.ckpt, classification only) · [Repo](https://github.com/soda-inria/tabicl) · [📖 Docs ↗](https://tabicl.readthedocs.io/en/latest/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/tabicl/)</sub>
 
 <a name="moss"></a>
-### #&#8288;61 [moss](https://github.com/openmoss/moss) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: widely used (82) · Freshness: active (90) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · Apache-2.0 · Sep 2026</sub>
+### #&#8288;62 [moss](https://github.com/openmoss/moss) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: widely used (82) · Freshness: active (90) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 12k · Apache-2.0 · Sep 2026</sub>
 
 **Bilingual Chinese-English 16B chat model with plugins, data and fine-tuning code.**
 
@@ -1089,7 +1107,7 @@ MOSS-003 is a 16B-parameter Chinese/English conversational language model from F
 <sub>GPU required · Needs PyTorch, transformers, accelerate, triton (quantized models), conda · Models: moss-moon-003-base, moss-moon-003-sft, moss-moon-003-sft-plugin, GPTQ int4, GPTQ int8 · [Repo](https://github.com/openmoss/moss) · [🌐 Site ↗](https://txsun1997.github.io/blogs/moss.html) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/moss/)</sub>
 
 <a name="moss-tts"></a>
-### #&#8288;62 [moss-tts](https://github.com/openmoss/moss-tts) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · Apache-2.0 · Nov 2026</sub>
+### #&#8288;63 [moss-tts](https://github.com/openmoss/moss-tts) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: popular (63) · Freshness: active (100) · Maintenance: weak (11) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.6k · Apache-2.0 · Nov 2026</sub>
 
 **Open-weight TTS model family for cloning, dialogue, realtime speech and sound effects.**
 
@@ -1107,7 +1125,7 @@ MOSS-TTS is a family of open-weight speech and sound generation models from MOSI
 <sub>GPU optional · Needs PyTorch, Hugging Face Transformers, FlashAttention 2 (optional), llama.cpp (optional), ONNX Runtime (optional) · Models: MOSS-TTS-v1.5 (8B), MOSS-TTS-Local-Transformer-v1.5 (4B), MOSS-TTSD-v1.0, MOSS-VoiceGenerator, MOSS-TTS-Realtime · [Repo](https://github.com/openmoss/moss-tts) · [▶️ Demo ↗](https://huggingface.co/spaces/OpenMOSS-Team/MOSS-TTS) · [🌐 Site ↗](https://mosi.cn/#models) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/moss-tts/)</sub>
 
 <a name="hunyuan3d-1"></a>
-### #&#8288;63 [hunyuan3d-1](https://github.com/tencent-hunyuan/hunyuan3d-1) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · custom license · Nov 2026</sub>
+### #&#8288;64 [hunyuan3d-1](https://github.com/tencent-hunyuan/hunyuan3d-1) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: weak (16) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · custom license · Nov 2026</sub>
 
 **Text-to-3D and image-to-3D mesh generation from multi-view diffusion.**
 
@@ -1125,7 +1143,7 @@ Hunyuan3D-1.0 generates textured 3D meshes from a text prompt or a single image.
 <sub>GPU required · Needs PyTorch (CUDA 12.1), pytorch3d, nvdiffrast, DUSt3R, Hunyuan-DiT weights, huggingface-cli · Models: Hunyuan3D-1 lite, Hunyuan3D-1 std, Hunyuan3D-1 svrm, HunyuanDiT-v1.1-Diffusers-Distilled · port 8080 · [Repo](https://github.com/tencent-hunyuan/hunyuan3d-1) · [▶️ Demo ↗](https://huggingface.co/spaces/Tencent/Hunyuan3D-1) · [🌐 Site ↗](http://3d-models.hunyuan.tencent.com) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/hunyuan3d-1/)</sub>
 
 <a name="d-fine"></a>
-### #&#8288;64 [d-fine](https://github.com/peterande/d-fine) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: weak (19) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · Apache-2.0 · Dec 2026</sub>
+### #&#8288;65 [d-fine](https://github.com/peterande/d-fine) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: popular (55) · Freshness: active (100) · Maintenance: weak (19) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 3.5k · Apache-2.0 · Dec 2026</sub>
 
 **Real-time DETR object detector with COCO and Objects365 checkpoints.**
 
@@ -1141,24 +1159,6 @@ Official PyTorch implementation of D-FINE, a real-time DETR-style object detecto
 - **−** Objects365 data prep needs several manual remap and resize steps
 
 <sub>GPU required · Docker · Needs PyTorch, conda, Python 3.11.9, TensorRT (for latency benchmarks) · Models: D-FINE N/S/M/L/X (HGNetv2), COCO, Objects365, custom COCO-format datasets · [Repo](https://github.com/peterande/d-fine) · [▶️ Demo ↗](https://huggingface.co/spaces/developer0hye/D-FINE) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/d-fine/)</sub>
-
-<a name="volotat-mini-agi"></a>
-### #&#8288;65 [volotat/mini-agi](https://github.com/volotat/mini-agi) <sub>score [52](../README.md#-how-we-rank "Score 52/100. Adoption: niche (15) · Freshness: active (100) · Maintenance: fair (57) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.4k · MIT · Dec 2026</sub>
-
-**Byte-level language model that trains continually on one consumer GPU.**
-
-mini-AGI is an experimental byte-level language model that trains from scratch and keeps learning from a single data stream. Expert weights live as files on disk and are paged onto the GPU, so parameter count is bounded by disk rather than VRAM. The architecture is two dense prelude blocks plus one recurrent mixture-of-experts block applied up to 24 times with learned halting. The author describes it as toy-level.
-
-- **+** Trains end to end on one 8 GB GPU; README targets 6 GB minimum
-- **+** Byte-level input of 256 values, so no tokenizer is needed
-- **+** Experts stored on disk and paged in, so size is limited by free disk
-- **+** Undertrained weights on Hugging Face and full sample history in the repo
-- **−** Toy-level quality: samples show repetition loops and incoherent code and chat output
-- **−** Final weights not published; first corpus pass needs weeks more
-- **−** Writes about 28.6 characters per second in the sample log
-- **−** No Docker setup or packaged serving API mentioned
-
-<sub>GPU required · Models: byte-level (256 values), mixture of experts, 32 resident, top-8 routing · [Repo](https://github.com/volotat/mini-agi) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/volotat-mini-agi/)</sub>
 
 <a name="mamba"></a>
 ### #&#8288;66 [mamba](https://github.com/state-spaces/mamba) <sub>score [51](../README.md#-how-we-rank "Score 51/100. Adoption: widely used (89) · Freshness: recent (76) · Maintenance: weak (4) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 19k · Apache-2.0 · Jul 2026</sub>
@@ -3244,7 +3244,7 @@ OpenFold reimplements AlphaFold 2 in PyTorch so the model can be run for protein
 <sub>Docker · Models: AlphaFold 2 parameters, AlphaFold-Multimer · [Repo](https://github.com/aqlaboratory/openfold) · [📖 Docs ↗](https://openfold.readthedocs.io/en/latest/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/openfold/)</sub>
 
 <a name="mmaudio"></a>
-### #&#8288;184 [mmaudio](https://github.com/hkchengrex/mmaudio) <sub>score [17](../README.md#-how-we-rank "Score 17/100. Adoption: known (45) · Freshness: quiet (13) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.5k · MIT · Feb 2026</sub>
+### #&#8288;184 [mmaudio](https://github.com/hkchengrex/mmaudio) <sub>score [17](../README.md#-how-we-rank "Score 17/100. Adoption: known (45) · Freshness: quiet (13) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 2.6k · MIT · Feb 2026</sub>
 
 **Video-to-audio and text-to-audio synthesis model with frame-level synchronization.**
 
@@ -3514,7 +3514,7 @@ DreamDojo is NVIDIA's interactive world model for robots, pretrained on 44k hour
 <sub>Docker · Needs Hugging Face · Models: DreamDojo 2B, DreamDojo 14B · [Repo](https://github.com/nvidia/dreamdojo) · [📖 Docs ↗](https://github.com/NVIDIA/DreamDojo/blob/main/docs/SETUP.md) · [🌐 Site ↗](https://dreamdojo-world.github.io/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/dreamdojo/)</sub>
 
 <a name="emu"></a>
-### #&#8288;199 [emu](https://github.com/baaivision/emu) <sub>score [10](../README.md#-how-we-rank "Score 10/100. Adoption: niche (29) · Freshness: quiet (4) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · Apache-2.0 · Jan 2026</sub>
+### #&#8288;199 [emu](https://github.com/baaivision/emu) <sub>score [10](../README.md#-how-we-rank "Score 10/100. Adoption: niche (28) · Freshness: quiet (4) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.8k · Apache-2.0 · Jan 2026</sub>
 
 **Multimodal models for generating images and text.**
 
@@ -3580,7 +3580,7 @@ PaddleHelix is a PaddlePaddle-based repository of machine learning code for drug
 <sub>Needs PaddlePaddle · Models: HelixFold, HelixFold-Single, HelixFold3, HelixDock, GEM · [Repo](https://github.com/paddlepaddle/paddlehelix) · [📖 Docs ↗](https://paddlehelix.readthedocs.io/en/dev/) · [🌐 Site ↗](https://paddlehelix.baidu.com/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/paddlehelix/)</sub>
 
 <a name="videoworld"></a>
-### #&#8288;203 [videoworld](https://github.com/bytedance-seed/videoworld) <sub>score [7](../README.md#-how-we-rank "Score 7/100. Adoption: niche (2) · Freshness: quiet (20) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 980 · Apache-2.0 · Feb 2026</sub>
+### #&#8288;203 [videoworld](https://github.com/bytedance-seed/videoworld) <sub>score [7](../README.md#-how-we-rank "Score 7/100. Adoption: niche (2) · Freshness: quiet (20) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Click for how we rank.") · ⭐ 984 · Apache-2.0 · Feb 2026</sub>
 
 **Research code for learning world models from unlabeled video.**
 
@@ -3616,7 +3616,7 @@ Release repository for the pretrained statistical pipelines used by the spaCy NL
 <sub>Needs spaCy, Python, pip · Models: spaCy pipelines (.whl, .tar.gz) · [Repo](https://github.com/explosion/spacy-models) · [📖 Docs ↗](https://spacy.io/usage/models) · [🌐 Site ↗](https://spacy.io/models) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/spacy-models/)</sub>
 
 <a name="z80ai"></a>
-### #&#8288;205 [z80ai](https://github.com/harryr/z80ai) <sub>score [6](../README.md#-how-we-rank "Score 6/100. Adoption: niche (9) · Freshness: slowing (46) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 1.1k · no license · Apr 2026</sub>
+### #&#8288;205 [z80ai](https://github.com/harryr/z80ai) <sub>score [6](../README.md#-how-we-rank "Score 6/100. Adoption: niche (8) · Freshness: slowing (46) · Maintenance: weak (0) · Agent-ready: none (0) (each out of 100, weighted). Penalty: no license. Click for how we rank.") · ⭐ 1.1k · no license · Apr 2026</sub>
 
 **Tiny character-level chat model that runs on a 4MHz Z80 in 40KB.**
 

@@ -345,26 +345,8 @@ ReMe stores agent memory as plain Markdown files with frontmatter and wikilinks,
 
 <sub>no GPU · Docker + Compose · Needs Python 3.11+, OpenAI-compatible LLM API (for auto features), Optional embedding API, Docker Compose 2.24.0+ (Docker path) · Models: OpenAI-compatible LLM endpoints (e.g. DashScope), Optional OpenAI-compatible embeddings · port 2333 · [Repo](https://github.com/agentscope-ai/reme) · [▶️ Demo ↗](https://reme.agentscope.io/studio/?lang=en) · [📖 Docs ↗](https://reme.agentscope.io/en/configuration) · [🌐 Site ↗](https://reme.agentscope.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/reme/)</sub>
 
-<a name="semantica"></a>
-### #&#8288;20 [semantica](https://github.com/semantica-agi/semantica) <sub>score [77](../README.md#-how-we-rank "Score 77/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: fair (74) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · MIT · Jan 2027</sub>
-
-**Python library for building context graphs and knowledge graphs with decision provenance.**
-
-Semantica is a Python library that ingests documents, databases and enterprise sources, extracts entities and relations, and builds a knowledge graph governed by OWL, SHACL and SKOS ontologies. It records agent decisions as graph nodes with causal links and W3C PROV-O provenance, and runs deterministic reasoning (Rete, Datalog, SPARQL). It stores to RDF or property-graph backends and is exposed through REST, an MCP server and a CLI.
-
-- **+** Graph construction, reasoning and provenance need no LLM; LLM providers are optional
-- **+** Swappable storage: Oxigraph, Jena, RDF4J, Blazegraph, Neo4j, FalkorDB, AGE, Neptune
-- **+** Decisions are queryable nodes with causal chains, precedent search and PROV-O export
-- **+** Connectors for Databricks, Snowflake, SAP, Kafka and Kinesis, plus MCP server and CLI
-- **−** Broad scope (ontology, reasoning, decisions, analytics) means a steep learning curve
-- **−** Explains only context and decisions outside the model, not the LLM's internal reasoning
-- **−** Requires Python 3.11.5 or newer
-- **−** Many optional backends mean extra services to run for production use
-
-<sub>no GPU · Docker + Compose · Needs Python 3.11.5+, Optional graph stores: Oxigraph, Blazegraph, Jena, RDF4J, Neo4j, FalkorDB, AGE, Neptune, Optional vector store (e.g. FAISS) · Models: OpenAI, Anthropic, Gemini · [Repo](https://github.com/semantica-agi/semantica) · [▶️ Demo ↗](https://www.youtube.com/watch?v=QfnNZg4-dZA) · [📖 Docs ↗](https://docs.getsemantica.ai/) · [🌐 Site ↗](https://getsemantica.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/semantica/)</sub>
-
 <a name="mem0"></a>
-### #&#8288;21 [Mem0](https://github.com/mem0ai/mem0) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 71k · Apache-2.0 · Jan 2027</sub>
+### #&#8288;20 [Mem0](https://github.com/mem0ai/mem0) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: widely used (98) · Freshness: active (100) · Maintenance: patchy (33) · Agent-ready: partly (70) (each out of 100, weighted). Click for how we rank.") · ⭐ 71k · Apache-2.0 · Jan 2027</sub>
 
 **Long-term memory layer for LLM agents, as a Python/JS SDK and server.**
 
@@ -380,6 +362,24 @@ Mem0 extracts facts from conversations, stores them per user, session or agent, 
 - **−** BM25 and entity extraction need the optional nlp extra and a spaCy model
 
 <sub>no GPU · Needs LLM provider (default OpenAI gpt-5-mini), Embedding model (default OpenAI text-embedding-3-small), Docker Compose (self-hosted server) · Models: OpenAI, multiple LLM providers, multiple embedding providers · port 3000 · [Repo](https://github.com/mem0ai/mem0) · [▶️ Demo ↗](https://mem0.dev/demo) · [📖 Docs ↗](https://docs.mem0.ai) · [🌐 Site ↗](https://mem0.ai) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/mem0/)</sub>
+
+<a name="semantica"></a>
+### #&#8288;21 [semantica](https://github.com/semantica-agi/semantica) <sub>score [76](../README.md#-how-we-rank "Score 76/100. Adoption: popular (76) · Freshness: active (100) · Maintenance: fair (74) · Agent-ready: none (15) (each out of 100, weighted). Click for how we rank.") · ⭐ 15k · MIT · Jan 2027</sub>
+
+**Python library for building context graphs and knowledge graphs with decision provenance.**
+
+Semantica is a Python library that ingests documents, databases and enterprise sources, extracts entities and relations, and builds a knowledge graph governed by OWL, SHACL and SKOS ontologies. It records agent decisions as graph nodes with causal links and W3C PROV-O provenance, and runs deterministic reasoning (Rete, Datalog, SPARQL). It stores to RDF or property-graph backends and is exposed through REST, an MCP server and a CLI.
+
+- **+** Graph construction, reasoning and provenance need no LLM; LLM providers are optional
+- **+** Swappable storage: Oxigraph, Jena, RDF4J, Blazegraph, Neo4j, FalkorDB, AGE, Neptune
+- **+** Decisions are queryable nodes with causal chains, precedent search and PROV-O export
+- **+** Connectors for Databricks, Snowflake, SAP, Kafka and Kinesis, plus MCP server and CLI
+- **−** Broad scope (ontology, reasoning, decisions, analytics) means a steep learning curve
+- **−** Explains only context and decisions outside the model, not the LLM's internal reasoning
+- **−** Requires Python 3.11.5 or newer
+- **−** Many optional backends mean extra services to run for production use
+
+<sub>no GPU · Docker + Compose · Needs Python 3.11.5+, Optional graph stores: Oxigraph, Blazegraph, Jena, RDF4J, Neo4j, FalkorDB, AGE, Neptune, Optional vector store (e.g. FAISS) · Models: OpenAI, Anthropic, Gemini · [Repo](https://github.com/semantica-agi/semantica) · [▶️ Demo ↗](https://www.youtube.com/watch?v=QfnNZg4-dZA) · [📖 Docs ↗](https://docs.getsemantica.ai/) · [🌐 Site ↗](https://getsemantica.ai/) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/semantica/)</sub>
 
 <a name="lossless-claw"></a>
 ### #&#8288;22 [lossless-claw](https://github.com/martian-engineering/lossless-claw) <sub>score [73](../README.md#-how-we-rank "Score 73/100. Adoption: popular (56) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: minimal (30) (each out of 100, weighted). Click for how we rank.") · ⭐ 4.9k · MIT · Dec 2026</sub>
