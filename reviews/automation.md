@@ -23,7 +23,7 @@ n8n is a node-based workflow automation platform written in TypeScript, with AI 
 <sub>Needs Docker (for quick start) · Models: OpenAI, Anthropic, Google, open-source models · port 5678 · [Repo](https://github.com/n8n-io/n8n) · [📖 Docs ↗](https://docs.n8n.io) · [🌐 Site ↗](https://n8n.io) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/n8n/)</sub>
 
 <a name="activepieces"></a>
-### 🥈 [Activepieces](https://github.com/activepieces/activepieces) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: fair (79) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 26k · custom license · Jan 2027</sub>
+### 🥈 [Activepieces](https://github.com/activepieces/activepieces) <sub>score [88](../README.md#-how-we-rank "Score 88/100. Adoption: widely used (85) · Freshness: active (100) · Maintenance: fair (78) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 26k · custom license · Jan 2027</sub>
 
 **Self-hosted workflow automation with TypeScript integrations, alternative to Zapier.**
 
@@ -93,7 +93,7 @@ AutoCua runs tasks from a Python call, a desktop app or Telegram. It controls de
 <sub>GPU optional · Needs Python 3.10+, Google Chrome for browser mode, AT-SPI, GTK and XDG RemoteDesktop portal for Linux desktop control, Xcode and WebDriverAgent v15.1.1 for iOS, adb for Android, Hypervisor for Android emulation · Models: gemini-3.8-flash via OpenRouter, claude-sonnet-5 via Anthropic · [Repo](https://github.com/computeruseagent/autocua) · [📖 Docs ↗](https://github.com/ComputerUseAgent/AutoCua/blob/main/agent_capabilities.md) · [📊 Score breakdown ↗](https://archestack.com/best-of-ai/projects/autocua/)</sub>
 
 <a name="bytechef"></a>
-### #&#8288;6 [bytechef](https://github.com/bytechefhq/bytechef) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · custom license · Dec 2026</sub>
+### #&#8288;6 [bytechef](https://github.com/bytechefhq/bytechef) <sub>score [70](../README.md#-how-we-rank "Score 70/100. Adoption: niche (8) · Freshness: active (100) · Maintenance: healthy (96) · Agent-ready: ready (85) (each out of 100, weighted). Click for how we rank.") · ⭐ 1.1k · custom license · Jan 2027</sub>
 
 **Visual workflow automation with AI agent steps and 250+ connectors.**
 
